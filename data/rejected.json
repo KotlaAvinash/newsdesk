@@ -1,15 +1,136 @@
 {
-  "generated_at": "2026-12-04T11:46:32.050061+00:00",
+  "generated_at": "2026-12-05T04:30:09.091130+00:00",
   "items": [
     {
-      "cluster_key": "e075b3e2fafb961e",
-      "title": "Outside of whatever is happening in cryptography, I suspect we are going to see more cases where AI progress in seemingly abstract fields has…",
+      "cluster_key": "257593a089849869",
+      "title": "CVE-2026-123633 Portfolio Status: Impact of NGINX Vulnerabilities (CVE-2026-123633, CVE-2026-123007) on Palo Alto Networks Products (Severity: CRITICAL)",
+      "category": "cyber_attacks",
+      "one_liner": "Critical NGINX HTTP/2 vulnerabilities CVE-2026-123633 and CVE-2026-123007 impact Palo Alto Networks PAN-OS and Panorama on-premise products when HTTP/2 is enabled.",
+      "tags": [
+        "appsec",
+        "cve",
+        "exploit",
+        "network",
+        "vulnerability"
+      ],
+      "summary": "Palo Alto Networks assessed critical NGINX vulnerabilities CVE-2026-123633 and CVE-2026-123007 affecting its on-premise PAN-OS and Panorama products when HTTP/2 is enabled. CVE-2026-123633 is a use-after-free vulnerability in HTTP/2 proxy handling caused by reusable state retention failures, while CVE-2026-123007 is an integer underflow in HTTP/2 flow control leading to heap-based buffer overflows. Both flaws allow unauthenticated remote attackers to crash worker processes or execute arbitrary code. Palo Alto Networks has completed remediation assessments and recommends disabling HTTP/2 on PAN-OS and Panorama as a workaround.",
+      "key_facts": [
+        "CVE-2026-123633: CVSS 9.2, Use-after-free in HTTP/2 proxy handling",
+        "CVE-2026-123007: Integer underflow leading to heap buffer overflow",
+        "Vendor CVSS-B Score: 9.2",
+        "Affected Products: PAN-OS, Panorama (virtual and M-Series)"
+      ],
+      "bottom_line": "Unauthenticated remote attackers can execute arbitrary code on vulnerable Palo Alto Networks on-premise appliances if HTTP/2 is enabled.",
+      "claims": [
+        {
+          "text": "CVE-2026-123633 is a use-after-free vulnerability in NGINX HTTP/2 proxy handling that allows unauthenticated remote attackers to crash worker processes or execute arbitrary code.",
+          "support_span": "CVE-2026-123633 is a use-after-free vulnerability in NGINX HTTP/2 proxy handling where active connections fail to clear their reusable state. [...] This allows an unauthenticated remote attacker to crash worker processes or execute arbitrary code.",
+          "status": "contradicted"
+        },
+        {
+          "text": "CVE-2026-123007 is an integer underflow vulnerability in NGINX HTTP/2 flow control that allows remote unauthenticated attackers to trigger a heap-based buffer overflow.",
+          "support_span": "CVE-2026-123007 is an integer underflow vulnerability in NGINX HTTP/2 flow control where the flow-control window can exceed its allowed threshold. A remote unauthenticated attacker can send malicious HTTP/2 traffic to trigger a heap-based buffer overflow",
+          "status": "entailed"
+        }
+      ],
+      "trust_score": 82,
+      "interest_score": 100,
+      "corroboration": 2,
+      "blend": 80.5,
+      "is_new": false,
+      "summary_source": "model",
+      "alt_keys": [
+        "257593a089849869",
+        "25d1c56f97935522",
+        "365366c8461e7f6a",
+        "6efd36cb8fbbf147",
+        "9a3cd62d9a157405",
+        "af9d595968719fe1",
+        "b8e119c2458cab7b",
+        "f6c0a438eba715e7"
+      ],
+      "critical_signal": "",
+      "priority": "important",
+      "verdict": "rejected",
+      "sources": [
+        {
+          "name": "Cisco PSIRT",
+          "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-oct2026-node-js-Jj3SQ19u?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerabilities%20in%20Node.js%20and%20Brotli%20Affecting%20Cisco%20Products:%20October%202026%26vs_k=1",
+          "domain": "sec.cloudapps.cisco.com",
+          "tier": "A"
+        },
+        {
+          "name": "Cisco PSIRT",
+          "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerabilities%20in%20nginx%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1",
+          "domain": "sec.cloudapps.cisco.com",
+          "tier": "A"
+        },
+        {
+          "name": "Cisco PSIRT",
+          "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-clamav-multi-e93M3vdA?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=ClamAV%20Vulnerabilities%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1",
+          "domain": "sec.cloudapps.cisco.com",
+          "tier": "A"
+        },
+        {
+          "name": "Cisco PSIRT",
+          "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-phpaftershell-nov-2026-kT9pL4Xe?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerability%20in%20PHP%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1",
+          "domain": "sec.cloudapps.cisco.com",
+          "tier": "A"
+        },
+        {
+          "name": "Palo Alto PSIRT",
+          "url": "https://security.paloaltonetworks.com/CVE-2026-123633",
+          "domain": "security.paloaltonetworks.com",
+          "tier": "A"
+        },
+        {
+          "name": "Palo Alto PSIRT",
+          "url": "https://security.paloaltonetworks.com/CVE-2026-111497",
+          "domain": "security.paloaltonetworks.com",
+          "tier": "A"
+        },
+        {
+          "name": "Palo Alto PSIRT",
+          "url": "https://security.paloaltonetworks.com/CVE-2026-114938",
+          "domain": "security.paloaltonetworks.com",
+          "tier": "A"
+        },
+        {
+          "name": "Palo Alto PSIRT",
+          "url": "https://security.paloaltonetworks.com/CVE-2026-0329",
+          "domain": "security.paloaltonetworks.com",
+          "tier": "A"
+        }
+      ],
+      "primary_links": [
+        "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-clamav-multi-e93M3vdA?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=ClamAV%20Vulnerabilities%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1",
+        "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerabilities%20in%20nginx%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1",
+        "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-oct2026-node-js-Jj3SQ19u?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerabilities%20in%20Node.js%20and%20Brotli%20Affecting%20Cisco%20Products:%20October%202026%26vs_k=1",
+        "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-phpaftershell-nov-2026-kT9pL4Xe?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerability%20in%20PHP%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1",
+        "https://security.paloaltonetworks.com/CVE-2026-0329",
+        "https://security.paloaltonetworks.com/CVE-2026-111497",
+        "https://security.paloaltonetworks.com/CVE-2026-114938",
+        "https://security.paloaltonetworks.com/CVE-2026-123633"
+      ],
+      "published": "2026-11-09T21:00:00+00:00",
+      "trace": [
+        "tier A (+40)",
+        "2 independent outlets (+12)",
+        "primary source anchor (+30)",
+        "verified: primary source artifact",
+        "importance 5/5 from gemini-3.5-flash-lite",
+        "blend 80 = trust 82 / interest 100 / corrob 50",
+        "demoted: critical capped at 5"
+      ],
+      "reject_reason": "1 claim(s) not supported by the source text"
+    },
+    {
+      "cluster_key": "267324642409747f",
+      "title": "Number of open math problems solved or waiting for review since the launch of the new Left to Solve site Almost all are likely very minor, but…",
       "category": "tech_ai",
       "one_liner": "",
-      "tags": [
-        "ai"
-      ],
-      "summary": "Post Ethan Mollick emollick.bsky.social did:plc:flxq4uyjfotciovpw3x3fxnu Outside of whatever is happening in cryptography, I suspect we are going to see more cases where AI progress in seemingly abstract fields has implications for vital technologies that most people did not realize are related.",
+      "tags": [],
+      "summary": "Post Ethan Mollick emollick.bsky.social did:plc:flxq4uyjfotciovpw3x3fxnu Number of open math problems solved or waiting for review since the launch of the new Left to Solve site Almost all are likely very minor, but illustrates a problem coming for all of academia: we have no mechanism for absorbing new knowledge (even minor work, which it won't all be) at this rate 2026-11-29T18:49:36.049Z",
       "key_facts": [],
       "bottom_line": "",
       "claims": [],
@@ -20,7 +141,7 @@
       "is_new": false,
       "summary_source": "extract",
       "alt_keys": [
-        "e075b3e2fafb961e"
+        "267324642409747f"
       ],
       "critical_signal": "",
       "priority": "minor",
@@ -28,33 +149,31 @@
       "sources": [
         {
           "name": "Ethan Mollick",
-          "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3dqyr6nnc2b",
+          "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3hv2mgfwk2b",
           "domain": "bsky.app",
           "tier": "C"
         }
       ],
       "primary_links": [],
-      "published": "2026-11-28T03:26:19.026000+00:00",
+      "published": "2026-11-29T18:49:35.067000+00:00",
       "trace": [
         "summary: the article's opening sentences, not model-written and not fact-checked"
       ],
-      "reject_reason": "published 2026-11-28 — outside lookback window"
+      "reject_reason": "published 2026-11-29 — outside lookback window"
     },
     {
-      "cluster_key": "a6437e6a0f7728b6",
-      "title": "SashaMIT/24-7-ai-orchestrator — Blueprint for a hybrid AI lab: one Claude Code session orchestrates frontier AIs and local models 24/7.",
-      "category": "tech_ai",
+      "cluster_key": "ac08486a55e374ad",
+      "title": "CVE-2026-119002 (HIGH 8.4): OOB read vulnerability in the image processing module. Impact: Successful exploitation of this vulnerability…",
+      "category": "cyber_attacks",
       "one_liner": "",
       "tags": [
-        "ai",
-        "hardware",
-        "howto",
-        "linux",
-        "llm",
-        "opensource"
+        "cve",
+        "vulnerability"
       ],
-      "summary": "An AI coding assistant that waits for you to type is idle most of the day, and one that checks its own work lets its own mistakes through. This repo is a blueprint for the alternative: a hybrid AI lab where one Claude Code session runs around the clock as the lead engineer and keeps a team of always-on local machines busy alongside frontier coding AIs. Every job is a slot that a cloud AI or a model on your own hardware can fill: building, a first review, a second review from a different AI family, designs. Your own machines also run every full test suite, with unlimited tokens, so every full test run, and any slot you move local, stays on your own machines. Nothing merges until both reviews…",
-      "key_facts": [],
+      "summary": "OOB read vulnerability in the image processing module. Impact: Successful exploitation of this vulnerability may affect service confidentiality.",
+      "key_facts": [
+        "Identifier: CVE-2026-119002: CVSS 8.4, HIGH"
+      ],
       "bottom_line": "",
       "claims": [],
       "trust_score": 0,
@@ -64,25 +183,96 @@
       "is_new": true,
       "summary_source": "extract",
       "alt_keys": [
-        "a6437e6a0f7728b6"
+        "ac08486a55e374ad",
+        "ea0c57c55196945a"
       ],
       "critical_signal": "",
       "priority": "minor",
       "verdict": "rejected",
       "sources": [
         {
-          "name": "GitHub (new)",
-          "url": "https://github.com/SashaMIT/24-7-ai-orchestrator",
-          "domain": "github.com",
-          "tier": "C"
+          "name": "NVD",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119001",
+          "domain": "nist.gov",
+          "tier": "A"
+        },
+        {
+          "name": "NVD",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119002",
+          "domain": "nist.gov",
+          "tier": "A"
         }
       ],
-      "primary_links": [],
-      "published": "2026-11-28T02:46:13+00:00",
+      "primary_links": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-119001",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-119002"
+      ],
+      "published": "2026-12-01T04:17:18.313000+00:00",
       "trace": [
         "summary: the article's opening sentences, not model-written and not fact-checked"
       ],
-      "reject_reason": "published 2026-11-28 — outside lookback window"
+      "reject_reason": "published 2026-12-01 — outside lookback window"
+    },
+    {
+      "cluster_key": "52ed83d41c26224a",
+      "title": "CVE-2026-140042 (HIGH 8.6): A vulnerability has been found in WAVLINK WL-WN530BE1-A M30BE1_V251117. This affects the function FUN_0001f94…",
+      "category": "cyber_attacks",
+      "one_liner": "",
+      "tags": [
+        "cve",
+        "exploit",
+        "vulnerability"
+      ],
+      "summary": "A vulnerability has been found in WAVLINK WL-WN530BE1-A M30BE1_V251117. This affects the function FUN_0001f94c of the file /protocol.csp of the component ioos. The manipulation of the argument device_name leads to stack-based buffer overflow. The attack is possible to be carried out remotely. The exploit has been disclosed to the public and may be used.",
+      "key_facts": [
+        "Identifier: CVE-2026-140042: CVSS 8.6, HIGH"
+      ],
+      "bottom_line": "",
+      "claims": [],
+      "trust_score": 0,
+      "interest_score": 0,
+      "corroboration": 1,
+      "blend": 0.0,
+      "is_new": true,
+      "summary_source": "extract",
+      "alt_keys": [
+        "52ed83d41c26224a",
+        "57194b6ec25f4bf1",
+        "a6bea5b7a6768708"
+      ],
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "rejected",
+      "sources": [
+        {
+          "name": "NVD",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140040",
+          "domain": "nist.gov",
+          "tier": "A"
+        },
+        {
+          "name": "NVD",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140041",
+          "domain": "nist.gov",
+          "tier": "A"
+        },
+        {
+          "name": "NVD",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140042",
+          "domain": "nist.gov",
+          "tier": "A"
+        }
+      ],
+      "primary_links": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-140040",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-140041",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-140042"
+      ],
+      "published": "2026-12-01T04:17:20.420000+00:00",
+      "trace": [
+        "summary: the article's opening sentences, not model-written and not fact-checked"
+      ],
+      "reject_reason": "published 2026-12-01 — outside lookback window"
     },
     {
       "cluster_key": "e85aa01f3c873740",
@@ -145,25 +335,132 @@
         "tier A (+40)",
         "primary source anchor (+30)",
         "verified: primary source artifact",
-        "importance 3/5 from gemini-3.5-flash-lite",
+        "importance 3/5 from cache",
         "blend 48 = trust 70 / interest 50 / corrob 25"
       ],
       "reject_reason": "1 claim(s) not supported by the source text"
     },
     {
-      "cluster_key": "1a4137f13d9bafee",
-      "title": "itsthecsguy/ratchet — Typecheck your skills. Turn CLAUDE.md, AGENTS.md, and SKILL.md guardrails into deterministic rules across…",
+      "cluster_key": "df85a5e672f3aaeb",
+      "title": "I was on Lenny's podcast! Here's the video + links to different sections, it's also available wherever else you get your podcasts…",
+      "category": "tech_ai",
+      "one_liner": "",
+      "tags": [
+        "windows"
+      ],
+      "summary": "Post Simon Willison simonwillison.net did:plc:kft6lu4trxowqmter2b6vg6z I was on Lenny's podcast! Here's the video + links to different sections, it's also available wherever else you get your podcasts 2026-11-30T00:36:19.841Z",
+      "key_facts": [],
+      "bottom_line": "",
+      "claims": [],
+      "trust_score": 0,
+      "interest_score": 0,
+      "corroboration": 1,
+      "blend": 0.0,
+      "is_new": false,
+      "summary_source": "extract",
+      "alt_keys": [
+        "df85a5e672f3aaeb"
+      ],
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "rejected",
+      "sources": [
+        {
+          "name": "Simon Willison",
+          "url": "https://bsky.app/profile/simonwillison.net/post/3n3iiglmupc2n",
+          "domain": "bsky.app",
+          "tier": "C"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-11-30T00:36:17.978000+00:00",
+      "trace": [
+        "summary: the article's opening sentences, not model-written and not fact-checked"
+      ],
+      "reject_reason": "published 2026-11-30 — outside lookback window"
+    },
+    {
+      "cluster_key": "c5151fc07fa4f275",
+      "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+      "category": "tech_ai",
+      "one_liner": "CleanYourTV offers a non-root method to debloat Android-based smart TVs via ADB, improving interface performance and removing ads.",
+      "tags": [
+        "android",
+        "howto",
+        "llm",
+        "privacy",
+        "tool"
+      ],
+      "summary": "CleanYourTV is a tool designed to remove ads and bloatware from Android TV and Google TV devices without requiring root access. It utilizes ADB (Android Debug Bridge) to disable system apps and replace the default launcher with a cleaner interface. The project provides a prompt for coding assistants to automate the setup process, including enabling developer options and network debugging on the TV. It is compatible with most major TV brands but does not support Samsung Tizen, LG webOS, or Fire TV.",
+      "key_facts": [
+        "Compatibility: Android TV, Google TV",
+        "Method: ADB (Android Debug Bridge)",
+        "Non-supported: Samsung Tizen, LG webOS, Fire TV"
+      ],
+      "bottom_line": "If you are annoyed by smart TV bloatware, use this tool to selectively disable system apps via ADB, but be aware of potential stability issues with specific TV models.",
+      "claims": [
+        {
+          "text": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+          "support_span": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+          "status": "contradicted"
+        },
+        {
+          "text": "No root. Nothing uninstalled. One command undoes it.",
+          "support_span": "No root. Nothing uninstalled. One command undoes it.",
+          "status": "entailed"
+        }
+      ],
+      "trust_score": 22,
+      "interest_score": 25,
+      "corroboration": 2,
+      "blend": 31.8,
+      "is_new": true,
+      "summary_source": "model",
+      "alt_keys": [
+        "c5151fc07fa4f275",
+        "f4d0cf5080bc98bf"
+      ],
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "rejected",
+      "sources": [
+        {
+          "name": "Hacker News 150+",
+          "url": "https://cleanyour.tv",
+          "domain": "cleanyour.tv",
+          "tier": "C"
+        },
+        {
+          "name": "Wccftech",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxONzBsTWRXWHlQVGxTSTlQU0cxNUZiLTJCcFhTUlc0ckltbFRwVDdmeFZvNUVGOEZ6UVRkdVJwdVg0aks1OVJaZWdQNkItNmpaeklZRE9hUGFjZHB6TmEwUWpJeWQ3YWdzRl9WNGU4R01VbU9MTFV2WEl4MmwwZUZISGNDTXV4RVVndUVVdDBoSlJ4UFZ1ZHdTemQ1WENjTDdNcUZZOTlsMGhMbkhQZ3BNR1ZzZXg4MTZLc3FNeGJpSEY2M09TZmQzbV9qd0xKMmxXWTBFU3M5V2lCTWViZ1JzaHJSONIB4wFBVV95cUxONzBsTWRXWHlQVGxTSTlQU0cxNUZiLTJCcFhTUlc0ckltbFRwVDdmeFZvNUVGOEZ6UVRkdVJwdVg0aks1OVJaZWdQNkItNmpaeklZRE9hUGFjZHB6TmEwUWpJeWQ3YWdzRl9WNGU4R01VbU9MTFV2WEl4MmwwZUZISGNDTXV4RVVndUVVdDBoSlJ4UFZ1ZHdTemQ1WENjTDdNcUZZOTlsMGhMbkhQZ3BNR1ZzZXg4MTZLc3FNeGJpSEY2M09TZmQzbV9qd0xKMmxXWTBFU3M5V2lCTWViZ1JzaHJSOA?oc=5",
+          "domain": "wccftech.publisher",
+          "tier": "C"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-12-04T15:44:29+00:00",
+      "trace": [
+        "tier C (+10)",
+        "2 independent outlets (+12)",
+        "corroborated by 2 independent outlets",
+        "importance 2/5 from gemini-3.1-flash-lite",
+        "blend 32 = trust 22 / interest 25 / corrob 50"
+      ],
+      "reject_reason": "1 claim(s) not supported by the source text"
+    },
+    {
+      "cluster_key": "5c77c8b3affe173f",
+      "title": "mocasus/unprompted — Art-directed web design engine & anti-slop filter for AI coding agents: 6 WCAG archetypes, Tailwind v4 &…",
       "category": "tech_ai",
       "one_liner": "",
       "tags": [
         "agents",
-        "blueteam",
-        "linux",
-        "llm",
+        "ai",
+        "howto",
         "opensource",
         "tool"
       ],
-      "summary": "Turn CLAUDE.md, AGENTS.md, and SKILL.md guardrails into deterministic rules that lint in milliseconds and enforce at tool-call time (~1.8 ms) — across every coding agent you use. Typecheck skills (ratchet lint) — catches bad frontmatter (E006), dead globs (W108), unchecked claims (W102), stale paths/scripts/symbols/env vars (W103), broken links (W105), and cross-file or lockfile contradictions (E005, W106) in ~36 ms on a 35k-file repo. Enforce deterministically (~1.8 ms) — blocks forbidden shell commands, shell/tool file writes (including pre-write pattern: content scans), reads of protected files through the read tool and the usual shell readers (when: read), MCP/tool calls (when: tool), d…",
+      "summary": "npx github:mocasus/unprompted Live Studio · The protocol · Before & After · Archetypes · CLI & MCP · Install · Guide · Bahasa Indonesia AI coding agents can produce working code with no visual point of view. The result is familiar: indigo-to-pink gradients, floating blur orbs, four-point sparkle badges, three identical rounded cards, low-contrast forms, clipped mobile tables, and comments that narrate every line. /unprompted makes the agent do the harder work: - Declare a direction. Prove the result with deterministic checks and evidence. Report what passed, what failed, and what was never verified.",
       "key_facts": [],
       "bottom_line": "",
       "claims": [],
@@ -174,7 +471,7 @@
       "is_new": false,
       "summary_source": "extract",
       "alt_keys": [
-        "1a4137f13d9bafee"
+        "5c77c8b3affe173f"
       ],
       "critical_signal": "",
       "priority": "minor",
@@ -182,62 +479,17 @@
       "sources": [
         {
           "name": "GitHub (new)",
-          "url": "https://github.com/itsthecsguy/ratchet",
+          "url": "https://github.com/mocasus/unprompted",
           "domain": "github.com",
           "tier": "C"
         }
       ],
       "primary_links": [],
-      "published": "2026-11-28T03:22:29+00:00",
+      "published": "2026-11-29T15:09:21+00:00",
       "trace": [
         "summary: the article's opening sentences, not model-written and not fact-checked"
       ],
-      "reject_reason": "published 2026-11-28 — outside lookback window"
-    },
-    {
-      "cluster_key": "7daf7184055e5577",
-      "title": "shifulegend/claude-ready — One-command /claude-ready skill that audits any repo and scaffolds lean CLAUDE.md, scoped rules…",
-      "category": "tech_ai",
-      "one_liner": "",
-      "tags": [
-        "agents",
-        "linux",
-        "llm",
-        "opensource",
-        "release",
-        "tool",
-        "windows"
-      ],
-      "summary": "One manual Claude Code skill (/claude-ready) that audits a repository and sets up a lean CLAUDE.md, path-scoped .claude/rules/, and .claude/settings.json permissions and hooks. This repo covers only the initial repo setup and config audits you otherwise repeat on every project, without duplicating workflows Claude Code already handles. Claude Code CLI (v2.1.286+ recommended for /doctor prompt-audit, /auto-mode-setup, and pre-commit /verify; core skill works on v2.1+), Git, and Bash (macOS, Linux, or Windows via Git Bash / WSL) - jq (only if you enable PreToolUse, PostToolUse, or Stop command hooks) - gh CLI (optional; not used by /claude-ready, only for general Claude Code GitHub PR/issue w…",
-      "key_facts": [],
-      "bottom_line": "",
-      "claims": [],
-      "trust_score": 0,
-      "interest_score": 0,
-      "corroboration": 1,
-      "blend": 0.0,
-      "is_new": false,
-      "summary_source": "extract",
-      "alt_keys": [
-        "7daf7184055e5577"
-      ],
-      "critical_signal": "",
-      "priority": "minor",
-      "verdict": "rejected",
-      "sources": [
-        {
-          "name": "GitHub (new)",
-          "url": "https://github.com/shifulegend/claude-ready",
-          "domain": "github.com",
-          "tier": "C"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-11-28T20:31:38+00:00",
-      "trace": [
-        "summary: the article's opening sentences, not model-written and not fact-checked"
-      ],
-      "reject_reason": "published 2026-11-28 — outside lookback window"
+      "reject_reason": "published 2026-11-29 — outside lookback window"
     },
     {
       "cluster_key": "1ba8c09402d9098f",
@@ -282,45 +534,6 @@
       "reject_reason": "published 2026-11-29 — outside lookback window"
     },
     {
-      "cluster_key": "1562c1e929f4cd9d",
-      "title": "Gemini 4 Neon one-shots a novel RPG rulebook that is nicely laid-out and illustrated, and with a unique game mechanic...",
-      "category": "tech_ai",
-      "one_liner": "",
-      "tags": [
-        "llm"
-      ],
-      "summary": "Post Ethan Mollick emollick.bsky.social did:plc:flxq4uyjfotciovpw3x3fxnu Gemini 4 Neon one-shots a novel RPG rulebook that is nicely laid-out and illustrated, and with a unique game mechanic... ...but it is about drowned bell towers and echoes and an ancient cataclysm and strange resonances. Just like most other RPG ideas from most other models.",
-      "key_facts": [],
-      "bottom_line": "",
-      "claims": [],
-      "trust_score": 0,
-      "interest_score": 0,
-      "corroboration": 1,
-      "blend": 0.0,
-      "is_new": false,
-      "summary_source": "extract",
-      "alt_keys": [
-        "1562c1e929f4cd9d"
-      ],
-      "critical_signal": "",
-      "priority": "minor",
-      "verdict": "rejected",
-      "sources": [
-        {
-          "name": "Ethan Mollick",
-          "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3djifx6fk2b",
-          "domain": "bsky.app",
-          "tier": "C"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-11-28T01:11:54.182000+00:00",
-      "trace": [
-        "summary: the article's opening sentences, not model-written and not fact-checked"
-      ],
-      "reject_reason": "published 2026-11-28 — outside lookback window"
-    },
-    {
       "cluster_key": "74e04cd4450469b8",
       "title": "Code-driven AI illustrations are more useful than images from dedicated image models: simonwillison.net/2026/Nov/28/...",
       "category": "tech_ai",
@@ -361,103 +574,322 @@
       "reject_reason": "published 2026-11-28 — outside lookback window"
     },
     {
-      "cluster_key": "e91ea855168d44ae",
-      "title": "Top stocks to watch today: Tata Steel, Dr Reddy's, TVS Motor, Paras Defence, IEX and 10 others in focus on 4 December",
-      "category": "markets",
-      "one_liner": "Indian markets tread cautiously ahead of the RBI policy announcement while key corporate appointments and strong energy volumes make news.",
+      "cluster_key": "04a1bd2e9ed8580a",
+      "title": "AI-wielding crooks help themselves to DoorDash user data",
+      "category": "cyber_attacks",
+      "one_liner": "DoorDash experienced a customer data breach after attackers utilized automated AI tools to compromise names, emails, and delivery locations.",
       "tags": [
-        "india",
-        "markets",
-        "policy",
-        "research"
+        "ai",
+        "cloud",
+        "incident",
+        "political",
+        "privacy",
+        "vulnerability"
       ],
-      "summary": "Indian stock markets opened on a cautious note ahead of the Reserve Bank of India's monetary policy announcement, with GIFT Nifty indicating a subdued start. In corporate developments, Muralikrishna Bhupatiraju resigned as Managing Director of Azad Engineering, Dr Reddy's appointed S. Damodharan as CEO of its API business, and Paras Defence was selected by Airbus as an industrial partner for Unmanned Aerial Systems. Additionally, the Indian Energy Exchange reported a 19.3% year-on-year rise in electricity trading volumes for November 2026.",
+      "summary": "Food delivery platform DoorDash disclosed a cyberattack discovered last month where hackers leveraging automated AI tools accessed customer names, email addresses, phone numbers, and delivery locations, alongside delivery history for some drivers. The company stated that passwords, payment card details, bank accounts, and driver's license numbers were not exposed. DoorDash has plugged the security vulnerability, engaged an external cybersecurity firm, and notified law enforcement and impacted users. While no evidence indicates the data has been used harmfully, the company warned that attackers could leverage the details for targeted phishing campaigns and plans to expand its own internal AI security tooling.",
       "key_facts": [
-        "IEX November 2026 volume: 13,606 million units",
-        "IEX volume growth: 19.3% YoY",
-        "India electricity consumption growth: 11% YoY to 136.5 BUs"
+        "Target: DoorDash",
+        "Compromised data: Names, email addresses, phone numbers, delivery locations, driver delivery history"
       ],
-      "bottom_line": "Investor caution ahead of the RBI rate decision set a subdued tone for Dalal Street, contrasting with active corporate tie-ups and rising power exchange volumes.",
+      "bottom_line": "Hackers leveraging AI tools accessed customer and driver contact information in a cyberattack on DoorDash.",
       "claims": [
         {
-          "text": "Muralikrishna Bhupatiraju resigned as Managing Director of Azad Engineering effective 3 December 2026.",
-          "support_span": "Muralikrishna Bhupatiraju has resigned as Managing Director of Azad Engineering and stepped down from the company's board... His resignation took effect on 3 December 2026.",
+          "text": "Hackers armed with AI tools accessed DoorDash user names, email addresses, phone numbers, and delivery locations.",
+          "support_span": "Food delivery giant DoorDash says hackers armed with AI tools helped themselves to users' personal information in a cyberattack discovered last month. [...] confirming that the attackers got their hands on names, email addresses, phone numbers, and delivery locations.",
           "status": "contradicted"
         },
         {
-          "text": "IEX recorded electricity trading volumes of 13,606 million units in November 2026, a 19.3% year-on-year increase.",
-          "support_span": "Indian Energy Exchange (IEX) recorded electricity trading volumes of 13,606 million units (MUs) in November 2026, marking a 19.3% year-on-year increase.",
+          "text": "Passwords, payment card details, full bank account information, and government ID numbers were not exposed.",
+          "support_span": "DoorDash says the intruders didn't get hold of passwords, payment card details, or full bank account information, and that drivers' government-issued ID numbers and driving license details weren't exposed either.",
           "status": "entailed"
         }
       ],
+      "trust_score": 61,
+      "interest_score": 75,
+      "corroboration": 9,
+      "blend": 79.0,
+      "is_new": false,
+      "summary_source": "model",
+      "alt_keys": [
+        "04a1bd2e9ed8580a",
+        "0d1f5eb77cc3a41f",
+        "0e7b0a3b37dc354e",
+        "10398393d72674cd",
+        "1068f3638e402f76",
+        "204da317debcab34",
+        "2081a943c02324b0",
+        "27fd3ca665ffba38",
+        "2a7e881da05b7666",
+        "2c0d1bea41e4310d",
+        "38576e7bdb343a9c",
+        "5a31efeaa633ec5e",
+        "63aff6267f02ab91",
+        "7655c0d162af96f0",
+        "8c7df99845ca3be9",
+        "8d56ab8568b2adad",
+        "94902ae1696517d8",
+        "9a873a70a2e0c32b",
+        "a34077d90dbd10b3",
+        "a6054b5eaad61195",
+        "a83b26d2a9efff38",
+        "bab9ecbb56ea243b",
+        "bcab47825b168d4c",
+        "c2afb23ff2c4c4b5",
+        "cea3bcb4dcb1cebf",
+        "e60ad26e3f0d3de7",
+        "f6de395a067f87ba",
+        "f9fad833fee97e59",
+        "fa8cf45c81134c21"
+      ],
+      "critical_signal": "",
+      "priority": "important",
+      "verdict": "rejected",
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
+          "domain": "bleepingcomputer.com",
+          "tier": "B"
+        },
+        {
+          "name": "Help Net Security",
+          "url": "https://www.helpnetsecurity.com/2026/12/04/doordash-data-breach-ai-tools/",
+          "domain": "helpnetsecurity.com",
+          "tier": "B"
+        },
+        {
+          "name": "Infosecurity Magazine",
+          "url": "https://www.infosecurity-magazine.com/news/doordash-ai-attack-data-breached/",
+          "domain": "infosecurity-magazine.com",
+          "tier": "B"
+        },
+        {
+          "name": "SecurityWeek",
+          "url": "https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/",
+          "domain": "securityweek.com",
+          "tier": "B"
+        },
+        {
+          "name": "SecurityWeek",
+          "url": "https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/",
+          "domain": "securityweek.com",
+          "tier": "B"
+        },
+        {
+          "name": "The Record",
+          "url": "https://therecord.media/doordash-data-breach-used-ai-tools",
+          "domain": "therecord.media",
+          "tier": "B"
+        },
+        {
+          "name": "The Register Security",
+          "url": "https://www.theregister.com/cyber-crime/2026/12/04/ai-wielding-crooks-help-themselves-to-doordash-user-data/5314694",
+          "domain": "theregister.com",
+          "tier": "B"
+        },
+        {
+          "name": "ABC Columbia",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZnVXYWxLeGtJUno2aXhFcWw4cmpoblJvMXlUS1AzT3hSU1pZemFsUER0NmI0TFhYUWpfNnMyLVZ1Yl9JUjFoMG11RmFxNlNabzFCbWFoWDd6NTVsMXFQWk0xdUR5MUJabU13dmN0Q0VoanNiekVVMmJCcFI1cnNPXzNaLV82QWRWUWdjRWR3cmxfUkE?oc=5",
+          "domain": "abc-columbia.publisher",
+          "tier": "C"
+        },
+        {
+          "name": "ABC7 New York",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQnkyalVXaTZjbkxHTUNxMnVjMF9OM25RVVdia2pOUW9paUJLVS11Rlpka185blBhdnZoVDdQdXFfTFBPRlRfTUp2Mm9xRXVyTG1HUWRUMzhjeUk0aUROSmZYRGxhbG9mb0dpY0JkQ3lnby1CNUFvUUpyV1Z4T3BERzBUZ293RnE2Mzl1bXRuWjRhT1JkSmYxWHFoeV9pdU40Tlo4?oc=5",
+          "domain": "abc7-new-york.publisher",
+          "tier": "C"
+        },
+        {
+          "name": "Beinsure",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQOEFyWXVPR1c5Q2tLa2EyNkhHUzdxWEJsMkF0aHZLWTNVelhkZzZfYXFVZUZVV0JydmxNS2VmYXMwUW1nZzVRaUpTakJ6MFJNQ3cxU3A3NFR2QXgxSHJlcE5pRVc3V1g1MzMyRFY2U2s3dTlQSXpiX0NOQkhFcWNBVG9iOExPMVZBc2hrZXpORzVHZTJpNngtS3BrYU9mQQ?oc=5",
+          "domain": "beinsure.publisher",
+          "tier": "C"
+        },
+        {
+          "name": "Beinsure",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE11ZTQxSDF3Y0gzT3IwUDJXYnFNSHloWVAxV0Z0dU1jektHS2F1d19tUUxrVXJEWHRmUHpNT05jdjUzOVZxWjdlYkNqVjBhQlNlMmRGTVhTd3UyY2FtMzBEWnRLZWpEYzNKTmh2eGFjWS1fX0xaY2ZJRg?oc=5",
+          "domain": "beinsure.publisher",
+          "tier": "C"
+        },
+        {
+          "name": "Beinsure",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMnZvSGF3ZlBPQXBYSVluSlo2MG91Tm1xcHlad2pGRDJQQmJpeXpzbnpldmFMemYwS1lFbllpUUZNSFNrWmMtR0Qzb0dteWZIb1M3U1pobFlzQ1VuckUwRjVwSHlRMU5nTWVmZU8tbE5fVUEtTFlWWGVzYXZoaG9TOQ?oc=5",
+          "domain": "beinsure.publisher",
+          "tier": "C"
+        },
+        {
+          "name": "Bloomberg Law News",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZHVwUXhSSkMtejVKbk5DRTYwV1VCaUk3dHkwYU1TdHFLS3lZZjNKS3pLSjJya1BMQ2ZZYVB1eVRxcjlkbzkzN2ZuakZJVVdCTFNIMjJ2T1N0eHI2OXRoWFZFSVVtdjFIVW40bmVBSkdmQkcwUmFDd3hNSTc0MW84a25ZMlBjbzRqLURnNlhVWlJobWNLQkxCd3lNb0dYSlVRVDY2Q1ZNWFFoTVU1eGxrX0R1RGRJUkU?oc=5",
+          "domain": "bloomberg-law-news.publisher",
+          "tier": "C"
+        },
+        {
+          "name": "BW People",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbnh6RUdBZnprY09BckJwTEVlNXRSZVhmRG1LbjZnanAtSGhHNnJHZVlGV3lnWjRxS2ZWZnVBdlVXdEZ5Q3loblZrOV85ejhzS3RscXdvMFFqa3BsaEVrQkxnbGVHWFZ3YjNMX0xMNjF1U0tNNlBHTWItQzdQT3RfcFNGcDIySVZNeC1n?oc=5",
+          "domain": "bw-people.publisher",
+          "tier": "C"
+        },
+        {
+          "name": "Claim Depot",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ZajBUQlktR0UtNzFKREF0NGJfX3VxTy1YRTZXZjN1OW1YY0hRR19mVGZIQzNVQXFBUkpLSTBMU0tpb2gtT0FaWmtVekhYa2M2eXJNMFR6STJ4eHI4VDgxLQ?oc=5",
+          "domain": "claim-depot.publisher",
+          "tier": "C"
+        },
+        {
+          "name": "Claim Depot",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBReXJGTHUwTF9zQWhia2FQaG5saW9vcC0xRDlQYklOZlRPU2IxYkJOVWZpZUY0eUlMd3BVWmRVMGlNeXp6T0FpeTRJWnJKeHgtcUNDNHAyTmp4aFBlOFROTmxhYWNyRVJ2NW55b3VQcFZZcG9BWHE3b2FaN29Fdw?oc=5",
+          "domain": "claim-depot.publisher",
+          "tier": "C"
+        },
+        {
+          "name": "Claim Depot",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5PNnNRc0dyTXh5d2RVS05fM3ZCekJmQjgxYm9teXRWYmF2aTBmVGZ5Sy1mY2VweFNpM0JPdUFHOHlrb1drR05ydTdGSFY4V1NBLUFZSG5pTDlDOG5kaDlEMWptZnlZenh5bHh3QWJuQ1pybDBfWXB3bkNNWmlpUQ?oc=5",
+          "domain": "claim-depot.publisher",
+          "tier": "C"
+        },
+        {
+          "name": "Claim Depot",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9qU1MwbTMybVNvbGZ4ODAta1VZVTdkSU00cG9fdUxPOXd2TEU3ZlNoWk9xQ3JBaDJqazFQazF6WlR3VnVIYkpZb0czTEFxRGktc1lGQTR0Y0ZsajlndXJpMUFsWkpZSmt4Xy1aUzJpZ24?oc=5",
+          "domain": "claim-depot.publisher",
+          "tier": "C"
+        },
+        {
+          "name": "Engadget",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVWpzQ1J6QXpmWU1kRTd3b0FGM3FQYnZNVnJuazZoTWhwS1hMSlpPSW1mdmFkRzVJaGtISVhPU0FTSW9nN2c1ank2al9rZUFTVW5Ua0dFOUxhZVp4NU1jN3diTjc1LTRnMkk1MFNYT0otSnhLVGdfSy1WbXFoc2d6cXpHN0dzN2pvbS1TRVR6dFJlRFF3ampLdmFJOHU?oc=5",
+          "domain": "engadget.com",
+          "tier": "C"
+        },
+        {
+          "name": "HotHardware",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOYnR6MUZGTEZXYnlNZ0ctQ3BvbWJOTk0tUW1uM1NuNTl6Vk5HZWJwS29vcVdEZ240RFlyaFVZMlgwMWRMdHdBU3YwejVhNjUwZms1d2hia0pYNDlZbTFqRlpNRjdDY3lzRzRTSWRkR2ZVdHY5TVpPcUhWZEdtZjUwODVpVkg4UkdkXzhjZVg1bWNoQ0VZcHU4WWtR?oc=5",
+          "domain": "hothardware.publisher",
+          "tier": "C"
+        },
+        {
+          "name": "KHOU",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQRW9idFllWWtwZmRIaGJ0SGdFYVYzb1VJd01lem51N2s2cG1tcU5TSFJNYmJEWENObGpxcjBQV1M0Q2dVSWlNUWhJVnFuR0IxMVhjczJLaFRDOUZjSERrWFptck9JT3dWUnBGRmpYRkVaRDVpRUd6SExnOHhGT1o2SG0tRmszdmE0YUhjeFB5bGRtUHFkenk4RmhCLTlMRklVUjZJOURaQlh4aGd1VDR3bklKMjJoY0dCNEk0ZG9EN1FRV0w5WkVYemFBZEVLUTNjaGcyU05TVVVHdw?oc=5",
+          "domain": "khou.publisher",
+          "tier": "C"
+        },
+        {
+          "name": "marketscreener.com",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZkNsZmVGV2ZmVkdwVl9EQU9pZEFNQTdKd2M4MUlJR01JRmEwWGx2aGdjaTZTTUltcXhtNm1FcUxKa0puNHZQbFNsMF9LWS1nMnMtYXgyMEUxa1hBekhKa01fOW1RQnBTOV9vN0c5Y01LRkkzMkdyYTZCNTJ1SGZ2OUZUeFo5M19qSDBrNEN5TTQ1QnJoOE5XR0F0MXFaSHk4NmJXU2Eyd0k?oc=5",
+          "domain": "marketscreener-com.publisher",
+          "tier": "C"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMk9sNTBRZHBMa2xHa19NLUhtd1FqclNkb3Y4TVd1WkVoeWlQVzdmbmlMeGJvaVB2LV9oTFdMSHloOHlFam9zV3pQTG44Q2RaSU04VDB6RXVTbmJEVmhuREh1RnJBUEREd3ZRX3NESWZFbGQtcFBDNUpIWnhTSDJNcDU5X3Jnb2NCWUZydG5xWUQ3TUlEWTZtTEx4NE9iR2VpbDRxVEI5LXVsYW5fS2c?oc=5",
+          "domain": "reuters.com",
+          "tier": "C"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPeG1sMmxBQjNDNmxJWUV1TXp4Vm92cU16TlVfckh4MWJsRThEemJrTXpFOGRMOUZFbVJvdzNzTG5VUEtaUVhFNjh2QXdDbkJIRS03bGFOX1JZaVFuRkpDUUgyTVE1TkNheTNrSXpIdzd6VVBKNDQ2alU0akJ5Q3JQUTdBZ1dVTDE2cE5oM1BJWDlxVGJsRElsUzA3aVhQaHd1aW9lcHp2dDQ?oc=5",
+          "domain": "reuters.com",
+          "tier": "C"
+        },
+        {
+          "name": "SecurityWeek",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRkpEZTF3Z0h5WmwtbXk1NWxRajZ0ak9fV1FxR0JQbnM2LTVyVHhhMlZ0MGc2bThMbDlCZnZRaHVIQjJIRlZreFBiWXJoSjZlaXhYQlVmaVVzZXNHYWprVmk2dE5fNklJNVl6ZTY1TWtRRzBQU1VXTjJTX3B6RnF2c2Njc1V4N3dYUlHSAY8BQVVfeXFMTzZLNGhLT3BCMEJwWEd3SDBqenVKVVZXb2FkRWFla1VOU0N0aW1tYUwxemkxbEl4TmVMM0VuRkV5SGVwYjRTRHRSOTZheWxYWlZlRDJRSEhaU19faUJBbnhYVHNKbHN2eURUQVVFVWdPNl9zeGdhMnptUk5vNDYyUW5mT0taWHhwRG1YTHp6bTQ?oc=5",
+          "domain": "securityweek.com",
+          "tier": "C"
+        },
+        {
+          "name": "SQ Magazine",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1mTlp3T3RhVC0xaFdaZFFjY0UtblVjcWFuOVhUMEtCczhlanQ0eExjQzJzSk1iNFE3ak13Ums4OTU0NFNVNTVwVTVXeEJFdUI1NVVQbUltUU5SYW5reHZHUkF4LUJPdw?oc=5",
+          "domain": "sq-magazine.publisher",
+          "tier": "C"
+        },
+        {
+          "name": "TechRadar",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxORWpiU0ZnTFl3NUZRVmJiYmxFUWR3MFZaN2NXQU1DZWxCUF9LM210ZDNkZVVZZ3dTZzctdG1jNm1ZeXl6cG5KVHQ4d1YzNkVTOVVPLVdsaDhkSE9aLTRyYlFZZnY4RC1SWXM3TjRxd3owZU9CVGJ0b2ZEc2JmWVpxdlotaEpFeW9SWlVjSkhCcGRWYmF4UTFkYmZOdWpFbE5jbmZfWWlwYXFScnNRdklwVlp0N2ZiT3p5bTF4QjNnckhRQ2JYRFVFakVSR0R2X2IxekpEMkY0Q0tIQktlQXd5alp4NWdtMkZ2?oc=5",
+          "domain": "techradar.publisher",
+          "tier": "C"
+        },
+        {
+          "name": "The Hollywood Reporter",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWllTa0J3RzBsWlBNc0J4d3k1NWx6QS15YUkzTG9EZTdUdXBxNXNoMzNULVZkUkJrcUM2WXBlcnd2Ny1PQmRzUEwxM1NzdUo1UTUweGxleG9JOUJLSGkwN2ZOTDJXV3FCdjdNODVqLUJwRWJMaGxTbmNvVmYyN2JxMkY4VU1RUlJQUnBLdlMxNTF2YjR1QnJ5RTFpb2RPd0tucDlOdUhPS1NISWI1WUtzWnpzcHlfR0U?oc=5",
+          "domain": "the-hollywood-reporter.publisher",
+          "tier": "C"
+        },
+        {
+          "name": "The National CIO Review",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQa2htV1Z2WlVISWR1cUk2SlNmV0Y5Sng4VXlwczBHNEhGdVlwYnhteGNSQl9iZS1zeU10RWVKeFBHNHdReWpQcFZLM0VBT0l4Z2ctdGswU3pSUkJ3ZHdHTUgxS0FKYzdXTTVsVjN5UVluSExPVXNReElpWjdsQ2VGQmU1cEhxWHhuY29sNHNCQW9iTjBEWkdNbHVWTzZoSXZGcEcxelNwUTY5OTh1RzJ6YkNfRUg4RGJqOUFSeWlDbWRfZw?oc=5",
+          "domain": "the-national-cio-review.publisher",
+          "tier": "C"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-12-03T23:11:23+00:00",
+      "trace": [
+        "tier B (+25)",
+        "9 independent outlets (+36)",
+        "verified: 9 independent outlets",
+        "importance 4/5 from gemini-3.5-flash-lite",
+        "blend 79 = trust 61 / interest 75 / corrob 100",
+        "demoted: critical capped at 5"
+      ],
+      "reject_reason": "1 claim(s) not supported by the source text"
+    },
+    {
+      "cluster_key": "dbc66b29e9cc2459",
+      "title": "Looking to buy defence stocks? Phillip Capital picks HAL, BEL, BDL, GRSE as top bets; which stock offers 57% upside?",
+      "category": "markets",
+      "one_liner": "PhillipCapital reaffirmed its bullish stance on Indian defence stocks, highlighting top picks like HAL, BEL, and Cochin Shipyard.",
+      "tags": [
+        "india",
+        "markets"
+      ],
+      "summary": "Brokerage firm PhillipCapital has maintained an Overweight rating on India's defence sector, highlighting strong manufacturing momentum, rising budgets, and export opportunities. Top preferred stock picks include HAL, Bharat Dynamics (BDL), Bharat Electronics (BEL), Data Patterns, Garden Reach Shipbuilders (GRSE), and Cochin Shipyard, with Cochin Shipyard offering an estimated 57% upside potential. The brokerage emphasizes strong order books across major programs, such as HAL's ₹2.54 trillion order book and BDL's ₹270 billion pipeline.",
+      "key_facts": [
+        "HAL Order Book: ₹2.54 trillion",
+        "Cochin Shipyard Order Book: ₹224 billion",
+        "BDL Order Book: ₹270 billion",
+        "BEL Order Book: ₹687 billion"
+      ],
+      "bottom_line": "Brokerage firm PhillipCapital maintains an Overweight rating on Indian defence equities, citing robust order books and multi-year procurement pipelines.",
+      "claims": [
+        {
+          "text": "PhillipCapital maintained an Overweight rating on the sector, highlighting India's sustained defence modernisation requirements and increasing focus on domestic manufacturing.",
+          "support_span": "In its latest defence sector report, PhillipCapital maintained an Overweight rating on the sector, highlighting India's sustained defence modernisation requirements and increasing focus on domestic manufacturing.",
+          "status": "entailed"
+        },
+        {
+          "text": "The brokerage also maintained ‘buy’ on Cochin Shipyard, with a target price of ₹1,780, citing its ₹224 billion order book and improving ship repair prospects.",
+          "support_span": "The brokerage also maintained ‘buy’ on Cochin Shipyard, with a target price of ₹1,780, citing its ₹224 billion order book and improving ship repair prospects.",
+          "status": "contradicted"
+        }
+      ],
       "trust_score": 25,
-      "interest_score": 50,
+      "interest_score": 75,
       "corroboration": 1,
-      "blend": 36.2,
+      "blend": 47.5,
       "is_new": true,
       "summary_source": "model",
       "alt_keys": [
-        "e91ea855168d44ae"
+        "dbc66b29e9cc2459"
       ],
       "critical_signal": "",
-      "priority": "minor",
+      "priority": "important",
       "verdict": "rejected",
       "sources": [
         {
           "name": "Livemint Markets",
-          "url": "https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-tata-steel-dr-reddys-tvs-motor-paras-defence-iex-and-10-others-in-focus-on-4-december-11796352735281.html",
+          "url": "https://www.livemint.com/market/stock-market-news/looking-to-buy-defence-stocks-phillipcapital-picks-hal-bel-bdl-grse-as-top-bets-which-stock-offers-57-upside-11796383617945.html",
           "domain": "livemint.com",
           "tier": "B"
         }
       ],
       "primary_links": [],
-      "published": "2026-12-04T03:16:35+00:00",
+      "published": "2026-12-04T13:04:25+00:00",
       "trace": [
         "tier B (+25)",
         "single outlet, established publication (tier B)",
-        "importance 3/5 from gemini-3.5-flash-lite",
-        "blend 36 = trust 25 / interest 50 / corrob 25"
+        "importance 4/5 from gemini-3.5-flash-lite",
+        "blend 48 = trust 25 / interest 75 / corrob 25"
       ],
       "reject_reason": "1 claim(s) not supported by the source text"
-    },
-    {
-      "cluster_key": "7b0df4a0ef3114df",
-      "title": "whoever does TV mixing in ways that makes dialogue basically muted and everything else loud as hell needs to be fired",
-      "category": "tech_ai",
-      "one_liner": "",
-      "tags": [
-        "windows"
-      ],
-      "summary": "Post Xe xeiaso.net did:plc:e5nncb3dr5thdkjir5cfaqfe whoever does TV mixing in ways that makes dialogue basically muted and everything else loud as hell needs to be fired 2026-11-27T21:52:11.549Z",
-      "key_facts": [],
-      "bottom_line": "",
-      "claims": [],
-      "trust_score": 0,
-      "interest_score": 0,
-      "corroboration": 1,
-      "blend": 0.0,
-      "is_new": false,
-      "summary_source": "extract",
-      "alt_keys": [
-        "7b0df4a0ef3114df"
-      ],
-      "critical_signal": "",
-      "priority": "minor",
-      "verdict": "rejected",
-      "sources": [
-        {
-          "name": "Xe Iaso",
-          "url": "https://bsky.app/profile/xeiaso.net/post/3n3d6dca33s23",
-          "domain": "bsky.app",
-          "tier": "C"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-11-27T21:52:11.348000+00:00",
-      "trace": [
-        "summary: the article's opening sentences, not model-written and not fact-checked"
-      ],
-      "reject_reason": "published 2026-11-27 — outside lookback window"
     },
     {
       "cluster_key": "f9d7555d85ff9df3",
@@ -519,7 +951,8 @@
       "trace": [
         "tier C (+10)",
         "single tier-C source — treat with caution",
-        "importance 3/5 from gemini-3.1-flash-lite",
+        "summary: the article's opening sentences, not model-written and not fact-checked",
+        "importance 3/5 from cache",
         "blend 32 = trust 10 / interest 50 / corrob 25"
       ],
       "reject_reason": "1 claim(s) not supported by the source text"
@@ -528,30 +961,31 @@
       "cluster_key": "df489c10521cd2bd",
       "title": "bilawalsidhu/gods-eye-view — God's Eye View: a spy satellite simulator in your browser, except the data is real.",
       "category": "cyber_tools",
-      "one_liner": "God's Eye View fuses public flight, maritime, and satellite data streams into an inspectable, open-source 3D browser globe with tactical HUD overlays.",
+      "one_liner": "God's Eye View is an open-source browser simulator that visualizes real-time public telemetry and global sensor feeds on a 3D globe.",
       "tags": [
         "ai",
         "howto",
+        "network",
         "opensource",
         "release",
         "tool",
         "writeup"
       ],
-      "summary": "God's Eye View is a free, open-source browser-based simulator that aggregates live public data feeds—including flight transponders, ship beacons, orbital satellite elements, seismographs, and public cameras—onto an interactive 3D globe. Developed as a trademark of Metaversity LLC and used under license by Halfpixel, Inc., the tool provides features such as cockpit views, a 122-procedural-model 3D fleet, proximity radius exploration, a voice whiteboard, and reskinned reality filters like FLIR and Night Vision. The application can be installed via Pinokio, run from a terminal, or experienced through a hosted version waitlist, pulling together fragmented global sensor signals into a unified tactical interface.",
+      "summary": "God's Eye View is a free, open-source browser-based spy satellite simulator that aggregates real-time public telemetry data, including flight transponders, ship beacons, orbital elements, and CCTV feeds. Developed as an inspectable 3D globe, the tool lets users track live movements, access flight cockpits, use voice annotations, and view tactical HUD telemetry. It features 125 procedural 3D models and multiple sensor filters like FLIR, NVG, and CRT, functioning locally across multiple platforms.",
       "key_facts": [
-        "Models: 3D fleet featuring 122 procedural models",
-        "Sources: Flight transponders, ship beacons, orbital elements, seismographs, public cameras"
+        "Procedural Models: 125",
+        "Trending Rank: #1 on GitHub"
       ],
-      "bottom_line": "God's Eye View offers developers and security researchers an open-source, local-first 3D browser platform that consolidates real-time global telemetry and sensor feeds into a single interface.",
+      "bottom_line": "Developers and security analysts can track live global public signals in an inspectable 3D browser simulator.",
       "claims": [
         {
-          "text": "God's Eye View brings public signals like flight transponders, ship beacons, orbital elements, seismographs, and public cameras into one explorable globe.",
-          "support_span": "God’s Eye View brings public signals into one explorable globe. Track the world live. Talk to it. Break it. Extend it. Flight transponders, ship beacons, orbital elements, seismographs, and public cameras already tell us a lot about the world.",
-          "status": "contradicted"
+          "text": "God’s Eye View™ is a trademark of Metaversity LLC, used under license by Halfpixel, Inc.",
+          "support_span": "God’s Eye View™ is a trademark of Metaversity LLC, used under license by Halfpixel, Inc.",
+          "status": "entailed"
         },
         {
-          "text": "It runs locally in your browser, with source code you can inspect and extend, and can be installed via Pinokio or run from the terminal.",
-          "support_span": "It runs locally in your browser, with source code you can inspect and extend. One-click install with Pinokio · Run it from the terminal",
+          "text": "God’s Eye View brings public signals into one explorable globe. Track the world live. Talk to it. Break it. Extend it.",
+          "support_span": "God’s Eye View brings public signals into one explorable globe. Track the world live. Talk to it. Break it. Extend it.",
           "status": "contradicted"
         }
       ],
@@ -576,14 +1010,74 @@
         }
       ],
       "primary_links": [],
-      "published": "2026-12-04T07:01:52+00:00",
+      "published": "2026-12-05T01:47:51+00:00",
       "trace": [
         "tier C (+10)",
         "single tier-C source — treat with caution",
-        "importance 3/5 from cache",
+        "importance 3/5 from gemini-3.5-flash-lite",
         "blend 32 = trust 10 / interest 50 / corrob 25"
       ],
-      "reject_reason": "2 claim(s) not supported by the source text"
+      "reject_reason": "1 claim(s) not supported by the source text"
+    },
+    {
+      "cluster_key": "ccc5e969c3cfd0cc",
+      "title": "Flipkart ESOP liquidity: Walmart allows employees to cash out 5-8% of vested options at  ₹713.40, says report",
+      "category": "markets",
+      "one_liner": "Walmart launches an ESOP liquidity programme for Flipkart employees, allowing them to cash out 5-8% of vested options at ₹713.40 each.",
+      "tags": [
+        "india",
+        "markets",
+        "release"
+      ],
+      "summary": "Walmart has announced a special ESOP liquidity programme allowing eligible Flipkart employees to cash out 5% to 8% of their vested options at ₹713.40 per option under the Flipkart Stock Option Plan 2026. Cumulative liquidity caps extend up to 14.3% based on vesting dates, with payments scheduled for release on or before January 31, 2027. This move aims to address employee retention and compensation concerns following CEO Kalyan Krishnamurthy's recent departure.",
+      "key_facts": [
+        "Buyback price: ₹713.40 per option",
+        "Liquidation limit: 5-8% of vested options",
+        "Payment deadline: January 31, 2027",
+        "Valuation from prior tranche: $38.2 billion"
+      ],
+      "bottom_line": "Providing periodic ESOP liquidity events helps maintain employee morale and addresses retention challenges during major executive transitions and delayed IPO plans.",
+      "claims": [
+        {
+          "text": "Walmart has reportedly informed Flipkart employees that they will be eligible to liquidate 5-8% of their vested employee stock options (ESOPs) under a special liquidity programme, with the price fixed at ₹713.40 per option",
+          "support_span": "Walmart has reportedly informed Flipkart employees that they will be eligible to liquidate 5-8% of their vested employee stock options (ESOPs) under a special liquidity programme, with the price fixed at ‹713.40 per option, Moneycontrol reported, citing an internal communication accessed by the publication.",
+          "status": "contradicted"
+        },
+        {
+          "text": "All active employees holding eligible vested options as of December 7, 2026, will be able to participate in the programme.",
+          "support_span": "All active employees holding eligible vested options as of December 7, 2026, will be able to participate in the programme.",
+          "status": "entailed"
+        }
+      ],
+      "trust_score": 25,
+      "interest_score": 50,
+      "corroboration": 1,
+      "blend": 36.2,
+      "is_new": true,
+      "summary_source": "model",
+      "alt_keys": [
+        "ccc5e969c3cfd0cc"
+      ],
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "rejected",
+      "sources": [
+        {
+          "name": "Livemint Markets",
+          "url": "https://www.livemint.com/market/stock-market-news/flipkart-esop-liquidity-walmart-allows-employees-to-cash-out-5-8-of-vested-options-at-rs-713-40-says-report-11796400007788.html",
+          "domain": "livemint.com",
+          "tier": "B"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-12-04T17:19:04+00:00",
+      "trace": [
+        "tier B (+25)",
+        "single outlet, established publication (tier B)",
+        "importance 3/5 from gemini-3.5-flash-lite",
+        "blend 36 = trust 25 / interest 50 / corrob 25"
+      ],
+      "reject_reason": "1 claim(s) not supported by the source text"
     },
     {
       "cluster_key": "3699a92b93c22103",
@@ -623,47 +1117,242 @@
       "reject_reason": "published 2026-11-29 — outside lookback window"
     },
     {
-      "cluster_key": "377bd9d0210d0f54",
-      "title": "Oathbreaker-AI/oathburn — Make abliterated models: automatic abliteration and refusal removal for LLMs.",
-      "category": "tech_ai",
-      "one_liner": "",
+      "cluster_key": "2a34830eefd1afdb",
+      "title": "Critical vBulletin flaw lets attackers run commands without logging in",
+      "category": "cyber_attacks",
+      "one_liner": "A critical RCE vulnerability in vBulletin allows unauthenticated attackers to execute OS commands or PHP functions with a single request.",
       "tags": [
-        "ai",
-        "hardware",
-        "llm",
-        "opensource",
-        "tool"
+        "appsec",
+        "exploit",
+        "vulnerability"
       ],
-      "summary": "Oathburn removes refusals and censorship from LLMs automatically, and can steer other behavior too: reduce slop, cut sycophancy, shorten responses, and more. It makes abliterated models without training, on hardware you already have. Oathburn is a maintained fork of Heretic, the abliteration tool by Philipp Emanuel Weidmann, which was archived on 28 November 2026. Oathburn 2.2.0 is Heretic 2.1.0 plus the fixes that were still waiting in Heretic's pull request queue when it was archived, and it stays compatible with Heretic's configuration files, plugins and reproducible models. pip install -U oathburn oathburn Qwen/Qwen3-4B-Instruct-2507 Real startup output, captured on a CPU-only test mach…",
+      "summary": "A critical remote code execution vulnerability in vBulletin forum software enables unauthenticated attackers to execute arbitrary PHP functions or OS commands via a single HTTP request to a vulnerable server.",
       "key_facts": [],
-      "bottom_line": "",
-      "claims": [],
-      "trust_score": 0,
-      "interest_score": 0,
-      "corroboration": 1,
-      "blend": 0.0,
-      "is_new": false,
-      "summary_source": "extract",
-      "alt_keys": [
-        "377bd9d0210d0f54"
+      "bottom_line": "Unauthenticated attackers can achieve remote code execution on vBulletin servers with a single request.",
+      "claims": [
+        {
+          "text": "A critical remote code execution flaw in vBulletin allows unauthenticated attackers to run PHP functions or OS commands with a single request.",
+          "support_span": "A critical remote code execution flaw in vBulletin forum software allows unauthenticated attackers to run PHP functions or OS commands with a single request to the vulnerable server.",
+          "status": "contradicted"
+        }
       ],
-      "critical_signal": "",
-      "priority": "minor",
+      "trust_score": 49,
+      "interest_score": 100,
+      "corroboration": 3,
+      "blend": 79.8,
+      "is_new": false,
+      "summary_source": "model",
+      "alt_keys": [
+        "2a34830eefd1afdb",
+        "4ef84005636d1701",
+        "5e0f8a697aa5a8a6",
+        "92fc6c5b97f302fc",
+        "ad86794f8f2eb391",
+        "b8aabe74c3c4c852",
+        "bcf1a0a3191ba5ef",
+        "d3e69e3a3e1f24af"
+      ],
+      "critical_signal": "unauthenticated rce",
+      "priority": "important",
       "verdict": "rejected",
       "sources": [
         {
-          "name": "GitHub (new)",
-          "url": "https://github.com/Oathbreaker-AI/oathburn",
-          "domain": "github.com",
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/",
+          "domain": "bleepingcomputer.com",
+          "tier": "B"
+        },
+        {
+          "name": "StepSecurity",
+          "url": "https://www.stepsecurity.io/blog/cve-2026-126187-react-flight-rce",
+          "domain": "stepsecurity.io",
+          "tier": "C"
+        },
+        {
+          "name": "StepSecurity",
+          "url": "https://www.stepsecurity.io/blog/fail2install-cve-2026-132165",
+          "domain": "stepsecurity.io",
+          "tier": "C"
+        },
+        {
+          "name": "StepSecurity",
+          "url": "https://www.stepsecurity.io/blog/cve-2026-109518-apt-package-swap-root",
+          "domain": "stepsecurity.io",
+          "tier": "C"
+        },
+        {
+          "name": "StepSecurity",
+          "url": "https://www.stepsecurity.io/blog/cve-2026-123007-nginx-http2-rce",
+          "domain": "stepsecurity.io",
+          "tier": "C"
+        },
+        {
+          "name": "StepSecurity",
+          "url": "https://www.stepsecurity.io/blog/cve-2026-85259-gemini-cli-triage-flaw-lets-issue-authors-run-code-in-github-actions",
+          "domain": "stepsecurity.io",
+          "tier": "C"
+        },
+        {
+          "name": "BleepingComputer",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdFpSaTMxMUhEMFlXQlplUU9hQmt4V3ZCeUNnUDcwV0paY1o5YTlZWGZ6UVNSTTNyWGN1NkkwQURGQWEtR0dBYmRfTzJweHNPaVhPLW82bXdpLS1zczBLRmRqUEJDaHc4S2dYZDNIdmNiVk9NUTlEbmM1WGZ5c0k5RjRiMzd3b1JybEktX2tGMUg5dlByX2poNnp1NlB2dFdJMWV1SThmTldrcVNKNnBVZkItTHJvdGwxeEE?oc=5",
+          "domain": "bleepingcomputer.com",
+          "tier": "C"
+        },
+        {
+          "name": "Pasquale Pillitteri",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUlVweVA3dXhuTlI2dW5sbFBIX3kwQ3RQUlphdXU0bEtWaHlQTjFpOTRVMWt4dHQ2ZThCSU9sQU1Za3dWaUZ3cmtvNnU2MEVzaktzUmJnT0FDN0FsVVkzMTU0dEswc19jWlV6V0pKMHNDZmdkSGJvU0NUQnRMTzVELU16ZU1KbGdmaC0tdGUxY3Y5eFpPS3M5U3NraTdSbFdkYjJldg?oc=5",
+          "domain": "pasquale-pillitteri.publisher",
           "tier": "C"
         }
       ],
       "primary_links": [],
-      "published": "2026-11-28T22:02:02+00:00",
+      "published": "2026-11-15T20:06:43+00:00",
       "trace": [
-        "summary: the article's opening sentences, not model-written and not fact-checked"
+        "tier B (+25)",
+        "3 independent outlets (+24)",
+        "verified: 3 independent outlets",
+        "importance 5/5 from gemini-3.5-flash-lite",
+        "blend 80 = trust 49 / interest 100 / corrob 75",
+        "demoted: critical capped at 5"
       ],
-      "reject_reason": "published 2026-11-28 — outside lookback window"
+      "reject_reason": "1 claim(s) not supported by the source text"
+    },
+    {
+      "cluster_key": "48ca9c49894462b1",
+      "title": "The Binary Speaks: Fine-Tuning a Vision-Language Model to Identify and Describe Malware from its Bytes",
+      "category": "tech_ai",
+      "one_liner": "Fine-tuning a vision-language model on binary byte images enables automated malware family identification and forensic report generation.",
+      "tags": [
+        "agents",
+        "ai",
+        "blueteam",
+        "dfir",
+        "llm",
+        "malware",
+        "policy",
+        "tool"
+      ],
+      "summary": "Researchers developed an agentic pipeline using LLMs and Gemini to generate 4,000 forensic reports across ten malware families from byte images, which they used to fine-tune OpenFlamingo-3B via LoRA. The resulting vision-language model identifies malware families with 91.3% accuracy on held-out samples and writes behavioural reports directly from byte images. However, adding random bytes equal to 1% of the file size drops the model's accuracy by 11 percentage points, highlighting vulnerabilities that need hardening.",
+      "key_facts": [
+        "Accuracy: 91.3 ± 0.6%",
+        "Model: OpenFlamingo-3B with LoRA",
+        "Dataset size: 4000 reports over ten malware families",
+        "Test samples: 800 held-out samples"
+      ],
+      "bottom_line": "VIsion-language models can effectively classify and report on malware directly from raw bytes, though input perturbation reveals a need for robustness training.",
+      "claims": [
+        {
+          "text": "On 800 held-out samples, the model identifies the family in 91.3 ± 0.6% of cases, is well calibrated (ECE 0.019) and writes a report for each sample, whereas current VLMs without fine-tuning are at chance level.",
+          "support_span": "On 800 held-out samples, the model identifies the family in $91.3 &plusmn; 0.6\\%$ of cases, is well calibrated (ECE 0.019) and writes a report for each sample, whereas current VLMs without fine-tuning are at chance level.",
+          "status": "contradicted"
+        },
+        {
+          "text": "Appending random bytes amounting to 1% of the file size reduces the VLM's accuracy by 11 points, revealing where it needs robustness before deployment.",
+          "support_span": "Appending random bytes amounting to 1% of the file size reduces the VLM's accuracy by 11 points, revealing where it needs robustness before deployment.",
+          "status": "contradicted"
+        }
+      ],
+      "trust_score": 70,
+      "interest_score": 75,
+      "corroboration": 1,
+      "blend": 58.8,
+      "is_new": true,
+      "summary_source": "model",
+      "alt_keys": [
+        "48ca9c49894462b1"
+      ],
+      "critical_signal": "",
+      "priority": "important",
+      "verdict": "rejected",
+      "sources": [
+        {
+          "name": "arXiv cs.CR",
+          "url": "https://arxiv.org/abs/2612.05620",
+          "domain": "arxiv.org",
+          "tier": "A"
+        }
+      ],
+      "primary_links": [
+        "https://arxiv.org/abs/2612.05620"
+      ],
+      "published": "2026-12-04T05:00:00+00:00",
+      "trace": [
+        "tier A (+40)",
+        "primary source anchor (+30)",
+        "verified: primary source artifact",
+        "importance 4/5 from gemini-3.5-flash-lite",
+        "blend 59 = trust 70 / interest 75 / corrob 25",
+        "demoted: critical capped at 5"
+      ],
+      "reject_reason": "2 claim(s) not supported by the source text"
+    },
+    {
+      "cluster_key": "7da81cba4fb75102",
+      "title": "GenWebSec: Adaptive Web Application Firewall Hardening with Co-Evolving LLM Attack and Defense Agents",
+      "category": "tech_ai",
+      "one_liner": "GenWebSec uses co-evolving LLM attack and defense agents to automatically generate and harden WAF rules against adaptive web exploits.",
+      "tags": [
+        "agents",
+        "ai",
+        "appsec",
+        "blueteam",
+        "exploit",
+        "llm",
+        "tool",
+        "vulnerability"
+      ],
+      "summary": "Researchers introduced GenWebSec, an execution-grounded framework pairing LLM attack and defense agents in a closed WAF hardening loop to address rapid exploit payload generation. Evaluating ModSecurity with OWASP CRS 4.29.0 alongside Coraza and BunkerWeb revealed that 78.0% to 99.6% of application-valid custom SQLi and XSS payloads bypassed default rules. Through iterative adaptive grouped synthesis, the framework converged to a median of one rule per run, blocked over 99.6% of bypasses, and kept false positives at or below 0.28%. Furthermore, frozen rules generalized across different attack models and transferred successfully to unseen applications like bWAPP and OWASP Juice Shop.",
+      "key_facts": [
+        "Protected WAFs: ModSecurity with OWASP CRS 4.29.0, Coraza, BunkerWeb",
+        "Bypass success rate: 78.0-99.6% against default CRS",
+        "Added false positives: <= 0.28%"
+      ],
+      "bottom_line": "Automated co-evolving LLM agent loops can successfully harden Web Application Firewalls against novel adaptive exploit payloads while maintaining low false-positive rates.",
+      "claims": [
+        {
+          "text": "78.0-99.6% of application-valid SQLi and XSS payloads bypassed the ModSecurity WAF with OWASP CRS 4.29.0.",
+          "support_span": "78.0-99.6% of application-valid application-valid SQL injection (SQLi) and cross-site scripting (XSS) targets protected by ModSecurity WAF with OWASP Core Rule Set (CRS) 4.29.0, 78.0-99.6% of application-valid payloads bypassed CRS",
+          "status": "contradicted"
+        },
+        {
+          "text": "Grouped synthesis reduced median rule counts from 93.5-297 to 1-3 per page while blocking 99.6-100% of bypasses.",
+          "support_span": "grouped synthesis reduced median rule counts from 93.5-297 (per-payload) to 1-3 per page while blocking 99.6-100% of bypasses.",
+          "status": "entailed"
+        }
+      ],
+      "trust_score": 70,
+      "interest_score": 75,
+      "corroboration": 1,
+      "blend": 58.8,
+      "is_new": true,
+      "summary_source": "model",
+      "alt_keys": [
+        "7da81cba4fb75102"
+      ],
+      "critical_signal": "",
+      "priority": "important",
+      "verdict": "rejected",
+      "sources": [
+        {
+          "name": "arXiv cs.CR",
+          "url": "https://arxiv.org/abs/2612.04641",
+          "domain": "arxiv.org",
+          "tier": "A"
+        }
+      ],
+      "primary_links": [
+        "https://arxiv.org/abs/2612.04641"
+      ],
+      "published": "2026-12-04T05:00:00+00:00",
+      "trace": [
+        "tier A (+40)",
+        "primary source anchor (+30)",
+        "verified: primary source artifact",
+        "importance 4/5 from gemini-3.5-flash-lite",
+        "blend 59 = trust 70 / interest 75 / corrob 25",
+        "demoted: critical capped at 5"
+      ],
+      "reject_reason": "1 claim(s) not supported by the source text"
     },
     {
       "cluster_key": "5d59b5aeaf5c9205",
@@ -721,7 +1410,6 @@
       "trace": [
         "tier A (+40)",
         "single outlet, established publication (tier A)",
-        "summary: the article's opening sentences, not model-written and not fact-checked",
         "importance 4/5 from cache",
         "blend 51 = trust 40 / interest 75 / corrob 25"
       ],
@@ -807,65 +1495,6 @@
       "reject_reason": "1 claim(s) not supported by the source text"
     },
     {
-      "cluster_key": "d83249ad12525732",
-      "title": "Botswana-born cheetah gives birth to four cubs at Kuno; India’s cheetah population rises to 66",
-      "category": "india_world",
-      "one_liner": "Four new cheetah cubs born at Kuno National Park lift India's total cheetah population to 66 under Project Cheetah.",
-      "tags": [
-        "india",
-        "political"
-      ],
-      "summary": "A cheetah brought from Botswana gave birth to four healthy cubs at Kuno National Park in Madhya Pradesh on December 4, 2026, coinciding with International Cheetah Day. Union Environment Minister Bhupender Yadav announced that this brings India's total cheetah population to 66, with 47 born within the country. Project Cheetah, launched in September 2022, has achieved a 69% cub survival rate, which the Minister noted as the highest among reintroduction projects globally. Conservation efforts are now expanding to the Gandhi Sagar and Veerangana Durgavati National Parks.",
-      "key_facts": [
-        "Date: December 4, 2026",
-        "Total cheetah population: 66",
-        "Locally born cheetahs: 47",
-        "Cub survival rate: 69%"
-      ],
-      "bottom_line": "India's cheetah reintroduction program has reached a population of 66 with a world-leading cub survival rate of 69%.",
-      "claims": [
-        {
-          "text": "A cheetah brought from Botswana gave birth to four healthy cubs at Kuno National Park on December 4, 2026.",
-          "support_span": "A cheetah brought from Botswana gave birth to four healthy cubs on December 4, coinciding with International Cheetah Day, the Minister said in a post on X.",
-          "status": "contradicted"
-        },
-        {
-          "text": "India's cub survival rate of 69% has been the best among cheetah reintroduction projects globally.",
-          "support_span": "In cheetah reintroduction projects across the world, India's cubs' survival rate of 69 per cent has been the best so far",
-          "status": "entailed"
-        }
-      ],
-      "trust_score": 25,
-      "interest_score": 25,
-      "corroboration": 1,
-      "blend": 25.0,
-      "is_new": true,
-      "summary_source": "model",
-      "alt_keys": [
-        "d83249ad12525732"
-      ],
-      "critical_signal": "",
-      "priority": "minor",
-      "verdict": "rejected",
-      "sources": [
-        {
-          "name": "The Hindu National",
-          "url": "https://www.thehindu.com/news/national/botswana-born-cheetah-gives-birth-to-four-cubs-at-kuno-indias-cheetah-population-rises-to-66/article71776504.ece",
-          "domain": "thehindu.com",
-          "tier": "B"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-04T09:55:52+00:00",
-      "trace": [
-        "tier B (+25)",
-        "single outlet, established publication (tier B)",
-        "importance 2/5 from gemini-3.5-flash-lite",
-        "blend 25 = trust 25 / interest 25 / corrob 25"
-      ],
-      "reject_reason": "1 claim(s) not supported by the source text"
-    },
-    {
       "cluster_key": "6a5a2f3c0cd821d2",
       "title": "Mind the (Patch) Gap: Multiple Chinese Threat Actors Chain 0-day Exploits in Chrome & Windows",
       "category": "cyber_attacks",
@@ -946,129 +1575,6 @@
       "reject_reason": "1 claim(s) not supported by the source text"
     },
     {
-      "cluster_key": "7fad4218660291bf",
-      "title": "6 MPs Who Cross-Voted On Delimitation Bill Face Pending Cases, 2 Under Probe Agency Scanner",
-      "category": "india_world",
-      "one_liner": "Six MPs who cross-voted on the Delimitation Bill are under legal and investigative scrutiny.",
-      "tags": [
-        "india",
-        "political",
-        "tool"
-      ],
-      "summary": "Six Members of Parliament who cross-voted on the Delimitation Bill are currently facing pending legal cases, with two of them under investigation by government agencies.",
-      "key_facts": [
-        "MPs involved: 6",
-        "Under agency probe: 2"
-      ],
-      "bottom_line": "The political fallout for the MPs who cross-voted includes significant legal and investigative pressure.",
-      "claims": [
-        {
-          "text": "6 MPs Who Cross-Voted On Delimitation Bill Face Pending Cases, 2 Under Probe Agency Scanner",
-          "support_span": "6 MPs Who Cross-Voted On Delimitation Bill Face Pending Cases, 2 Under Probe Agency Scanner",
-          "status": "contradicted"
-        }
-      ],
-      "trust_score": 37,
-      "interest_score": 25,
-      "corroboration": 2,
-      "blend": 35.5,
-      "is_new": true,
-      "summary_source": "model",
-      "alt_keys": [
-        "7fad4218660291bf",
-        "8e9f61f34a1a56ec"
-      ],
-      "critical_signal": "",
-      "priority": "minor",
-      "verdict": "rejected",
-      "sources": [
-        {
-          "name": "NDTV India",
-          "url": "https://www.ndtv.com/india-news/6-mps-who-cross-voted-on-delimitation-bill-face-pending-cases-2-under-probe-agency-scanner-12416785#publisher=newsstand",
-          "domain": "ndtv.com",
-          "tier": "B"
-        },
-        {
-          "name": "The Hindu National",
-          "url": "https://www.thehindu.com/news/national/west-bengal/how-trinamool-congress-mps-voted-on-the-delimitation-bill-explained/article71776190.ece",
-          "domain": "thehindu.com",
-          "tier": "B"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-04T09:17:18+00:00",
-      "trace": [
-        "tier B (+25)",
-        "2 independent outlets (+12)",
-        "corroborated by 2 independent outlets",
-        "importance 2/5 from gemini-3.1-flash-lite",
-        "blend 36 = trust 37 / interest 25 / corrob 50"
-      ],
-      "reject_reason": "1 claim(s) not supported by the source text"
-    },
-    {
-      "cluster_key": "7dbd719bb5bd0225",
-      "title": "Supreme Court clears decks for Dharavi redevelopment, dismisses plea by UAE-based Seclink",
-      "category": "india_world",
-      "one_liner": "Supreme Court clears the Dharavi redevelopment project by dismissing Seclink's challenge against awarding the tender to the Adani Group.",
-      "tags": [
-        "howto",
-        "india",
-        "markets",
-        "policy",
-        "political"
-      ],
-      "summary": "The Supreme Court of India dismissed a plea by UAE-based Seclink Technologies Corporation, clearing the way for the redevelopment of slums in Mumbai's Dharavi. The bench upheld the Bombay High Court's December 2024 verdict which found no arbitrariness in awarding the project to Adani Properties Pvt. Ltd. Adani won the 259-hectare redevelopment project with a ₹5,069-crore offer during the 2022 tender process after Seclink's earlier 2018 bid of ₹7,200 crore was scrapped by the government.",
-      "key_facts": [
-        "Adani winning bid: ₹5,069-crore",
-        "Project area: 259-hectare",
-        "Seclink initial bid: ₹7,200-crore"
-      ],
-      "bottom_line": "The Supreme Court's dismissal of Seclink's petition finally removes legal roadblocks for the massive Dharavi slum redevelopment project under the Adani Group.",
-      "claims": [
-        {
-          "text": "The Supreme Court dismissed a plea by Seclink Technologies Corporation challenging the award of the Dharavi project to Adani Properties.",
-          "support_span": "The Supreme Court on Friday (December 4, 2026) cleared the decks for redevelopment of the slums in Mumbai's Dharavi as it dismissed a plea by UAE-based Seclink Technologies Corporation challenging the Maharashtra government's decision to award the project to Adani Properties Pvt. Ltd.",
-          "status": "entailed"
-        },
-        {
-          "text": "The Adani Group won the 259-hectare redevelopment project with a ₹5,069-crore offer in 2022.",
-          "support_span": "The Adani Group had emerged as the highest bidder for the 259-hectare redevelopment project in the heart of Mumbai and bagged it with its ₹5,069-crore offer in the 2022 tender process.",
-          "status": "contradicted"
-        }
-      ],
-      "trust_score": 25,
-      "interest_score": 100,
-      "corroboration": 1,
-      "blend": 58.8,
-      "is_new": true,
-      "summary_source": "model",
-      "alt_keys": [
-        "7dbd719bb5bd0225"
-      ],
-      "critical_signal": "",
-      "priority": "important",
-      "verdict": "rejected",
-      "sources": [
-        {
-          "name": "The Hindu National",
-          "url": "https://www.thehindu.com/news/national/maharashtra/supreme-court-clears-decks-for-dharavi-redevelopment-dismisses-plea-by-uae-based-seclink/article71776062.ece",
-          "domain": "thehindu.com",
-          "tier": "B"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-04T07:10:18+00:00",
-      "trace": [
-        "tier B (+25)",
-        "single outlet, established publication (tier B)",
-        "importance 5/5 from gemini-3.5-flash-lite",
-        "blend 59 = trust 25 / interest 100 / corrob 25",
-        "demoted: critical capped at 5"
-      ],
-      "reject_reason": "1 claim(s) not supported by the source text"
-    },
-    {
       "cluster_key": "91ce0a264489b2ee",
       "title": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension",
       "category": "cyber_attacks",
@@ -1141,146 +1647,163 @@
       "reject_reason": "1 claim(s) not supported by the source text"
     },
     {
-      "cluster_key": "37e20a619d5b7868",
-      "title": "Exposed Server Reveals Rhysida Affiliate’s AI Use in Cyber-Attacks",
-      "category": "cyber_attacks",
-      "one_liner": "A Rhysida ransomware affiliate's exposed server reveals active use of OpenCode AI coding agents for reconnaissance and tooling alongside custom C2 frameworks.",
+      "cluster_key": "29e194a2343e524f",
+      "title": "Looks like the expected AI breakthrough in cryptanalysis will be announced soon.",
+      "category": "tech_ai",
+      "one_liner": "",
       "tags": [
-        "agents",
-        "cve",
-        "exploit",
-        "malware",
-        "ransomware",
-        "threat-actor",
-        "tool",
-        "vulnerability"
+        "ai"
       ],
-      "summary": "An exposed staging server belonging to a Rhysida ransomware affiliate revealed extensive operational infrastructure, including custom command-and-control tools and the use of the OpenCode AI coding agent. Discovered by CloudSEK researchers, the open directory contained mass-exploitation tooling, environment notes in Russian, and data stolen from organizations across Brazil, Europe, India, Indonesia, and the US. The affiliate systematically targeted backups and exploited a Metabase vulnerability, CVE-2026-72898, to gain administrator access. AI agents were heavily utilized for reconnaissance, tooling, and session continuity, demonstrating a division of labor where AI handles operational tasks while humans retain control.",
-      "key_facts": [
-        "CVE: CVE-2026-72898",
-        "Targeted Regions: Brazil, Europe, India, Indonesia, US",
-        "Group: Rhysida",
-        "Tooling: OpenCode, Athena C2"
-      ],
-      "bottom_line": "Ransomware affiliates are now scaling operations by integrating local session-aware AI coding agents for automated reconnaissance and tool maintenance.",
-      "claims": [
-        {
-          "text": "An exposed staging server belonging to an affiliate of the Rhysida ransomware group has revealed an extensive part of the operator’s attacking infrastructure.",
-          "support_span": "An exposed staging server belonging to an affiliate of the Rhysida ransomware group has revealed an extensive part of the operator’s attacking infrastructure.",
-          "status": "entailed"
-        },
-        {
-          "text": "The server, discovered by CloudSEK security researchers, also unveiled the use of OpenCode, an open-source AI coding agent, to run parts of the operation.",
-          "support_span": "The server, discovered by CloudSEK security researchers, also unveiled the use of OpenCode, an open-source AI coding agent, to run parts of the operation.",
-          "status": "entailed"
-        },
-        {
-          "text": "Victims of this affiliate are located across Brazil, Europe, India, Indonesia and the US.",
-          "support_span": "Victims of this affiliate are located across Brazil, Europe, India, Indonesia and the US.",
-          "status": "entailed"
-        },
-        {
-          "text": "The exploitation of a single Metabase flaw (CVE-2026-72898) gave the operator administrator access to business databases across multiple countries",
-          "support_span": "The exploitation of a single Metabase flaw (CVE-2026-72898) gave the operator administrator access to business databases across multiple countries",
-          "status": "contradicted"
-        }
-      ],
-      "trust_score": 37,
-      "interest_score": 100,
-      "corroboration": 2,
-      "blend": 69.2,
-      "is_new": true,
-      "summary_source": "model",
+      "summary": "Post Ethan Mollick emollick.bsky.social did:plc:flxq4uyjfotciovpw3x3fxnu Looks like the expected AI breakthrough in cryptanalysis will be announced soon. It appears there was already a secret meeting at MIT CSAIL's Lattice Frontier Workshop two weeks ago with a presentation from Anthropic. Andrew has a summary of what is known in this X thread.",
+      "key_facts": [],
+      "bottom_line": "",
+      "claims": [],
+      "trust_score": 0,
+      "interest_score": 0,
+      "corroboration": 1,
+      "blend": 0.0,
+      "is_new": false,
+      "summary_source": "extract",
       "alt_keys": [
-        "37e20a619d5b7868",
-        "9c99bb252e6cb045"
+        "29e194a2343e524f"
       ],
       "critical_signal": "",
-      "priority": "important",
+      "priority": "minor",
       "verdict": "rejected",
       "sources": [
         {
-          "name": "Infosecurity Magazine",
-          "url": "https://www.infosecurity-magazine.com/news/exposed-server-reveals-rhysida/",
-          "domain": "infosecurity-magazine.com",
-          "tier": "B"
-        },
-        {
-          "name": "The HIPAA Journal",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaVA2dHcwdTY0NTgwMjVBMVEwYnhKRFZwLU1mYW5xemRlUHBjZUFGM21vZ2hNZkJobUNIYVB1OWc2UzlUNVBET25VVEQyRU9YcnpJejFNSzdnU2xhaEJyQ2J3VjY5QnBPNWVILUZ1aWlROVM2dHR6V0h6UlVJdHNBU2E3ai0xcVl0ZlRlTkJMcHJPMHZEa2c?oc=5",
-          "domain": "the-hipaa-journal.publisher",
+          "name": "Ethan Mollick",
+          "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3i73xis3s2b",
+          "domain": "bsky.app",
           "tier": "C"
         }
       ],
       "primary_links": [],
-      "published": "2026-11-30T15:15:00+00:00",
+      "published": "2026-11-29T21:49:17.652000+00:00",
       "trace": [
-        "tier B (+25)",
-        "2 independent outlets (+12)",
-        "corroborated by 2 independent outlets",
-        "importance 5/5 from cache",
-        "blend 69 = trust 37 / interest 100 / corrob 50",
-        "demoted: critical capped at 5"
+        "summary: the article's opening sentences, not model-written and not fact-checked"
+      ],
+      "reject_reason": "published 2026-11-29 — outside lookback window"
+    },
+    {
+      "cluster_key": "357ad8f82cdaeb4d",
+      "title": "Young Africans increasingly keen to study and work in China, report shows",
+      "category": "india_world",
+      "one_liner": "China is closing in on Western Europe as a top destination for young Africans, though its strict visa policies continue to draw criticism.",
+      "tags": [
+        "political"
+      ],
+      "summary": "A new survey by the African Youth Survey reveals that China has nearly matched Western Europe as a preferred destination for young Africans looking to move abroad for work and education, with 16% naming China compared to 45% for the US. The shift highlights China's expanding influence across the continent through educational exchanges and vocational training initiatives. However, the growing popularity has also drawn criticism from African commentators and citizens over restrictive visa policies, as Beijing grants visa-free entry to numerous Western nations while maintaining strict requirements for most African passport holders.",
+      "key_facts": [
+        "Survey sample: nearly 5,000 people aged 18 to 24 across 16 African countries",
+        "Preferred destinations: US 45%, Western Europe 17% (implied), China 16%"
+      ],
+      "bottom_line": "China has nearly tied Western Europe as a preferred destination for young Africans seeking education and work, sparking debate over asymmetric visa policies.",
+      "claims": [
+        {
+          "text": "Some 16% of those considering leaving the continent named China as their preferred destination, up from 13% two years ago and just one percentage point behind Western Europe, while the US remains the most popular choice at 45%.",
+          "support_span": "Some 16% of those considering leaving the continent named China as their preferred destination, up from 13% two years ago and just one percentage point behind Western Europe, while the US remains the most popular choice at 45%.",
+          "status": "entailed"
+        },
+        {
+          "text": "The African Youth Survey, which interviewed nearly 5,000 people aged between 18 and 24 across 16 African countries, also found that better economic and educational opportunities were driving migration...",
+          "support_span": "The African Youth Survey, which interviewed nearly 5,000 people aged between 18 and 24 across 16 African countries, also found that better economic and educational opportunities were driving migration...",
+          "status": "contradicted"
+        }
+      ],
+      "trust_score": 40,
+      "interest_score": 25,
+      "corroboration": 1,
+      "blend": 28.8,
+      "is_new": false,
+      "summary_source": "model",
+      "alt_keys": [
+        "357ad8f82cdaeb4d"
+      ],
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "rejected",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cvze7jj07lexo?at_medium=RSS&at_campaign=rss",
+          "domain": "bbc.co.uk",
+          "tier": "A"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-12-04T09:59:28+00:00",
+      "trace": [
+        "tier A (+40)",
+        "single outlet, established publication (tier A)",
+        "importance 2/5 from gemini-3.5-flash-lite",
+        "blend 29 = trust 40 / interest 25 / corrob 25"
       ],
       "reject_reason": "1 claim(s) not supported by the source text"
     },
     {
-      "cluster_key": "e4addef3cba758f3",
-      "title": "Jensen Huang's Nvidia return shows the U.S.-China AI race is about more than chips",
-      "category": "markets",
-      "one_liner": "Jensen Huang's brief exit and return to Nvidia underscores how the U.S.-China AI race hinges on retaining top engineering talent.",
+      "cluster_key": "760215047e3e3191",
+      "title": "Signals, Not Verdicts: Stateful Runtime Protection for Tool-Using Agents",
+      "category": "tech_ai",
+      "one_liner": "PrismGuard uses structured risk signals and state tracking to provide fast, stateful runtime security for tool-using AI agents.",
       "tags": [
+        "agents",
         "ai",
-        "hardware",
         "llm",
-        "markets",
-        "political"
+        "privacy",
+        "research",
+        "tool"
       ],
-      "summary": "Jensen Huang's return as CEO of Nvidia after a brief resignation highlights how the U.S.-China AI competition centers heavily on human engineering and research talent alongside semiconductors. Donald Trump defended his intervention to keep Huang in the U.S., warning that Chinese competitors would readily recruit top talent. With China leading in global AI talent share according to Carnegie Endowment research, companies increasingly navigate mixed-market recruitment and compensation strategies across the U.S., Canada, and Asia.",
+      "summary": "PrismGuard is a runtime protection framework designed to secure tool-using AI agents through structured risk signals rather than monolithic verdicts. A State Tracker incrementally summarizes execution history into isolated fields for task intent and environment observations, while a Signal Guard runs a single parallel forward pass with zero decoded tokens to evaluate pending actions against typed safety questions. Across multiple benchmarks, PrismGuard outperformed traditional monitoring baselines by achieving up to 91.02% F1 on action-safety tests and substantially reducing false-positive rates. In closed-loop deployments, the framework successfully curbed attack success rates while maintaining low execution latency.",
       "key_facts": [
-        "Resignation date: Nov. 12",
-        "Return date: Nov. 23"
+        "Framework name: PrismGuard",
+        "Performance: up to 91.02% F1 on offline action-safety benchmarks",
+        "Latency: 138.7 ms mean Guard wait time"
       ],
-      "bottom_line": "Retention of key engineering and research talent is as vital to national artificial intelligence competitiveness as semiconductor manufacturing.",
+      "bottom_line": "PrismGuard replaces monolithic LLM verdict generation with structured risk signals, significantly speeding up runtime protection for tool-using agents.",
       "claims": [
         {
-          "text": "Jensen Huang resigned Nov. 12 after reports of an affair with a woman U.S. intelligence reportedly believes has links to Chinese intelligence.",
-          "support_span": "Jensen Huang resigned Nov. 12 after reports of an affair with a woman U.S. intelligence reportedly believes has links to Chinese intelligence.",
-          "status": "contradicted"
+          "text": "We present PrismGuard, a runtime protection framework built around structured risk signals rather than monolithic verdicts.",
+          "support_span": "We present PrismGuard, a runtime protection framework built around structured risk signals rather than monolithic verdicts.",
+          "status": "entailed"
         },
         {
-          "text": "He returned on Nov. 23, news which sent Nvidia shares surging.",
-          "support_span": "He returned on Nov. 23, news which sent Nvidia shares surging.",
-          "status": "entailed"
+          "text": "Across four offline action-safety benchmarks, PrismGuard reaches up to 91.02% F1 and outperforms baselines by up to 10.60 F1 points on multi-step STAC attacks...",
+          "support_span": "Across four offline action-safety benchmarks, PrismGuard reaches up to 91.02% F1 and outperforms baselines by up to 10.60 F1 points on multi-step STAC attacks...",
+          "status": "contradicted"
         }
       ],
-      "trust_score": 25,
+      "trust_score": 70,
       "interest_score": 75,
       "corroboration": 1,
-      "blend": 47.5,
-      "is_new": false,
+      "blend": 58.8,
+      "is_new": true,
       "summary_source": "model",
       "alt_keys": [
-        "e4addef3cba758f3"
+        "760215047e3e3191"
       ],
       "critical_signal": "",
       "priority": "important",
       "verdict": "rejected",
       "sources": [
         {
-          "name": "CNBC Finance",
-          "url": "https://www.cnbc.com/2026/11/25/jensen-huang-nvidia-ai-talent-race.html",
-          "domain": "cnbc.com",
-          "tier": "B"
+          "name": "arXiv cs.CR",
+          "url": "https://arxiv.org/abs/2612.06137",
+          "domain": "arxiv.org",
+          "tier": "A"
         }
       ],
-      "primary_links": [],
-      "published": "2026-12-02T13:21:54+00:00",
+      "primary_links": [
+        "https://arxiv.org/abs/2612.06137"
+      ],
+      "published": "2026-12-04T05:00:00+00:00",
       "trace": [
-        "tier B (+25)",
-        "single outlet, established publication (tier B)",
-        "importance 4/5 from cache",
-        "blend 48 = trust 25 / interest 75 / corrob 25"
+        "tier A (+40)",
+        "primary source anchor (+30)",
+        "verified: primary source artifact",
+        "importance 4/5 from gemini-3.5-flash-lite",
+        "blend 59 = trust 70 / interest 75 / corrob 25",
+        "demoted: critical capped at 5"
       ],
       "reject_reason": "1 claim(s) not supported by the source text"
     },
@@ -1349,78 +1872,8 @@
         "tier A (+40)",
         "primary source anchor (+30)",
         "verified: primary source artifact",
-        "importance 4/5 from gemini-3.5-flash-lite",
+        "importance 4/5 from cache",
         "blend 59 = trust 70 / interest 75 / corrob 25",
-        "demoted: critical capped at 5"
-      ],
-      "reject_reason": "1 claim(s) not supported by the source text"
-    },
-    {
-      "cluster_key": "71800d42f65e6e2c",
-      "title": "Clients fleeing Rakuten Securities after huge data breach - 朝日新聞",
-      "category": "cyber_attacks",
-      "one_liner": "Rakuten Securities is losing clients in droves after a massive data breach exposed sensitive financial records and triggered public distrust.",
-      "tags": [
-        "incident",
-        "india",
-        "markets",
-        "privacy"
-      ],
-      "summary": "Rakuten Securities is facing a mass exodus of clients following a major data breach on November 17, 2026, which exposed personal information for 4.41 million individuals and login IDs for 11.98 million accounts. The leak included sensitive financial data, such as asset information and annual salaries for 2.71 million cases, raising concerns about targeted crime. Competitors like Matsui Securities and SBI Securities report receiving five to six times their average volume of asset transfers from Rakuten. The company has faced severe criticism for its poor communication and lack of transparency regarding the breach's cause and compensation.",
-      "key_facts": [
-        "Affected individuals: 4.41 million",
-        "Leaked login IDs: 11.98 million",
-        "Leaked financial records: 2.71 million",
-        "Breach date: Nov 17, 2026"
-      ],
-      "bottom_line": "A failure to communicate transparently after a breach can be as damaging to your business as the security incident itself, leading to permanent loss of customer trust and assets.",
-      "claims": [
-        {
-          "text": "The data breach at Rakuten Securities led to the leaking of personal information such as names, addresses and telephone numbers for about 4.41 million individuals.",
-          "support_span": "The data breach at Rakuten Securities led to the leaking of personal information such as names, addresses and telephone numbers for about 4.41 million individuals.",
-          "status": "entailed"
-        },
-        {
-          "text": "Competitors like Matsui Securities and SBI Securities report receiving five to six times their average volume of asset transfers from Rakuten.",
-          "support_span": "Matsui Securities Co. in November received about six times the monthly average in monetary terms of shares of domestic companies from Rakuten Securities. ... An official with SBI Securities Co. said the amount transferred from Rakuten Securities after the data breach was about five times the usual transfer",
-          "status": "contradicted"
-        }
-      ],
-      "trust_score": 22,
-      "interest_score": 100,
-      "corroboration": 2,
-      "blend": 65.5,
-      "is_new": false,
-      "summary_source": "model",
-      "alt_keys": [
-        "71800d42f65e6e2c",
-        "f401bb69e4fad61d"
-      ],
-      "critical_signal": "",
-      "priority": "important",
-      "verdict": "rejected",
-      "sources": [
-        {
-          "name": "GN Breach watch",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBXZUlxMzBFSF9yREVXbndmODZsRklocGNzSVhteERwdFMxbGNaTEZndHlmNGFickdCTWFXamJwbjhkZlVPcDdSNHVpT1A2UXdkTHpobEhB?oc=5",
-          "domain": "news.google.com",
-          "tier": "C"
-        },
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRGJtWUhzcV82VjZLSzBoTUd5RmQtMDdtb0gtSHY0TDlNV1dHVkFXS0tFV24wOGZVSTFCVERfYzVZV0dsdjBuRXVrTmJPMEtIUkUtdXNXbUNpWjc4TGtubnpDTVMtNFRmWGFFLXlMVnFrNlZyREFva0hrVklEU1hFdkNtYTdkYnhOaEhYV2J5TmtZZG5WREJpRi1DMVNXQzRqdHp1VWJmbmM0dGJUX3p6S09vdmpCQQ?oc=5",
-          "domain": "reuters.com",
-          "tier": "C"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-03T14:37:53+00:00",
-      "trace": [
-        "tier C (+10)",
-        "2 independent outlets (+12)",
-        "corroborated by 2 independent outlets",
-        "importance 5/5 from gemini-3.1-flash-lite",
-        "blend 66 = trust 22 / interest 100 / corrob 50",
         "demoted: critical capped at 5"
       ],
       "reject_reason": "1 claim(s) not supported by the source text"
@@ -1484,116 +1937,141 @@
       "trace": [
         "tier A (+40)",
         "single outlet, established publication (tier A)",
-        "importance 4/5 from gemini-3.1-flash-lite",
+        "importance 4/5 from cache",
         "blend 51 = trust 40 / interest 75 / corrob 25"
       ],
       "reject_reason": "1 claim(s) not supported by the source text"
     },
     {
-      "cluster_key": "c1f6b619e3ce5d9f",
-      "title": "FPIs turn cautious ahead of RBI MPC policy decision",
-      "category": "markets",
-      "one_liner": "FPIs hedge heavily and halt a 21-session buying streak ahead of the RBI rate decision, signaling market anxiety over potential hawkish surprises.",
+      "cluster_key": "954facf193315cb9",
+      "title": "SoK: Mapping LLM Agent Guardrails Against Real-World Incidents",
+      "category": "tech_ai",
+      "one_liner": "A new research framework maps LLM guardrails against real-world incidents using legal duties to uncover critical coverage gaps.",
       "tags": [
-        "dfir",
-        "india",
-        "markets",
-        "political",
-        "research"
+        "agents",
+        "ai",
+        "incident",
+        "llm",
+        "policy",
+        "privacy",
+        "research",
+        "tool"
       ],
-      "summary": "Foreign portfolio investors (FPIs) ended a 21-session buying streak in cash shares and increased derivative short positions ahead of the Reserve Bank of India's (RBI) Monetary Policy Committee interest rate decision. FPIs net sold a provisional ₹1,096 crore of cash shares and raised cumulative net index futures shorts to 94,514 contracts, reflecting caution over potential rate hikes amid elevated retail inflation. Market analysts consider the heavy hedging an overreaction, with consensus expectations pointing to a modest 25 basis point repo rate hike. Meanwhile, the Nifty benchmark index recovered 0.6% from its intraday low to close slightly lower at 25,648.5, holding above key technical retracement levels.",
+      "summary": "Researchers have proposed a systematic approach to map LLM agent guardrails and real-world incidents onto a shared grid derived from agency law and tort, privacy, and computer-misuse regulations. By defining compliance duties and exceptions, the method identifies traceable coverage gaps where runtime mechanisms fail to address real-world vulnerabilities. An evaluation of 25 research releases and 28 incident disclosures revealed 39 coverage gaps concentrated in final-reply truthfulness, disclosure, task fulfillment, and third-party or user legal interests.",
       "key_facts": [
-        "Cash selling: ₹1,096 crore",
-        "Previous buying streak: ₹1.58 trillion over 21 sessions",
-        "Index futures shorts: 94,514 contracts",
-        "Index call shorts: 153,207 contracts",
-        "Nifty close: 25,648.5"
+        "Analyzed Research Releases: 25",
+        "Analyzed Incident Disclosures: 28",
+        "Coded Mechanisms: 68",
+        "Identified Coverage Gaps: 39"
       ],
-      "bottom_line": "Institutional capital flows are turning defensive ahead of the RBI's policy announcement, heightening short-term market volatility.",
+      "bottom_line": "Systematizing LLM guardrails against legal standards reveals 39 severe coverage gaps in runtime agent defenses.",
       "claims": [
         {
-          "text": "Foreign portfolio investors (FPIs) turned cautious ahead of the Reserve Bank of India's (RBI) Monetary Policy Committee's rate decision on Friday, ending a 21-session buying streak in cash shares, and hedging for an anticipated rise in market volatility post the policy announcement.",
-          "support_span": "Foreign portfolio investors (FPIs) turned cautious ahead of the Reserve Bank of India's (RBI) Monetary Policy Committee's rate decision on Friday, ending a 21-session buying streak in cash shares, and hedging for an anticipated rise in market volatility post the policy announcement.",
-          "status": "contradicted"
+          "text": "We systematize both guardrails and incidents on a shared grid derived from law: the duties an agent owes its principals under agency law, together with non-waivable interests protected in others under tort, privacy, and computer-misuse law.",
+          "support_span": "We systematize both guardrails and incidents on a shared grid derived from law: the duties an agent owes its principals under agency law, together with non-waivable interests protected in others under tort, privacy, and computer-misuse law.",
+          "status": "entailed"
         },
         {
-          "text": "FPIs net sold a provisional ₹1,096 crore worth of cash shares, per provisional BSE data, on Thursday after net buying a record ₹1.58 trillion over 21 sessions amid falling oil and a moderation in the technology stock rally.",
-          "support_span": "FPIs net sold a provisional ₹1,096 crore worth of cash shares, per provisional BSE data, on Thursday after net buying a record ₹1.58 trillion over 21 sessions amid falling oil and a moderation in the technology stock rally.",
-          "status": "entailed"
+          "text": "runtime mechanisms decide 27 propositions while incidents breach 52, leaving 39 coverage gaps concentrated in final-reply truthfulness, disclosure, task fulfillment, and third-party or user legal interests",
+          "support_span": "runtime mechanisms decide 27 propositions while incidents breaches 52, leaving 39 coverage gaps concentrated in final-reply truthfulness, disclosure, task fulfillment, and third-party or user legal interests such as property, personal data, unauthorized access, and deception.",
+          "status": "contradicted"
         }
       ],
-      "trust_score": 25,
-      "interest_score": 100,
+      "trust_score": 70,
+      "interest_score": 75,
       "corroboration": 1,
       "blend": 58.8,
       "is_new": true,
       "summary_source": "model",
       "alt_keys": [
-        "c1f6b619e3ce5d9f"
+        "954facf193315cb9"
       ],
       "critical_signal": "",
       "priority": "important",
       "verdict": "rejected",
       "sources": [
         {
-          "name": "Livemint Markets",
-          "url": "https://www.livemint.com/market/fpis-turn-cautious-ahead-of-rbi-mpc-policy-decision-11796312250192.html",
-          "domain": "livemint.com",
-          "tier": "B"
+          "name": "arXiv cs.CR",
+          "url": "https://arxiv.org/abs/2612.06023",
+          "domain": "arxiv.org",
+          "tier": "A"
         }
       ],
-      "primary_links": [],
-      "published": "2026-12-04T00:30:39+00:00",
+      "primary_links": [
+        "https://arxiv.org/abs/2612.06023"
+      ],
+      "published": "2026-12-04T05:00:00+00:00",
       "trace": [
-        "tier B (+25)",
-        "single outlet, established publication (tier B)",
-        "importance 5/5 from gemini-3.5-flash-lite",
-        "blend 59 = trust 25 / interest 100 / corrob 25",
+        "tier A (+40)",
+        "primary source anchor (+30)",
+        "verified: primary source artifact",
+        "importance 4/5 from gemini-3.5-flash-lite",
+        "blend 59 = trust 70 / interest 75 / corrob 25",
         "demoted: critical capped at 5"
       ],
       "reject_reason": "1 claim(s) not supported by the source text"
     },
     {
-      "cluster_key": "ff7c154c076bdf74",
-      "title": "wquguru/rea-anything — 在线版本REA，基于DSH+REA",
+      "cluster_key": "57577fc858f22185",
+      "title": "How AWS is Reshaping its Partner Network for Agentic AI",
       "category": "tech_ai",
-      "one_liner": "",
+      "one_liner": "AWS updates its Partner Network at re:Invent 2026 with agentic AI procurement, FDE competencies, and automation tools.",
       "tags": [
-        "android",
-        "linux",
-        "llm",
-        "opensource"
+        "agents",
+        "ai",
+        "cloud",
+        "identity",
+        "policy",
+        "tool"
       ],
-      "summary": "",
-      "key_facts": [],
-      "bottom_line": "",
-      "claims": [],
-      "trust_score": 0,
-      "interest_score": 0,
+      "summary": "AWS introduced major updates to its Partner Network at re:Invent 2026 to help enterprises scale agentic AI systems into production. Key announcements include the Forward Deployed Engineer (FDE) Competency to validate partners embedding certified engineers with customer teams, and a conversational agent mode in the AWS Marketplace to automate procurement, compliance, and deployment. Additionally, AWS is streamlining its Migration Acceleration Program (MAP) into a two-phase structure and deploying autonomous agents via AWS Continuum for automated GitOps remediation. These updates aim to transition organizations from isolated AI pilots to core enterprise execution.",
+      "key_facts": [
+        "Event: re:Invent 2026",
+        "Gartner study finding: >75% of organisations prioritise AI-ready data investments"
+      ],
+      "bottom_line": "AWS is restructuring its partner ecosystem around agentic AI production deployments, introducing conversational marketplace buying and FDE competencies.",
+      "claims": [
+        {
+          "text": "AWS has introduced a broad slate of updates at re:Invent 2026 spanning procurement, engineering certification, migration workflows, managed services and automated security.",
+          "support_span": "To help its partner ecosystem capitalise on this demand, AWS has introduced a broad slate of updates at re:Invent 2026 spanning procurement, engineering certification, migration workflows, managed services and automated security.",
+          "status": "entailed"
+        },
+        {
+          "text": "AWS Marketplace is introducing a conversational agent mode to tackle post-discovery bottlenecks across procurement, compliance and deployment.",
+          "support_span": "To tackle post-discovery bottlenecks across procurement, compliance and deployment, AWS Marketplace is initializing a conversational agent mode.",
+          "status": "contradicted"
+        }
+      ],
+      "trust_score": 10,
+      "interest_score": 75,
       "corroboration": 1,
-      "blend": 0.0,
-      "is_new": true,
-      "summary_source": "extract",
+      "blend": 43.8,
+      "is_new": false,
+      "summary_source": "model",
       "alt_keys": [
-        "ff7c154c076bdf74"
+        "57577fc858f22185"
       ],
       "critical_signal": "",
-      "priority": "minor",
+      "priority": "important",
       "verdict": "rejected",
       "sources": [
         {
-          "name": "GitHub (new)",
-          "url": "https://github.com/wquguru/rea-anything",
-          "domain": "github.com",
+          "name": "AI Magazine",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNczA4Qk9PN3I4Mm5FNkpCMzY2S0QxdnZDSEw2UmJqWGJwLVV0c05ya2xlZWxNdUZyTW1mdVlJMEJ2VkdPMmRBd2lOa21abUFldWdGVjFsTzJDdTk0ODgxSXQyY2pxTGcyLTFpdE5tVVlzQmRENi1mVHNtR2NOcDFLeWtmczdxUklUNmVDVXpwTnRDWDRRNzR2QUhoZFNpQmotakdR?oc=5",
+          "domain": "ai-magazine.publisher",
           "tier": "C"
         }
       ],
       "primary_links": [],
-      "published": "2026-11-28T02:42:08+00:00",
+      "published": "2026-12-04T09:32:44+00:00",
       "trace": [
-        "summary: the article's opening sentences, not model-written and not fact-checked"
+        "tier C (+10)",
+        "single tier-C source — treat with caution",
+        "summary: the article's opening sentences, not model-written and not fact-checked",
+        "importance 4/5 from gemini-3.5-flash-lite",
+        "blend 44 = trust 10 / interest 75 / corrob 25"
       ],
-      "reject_reason": "published 2026-11-28 — outside lookback window"
+      "reject_reason": "1 claim(s) not supported by the source text"
     }
   ]
 }
