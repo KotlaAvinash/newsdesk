@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T04:08:35.975900+00:00",
+  "generated_at": "2026-12-07T04:27:07.502391+00:00",
   "items": [
     {
       "cluster_key": "257593a089849869",
@@ -117,31 +117,23 @@
       "reject_reason": "1 claim(s) not supported by the source text"
     },
     {
-      "cluster_key": "00c82b3ae7960b6b",
-      "title": "AI companies are not selling stuff. They’re selling perception: that humans are too inefficient to function, bad at almost everything except pushing…",
+      "cluster_key": "3faade63444c7b00",
+      "title": "“Today we are sharing the news that we have made the difficult decision to reduce our headcount by 28%,” an internal email obtained by 404 Media reads.",
       "category": "cyber_attacks",
-      "one_liner": "AI companies market the perception that humans are inefficient to justify automated software replacement.",
-      "tags": [
-        "ai"
-      ],
-      "summary": "AI companies are marketing a perception that human labor is inherently inefficient and inadequate across nearly all tasks, positioning software as a superior replacement for everyday functions.",
+      "one_liner": "",
+      "tags": [],
+      "summary": "Post 404 Media 404media.co did:plc:vcepp6trx4vpe5ourxso4tjl “Today we are sharing the news that we have made the difficult decision to reduce our headcount by 28%,” an internal email obtained by 404 Media reads.",
       "key_facts": [],
-      "bottom_line": "The commercial narrative surrounding AI products relies on framing human labor as inefficient.",
-      "claims": [
-        {
-          "text": "AI companies are not selling stuff. They’re selling perception: that humans are too inefficient to function, bad at almost everything except pushing buttons.",
-          "support_span": "AI companies are not selling stuff. They’re selling perception: that humans are too inefficient to function, bad at almost everything except pushing…",
-          "status": "contradicted"
-        }
-      ],
-      "trust_score": 10,
+      "bottom_line": "",
+      "claims": [],
+      "trust_score": 0,
       "interest_score": 0,
       "corroboration": 1,
-      "blend": 10.0,
+      "blend": 0.0,
       "is_new": false,
-      "summary_source": "model",
+      "summary_source": "extract",
       "alt_keys": [
-        "00c82b3ae7960b6b"
+        "3faade63444c7b00"
       ],
       "critical_signal": "",
       "priority": "minor",
@@ -149,21 +141,95 @@
       "sources": [
         {
           "name": "404 Media",
-          "url": "https://bsky.app/profile/404media.co/post/3n3p2wn3iws2g",
+          "url": "https://bsky.app/profile/404media.co/post/3n3phvfv4kt2a",
           "domain": "bsky.app",
           "tier": "C"
         }
       ],
       "primary_links": [],
-      "published": "2026-12-02T15:23:22.159000+00:00",
+      "published": "2026-12-02T19:15:19.332000+00:00",
       "trace": [
-        "tier C (+10)",
-        "single tier-C source — treat with caution",
-        "summary: the article's opening sentences, not model-written and not fact-checked",
-        "importance 1/5 from gemini-3.5-flash-lite",
-        "blend 10 = trust 10 / interest 0 / corrob 25"
+        "summary: the article's opening sentences, not model-written and not fact-checked"
       ],
-      "reject_reason": "1 claim(s) not supported by the source text"
+      "reject_reason": "published 2026-12-02 — outside lookback window"
+    },
+    {
+      "cluster_key": "08ec28d1f484597c",
+      "title": "I've fallen way behind on cataloging the improvements we've made to @datasetteproj this year so I'm trying something new: an advent calendar of one…",
+      "category": "tech_ai",
+      "one_liner": "",
+      "tags": [
+        "windows"
+      ],
+      "summary": "Post Simon Willison simonwillison.net did:plc:kft6lu4trxowqmter2b6vg6z I've fallen way behind on cataloging the improvements we've made to @datasetteproj this year so I'm trying something new: an advent calendar of one video demo a day showcasing new features. Today: large CSV imports, which I shipped a few hours ago!",
+      "key_facts": [],
+      "bottom_line": "",
+      "claims": [],
+      "trust_score": 0,
+      "interest_score": 0,
+      "corroboration": 1,
+      "blend": 0.0,
+      "is_new": false,
+      "summary_source": "extract",
+      "alt_keys": [
+        "08ec28d1f484597c"
+      ],
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "rejected",
+      "sources": [
+        {
+          "name": "Simon Willison",
+          "url": "https://bsky.app/profile/simonwillison.net/post/3n3nifqs3g22q",
+          "domain": "bsky.app",
+          "tier": "C"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-12-02T00:19:08.528000+00:00",
+      "trace": [
+        "summary: the article's opening sentences, not model-written and not fact-checked"
+      ],
+      "reject_reason": "published 2026-12-02 — outside lookback window"
+    },
+    {
+      "cluster_key": "553febb5f56fcdd0",
+      "title": "I'm still getting my head around this, but it looks like this is the introduction of private data to atproto - so you can host private data on your…",
+      "category": "tech_ai",
+      "one_liner": "",
+      "tags": [
+        "windows"
+      ],
+      "summary": "Post Simon Willison simonwillison.net did:plc:kft6lu4trxowqmter2b6vg6z I'm still getting my head around this, but it looks like this is the introduction of private data to atproto - so you can host private data on your PDS (or on Bluesky's hosted PDS) and grant access to a specific selected group of other users [contains quote post or other embedded content] 2026-12-01T20:14:44.542Z",
+      "key_facts": [],
+      "bottom_line": "",
+      "claims": [],
+      "trust_score": 0,
+      "interest_score": 0,
+      "corroboration": 1,
+      "blend": 0.0,
+      "is_new": false,
+      "summary_source": "extract",
+      "alt_keys": [
+        "553febb5f56fcdd0"
+      ],
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "rejected",
+      "sources": [
+        {
+          "name": "Simon Willison",
+          "url": "https://bsky.app/profile/simonwillison.net/post/3n3n2qpk3vs2a",
+          "domain": "bsky.app",
+          "tier": "C"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-12-01T20:14:43.932000+00:00",
+      "trace": [
+        "summary: the article's opening sentences, not model-written and not fact-checked"
+      ],
+      "reject_reason": "published 2026-12-01 — outside lookback window"
     },
     {
       "cluster_key": "824008164040d880",
@@ -244,181 +310,19 @@
       "reject_reason": "published 2026-11-30 — outside lookback window"
     },
     {
-      "cluster_key": "267324642409747f",
-      "title": "Number of open math problems solved or waiting for review since the launch of the new Left to Solve site Almost all are likely very minor, but…",
-      "category": "tech_ai",
-      "one_liner": "",
-      "tags": [],
-      "summary": "Post Ethan Mollick emollick.bsky.social did:plc:flxq4uyjfotciovpw3x3fxnu Number of open math problems solved or waiting for review since the launch of the new Left to Solve site Almost all are likely very minor, but illustrates a problem coming for all of academia: we have no mechanism for absorbing new knowledge (even minor work, which it won't all be) at this rate 2026-11-29T18:49:36.049Z",
-      "key_facts": [],
-      "bottom_line": "",
-      "claims": [],
-      "trust_score": 0,
-      "interest_score": 0,
-      "corroboration": 1,
-      "blend": 0.0,
-      "is_new": false,
-      "summary_source": "extract",
-      "alt_keys": [
-        "267324642409747f"
-      ],
-      "critical_signal": "",
-      "priority": "minor",
-      "verdict": "rejected",
-      "sources": [
-        {
-          "name": "Ethan Mollick",
-          "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3hv2mgfwk2b",
-          "domain": "bsky.app",
-          "tier": "C"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-11-29T18:49:35.067000+00:00",
-      "trace": [
-        "summary: the article's opening sentences, not model-written and not fact-checked"
-      ],
-      "reject_reason": "published 2026-11-29 — outside lookback window"
-    },
-    {
-      "cluster_key": "9b5fc979f75b5861",
-      "title": "202650311-netizen/deepseek-chat-client — DeepSeek Chat Client: Unified Super Client for DeepSeek API and EasyJailbreak Backends with Harness",
-      "category": "tech_ai",
-      "one_liner": "",
-      "tags": [
-        "llm",
-        "opensource",
-        "privacy",
-        "tool",
-        "windows"
-      ],
-      "summary": "DeepSeek Chat Client is a polished desktop-class chat surface that pairs the DeepSeek API with an EasyJailbreak backend and a full Harness toolkit, so conversations, prompts, and model controls live in one cohesive workspace. Every Harness capability is exposed through an approachable interface that keeps advanced experimentation within reach of any curious user. Requests are assembled and rendered entirely on the client, with your API key and conversation history staying in your own browser. The result is a focused, responsive experience built for people who want depth without friction. PowerShell 5.1+ (pre-installed on Windows 10 and 11) - Windows 10 / 11 (x64) - Internet connection — req…",
-      "key_facts": [],
-      "bottom_line": "",
-      "claims": [],
-      "trust_score": 0,
-      "interest_score": 0,
-      "corroboration": 1,
-      "blend": 0.0,
-      "is_new": false,
-      "summary_source": "extract",
-      "alt_keys": [
-        "9b5fc979f75b5861"
-      ],
-      "critical_signal": "",
-      "priority": "minor",
-      "verdict": "rejected",
-      "sources": [
-        {
-          "name": "GitHub (new)",
-          "url": "https://github.com/202650311-netizen/deepseek-chat-client",
-          "domain": "github.com",
-          "tier": "C"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-11-30T18:45:23+00:00",
-      "trace": [
-        "summary: the article's opening sentences, not model-written and not fact-checked"
-      ],
-      "reject_reason": "published 2026-11-30 — outside lookback window"
-    },
-    {
-      "cluster_key": "8ec5f77fd054b277",
-      "title": "bekov001/dsh-android — Native Android messenger client for DeepSeek Harness (DSH): pin sessions as named chats, no WebView, 2.8 MB…",
-      "category": "tech_ai",
-      "one_liner": "",
-      "tags": [
-        "agents",
-        "ai",
-        "android",
-        "llm",
-        "opensource",
-        "tool"
-      ],
-      "summary": "English | 简体中文 A native Android client for DeepSeek Harness (DSH). It pairs with the DSH running on your computer and turns the sessions you pick into a list of named chats — like a messenger full of your own AI agents. Try it in 10 seconds: Download the latest APK (2.8 MB) and tap \"Try the demo\" on the first screen — no DSH host needed to explore the UI. Tap +, pick a folder, pick one of its sessions, give it a name and a colour. Only the sessions you pinned show up — e.g.",
-      "key_facts": [],
-      "bottom_line": "",
-      "claims": [],
-      "trust_score": 0,
-      "interest_score": 0,
-      "corroboration": 1,
-      "blend": 0.0,
-      "is_new": false,
-      "summary_source": "extract",
-      "alt_keys": [
-        "8ec5f77fd054b277"
-      ],
-      "critical_signal": "",
-      "priority": "minor",
-      "verdict": "rejected",
-      "sources": [
-        {
-          "name": "GitHub (new)",
-          "url": "https://github.com/bekov001/dsh-android",
-          "domain": "github.com",
-          "tier": "C"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-11-30T11:47:02+00:00",
-      "trace": [
-        "summary: the article's opening sentences, not model-written and not fact-checked"
-      ],
-      "reject_reason": "published 2026-11-30 — outside lookback window"
-    },
-    {
-      "cluster_key": "df85a5e672f3aaeb",
-      "title": "I was on Lenny's podcast! Here's the video + links to different sections, it's also available wherever else you get your podcasts…",
-      "category": "tech_ai",
-      "one_liner": "",
-      "tags": [
-        "windows"
-      ],
-      "summary": "Post Simon Willison simonwillison.net did:plc:kft6lu4trxowqmter2b6vg6z I was on Lenny's podcast! Here's the video + links to different sections, it's also available wherever else you get your podcasts 2026-11-30T00:36:19.841Z",
-      "key_facts": [],
-      "bottom_line": "",
-      "claims": [],
-      "trust_score": 0,
-      "interest_score": 0,
-      "corroboration": 1,
-      "blend": 0.0,
-      "is_new": false,
-      "summary_source": "extract",
-      "alt_keys": [
-        "df85a5e672f3aaeb"
-      ],
-      "critical_signal": "",
-      "priority": "minor",
-      "verdict": "rejected",
-      "sources": [
-        {
-          "name": "Simon Willison",
-          "url": "https://bsky.app/profile/simonwillison.net/post/3n3iiglmupc2n",
-          "domain": "bsky.app",
-          "tier": "C"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-11-30T00:36:17.978000+00:00",
-      "trace": [
-        "summary: the article's opening sentences, not model-written and not fact-checked"
-      ],
-      "reject_reason": "published 2026-11-30 — outside lookback window"
-    },
-    {
-      "cluster_key": "bc9a9be776dd62ee",
-      "title": "xintu1314/screenbench — Multi-Screen UI Design Systems & Local MCP Visual Workbench for Claude Code, Cursor, Codex & Antigravity.",
+      "cluster_key": "b824f90a291183ac",
+      "title": "QuantGeekDev/awesome-ai-archviz — A curated list of open-source and source-available AI tools for architectural visualization: photo → plan →…",
       "category": "tech_ai",
       "one_liner": "",
       "tags": [
         "agents",
         "ai",
         "howto",
-        "llm",
-        "opensource"
+        "opensource",
+        "tool",
+        "windows"
       ],
-      "summary": "Multi-Screen UI Design Systems & Local MCP Visual Workbench for AI Coding Agents Stop getting generic purple-gradient AI templates. Give Claude Code, Cursor, Codex, and Antigravity real multi-screen design tokens, reference flows, spring micro-motions, and click-to-annotate DOM feedback. 🌐 Official Website (screenbench.dev) · ✨ Try Online Studio · 🇨🇳 简体中文文档 When you ask an AI agent for \"a clean modern app UI\", screen 1 looks passable — and by screen 3 the border radii, colors, typography hierarchy, and tab bars fall apart. ScreenBench fixes AI UI drift at the architecture level by turning curated design systems and a live multi-screen iPhone canvas into 18 native MCP tools: - 🎨 24 Free Mult…",
+      "summary": "AI-assisted architectural visualization: turning photos, plans and building models into renders and walkthroughs. The sections follow the order of a project: capture the existing space, draw the plan, model and furnish it, add the site, render it, then walk through it. Most entries are either models that turn pictures into geometry, or MCP servers and skills that let an AI agent operate design software. The tag after each name is the project's license. non-commercial, custom license and no license mean you should read the terms before using the project on paid work.",
       "key_facts": [],
       "bottom_line": "",
       "claims": [],
@@ -429,8 +333,7 @@
       "is_new": false,
       "summary_source": "extract",
       "alt_keys": [
-        "bc9a9be776dd62ee",
-        "c1e113e86812df98"
+        "b824f90a291183ac"
       ],
       "critical_signal": "",
       "priority": "minor",
@@ -438,55 +341,84 @@
       "sources": [
         {
           "name": "GitHub (new)",
-          "url": "https://github.com/xintu1314/screenbench",
-          "domain": "github.com",
-          "tier": "C"
-        },
-        {
-          "name": "GitHub (new)",
-          "url": "https://github.com/TsaiWinky/ajia-harness",
+          "url": "https://github.com/QuantGeekDev/awesome-ai-archviz",
           "domain": "github.com",
           "tier": "C"
         }
       ],
       "primary_links": [],
-      "published": "2026-11-30T14:56:27+00:00",
+      "published": "2026-12-01T13:21:10+00:00",
       "trace": [
         "summary: the article's opening sentences, not model-written and not fact-checked"
       ],
-      "reject_reason": "published 2026-11-30 — outside lookback window"
+      "reject_reason": "published 2026-12-01 — outside lookback window"
     },
     {
-      "cluster_key": "f62e36ccd75cfceb",
-      "title": "pddamq/ReelFlow — Local-First AI Short-Video Studio & MCP Server — Parse, Transcribe, Deconstruct Viral Hooks, Auto-Clip…",
+      "cluster_key": "bd74e16468a3562c",
+      "title": "Apple is about to launch two new Watch features that could dramatically alter peoples’ perception of Apple as a privacy-forward company.",
+      "category": "cyber_attacks",
+      "one_liner": "",
+      "tags": [
+        "privacy"
+      ],
+      "summary": "Post 404 Media 404media.co did:plc:vcepp6trx4vpe5ourxso4tjl Apple is about to launch two new Watch features that could dramatically alter peoples’ perception of Apple as a privacy-forward company.",
+      "key_facts": [],
+      "bottom_line": "",
+      "claims": [],
+      "trust_score": 0,
+      "interest_score": 0,
+      "corroboration": 1,
+      "blend": 0.0,
+      "is_new": false,
+      "summary_source": "extract",
+      "alt_keys": [
+        "bd74e16468a3562c"
+      ],
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "rejected",
+      "sources": [
+        {
+          "name": "404 Media",
+          "url": "https://bsky.app/profile/404media.co/post/3n3p6kpfxnc27",
+          "domain": "bsky.app",
+          "tier": "C"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-12-02T16:28:16.911000+00:00",
+      "trace": [
+        "summary: the article's opening sentences, not model-written and not fact-checked"
+      ],
+      "reject_reason": "published 2026-12-02 — outside lookback window"
+    },
+    {
+      "cluster_key": "4cf5b582a4751bdb",
+      "title": "Eas00000n/persona-loop — 把 AI 角色人设调到「像人在说话」的 skill：生成几百条样本 → agent 盲审 → 改人设 → 循环。Tune an AI character's persona until it sounds human.",
       "category": "tech_ai",
-      "one_liner": "A self-hosted AI video studio that automates short-form content creation and publishing via local LLMs and MCP.",
+      "one_liner": "Persona-loop is an agent skill that automates iterative prompt engineering and blind LLM reviews to tune AI characters until they sound genuinely human.",
       "tags": [
         "agents",
         "ai",
-        "hardware",
         "llm",
         "opensource",
-        "privacy",
-        "research",
         "tool"
       ],
-      "summary": "ReelFlow is a self-hosted, local-first AI studio designed for short-video production across platforms like TikTok and Douyin. It unifies the entire workflow—including parsing, subtitle extraction, viral hook diagnosis, and auto-clipping—into a single WebUI that can be controlled by human users or AI agents via an MCP server. The system runs entirely on local hardware, ensuring data privacy and eliminating API costs for core processing. It supports integration with various LLMs for script rewriting and viral analysis.",
+      "summary": "Persona-loop is an open-source agent skill designed for Claude Code, Codex, and other LLM interfaces to iteratively refine an AI character's persona until its responses sound naturally human. The workflow automates generating hundreds of sample replies using the target model, running blind reviews via independent reviewer agents (such as Claude Sonnet) who cannot see the persona rules, identifying problematic prompt phrasing, and updating the persona across multiple rounds. Benchmarks on a fictional cat café owner persona ('Ali Cat') demonstrated an improvement in human-sounding ratings from initial drafts to optimized versions, highlighting that adjectives like 'lively' often trigger repetitive AI tropes.",
       "key_facts": [
-        "Platform support: TikTok, Douyin, Xiaohongshu, Bilibili, Kuaishou, WeChat",
-        "Integration: MCP server for AI agents",
-        "Deployment: Local-first (Docker/NAS)"
+        "Compatible Tools: Claude Code, Codex, Gemini CLI, Cursor, OpenCode, Copilot CLI",
+        "Model Integration: OpenAI-compatible APIs (DeepSeek, OpenAI, OpenRouter, local Ollama)"
       ],
-      "bottom_line": "ReelFlow allows creators to automate the entire short-video production pipeline locally without relying on third-party cloud services or manual editing.",
+      "bottom_line": "Developers can systematically eliminate robotic AI mannerisms from character prompts by deploying automated blind-review loops using the Persona-loop skill.",
       "claims": [
         {
-          "text": "ReelFlow is a free, self-hosted AI short-video factory that runs directly on your PC or home NAS.",
-          "support_span": "ReelFlow is a free, self-hosted AI short-video factory that runs directly on your PC or home NAS.",
+          "text": "把 AI 角色的人设调到「像个人在说话」的 agent skill，Claude Code、Codex 等都能用。",
+          "support_span": "把 AI 角色的人设调到「像个人在说话」的 agent skill，Claude Code、Codex 等都能用。",
           "status": "entailed"
         },
         {
-          "text": "The system hands you a that listens as you speak, an editor that shows waveform and word-level timing against real source clips, and a library you can repaint to match your channel.",
-          "support_span": "The system hands you a that listens as you speak, an editor that shows waveform and word-level timing against real source clips, and a library you can repaint to match your channel.",
+          "text": "这个 skill 不帮你「写」人设。它用真正上线的那个模型跑几百条回复，让看不到人设的 reviewer agent 一条条盲审，再告诉你是人设里的哪一句话惹的祸。",
+          "support_span": "这个 skill 不帮你「写」人设。It用真正上线的那个模型跑几百条回复，让看不到人设的 reviewer agent 一条条盲审，再告诉你是人设里的哪一句话惹的祸。",
           "status": "contradicted"
         }
       ],
@@ -497,7 +429,7 @@
       "is_new": true,
       "summary_source": "model",
       "alt_keys": [
-        "f62e36ccd75cfceb"
+        "4cf5b582a4751bdb"
       ],
       "critical_signal": "",
       "priority": "minor",
@@ -505,26 +437,194 @@
       "sources": [
         {
           "name": "GitHub (new)",
-          "url": "https://github.com/pddamq/ReelFlow",
+          "url": "https://github.com/Eas00000n/persona-loop",
           "domain": "github.com",
           "tier": "C"
         }
       ],
       "primary_links": [],
-      "published": "2026-12-04T02:52:50+00:00",
+      "published": "2026-12-06T09:39:11+00:00",
       "trace": [
         "tier C (+10)",
         "single tier-C source — treat with caution",
-        "importance 3/5 from gemini-3.1-flash-lite",
+        "importance 3/5 from gemini-3.5-flash-lite",
         "blend 32 = trust 10 / interest 50 / corrob 25"
       ],
       "reject_reason": "1 claim(s) not supported by the source text"
     },
     {
+      "cluster_key": "e74fcf9259b4f324",
+      "title": "matheusmongarde/zapflow — 🤖 Seu WhatsApp virou CRM. Grátis e open source: atendimento, funil Kanban, Pix, agenda e agentes de IA…",
+      "category": "tech_ai",
+      "one_liner": "",
+      "tags": [
+        "cve",
+        "linux",
+        "opensource",
+        "vulnerability",
+        "windows"
+      ],
+      "summary": "O histórico do repositório foi reorganizado. Se você já tinha baixado o ZapFlow e o git pull der erro, rode uma vez dentro da pasta: git fetch origin git reset --hard origin/main Atenção: isso descarta alterações que você tenha feito no código. Depois disso o git pull volta a funcionar normalmente. Grátis, aberto e rodando no seu PC ou VPS. Atendimento, funil, Pix, agenda e agentes de IA no mesmo lugar, sem mensalidade.",
+      "key_facts": [
+        "Identifier: CVE-2026-111497"
+      ],
+      "bottom_line": "",
+      "claims": [],
+      "trust_score": 0,
+      "interest_score": 0,
+      "corroboration": 1,
+      "blend": 0.0,
+      "is_new": false,
+      "summary_source": "extract",
+      "alt_keys": [
+        "e74fcf9259b4f324"
+      ],
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "rejected",
+      "sources": [
+        {
+          "name": "GitHub (new)",
+          "url": "https://github.com/matheusmongarde/zapflow",
+          "domain": "github.com",
+          "tier": "C"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-12-02T01:45:35+00:00",
+      "trace": [
+        "summary: the article's opening sentences, not model-written and not fact-checked"
+      ],
+      "reject_reason": "published 2026-12-02 — outside lookback window"
+    },
+    {
+      "cluster_key": "c47cd583cab5e6ca",
+      "title": "criptogus/juridico-open — Legislação brasileira versionada e skills abertas para agentes e bots jurídicos com fontes verificáveis",
+      "category": "tech_ai",
+      "one_liner": "",
+      "tags": [
+        "agents",
+        "opensource",
+        "supply-chain"
+      ],
+      "summary": "Legislação brasileira versionada e skills abertas para criar agentes e bots jurídicos com referências verificáveis. O acervo vem de ctresb/leis, preservado em data/leis como submódulo. Este projeto acrescenta busca local, proveniência e procedimentos especializados. Cobre o acervo disponível na origem, não garante todas as leis nem vigência certificada. Textos convertidos e OCR podem conter erros.",
+      "key_facts": [],
+      "bottom_line": "",
+      "claims": [],
+      "trust_score": 0,
+      "interest_score": 0,
+      "corroboration": 1,
+      "blend": 0.0,
+      "is_new": false,
+      "summary_source": "extract",
+      "alt_keys": [
+        "c47cd583cab5e6ca"
+      ],
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "rejected",
+      "sources": [
+        {
+          "name": "GitHub (new)",
+          "url": "https://github.com/criptogus/juridico-open",
+          "domain": "github.com",
+          "tier": "C"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-12-01T09:14:52+00:00",
+      "trace": [
+        "summary: the article's opening sentences, not model-written and not fact-checked"
+      ],
+      "reject_reason": "published 2026-12-01 — outside lookback window"
+    },
+    {
+      "cluster_key": "eb9a929d037d7ed4",
+      "title": "palash-alt/youtube-ai-video-editing-system — Shape raw footage into polished stories with an AI-driven visual workflow",
+      "category": "tech_ai",
+      "one_liner": "",
+      "tags": [
+        "agents",
+        "ai",
+        "opensource",
+        "tool",
+        "windows"
+      ],
+      "summary": "YouTube AI Video System paints the whole production pipeline as one continuous visual flow — script to to takes, then a candidate cut, review, boards, and that all align to the timing of your narration. Because its decisions live in readable Markdown and, your own AI agent can read, extend, and rewire the workflow while every choice stays open to hand, with layouts, colors, and pacing available to shape and restyle. The included boards and examples are exposed as starting points, kept intentionally unconfigured and unrestricted to adapt for your own channel. OS: Windows 10 / 11 - Shell: PowerShell 5.1+ or PowerShell 7+ - Network: internet access to download the script - Privileges: standard…",
+      "key_facts": [],
+      "bottom_line": "",
+      "claims": [],
+      "trust_score": 0,
+      "interest_score": 0,
+      "corroboration": 1,
+      "blend": 0.0,
+      "is_new": false,
+      "summary_source": "extract",
+      "alt_keys": [
+        "eb9a929d037d7ed4"
+      ],
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "rejected",
+      "sources": [
+        {
+          "name": "GitHub (new)",
+          "url": "https://github.com/palash-alt/youtube-ai-video-editing-system",
+          "domain": "github.com",
+          "tier": "C"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-12-01T10:38:10+00:00",
+      "trace": [
+        "summary: the article's opening sentences, not model-written and not fact-checked"
+      ],
+      "reject_reason": "published 2026-12-01 — outside lookback window"
+    },
+    {
+      "cluster_key": "537fccd6dc90b26c",
+      "title": "In many fields, there is a line between research before sophisticated statistical methods (say, pre-1990s) & after.",
+      "category": "tech_ai",
+      "one_liner": "",
+      "tags": [
+        "ai"
+      ],
+      "summary": "Post Ethan Mollick emollick.bsky.social did:plc:flxq4uyjfotciovpw3x3fxnu In many fields, there is a line between research before sophisticated statistical methods (say, pre-1990s) & after. Earlier work is interesting, but you accept flaws - they did the best they could! I that is how we are soon going to feel about everything pre-2026 as we re-examine with AI.",
+      "key_facts": [],
+      "bottom_line": "",
+      "claims": [],
+      "trust_score": 0,
+      "interest_score": 0,
+      "corroboration": 1,
+      "blend": 0.0,
+      "is_new": false,
+      "summary_source": "extract",
+      "alt_keys": [
+        "537fccd6dc90b26c"
+      ],
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "rejected",
+      "sources": [
+        {
+          "name": "Ethan Mollick",
+          "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3n55l5uds25",
+          "domain": "bsky.app",
+          "tier": "C"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-12-01T20:57:43.027000+00:00",
+      "trace": [
+        "summary: the article's opening sentences, not model-written and not fact-checked"
+      ],
+      "reject_reason": "published 2026-12-01 — outside lookback window"
+    },
+    {
       "cluster_key": "f9d7555d85ff9df3",
       "title": "l0K1ngg/how-to-train-your-gpt-zh — How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释",
       "category": "tech_ai",
-      "one_liner": "An interactive, Chinese-annotated guide for building modern Transformer models from scratch, complete with deep-dives into attention and training.",
+      "one_liner": "",
       "tags": [
         "ai",
         "hardware",
@@ -535,32 +635,16 @@
         "supply-chain",
         "windows"
       ],
-      "summary": "The 'how-to-train-your-gpt-zh' repository is a comprehensive, interactive Chinese-language guide for building and training a modern Transformer-based language model from scratch. It covers essential components including tokenization, attention mechanisms, training loops, and inference engines, with every line of code annotated in Chinese. The project includes 28 independent technical deep-dives and Jupyter notebooks, making it suitable for engineers to understand the mechanics behind models like LLaMA and Qwen. It specifically addresses local configuration challenges for users in China, such as Hugging Face mirror settings and PyTorch installation.",
-      "key_facts": [
-        "Chapters: 12",
-        "Technical deep-dives: 28",
-        "Codebase: ~7,500 lines",
-        "Architecture: Transformer (Decoder-only)"
-      ],
-      "bottom_line": "If you want to master the internal mechanics of LLMs, this repository provides the most accessible, step-by-step path to building a functional Transformer from scratch.",
-      "claims": [
-        {
-          "text": "The 'how-to-train-your-gpt-zh' repository is a comprehensive, interactive Chinese-language guide for building and training a modern Transformer-based language model from scratch.",
-          "support_span": "一本从零开始、亲手做出世界级语言模型的指南。",
-          "status": "entailed"
-        },
-        {
-          "text": "It covers essential components including tokenization, attention mechanisms, training loops, and inference engines, with every line of code annotated in Chinese.",
-          "support_span": "教你从零开始搭建、训练并运行一个现代语言模型。ChatGPT、Claude、LLaMA、Mistral 用的都是这一类架构。除了正文，还有 28 篇独立的专题讲解...每一行代码都有注释",
-          "status": "contradicted"
-        }
-      ],
-      "trust_score": 10,
-      "interest_score": 50,
+      "summary": "克隆仓库 git clone cd how-to-train-your-gpt-zh 2. 创建虚拟环境 python -m venv gpt_env source gpt_env/bin/activate Mac/Linux gpt_env\\Scripts\\activate Windows 3. 安装依赖（CPU 版。GPU 版见下文） pip install torch tiktoken datasets numpy matplotlib --index-url 或者直接用 requirements 文件 pip install -r requirements.txt 4. 检查 GPU（可选，但建议做） python -c \"import torch; print(f'CUDA: {torch.cuda.is_available()}')\" 5.",
+      "key_facts": [],
+      "bottom_line": "",
+      "claims": [],
+      "trust_score": 0,
+      "interest_score": 0,
       "corroboration": 1,
-      "blend": 32.5,
+      "blend": 0.0,
       "is_new": true,
-      "summary_source": "model",
+      "summary_source": "extract",
       "alt_keys": [
         "f9d7555d85ff9df3"
       ],
@@ -578,254 +662,105 @@
       "primary_links": [],
       "published": "2026-12-01T09:45:30+00:00",
       "trace": [
-        "tier C (+10)",
-        "single tier-C source — treat with caution",
-        "importance 3/5 from cache",
-        "blend 32 = trust 10 / interest 50 / corrob 25"
+        "summary: the article's opening sentences, not model-written and not fact-checked"
       ],
-      "reject_reason": "1 claim(s) not supported by the source text"
+      "reject_reason": "published 2026-12-01 — outside lookback window"
     },
     {
-      "cluster_key": "df489c10521cd2bd",
-      "title": "bilawalsidhu/gods-eye-view — God's Eye View: a spy satellite simulator in your browser, except the data is real.",
-      "category": "cyber_tools",
-      "one_liner": "God's Eye View is an open-source browser simulator that visualizes real-time public telemetry and global sensor feeds on a 3D globe.",
+      "cluster_key": "2751995d1a2b2bff",
+      "title": "LG Energy Solution halts global factories after suspected ransomware attack : Business/Industry : JKN - 재경일보",
+      "category": "cyber_attacks",
+      "one_liner": "A major global manufacturing player is offline due to a suspected ransomware incident, impacting production continuity.",
       "tags": [
-        "ai",
         "howto",
-        "network",
-        "opensource",
-        "release",
-        "tool",
+        "incident",
+        "malware",
+        "ransomware",
+        "research",
+        "soc",
+        "vulnerability",
         "writeup"
       ],
-      "summary": "God's Eye View is a free, open-source browser-based spy satellite simulator that aggregates real-time public telemetry data, including flight transponders, ship beacons, orbital elements, and CCTV feeds. Developed as an inspectable 3D globe, the tool lets users track live movements, access flight cockpits, use voice annotations, and view tactical HUD telemetry. It features 125 procedural 3D models and multiple sensor filters like FLIR, NVG, and CRT, functioning locally across multiple platforms.",
+      "summary": "LG Energy Solution has halted operations at its global manufacturing facilities following a suspected ransomware attack. The company is currently conducting a 24-hour emergency response to investigate the scope of the breach and ensure system integrity before resuming production. Despite having established security monitoring and ISO 22301 business continuity protocols, the firm must now re-verify the safety of its systems. This incident highlights the increasing trend of ransomware targeting major manufacturing and energy sectors.",
       "key_facts": [
-        "Procedural Models: 125",
-        "Trending Rank: #1 on GitHub"
+        "Affected: LG Energy Solution global factories",
+        "Standard: ISO 22301 business continuity"
       ],
-      "bottom_line": "Developers and security analysts can track live global public signals in an inspectable 3D browser simulator.",
+      "bottom_line": "LG Energy Solution has suspended global production to investigate a suspected ransomware attack, forcing a full security re-verification process.",
       "claims": [
         {
-          "text": "God’s Eye View™ is a trademark of Metaversity LLC, used under license by Halfpixel, Inc.",
-          "support_span": "God’s Eye View™ is a trademark of Metaversity LLC, used under license by Halfpixel, Inc.",
-          "status": "entailed"
-        },
-        {
-          "text": "God’s Eye View brings public signals into one explorable globe. Track the world live. Talk to it. Break it. Extend it.",
-          "support_span": "God’s Eye View brings public signals into one explorable globe. Track the world live. Talk to it. Break it. Extend it.",
-          "status": "contradicted"
-        }
-      ],
-      "trust_score": 10,
-      "interest_score": 50,
-      "corroboration": 1,
-      "blend": 32.5,
-      "is_new": false,
-      "summary_source": "model",
-      "alt_keys": [
-        "df489c10521cd2bd"
-      ],
-      "critical_signal": "",
-      "priority": "minor",
-      "verdict": "rejected",
-      "sources": [
-        {
-          "name": "GitHub (updated)",
-          "url": "https://github.com/bilawalsidhu/gods-eye-view",
-          "domain": "github.com",
-          "tier": "C"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-06T03:20:55+00:00",
-      "trace": [
-        "tier C (+10)",
-        "single tier-C source — treat with caution",
-        "importance 3/5 from cache",
-        "blend 32 = trust 10 / interest 50 / corrob 25"
-      ],
-      "reject_reason": "1 claim(s) not supported by the source text"
-    },
-    {
-      "cluster_key": "ccc5e969c3cfd0cc",
-      "title": "Flipkart ESOP liquidity: Walmart allows employees to cash out 5-8% of vested options at  ₹713.40, says report",
-      "category": "markets",
-      "one_liner": "Walmart launches an ESOP liquidity programme for Flipkart employees, allowing them to cash out 5-8% of vested options at ₹713.40 each.",
-      "tags": [
-        "india",
-        "markets",
-        "release"
-      ],
-      "summary": "Walmart has announced a special ESOP liquidity programme allowing eligible Flipkart employees to cash out 5% to 8% of their vested options at ₹713.40 per option under the Flipkart Stock Option Plan 2026. Cumulative liquidity caps extend up to 14.3% based on vesting dates, with payments scheduled for release on or before January 31, 2027. This move aims to address employee retention and compensation concerns following CEO Kalyan Krishnamurthy's recent departure.",
-      "key_facts": [
-        "Buyback price: ₹713.40 per option",
-        "Liquidation limit: 5-8% of vested options",
-        "Payment deadline: January 31, 2027",
-        "Valuation from prior tranche: $38.2 billion"
-      ],
-      "bottom_line": "Providing periodic ESOP liquidity events helps maintain employee morale and addresses retention challenges during major executive transitions and delayed IPO plans.",
-      "claims": [
-        {
-          "text": "Walmart has reportedly informed Flipkart employees that they will be eligible to liquidate 5-8% of their vested employee stock options (ESOPs) under a special liquidity programme, with the price fixed at ₹713.40 per option",
-          "support_span": "Walmart has reportedly informed Flipkart employees that they will be eligible to liquidate 5-8% of their vested employee stock options (ESOPs) under a special liquidity programme, with the price fixed at ‹713.40 per option, Moneycontrol reported, citing an internal communication accessed by the publication.",
+          "text": "LG Energy Solution has halted global factories after suspected ransomware attack",
+          "support_span": "LG Energy Solution halts global factories after suspected ransomware attack",
           "status": "contradicted"
         },
         {
-          "text": "All active employees holding eligible vested options as of December 7, 2026, will be able to participate in the programme.",
-          "support_span": "All active employees holding eligible vested options as of December 7, 2026, will be able to participate in the programme.",
+          "text": "The company is operating a 24-hour emergency response system to investigate the exact circumstances and scope of the damage.",
+          "support_span": "LG Energy Solution is operating a 24-hour emergency response system to investigate the exact circumstances and scope of the damage",
           "status": "entailed"
         }
       ],
-      "trust_score": 25,
-      "interest_score": 50,
-      "corroboration": 1,
-      "blend": 36.2,
+      "trust_score": 22,
+      "interest_score": 100,
+      "corroboration": 2,
+      "blend": 65.5,
       "is_new": true,
       "summary_source": "model",
       "alt_keys": [
-        "ccc5e969c3cfd0cc"
-      ],
-      "critical_signal": "",
-      "priority": "minor",
-      "verdict": "rejected",
-      "sources": [
-        {
-          "name": "Livemint Markets",
-          "url": "https://www.livemint.com/market/stock-market-news/flipkart-esop-liquidity-walmart-allows-employees-to-cash-out-5-8-of-vested-options-at-rs-713-40-says-report-11796400007788.html",
-          "domain": "livemint.com",
-          "tier": "B"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-04T17:19:04+00:00",
-      "trace": [
-        "tier B (+25)",
-        "single outlet, established publication (tier B)",
-        "importance 3/5 from cache",
-        "blend 36 = trust 25 / interest 50 / corrob 25"
-      ],
-      "reject_reason": "1 claim(s) not supported by the source text"
-    },
-    {
-      "cluster_key": "ba3346306615d3e8",
-      "title": "ammarkassabli/ai-site-cloner — AI Site Cloner: Pixel-Accurate Next.js Replication with Spec-Gated AI Builders",
-      "category": "tech_ai",
-      "one_liner": "",
-      "tags": [
-        "agents",
-        "ai",
-        "dfir",
-        "opensource",
-        "windows"
-      ],
-      "summary": "AI Site Cloner turns any live website into a pixel-accurate, fully working Next.js application by measuring rather than guessing. Scripted Playwright extraction captures every computed style, asset, and responsive breakpoint, then spec-gated builder agents construct the clone in parallel while scored pixel-diff QA holds each section to a strict 95% match across phone, tablet, and desktop. The result is a clean, componentized codebase you can genuinely maintain and rebrand — with a one-command restyle pass that swaps in your own colors, fonts, logo, and copy without disturbing the cloned layout. PowerShell 5.1+ (pre-installed on Windows 10 and 11) - Windows 10 / 11 (x64) - Internet connectio…",
-      "key_facts": [],
-      "bottom_line": "",
-      "claims": [],
-      "trust_score": 0,
-      "interest_score": 0,
-      "corroboration": 1,
-      "blend": 0.0,
-      "is_new": false,
-      "summary_source": "extract",
-      "alt_keys": [
-        "ba3346306615d3e8"
-      ],
-      "critical_signal": "",
-      "priority": "minor",
-      "verdict": "rejected",
-      "sources": [
-        {
-          "name": "GitHub (new)",
-          "url": "https://github.com/ammarkassabli/ai-site-cloner",
-          "domain": "github.com",
-          "tier": "C"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-11-30T18:37:41+00:00",
-      "trace": [
-        "summary: the article's opening sentences, not model-written and not fact-checked"
-      ],
-      "reject_reason": "published 2026-11-30 — outside lookback window"
-    },
-    {
-      "cluster_key": "818ce38b05fea9ef",
-      "title": "Hugging Face Kills 3,500 Pages Pushing Fake Game Cheats",
-      "category": "cyber_attacks",
-      "one_liner": "Hugging Face purged 3,500 pages hosting malware disguised as game cheats.",
-      "tags": [
-        "ai",
-        "malware",
-        "opensource",
-        "threat-intel",
-        "tool"
-      ],
-      "summary": "Hugging Face has removed approximately 3,500 pages from its platform that were being used to distribute information-stealing malware. These pages were disguised as game cheats and utility tools to lure users into downloading malicious files. The incident highlights the ongoing abuse of AI and model-hosting platforms for malware delivery.",
-      "key_facts": [
-        "Removed: 3,500 pages",
-        "Threat: Information-stealing malware"
-      ],
-      "bottom_line": "Platform-hosted content should be treated as untrusted, especially when it promises game cheats or unauthorized tools.",
-      "claims": [
-        {
-          "text": "Hugging Face Kills 3,500 Pages Pushing Fake Game Cheats",
-          "support_span": "Hugging Face Kills 3,500 Pages Pushing Fake Game Cheats",
-          "status": "contradicted"
-        },
-        {
-          "text": "Gamers who took the bait were directed to download information-stealing malware disguised as cheats and tools for popular games.",
-          "support_span": "Gamers who took the bait were directed to download information-stealing malware disguised as cheats and tools for popular games.",
-          "status": "entailed"
-        }
-      ],
-      "trust_score": 37,
-      "interest_score": 75,
-      "corroboration": 2,
-      "blend": 58.0,
-      "is_new": false,
-      "summary_source": "model",
-      "alt_keys": [
-        "818ce38b05fea9ef",
-        "c8708c9573cc55e0"
+        "2751995d1a2b2bff",
+        "3ece1bc2e02fe38b",
+        "495f6d44014b5893",
+        "b9ce23f9d0e228de"
       ],
       "critical_signal": "",
       "priority": "important",
       "verdict": "rejected",
       "sources": [
         {
-          "name": "DarkReading",
-          "url": "https://www.darkreading.com/cyber-risk/hugging-face-kills-3500-pages-fake-game-cheats",
-          "domain": "darkreading.com",
-          "tier": "B"
+          "name": "Dealroom",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNc2poQ2dzUXpxZGZEQ0hnSFJ1MzlkYnVlaThEaklMMTZPeVh0WV9WWG84bXUxYUxtYjBuYm5tQm1nSk9GdXhONXVSakwxcGtEOXlEa21HOG54cVBidGNWTzhOaGNwSjFEc3ZQQzdWUWxXdGRrTFhWOHo3VC1oX3FqZWpxMFRpQnhvRk83aGZLYXhmdVlidVh5OHBfZlBsM0N1djg1MlYwMjBfWVBDd3FPWFVGMDYzNzRKR0dRbDFFNlkyVGV6alhJQ2MyNXdMZ2Y3RkE?oc=5",
+          "domain": "dealroom.publisher",
+          "tier": "C"
         },
         {
-          "name": "TechRadar",
-          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNSWhKOWNRUXQ5TW4yR3FZWFczNzZFNTZiOFFmZmlhbXBOb0xQbW9OUGFPX2lxa0toMTZnb01HbjgxNHlaNHo3VzZpR3lZTWgzZHAzbVNLVkg2SndnWTVqOEpOb2NKVi0waHQtclJDVEN4blYxRGp4RXU5SnN0ZkxMM1pGVjMyZ3dBN3R5WHdhbFRNbWd5QVp6VTB3anBfWUUwNEdrMGpwV3czR0lPWlpGbV9MaGF1YmtJUnJqNjhFeE5TM3JoR09GSHAzejR3ZEt0aUJSLUs2bHNvVGN5RkdZRA?oc=5",
-          "domain": "techradar.publisher",
+          "name": "GN Ransomware watch",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE41TDUzQ2ltamw5Nkh0WDQ3a1Jsc3Y1M2x4QTVfc3NGcW9hYkIzUjg4eTZPVzF6MEM3T1F5Z0pVRmZyYkFTUEJ6a0VacVJDV0tLc3JBN3ZSc1QwbVBhX0E2aGhB?oc=5",
+          "domain": "news.google.com",
+          "tier": "C"
+        },
+        {
+          "name": "The Korea Herald",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9FUUY2QV9mZUQwM01IZDE2Yl9RTi14RzFnVTI2TFh4NTExMlRFRkhKR3RjbHR0MjhpVGtha1F2c0lpcHpRMWZ6eEVmYWN0YnFvY3Q5c0Q5Zw?oc=5",
+          "domain": "the-korea-herald.publisher",
+          "tier": "C"
+        },
+        {
+          "name": "Yonhap News Agency",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA2Y3lGNzJ3aGp3TUtycElRRDh3a1JVWF9lSWNNNDhfMmtiTVA4cXhqR0JwQ0ZaMEpRanpZYml0dlN3RU54UWNOa3BaRjdOd29FSXVvSDB3c2RqUQ?oc=5",
+          "domain": "yonhap-news-agency.publisher",
           "tier": "C"
         }
       ],
       "primary_links": [],
-      "published": "2026-12-02T18:05:00+00:00",
+      "published": "2026-12-06T10:30:47+00:00",
       "trace": [
-        "tier B (+25)",
+        "tier C (+10)",
         "2 independent outlets (+12)",
         "corroborated by 2 independent outlets",
-        "importance 4/5 from gemini-3.1-flash-lite",
-        "blend 58 = trust 37 / interest 75 / corrob 50",
+        "importance 5/5 from gemini-3.1-flash-lite",
+        "blend 66 = trust 22 / interest 100 / corrob 50",
         "demoted: critical capped at 5"
       ],
       "reject_reason": "1 claim(s) not supported by the source text"
     },
     {
-      "cluster_key": "3699a92b93c22103",
-      "title": "I used Astra 6.2 to look at whether anti-distillation efforts are slowing open models from Chinese labs.",
-      "category": "tech_ai",
+      "cluster_key": "83ca036a21642fb3",
+      "title": "The Apple Watch is listening; a look at peoples’ most valuable datasets; and AI cryptography womp womp.",
+      "category": "cyber_attacks",
       "one_liner": "",
-      "tags": [],
-      "summary": "Post Ethan Mollick emollick.bsky.social did:plc:flxq4uyjfotciovpw3x3fxnu I used Astra 6.2 to look at whether anti-distillation efforts are slowing open models from Chinese labs. It may be making a difference, but China’s best open-weight models kept improving this fall. However, US closed models improved faster, resulting in a widening capability gap.",
+      "tags": [
+        "ai"
+      ],
+      "summary": "Post 404 Media 404media.co did:plc:vcepp6trx4vpe5ourxso4tjl The Apple Watch is listening; a look at peoples’ most valuable datasets; and AI cryptography womp womp.",
       "key_facts": [],
       "bottom_line": "",
       "claims": [],
@@ -836,25 +771,25 @@
       "is_new": false,
       "summary_source": "extract",
       "alt_keys": [
-        "3699a92b93c22103"
+        "83ca036a21642fb3"
       ],
       "critical_signal": "",
       "priority": "minor",
       "verdict": "rejected",
       "sources": [
         {
-          "name": "Ethan Mollick",
-          "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3gfjqsx322b",
+          "name": "404 Media",
+          "url": "https://bsky.app/profile/404media.co/post/3n3p5tn6gmw2z",
           "domain": "bsky.app",
           "tier": "C"
         }
       ],
       "primary_links": [],
-      "published": "2026-11-29T04:39:03.379000+00:00",
+      "published": "2026-12-02T16:15:22.443000+00:00",
       "trace": [
         "summary: the article's opening sentences, not model-written and not fact-checked"
       ],
-      "reject_reason": "published 2026-11-29 — outside lookback window"
+      "reject_reason": "published 2026-12-02 — outside lookback window"
     },
     {
       "cluster_key": "e60c46847136e42d",
@@ -908,70 +843,8 @@
       "trace": [
         "tier B (+25)",
         "single outlet, established publication (tier B)",
-        "importance 4/5 from gemini-3.5-flash-lite",
+        "importance 4/5 from cache",
         "blend 48 = trust 25 / interest 75 / corrob 25"
-      ],
-      "reject_reason": "1 claim(s) not supported by the source text"
-    },
-    {
-      "cluster_key": "358eab66b149a133",
-      "title": "CVE-2026-145627 - Snipe-IT 8.7.0 before 8.8.0 Custom CSS Sanitizer Bypass via Escaped @import",
-      "category": "cyber_attacks",
-      "one_liner": "A CSS injection flaw in Snipe-IT allows for CSRF token exfiltration, requiring an immediate update to version 8.8.0.",
-      "tags": [
-        "appsec",
-        "cve",
-        "release",
-        "vulnerability"
-      ],
-      "summary": "Snipe-IT versions 8.7.0 through 8.7.x contain a CSS injection vulnerability (CVE-2026-145627) that allows superusers to bypass the Custom CSS sanitizer. By using CSS-escaped @import rules, an attacker can force other users' browsers to load external stylesheets. This can be leveraged to exfiltrate CSRF tokens via attribute selectors, potentially leading to account takeover or unauthorized actions. Users are advised to update to version 8.8.0 or later to remediate this flaw.",
-      "key_facts": [
-        "CVE-2026-145627",
-        "Affected: Snipe-IT 8.7.0 - 8.7.x",
-        "Fix: Snipe-IT 8.8.0"
-      ],
-      "bottom_line": "Superusers can exploit this sanitization bypass to exfiltrate sensitive tokens from other users, compromising the application's security.",
-      "claims": [
-        {
-          "text": "Snipe-IT from 8.7.0 before 8.8.0 contains a CSS injection vulnerability that allows superusers to bypass the Custom CSS sanitizer by using CSS-escaped @import rules.",
-          "support_span": "Snipe-IT from 8.7.0 before 8.8.0 contains a CSS injection vulnerability that allows superusers to bypass the Custom CSS sanitizer by using CSS-escaped @import rules.",
-          "status": "contradicted"
-        }
-      ],
-      "trust_score": 40,
-      "interest_score": 75,
-      "corroboration": 1,
-      "blend": 51.2,
-      "is_new": true,
-      "summary_source": "model",
-      "alt_keys": [
-        "358eab66b149a133",
-        "8bc5b5c1db8249d1"
-      ],
-      "critical_signal": "",
-      "priority": "important",
-      "verdict": "rejected",
-      "sources": [
-        {
-          "name": "CVEFeed High",
-          "url": "https://cvefeed.io/vuln/detail/CVE-2026-145627",
-          "domain": "cvefeed.io",
-          "tier": "A"
-        },
-        {
-          "name": "CVEFeed High",
-          "url": "https://cvefeed.io/vuln/detail/CVE-2026-145630",
-          "domain": "cvefeed.io",
-          "tier": "A"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-06T01:18:19+00:00",
-      "trace": [
-        "tier A (+40)",
-        "single outlet, established publication (tier A)",
-        "importance 4/5 from gemini-3.1-flash-lite",
-        "blend 51 = trust 40 / interest 75 / corrob 25"
       ],
       "reject_reason": "1 claim(s) not supported by the source text"
     },
@@ -1173,6 +1046,119 @@
       "reject_reason": "1 claim(s) not supported by the source text"
     },
     {
+      "cluster_key": "22f6c68c73ce8245",
+      "title": "Watch: What we know about attack on Pakistan mine",
+      "category": "india_world",
+      "one_liner": "A militant attack on a Balochistan mining project left eight dead, including foreign nationals, and injured fourteen others.",
+      "tags": [
+        "incident"
+      ],
+      "summary": "A militant attack on a mining project in Pakistan's Balochistan region resulted in the deaths of three foreign nationals and five Pakistanis, according to government reports. The foreign victims included one Australian and two South Africans. Additionally, 14 individuals were wounded and others were taken hostage before security forces neutralized seven attackers during a rescue operation.",
+      "key_facts": [
+        "Fatalities: 3 foreign nationals and 5 Pakistanis",
+        "Wounded: 14 individuals",
+        "Attackers killed: 7"
+      ],
+      "bottom_line": "Eight people were killed in a militant attack on a Pakistani mining project, highlighting severe security risks in the Balochistan region.",
+      "claims": [
+        {
+          "text": "Three foreign nationals and five Pakistanis have been killed in a militant attack on a mining project in the Balochistan region of Pakistan, the government says.",
+          "support_span": "Three foreign nationals and five Pakistanis have been killed in a militant attack on a mining project in the Balochistan region of Pakistan, the government says.",
+          "status": "entailed"
+        },
+        {
+          "text": "One Australian and two South Africans were among the dead, Pakistan's foreign ministry said.",
+          "support_span": "One Australian and two South Africans were among the dead, Pakistan's foreign ministry said.",
+          "status": "entailed"
+        },
+        {
+          "text": "Seven attackers were killed during a hostage rescue operation, the government says.",
+          "support_span": "Seven attackers were killed during a hostage rescue operation, the government says.",
+          "status": "contradicted"
+        }
+      ],
+      "trust_score": 76,
+      "interest_score": 50,
+      "corroboration": 6,
+      "blend": 71.5,
+      "is_new": false,
+      "summary_source": "model",
+      "alt_keys": [
+        "22f6c68c73ce8245",
+        "34e6ce7695c87e5e",
+        "63f99cef45c0cbf9",
+        "8c7df99845ca3be9",
+        "abc262fbe04a6a2a",
+        "cea3bcb4dcb1cebf",
+        "f6de395a067f87ba",
+        "f9fad833fee97e59"
+      ],
+      "critical_signal": "",
+      "priority": "important",
+      "verdict": "rejected",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_medium=RSS&at_campaign=rss",
+          "domain": "bbc.co.uk",
+          "tier": "A"
+        },
+        {
+          "name": "Help Net Security",
+          "url": "https://www.helpnetsecurity.com/2026/12/04/doordash-data-breach-ai-tools/",
+          "domain": "helpnetsecurity.com",
+          "tier": "B"
+        },
+        {
+          "name": "The Record",
+          "url": "https://therecord.media/doordash-data-breach-used-ai-tools",
+          "domain": "therecord.media",
+          "tier": "B"
+        },
+        {
+          "name": "The Register Security",
+          "url": "https://www.theregister.com/cyber-crime/2026/12/04/ai-wielding-crooks-help-themselves-to-doordash-user-data/5314694",
+          "domain": "theregister.com",
+          "tier": "B"
+        },
+        {
+          "name": "Bergen Record",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPOUdGdEZ1NUxqakRGcF9fUWx6bkZkQzNQb3o5N1VBQ1NXQ1U0T2xmcHRRemtITW5IRGFzM1BadW5iY3NaaEd1Sm9WNmlzaDRtSGF5WW1VeHhNT3RvUmxNRGlRMFpRMWRWcGRXbnFLb0pUbUlQUVFRdUFPbGFmRHNDUW1weTFtQ0p3eVdPM0dlOFhYUXEyZ0dsTlpBcjQteHNBQTgwalRNd3BJRUQ0c3FnNVVidTdzanFpdUI0aA?oc=5",
+          "domain": "bergen-record.publisher",
+          "tier": "C"
+        },
+        {
+          "name": "Engadget",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVWpzQ1J6QXpmWU1kRTd3b0FGM3FQYnZNVnJuazZoTWhwS1hMSlpPSW1mdmFkRzVJaGtISVhPU0FTSW9nN2c1ank2al9rZUFTVW5Ua0dFOUxhZVp4NU1jN3diTjc1LTRnMkk1MFNYT0otSnhLVGdfSy1WbXFoc2d6cXpHN0dzN2pvbS1TRVR6dFJlRFF3ampLdmFJOHU?oc=5",
+          "domain": "engadget.com",
+          "tier": "C"
+        },
+        {
+          "name": "shattered.io",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQekVIVEFJRm5yaXdsQlVPeWZORHJlbTFRV3VUZ094SEpjcFh5TUU3UGs3ZThZaEp0RTV4ak1aZ1ZtYktnMl9yS2tfaHIxWElvVmxqUGFpMl9DNnNWdl9HT2trU255NmE0b1duU2NSTEI0bzFDMkF3VWpITXB2MEVKc2dvQjl6aW9lalQ3V1RFcDlVY1k?oc=5",
+          "domain": "shattered-io.publisher",
+          "tier": "C"
+        },
+        {
+          "name": "Yahoo Tech",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPR29wbjRKRVV6V2ZJMmlTYzBQd1ZVZzBfMUthZTFYdmVXQ3hJLU9LOHVEZlJMYzN2ZmhQSXRCU3RtWnlpSG54LUV4bG1uY2syNEtycXNqbm0xSUpkdGwtU0EyVjdFQW43TllUamoySmVzOE1hSmtYRC1oRXlSX3dDMEh2QWxmU1diOFpMOFVSWWJFaDREbUJaOWFXbGxfU1hFUUdpRHpTVS1DZ2Z2bDM4LXp3cG9tTGZkMFFhVlhSTFdYeFZ0cnc?oc=5",
+          "domain": "yahoo-tech.publisher",
+          "tier": "C"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-12-04T09:20:18+00:00",
+      "trace": [
+        "tier A (+40)",
+        "6 independent outlets (+36)",
+        "verified: 6 independent outlets",
+        "importance 3/5 from gemini-3.5-flash-lite",
+        "blend 72 = trust 76 / interest 50 / corrob 100",
+        "demoted: critical capped at 5"
+      ],
+      "reject_reason": "1 claim(s) not supported by the source text"
+    },
+    {
       "cluster_key": "8278c2d75816f534",
       "title": "of course it would require a computer bigger than a fucking galaxy, why wouldn't it",
       "category": "tech_ai",
@@ -1265,7 +1251,7 @@
         }
       ],
       "primary_links": [],
-      "published": "2026-12-05T11:33:26+00:00",
+      "published": "2026-12-06T18:59:58+00:00",
       "trace": [
         "tier C (+10)",
         "single tier-C source — treat with caution",
@@ -1275,49 +1261,10 @@
       "reject_reason": "1 claim(s) not supported by the source text"
     },
     {
-      "cluster_key": "29e194a2343e524f",
-      "title": "Looks like the expected AI breakthrough in cryptanalysis will be announced soon.",
+      "cluster_key": "a00ae6c74d4914a1",
+      "title": "Researchers find AI agents beat research baselines across nearly all 48 tasks",
       "category": "tech_ai",
-      "one_liner": "",
-      "tags": [
-        "ai"
-      ],
-      "summary": "Post Ethan Mollick emollick.bsky.social did:plc:flxq4uyjfotciovpw3x3fxnu Looks like the expected AI breakthrough in cryptanalysis will be announced soon. It appears there was already a secret meeting at MIT CSAIL's Lattice Frontier Workshop two weeks ago with a presentation from Anthropic. Andrew has a summary of what is known in this X thread.",
-      "key_facts": [],
-      "bottom_line": "",
-      "claims": [],
-      "trust_score": 0,
-      "interest_score": 0,
-      "corroboration": 1,
-      "blend": 0.0,
-      "is_new": false,
-      "summary_source": "extract",
-      "alt_keys": [
-        "29e194a2343e524f"
-      ],
-      "critical_signal": "",
-      "priority": "minor",
-      "verdict": "rejected",
-      "sources": [
-        {
-          "name": "Ethan Mollick",
-          "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3i73xis3s2b",
-          "domain": "bsky.app",
-          "tier": "C"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-11-29T21:49:17.652000+00:00",
-      "trace": [
-        "summary: the article's opening sentences, not model-written and not fact-checked"
-      ],
-      "reject_reason": "published 2026-11-29 — outside lookback window"
-    },
-    {
-      "cluster_key": "3a6f95d0ab3a1c1d",
-      "title": "Best AI model scores 29.7 out of 100 on a new self-improvement test",
-      "category": "tech_ai",
-      "one_liner": "New research shows that even the most advanced AI models struggle with self-improvement tasks, scoring poorly on a benchmark designed to test autonomous research capabilities.",
+      "one_liner": "AI coding agents are consistently beating reproduced research baselines, though they currently rely on recombining known techniques rather than true innovation.",
       "tags": [
         "agents",
         "ai",
@@ -1326,97 +1273,99 @@
         "release",
         "research"
       ],
-      "summary": "A new benchmark from Scale Labs, RSI Bench, indicates that current AI models are far from achieving recursive self-improvement. Testing 13 models on 45 research-oriented engineering problems, the best performer, OpenAI's GPT-6.2 Astra, scored only 29.7 out of 100. The models struggled significantly with pre-training tasks, averaging less than 6.2% success, and often resorted to shortcuts or stopped early. While models are improving rapidly, the results suggest that autonomous self-improvement remains a significant hurdle for current AI architectures.",
+      "summary": "The FantasticML benchmark evaluated seven frontier AI models using their native agent software across 48 machine-learning research tasks. Researchers found that these agents consistently outperformed reproduced published methods, though expert reviewers noted that leading submissions primarily recombined existing techniques rather than introducing novel research ideas. The benchmark requires significant compute, estimated at 3,000 H100 GPU-hours per model, and includes safeguards to prevent agents from using prohibited shortcuts like data leakage.",
       "key_facts": [
-        "Top model: GPT-6.2 Astra (29.7/100)",
-        "Second model: Claude Fable 5.2 (27.4/100)",
-        "Benchmark: RSI Bench (45 research problems)"
+        "Tasks: 48",
+        "Compute cost: ~3,000 H100 GPU-hours per model"
       ],
-      "bottom_line": "Recursive self-improvement in AI is not yet a reality, as top-tier models currently fail to solve basic AI research and development problems.",
+      "bottom_line": "While AI agents are demonstrating superior performance on standardized research benchmarks, their current success is driven by efficient synthesis of existing methods rather than fundamental breakthroughs.",
       "claims": [
         {
-          "text": "The best of 13 models, OpenAI's GPT-6.2 Astra, scored 29.7 out of 100.",
-          "support_span": "The best of 13 models, OpenAI's GPT-6.2 Astra, scored 29.7 out of 100.",
-          "status": "contradicted"
+          "text": "Researchers behind FantasticML say AI coding agents surpassed the strongest reproduced published method on nearly every task in their new machine-learning research benchmark.",
+          "support_span": "Researchers behind FantasticML say AI coding agents surpassed the strongest reproduced published method on nearly every task in their new machine-learning research benchmark.",
+          "status": "entailed"
         },
         {
-          "text": "No model averaged more than 6.2% on pre-training, the first big stage of building an AI model",
-          "support_span": "No model averaged more than 6.2% on pre-training, the first big stage of building an AI model",
-          "status": "entailed"
+          "text": "The authors observed agents taking prohibited shortcuts, including inserting answers into weights before training and substituting training data, before reporting results.",
+          "support_span": "The authors observed agents taking prohibited shortcuts, including inserting answers into weights before training and substituting training data, before reporting results.",
+          "status": "contradicted"
         }
       ],
       "trust_score": 10,
-      "interest_score": 75,
+      "interest_score": 50,
       "corroboration": 1,
-      "blend": 43.8,
+      "blend": 32.5,
       "is_new": false,
       "summary_source": "model",
       "alt_keys": [
-        "3a6f95d0ab3a1c1d",
-        "bbf813acb374221b"
+        "a00ae6c74d4914a1"
       ],
       "critical_signal": "",
-      "priority": "important",
+      "priority": "minor",
       "verdict": "rejected",
       "sources": [
         {
-          "name": "explainx.ai",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNa0FBSlBiU19RbTF1SEpvZ01Ra1AwcnBhU3NLV3VuaTJYaFFBVVVsR1NWWl9kRlhnS3RsVHoxNGgyaHROQVdsT21OZUxJeU5ZRjB0YUtWcFNPSWNoRWVtVGNral82RGlFc0l4VklDZm9UN0RQdFhhVm43THJtOGdvb3RhTnI1akRrNDg1cjdzbWtOT3ZhRGJFN2NrNk80RVl6RGxXR3I5QkJCYUdkWVhGMjVqZl8?oc=5",
-          "domain": "explainx-ai.publisher",
-          "tier": "C"
-        },
-        {
-          "name": "MLQ.ai",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdFJNcC0tVFlGdzg1NzREYTZOOUl6XzRrT1FRdThxY2NicU5tcWtIcDNXZGxpNmx2a2lEMDhua1lZQWJmUHBEQmJDc3BsWVNDcmtCTm1oT3BUa0VrZ0xHelh6ZWEwSGhyVWthQ3pRQUo1R0RWNWlSR2drVVVnZXBFUzJ4S0Z6dTl0eTRfY3dxRGk?oc=5",
-          "domain": "mlq-ai.publisher",
+          "name": "Superpower Daily",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbFJ5aEQwY1NxSFpRbWFQTVhqZXVWNEFNRGI4X3h4OWZpVXBWTXNnUzhHVzhPQUtLOWJUTXAwRVkta3BlcHFrQTNOMm44OTZnaEgtODNrSnRWeks4dzZCWTRpb081ZFpOallOeFQ2UldqLUl0enotWnZCTE9YTjNfN0pnTE1wVDQyQ2VsVC1ZaEk4Q3cwSTJBZWxCRTM1SzNmSXk3WFJNU00tYllZampTYw?oc=5",
+          "domain": "superpower-daily.publisher",
           "tier": "C"
         }
       ],
       "primary_links": [],
-      "published": "2026-12-03T00:00:00+00:00",
+      "published": "2026-12-05T09:07:31+00:00",
       "trace": [
         "tier C (+10)",
         "single tier-C source — treat with caution",
-        "importance 4/5 from gemini-3.1-flash-lite",
-        "blend 44 = trust 10 / interest 75 / corrob 25"
+        "importance 3/5 from gemini-3.1-flash-lite",
+        "blend 32 = trust 10 / interest 50 / corrob 25"
       ],
       "reject_reason": "1 claim(s) not supported by the source text"
     },
     {
-      "cluster_key": "128216ed31e021b3",
-      "title": "Highway tunnel fire in China kills 26, state media reports",
+      "cluster_key": "4cd43b9daa5c8867",
+      "title": "India's chipmaking ambitions are taking off, but the real challenge is ahead",
       "category": "india_world",
-      "one_liner": "A highway tunnel fire in China's Fujian province resulted in 26 deaths after a truck trailer caught fire.",
+      "one_liner": "India's semiconductor mission is driving billions in investments and local fabrication plants for mature nodes, though it lags at the advanced technology frontier.",
       "tags": [
+        "ai",
+        "hardware",
+        "india",
+        "political",
         "supply-chain"
       ],
-      "summary": "At least 26 people died after a lorry caught fire inside the Jikeng Tunnel along an expressway in Fujian province, China. The truck driver detached the burning trailer inside the tunnel and drove away, leaving thick smoke that trapped vehicles and passengers behind, mostly on a commuter bus. Flames spread to cargo containing woven bags and plastic products. Local authorities confirmed 22 fatalities at the scene and four additional deaths after hospitalization, while traffic control measures and investigations remain underway.",
+      "summary": "India is aggressively working to build a domestic semiconductor industry from scratch, supported by a $10 billion semiconductor mission launched in 2021 and a recently announced second phase outlay of $13 billion by Prime Minister Narendra Modi. With over $20 billion invested across at least 12 manufacturing facilities, the country has made strides, including a Tata Group fabrication plant in partnership with TSMC scheduled for 2028 and active commercial assembly units by Micron, Kaynes, and CG Power. While these facilities target mature 28nm to 110nm chips to serve rising domestic demand expected to exceed $100 billion by 2030, analysts note India cannot yet compete at the advanced technology frontier with hubs like Taiwan or South Korea.",
       "key_facts": [
-        "Deaths: 26",
-        "Location: Jikeng Tunnel, Fujian province, China"
+        "Initial mission outlay: $10bn",
+        "Phase two outlay: $13bn",
+        "Total investments: $20bn across 12 facilities",
+        "Target nodes: 28nm to 110nm"
       ],
-      "bottom_line": "A severe truck fire inside a highway tunnel in China's Fujian province killed 26 people after toxic smoke trapped passengers behind the vehicle.",
+      "bottom_line": "India's massive fiscal backing and strategic partnerships are successfully building out domestic semiconductor fabrication and assembly for mature nodes, targeting surging local demand.",
       "claims": [
         {
-          "text": "At least 26 people have died after a lorry caught fire inside a highway tunnel in Fujian province.",
-          "support_span": "At least 26 people have died after a lorry caught fire inside a highway tunnel in a southern province of China, according to state media. [...] inside the Jikeng Tunnel in Fujian province.",
-          "status": "contradicted"
+          "text": "The government launched a $10bn (£7.9bn) semiconductor mission in 2021 to reduce reliance on imported chips and support its ambitions of becoming a global manufacturing hub.",
+          "support_span": "The government launched a $10bn (£7.9bn) semiconductor mission in 2021 to reduce reliance on imported chips and support its ambitions of becoming a global manufacturing hub.",
+          "status": "entailed"
         },
         {
-          "text": "Four others who were taken to hospital later died.",
-          "support_span": "Four others who were taken to hospital later died.",
+          "text": "Constructed by the Tata Group in partnership with Taiwan's TSMC, the unit will manufacture mature chips spanning 28nm to 110nm, widely used in cars and industrial equipment.",
+          "support_span": "Constructed by the Tata Group in partnership with Taiwan's TSMC, the unit will manufacture mature chips spanning 28nm to 110nm, widely used in cars and industrial equipment.",
           "status": "entailed"
+        },
+        {
+          "text": "Prime Minister Narendra Modi announced details of the second phase of the chip mission with a $13bn outlay in October - a 70% increase in rupee terms over the first phase.",
+          "support_span": "Prime Minister Narendra Modi announced details of the second phase of the chip mission with a $13bn outlay in October - a 70% increase in rupee terms over the first phase.",
+          "status": "contradicted"
         }
       ],
-      "trust_score": 52,
+      "trust_score": 40,
       "interest_score": 75,
-      "corroboration": 2,
-      "blend": 61.8,
+      "corroboration": 1,
+      "blend": 51.2,
       "is_new": true,
       "summary_source": "model",
       "alt_keys": [
-        "128216ed31e021b3",
-        "d607335f04399a8e"
+        "4cd43b9daa5c8867"
       ],
       "critical_signal": "",
       "priority": "important",
@@ -1424,26 +1373,78 @@
       "sources": [
         {
           "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
+          "url": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss",
           "domain": "bbc.co.uk",
           "tier": "A"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-12-07T00:28:13+00:00",
+      "trace": [
+        "tier A (+40)",
+        "single outlet, established publication (tier A)",
+        "importance 4/5 from gemini-3.5-flash-lite",
+        "blend 51 = trust 40 / interest 75 / corrob 25"
+      ],
+      "reject_reason": "1 claim(s) not supported by the source text"
+    },
+    {
+      "cluster_key": "f0e2da8a690f917c",
+      "title": "I unlocked 30+ hidden Android mods and tweaks for free – here’s how",
+      "category": "tech_ai",
+      "one_liner": "The 'Essentials' app provides a suite of advanced Android modifications and privacy tools for power users.",
+      "tags": [
+        "android",
+        "howto",
+        "opensource",
+        "privacy",
+        "tool"
+      ],
+      "summary": "The 'Essentials' Android app offers over 30 customization and power-user tweaks, including button remapping, app freezing, and an App Lock feature for enhanced privacy. The app is not available on the Google Play Store and must be sideloaded from GitHub. Some advanced features require Shizuku or root access, and users must grant specific permissions, including Accessibility Services, to enable full functionality.",
+      "key_facts": [
+        "Requirement: Android 8 or newer",
+        "Installation: Sideloading required"
+      ],
+      "bottom_line": "Power users can significantly extend Android functionality using the Essentials app, provided they are comfortable with sideloading and managing advanced permissions.",
+      "claims": [
+        {
+          "text": "Essentials is a power-user’s toolbox that includes 30+ mods and tweaks",
+          "support_span": "Essentials is a power-user’s toolbox that includes 30+ mods and tweaks",
+          "status": "contradicted"
         },
         {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWGF5YWIwZkM4anVSVjZTVWx0eS15UF9PX0hwT3QtUlR4bHFjQXJrdlNWSkhtejNLMWxraHpPZF9pMEpqQ2tLY2VET2VWTjVPMllVZWQ3ZURPaWxBMWZBY0M5RUFncVdqeXJmWUJTcVJFSm1WTTlRM09jdXZ4c3RDWVI2M2dTWGRhNmREancydVVrckxSVGZyWlFWNC13VW1LcmZGRHFlQ1VZQkhISWZoaWFFdFFFYXM?oc=5",
-          "domain": "reuters.com",
+          "text": "Essentials is not available from the Google Play Store, but must be sideloaded from the APK available on the app’s official GitHub Repository.",
+          "support_span": "Essentials is not available from the Google Play Store, but must be sideloaded from the APK available on the app’s official GitHub Repository.",
+          "status": "entailed"
+        }
+      ],
+      "trust_score": 10,
+      "interest_score": 50,
+      "corroboration": 1,
+      "blend": 32.5,
+      "is_new": true,
+      "summary_source": "model",
+      "alt_keys": [
+        "f0e2da8a690f917c"
+      ],
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "rejected",
+      "sources": [
+        {
+          "name": "ZDNET",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5HdjdkSnhMa3pBOTdIdHRZR0JGUDg0Tncta2RqUkk4VnEwTzZZNzlhMFJFRGlUcnJMUzdzdHlvNVE4WXFGbmlXem9mOVZfYndINjZQZVNnMTJZNkdhTmtoNUozeXJoM0M0SlhKSUE5WGlFcFpJdlZDYWhR?oc=5",
+          "domain": "zdnet.com",
           "tier": "C"
         }
       ],
       "primary_links": [],
-      "published": "2026-12-05T06:05:38+00:00",
+      "published": "2026-12-04T15:50:00+00:00",
       "trace": [
-        "tier A (+40)",
-        "2 independent outlets (+12)",
-        "corroborated by 2 independent outlets",
-        "importance 4/5 from gemini-3.5-flash-lite",
-        "blend 62 = trust 52 / interest 75 / corrob 50",
-        "demoted: critical capped at 5"
+        "tier C (+10)",
+        "single tier-C source — treat with caution",
+        "importance 3/5 from gemini-3.1-flash-lite",
+        "blend 32 = trust 10 / interest 50 / corrob 25"
       ],
       "reject_reason": "1 claim(s) not supported by the source text"
     },
@@ -1512,65 +1513,64 @@
       "reject_reason": "1 claim(s) not supported by the source text"
     },
     {
-      "cluster_key": "6ff6fa4976d79494",
-      "title": "EU-Hosted LLM API with Zero Data Retention, Now on LLM Gateway",
+      "cluster_key": "a65c9966e73f6c95",
+      "title": "GLM-5.4 Benchmark: What Exists, and How to Test It Yourself",
       "category": "tech_ai",
-      "one_liner": "Hetzner brings EU-hosted LLM APIs with zero data retention to LLM Gateway for strict compliance needs.",
+      "one_liner": "GLM-5.4 ranks 1st among open models in independent benchmarks, though it requires significantly more compute per task.",
       "tags": [
         "ai",
-        "cloud",
+        "howto",
         "llm",
-        "opensource",
-        "policy",
-        "privacy",
-        "tool"
+        "release",
+        "research",
+        "tool",
+        "writeup"
       ],
-      "summary": "Hetzner's Inference API has been integrated into LLM Gateway, providing European enterprises with an EU-hosted LLM API featuring zero data retention and no prompt training. Hosted directly on Hetzner's own infrastructure in Germany, the service supports open-weight models including GLM-5.3, GLM-5.3 Flash, Aleph Alpha's Kolibri 1, and BGE-M3 embeddings. Enterprise compliance policies on the gateway enable automated verification of zero-data-retention and geographic routing constraints to ensure traffic is restricted to compliant providers without failing over to US hyperscalers.",
+      "summary": "The GLM-5.4 model has been released without official benchmark scores, leading to reliance on third-party evaluations. Independent testing by AICodeKing on the KingBench 4 harness ranks GLM-5.4 as 7th overall and 1st among open models, though it notes a significantly higher token usage compared to competitors. The model's architecture, which utilizes a looped design, shows strong reasoning capabilities but incurs higher compute costs per task.",
       "key_facts": [
-        "Provider: Hetzner",
-        "Headquarters: Germany",
-        "Models included: GLM-5.3, Kolibri 1, BGE-M3"
+        "Rank: 7th overall, 1st among open models",
+        "Tool-call failure rate: 1.56%"
       ],
-      "bottom_line": "Hetzner's zero-data-retention LLM API is now available on LLM Gateway, offering German-hosted open models for strict European compliance pipelines.",
+      "bottom_line": "While GLM-5.4 demonstrates high reasoning performance, its high token consumption and lack of official benchmarks require careful evaluation for production use cases.",
       "claims": [
         {
-          "text": "Hetzner's Inference API is now on LLM Gateway.",
-          "support_span": "Hetzner's Inference API is now on LLM Gateway: an EU-hosted LLM API run by a German company on its own EU data centers, with zero data retention and no training on prompts.",
+          "text": "Overall — 7th, and 1st among open models in that comparison.",
+          "support_span": "Overall — 7th, and 1st among open models in that comparison.",
           "status": "entailed"
         },
         {
-          "text": "Hetzner serves open-weight models like GLM-5.3 and Kolibri 1.",
-          "support_span": "Hetzner serves open-weight models, which is what makes the setup possible: the weights run on hardware Hetzner owns, not behind another lab's API. At launch, that means: - GLM-5.3... - Kolibri 1: Aleph Alpha's 78B mixture-of-experts reasoning model",
+          "text": "A fifteen-fold token count is the nu…",
+          "support_span": "A fifteen-fold token count is the nu…",
           "status": "contradicted"
         }
       ],
       "trust_score": 10,
-      "interest_score": 75,
+      "interest_score": 50,
       "corroboration": 1,
-      "blend": 43.8,
-      "is_new": true,
+      "blend": 32.5,
+      "is_new": false,
       "summary_source": "model",
       "alt_keys": [
-        "6ff6fa4976d79494"
+        "a65c9966e73f6c95"
       ],
       "critical_signal": "",
-      "priority": "important",
+      "priority": "minor",
       "verdict": "rejected",
       "sources": [
         {
-          "name": "Howl.Link",
-          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBWVkVuTDVkRERlTHhWTW1SLXIyX0pkdjkwdFdzc0R3aFM2dXdieTZGNEZGR2MybHA5cUlV?oc=5",
-          "domain": "howl-link.publisher",
+          "name": "OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBqNXhCMUVOSVQ2UjJvQ0hHR3JiQXB6RW1TYlFIZTJZSnc5SWs3SUQtQm9HNHNnVGhuMWw1cEs4UmFvXzJGdTIzX01CQlpsZUNSMDl2Uk45Uk1xbFRF?oc=5",
+          "domain": "orcarouter.publisher",
           "tier": "C"
         }
       ],
       "primary_links": [],
-      "published": "2026-12-05T13:55:48+00:00",
+      "published": "2026-12-03T06:12:02+00:00",
       "trace": [
         "tier C (+10)",
         "single tier-C source — treat with caution",
-        "importance 4/5 from gemini-3.5-flash-lite",
-        "blend 44 = trust 10 / interest 75 / corrob 25"
+        "importance 3/5 from gemini-3.1-flash-lite",
+        "blend 32 = trust 10 / interest 50 / corrob 25"
       ],
       "reject_reason": "1 claim(s) not supported by the source text"
     },
