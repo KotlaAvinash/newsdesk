@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-07T04:27:07.502391+00:00",
+  "generated_at": "2026-12-08T08:22:38.473822+00:00",
   "items": [
     {
-      "cluster_key": "257593a089849869",
+      "cluster_key": "07079c61743d4af0",
       "title": "CVE-2026-123633 Portfolio Status: Impact of NGINX Vulnerabilities (CVE-2026-123633, CVE-2026-123007) on Palo Alto Networks Products (Severity: CRITICAL)",
       "category": "cyber_attacks",
       "one_liner": "",
@@ -17,35 +17,60 @@
       "key_facts": [],
       "bottom_line": "",
       "claims": [],
-      "trust_score": 82,
+      "trust_score": 100,
       "interest_score": 100,
-      "corroboration": 2,
-      "blend": 80.5,
+      "corroboration": 8,
+      "blend": 100.0,
       "is_new": false,
       "summary_source": "model",
       "alt_keys": [
+        "07079c61743d4af0",
         "257593a089849869",
-        "25d1c56f97935522",
         "365366c8461e7f6a",
-        "6efd36cb8fbbf147",
+        "4a1452fca7853c0b",
+        "5137bf8da1f310fd",
+        "617deda4a061c5f4",
+        "6bc4afc099f8e4ca",
+        "6f1c9eba56a82529",
+        "7bebb0db869a26a3",
         "9a3cd62d9a157405",
+        "a0c74f6edd75b7c5",
         "af9d595968719fe1",
-        "b8e119c2458cab7b"
+        "b8e119c2458cab7b",
+        "e17864e7f5efa316"
       ],
       "critical_signal": "",
       "priority": "minor",
       "verdict": "unverified",
       "sources": [
         {
-          "name": "Cisco PSIRT",
-          "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-oct2026-node-js-Jj3SQ19u?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerabilities%20in%20Node.js%20and%20Brotli%20Affecting%20Cisco%20Products:%20October%202026%26vs_k=1",
-          "domain": "sec.cloudapps.cisco.com",
+          "name": "CVEFeed High",
+          "url": "https://cvefeed.io/vuln/detail/CVE-2026-106644",
+          "domain": "cvefeed.io",
           "tier": "A"
         },
         {
-          "name": "Cisco PSIRT",
-          "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerabilities%20in%20nginx%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1",
-          "domain": "sec.cloudapps.cisco.com",
+          "name": "CVEFeed High",
+          "url": "https://cvefeed.io/vuln/detail/CVE-2026-106640",
+          "domain": "cvefeed.io",
+          "tier": "A"
+        },
+        {
+          "name": "CVEFeed High",
+          "url": "https://cvefeed.io/vuln/detail/CVE-2026-106639",
+          "domain": "cvefeed.io",
+          "tier": "A"
+        },
+        {
+          "name": "Fortinet PSIRT",
+          "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-232",
+          "domain": "fortiguard.fortinet.com",
+          "tier": "A"
+        },
+        {
+          "name": "Fortinet PSIRT",
+          "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-223",
+          "domain": "fortiguard.fortinet.com",
           "tier": "A"
         },
         {
@@ -77,12 +102,36 @@
           "url": "https://security.paloaltonetworks.com/CVE-2026-0329",
           "domain": "security.paloaltonetworks.com",
           "tier": "A"
+        },
+        {
+          "name": "ZDI Blog",
+          "url": "https://www.thezdi.com/blog/2026/11/10/the-november-2026-security-update-review",
+          "domain": "thezdi.com",
+          "tier": "A"
+        },
+        {
+          "name": "Hacker News 150+",
+          "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+          "domain": "teamviewer.com",
+          "tier": "C"
+        },
+        {
+          "name": "GN Bug bounty",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFB3Q19oSWFlcHFlRkNHbF96Nk8xZHNuMGplZDduamxPNXFPZlpTRFVZa3RVNUJ4WkFORXFGTi01UmF0TS1obGFyQw?oc=5",
+          "domain": "news.google.com",
+          "tier": "C"
+        },
+        {
+          "name": "SecNews.gr",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBYcmdDb3l3Q3RKTmFYNEN3SDlFYldnOVNVaVdaLTBmV0lNUVBJZVZMV1Z1RkFHYUVBVDR1Qk9BRHk5RUNQRFQ2SDE2NE02bDlSRDg4eVprSEZUY3duaE5jMThSZVBnbHhYQmFEcUR2VEdLUQ?oc=5",
+          "domain": "secnews-gr.publisher",
+          "tier": "C"
         }
       ],
       "primary_links": [
+        "https://fortiguard.fortinet.com/psirt/FG-IR-26-223",
+        "https://fortiguard.fortinet.com/psirt/FG-IR-26-232",
         "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-clamav-multi-e93M3vdA?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=ClamAV%20Vulnerabilities%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1",
-        "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerabilities%20in%20nginx%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1",
-        "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-oct2026-node-js-Jj3SQ19u?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerabilities%20in%20Node.js%20and%20Brotli%20Affecting%20Cisco%20Products:%20October%202026%26vs_k=1",
         "https://security.paloaltonetworks.com/CVE-2026-0329",
         "https://security.paloaltonetworks.com/CVE-2026-111497",
         "https://security.paloaltonetworks.com/CVE-2026-114938",
@@ -91,23 +140,22 @@
       "published": "2026-11-09T21:00:00+00:00",
       "trace": [
         "tier A (+40)",
-        "2 independent outlets (+12)",
+        "8 independent outlets (+36)",
         "primary source anchor (+30)",
         "verified: primary source artifact",
         "importance 5/5 from cache",
-        "blend 80 = trust 82 / interest 100 / corrob 50",
-        "demoted: critical capped at 5"
+        "blend 100 = trust 100 / interest 100 / corrob 100"
       ],
       "reject_reason": "1 claim(s) not supported by the source text",
       "held_back": true
     },
     {
-      "cluster_key": "3faade63444c7b00",
-      "title": "“Today we are sharing the news that we have made the difficult decision to reduce our headcount by 28%,” an internal email obtained by 404 Media reads.",
+      "cluster_key": "880de62f889fc980",
+      "title": "A comprehensive review of Mars past and present habitability suggests that “thousands of sites…could be examined for evidence for ancient life” and…",
       "category": "cyber_attacks",
       "one_liner": "",
       "tags": [],
-      "summary": "Post 404 Media 404media.co did:plc:vcepp6trx4vpe5ourxso4tjl “Today we are sharing the news that we have made the difficult decision to reduce our headcount by 28%,” an internal email obtained by 404 Media reads.",
+      "summary": "Post 404 Media 404media.co did:plc:vcepp6trx4vpe5ourxso4tjl A comprehensive review of Mars past and present habitability suggests that “thousands of sites…could be examined for evidence for ancient life” and “localized niches” of the red planet may still be habitable today.",
       "key_facts": [],
       "bottom_line": "",
       "claims": [],
@@ -118,7 +166,7 @@
       "is_new": false,
       "summary_source": "extract",
       "alt_keys": [
-        "3faade63444c7b00"
+        "880de62f889fc980"
       ],
       "critical_signal": "",
       "priority": "minor",
@@ -126,17 +174,87 @@
       "sources": [
         {
           "name": "404 Media",
-          "url": "https://bsky.app/profile/404media.co/post/3n3phvfv4kt2a",
+          "url": "https://bsky.app/profile/404media.co/post/3n3ryelz47g2u",
           "domain": "bsky.app",
           "tier": "C"
         }
       ],
       "primary_links": [],
-      "published": "2026-12-02T19:15:19.332000+00:00",
+      "published": "2026-12-03T19:15:28.393000+00:00",
       "trace": [
         "summary: the article's opening sentences, not model-written and not fact-checked"
       ],
-      "reject_reason": "published 2026-12-02 — outside lookback window",
+      "reject_reason": "published 2026-12-03 — outside lookback window",
+      "held_back": true
+    },
+    {
+      "cluster_key": "0b1772c9140605dd",
+      "title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
+      "category": "tech_ai",
+      "one_liner": "",
+      "tags": [
+        "ai",
+        "llm",
+        "tool"
+      ],
+      "summary": "4th December 2026 - Link Blog Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4). Datasette Lite at lite.datasette.io runs the server-side Datasette Python web application entirely in the browser, thanks to WebAssembly and Pyodide. Here's a video intro to what that can do and why it's useful. Also features data from the 2019 Squirrel Census! Here are those squirrels on a map in Datasette Lite.",
+      "key_facts": [],
+      "bottom_line": "",
+      "claims": [],
+      "trust_score": 0,
+      "interest_score": 0,
+      "corroboration": 2,
+      "blend": 0.0,
+      "is_new": false,
+      "summary_source": "extract",
+      "alt_keys": [
+        "0b1772c9140605dd",
+        "66970a0334b9138f",
+        "7f224eaf48296a75",
+        "c7b309ef481b15bd",
+        "fb701bc6c799604b"
+      ],
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "unverified",
+      "sources": [
+        {
+          "name": "Simon Willison",
+          "url": "https://simonwillison.net/2026/Dec/4/datasette-lite/",
+          "domain": "simonwillison.net",
+          "tier": "B"
+        },
+        {
+          "name": "Simon Willison",
+          "url": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/",
+          "domain": "simonwillison.net",
+          "tier": "B"
+        },
+        {
+          "name": "Simon Willison",
+          "url": "https://bsky.app/profile/simonwillison.net/post/3n3pzci2ri22t",
+          "domain": "bsky.app",
+          "tier": "C"
+        },
+        {
+          "name": "Simon Willison",
+          "url": "https://bsky.app/profile/simonwillison.net/post/3n3vaszbzls27",
+          "domain": "bsky.app",
+          "tier": "C"
+        },
+        {
+          "name": "Simon Willison",
+          "url": "https://bsky.app/profile/simonwillison.net/post/3n3xjnfhork26",
+          "domain": "bsky.app",
+          "tier": "C"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-12-03T00:26:51.800000+00:00",
+      "trace": [
+        "summary: the article's opening sentences, not model-written and not fact-checked"
+      ],
+      "reject_reason": "published 2026-12-03 — outside lookback window",
       "held_back": true
     },
     {
@@ -220,180 +338,18 @@
       "held_back": true
     },
     {
-      "cluster_key": "824008164040d880",
-      "title": "We are at a point in AI where it can't spontaneously do interesting work in many fields but where it is very capable of profoundly interesting work…",
-      "category": "tech_ai",
-      "one_liner": "",
-      "tags": [
-        "ai"
-      ],
-      "summary": "Post Ethan Mollick emollick.bsky.social did:plc:flxq4uyjfotciovpw3x3fxnu We are at a point in AI where it can't spontaneously do interesting work in many fields but where it is very capable of profoundly interesting work in many fields if directed by a human with a good taste & deep knowledge for what is interesting Unclear how long this period lasts, but it is fun now.",
-      "key_facts": [],
-      "bottom_line": "",
-      "claims": [],
-      "trust_score": 0,
-      "interest_score": 0,
-      "corroboration": 1,
-      "blend": 0.0,
-      "is_new": false,
-      "summary_source": "extract",
-      "alt_keys": [
-        "824008164040d880"
-      ],
-      "critical_signal": "",
-      "priority": "minor",
-      "verdict": "unverified",
-      "sources": [
-        {
-          "name": "Ethan Mollick",
-          "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3karl4hg22k",
-          "domain": "bsky.app",
-          "tier": "C"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-11-30T17:24:36.081000+00:00",
-      "trace": [
-        "summary: the article's opening sentences, not model-written and not fact-checked"
-      ],
-      "reject_reason": "published 2026-11-30 — outside lookback window",
-      "held_back": true
-    },
-    {
-      "cluster_key": "fe7b8c37ae5769e3",
-      "title": "I wrote about the biggest gap in AI right now: it is primarily a single-player experience in a world of organizations that are built around groups…",
-      "category": "tech_ai",
-      "one_liner": "",
-      "tags": [
-        "ai"
-      ],
-      "summary": "Post Ethan Mollick emollick.bsky.social did:plc:flxq4uyjfotciovpw3x3fxnu I wrote about the biggest gap in AI right now: it is primarily a single-player experience in a world of organizations that are built around groups of people working together. There are a few ways to solve the problem of multiplayer, with pros and cons.",
-      "key_facts": [],
-      "bottom_line": "",
-      "claims": [],
-      "trust_score": 0,
-      "interest_score": 0,
-      "corroboration": 1,
-      "blend": 0.0,
-      "is_new": false,
-      "summary_source": "extract",
-      "alt_keys": [
-        "fe7b8c37ae5769e3"
-      ],
-      "critical_signal": "",
-      "priority": "minor",
-      "verdict": "unverified",
-      "sources": [
-        {
-          "name": "Ethan Mollick",
-          "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3krclwyj22b",
-          "domain": "bsky.app",
-          "tier": "C"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-11-30T22:20:27.244000+00:00",
-      "trace": [
-        "summary: the article's opening sentences, not model-written and not fact-checked"
-      ],
-      "reject_reason": "published 2026-11-30 — outside lookback window",
-      "held_back": true
-    },
-    {
-      "cluster_key": "b824f90a291183ac",
-      "title": "QuantGeekDev/awesome-ai-archviz — A curated list of open-source and source-available AI tools for architectural visualization: photo → plan →…",
-      "category": "tech_ai",
+      "cluster_key": "d3afd9f77809571c",
+      "title": "441777523/gemini-local-master-hub — Cross-platform (Win/macOS/Linux) MCP hub (48 tools): Tailscale Funnel & Cloudflare Tunnel, SecretPath…",
+      "category": "cyber_tools",
       "one_liner": "",
       "tags": [
         "agents",
         "ai",
-        "howto",
-        "opensource",
-        "tool",
-        "windows"
-      ],
-      "summary": "AI-assisted architectural visualization: turning photos, plans and building models into renders and walkthroughs. The sections follow the order of a project: capture the existing space, draw the plan, model and furnish it, add the site, render it, then walk through it. Most entries are either models that turn pictures into geometry, or MCP servers and skills that let an AI agent operate design software. The tag after each name is the project's license. non-commercial, custom license and no license mean you should read the terms before using the project on paid work.",
-      "key_facts": [],
-      "bottom_line": "",
-      "claims": [],
-      "trust_score": 0,
-      "interest_score": 0,
-      "corroboration": 1,
-      "blend": 0.0,
-      "is_new": false,
-      "summary_source": "extract",
-      "alt_keys": [
-        "b824f90a291183ac"
-      ],
-      "critical_signal": "",
-      "priority": "minor",
-      "verdict": "unverified",
-      "sources": [
-        {
-          "name": "GitHub (new)",
-          "url": "https://github.com/QuantGeekDev/awesome-ai-archviz",
-          "domain": "github.com",
-          "tier": "C"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-01T13:21:10+00:00",
-      "trace": [
-        "summary: the article's opening sentences, not model-written and not fact-checked"
-      ],
-      "reject_reason": "published 2026-12-01 — outside lookback window",
-      "held_back": true
-    },
-    {
-      "cluster_key": "bd74e16468a3562c",
-      "title": "Apple is about to launch two new Watch features that could dramatically alter peoples’ perception of Apple as a privacy-forward company.",
-      "category": "cyber_attacks",
-      "one_liner": "",
-      "tags": [
-        "privacy"
-      ],
-      "summary": "Post 404 Media 404media.co did:plc:vcepp6trx4vpe5ourxso4tjl Apple is about to launch two new Watch features that could dramatically alter peoples’ perception of Apple as a privacy-forward company.",
-      "key_facts": [],
-      "bottom_line": "",
-      "claims": [],
-      "trust_score": 0,
-      "interest_score": 0,
-      "corroboration": 1,
-      "blend": 0.0,
-      "is_new": false,
-      "summary_source": "extract",
-      "alt_keys": [
-        "bd74e16468a3562c"
-      ],
-      "critical_signal": "",
-      "priority": "minor",
-      "verdict": "unverified",
-      "sources": [
-        {
-          "name": "404 Media",
-          "url": "https://bsky.app/profile/404media.co/post/3n3p6kpfxnc27",
-          "domain": "bsky.app",
-          "tier": "C"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-02T16:28:16.911000+00:00",
-      "trace": [
-        "summary: the article's opening sentences, not model-written and not fact-checked"
-      ],
-      "reject_reason": "published 2026-12-02 — outside lookback window",
-      "held_back": true
-    },
-    {
-      "cluster_key": "4cf5b582a4751bdb",
-      "title": "Eas00000n/persona-loop — 把 AI 角色人设调到「像人在说话」的 skill：生成几百条样本 → agent 盲审 → 改人设 → 循环。Tune an AI character's persona until it sounds human.",
-      "category": "tech_ai",
-      "one_liner": "",
-      "tags": [
-        "agents",
-        "ai",
+        "identity",
+        "linux",
         "llm",
         "opensource",
+        "release",
         "tool"
       ],
       "summary": "",
@@ -401,13 +357,13 @@
       "bottom_line": "",
       "claims": [],
       "trust_score": 10,
-      "interest_score": 50,
+      "interest_score": 75,
       "corroboration": 1,
-      "blend": 32.5,
+      "blend": 43.8,
       "is_new": true,
       "summary_source": "model",
       "alt_keys": [
-        "4cf5b582a4751bdb"
+        "d3afd9f77809571c"
       ],
       "critical_signal": "",
       "priority": "minor",
@@ -415,20 +371,107 @@
       "sources": [
         {
           "name": "GitHub (new)",
-          "url": "https://github.com/Eas00000n/persona-loop",
+          "url": "https://github.com/441777523/gemini-local-master-hub",
           "domain": "github.com",
           "tier": "C"
         }
       ],
       "primary_links": [],
-      "published": "2026-12-06T09:39:11+00:00",
+      "published": "2026-12-02T05:28:51+00:00",
       "trace": [
         "tier C (+10)",
         "single tier-C source — treat with caution",
-        "importance 3/5 from gemini-3.5-flash-lite",
-        "blend 32 = trust 10 / interest 50 / corrob 25"
+        "importance 4/5 from gemini-3.1-flash-lite",
+        "blend 44 = trust 10 / interest 75 / corrob 25"
       ],
       "reject_reason": "1 claim(s) not supported by the source text",
+      "held_back": true
+    },
+    {
+      "cluster_key": "ca86063200038eb4",
+      "title": "NandhaKishorM/sthiti — A language model that keeps learning, one fact at a time, with or without an answer key, and forgets nothing…",
+      "category": "tech_ai",
+      "one_liner": "",
+      "tags": [
+        "hardware",
+        "llm",
+        "opensource"
+      ],
+      "summary": "A language model that keeps learning, one fact at a time, with or without an answer key, and forgets nothing it knew. An open project on safe superintelligence from Embedding Space. Quick start · How it works · Results · Using it · Limitations · The full record pip install sthiti import torch from transformers import AutoModelForCausalLM, AutoTokenizer import sthiti device = \"cuda\" if torch.cuda.is_available() else \"cpu\" tokenizer = AutoTokenizer.from_pretrained(\"Qwen/Qwen3.5-0.8B\") model = AutoModelForCausalLM.from_pretrained(\"Qwen/Qwen3.5-0.8B\", dtype=torch.float32).to(device) stream = [ {\"question\": \"Where was Lotte Tarraen born?\", \"answer\": \"Vienna\"}, {\"question\": \"What instrument does…",
+      "key_facts": [],
+      "bottom_line": "",
+      "claims": [],
+      "trust_score": 0,
+      "interest_score": 0,
+      "corroboration": 1,
+      "blend": 0.0,
+      "is_new": false,
+      "summary_source": "extract",
+      "alt_keys": [
+        "ca86063200038eb4"
+      ],
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "unverified",
+      "sources": [
+        {
+          "name": "GitHub (new)",
+          "url": "https://github.com/NandhaKishorM/sthiti",
+          "domain": "github.com",
+          "tier": "C"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-12-02T07:32:31+00:00",
+      "trace": [
+        "summary: the article's opening sentences, not model-written and not fact-checked"
+      ],
+      "reject_reason": "published 2026-12-02 — outside lookback window",
+      "held_back": true
+    },
+    {
+      "cluster_key": "e327d0bf7b2bd2db",
+      "title": "wrong-nebula/sculta — A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP…",
+      "category": "tech_ai",
+      "one_liner": "",
+      "tags": [
+        "agents",
+        "ai",
+        "hardware",
+        "linux",
+        "opensource",
+        "tool"
+      ],
+      "summary": "A ~1.7 MB native / ~0.8 MB WASM pure-Rust headless 3D polyhedral modeling engine built for AI agents — CLI, WASM, and MCP server. Sculta replaces headless Blender's 3D mesh modeling, boolean, and studio-preview workflow for AI agents with a single pure-Rust binary—trading the 953 MB desktop stack and brittle bpy scripting for a compact declarative pipe language (Sculta-Pipe), semantic edge/face selectors, strict-by-default manifold CSG booleans, transactional snapshots, and a built-in zero-GPU studio renderer. Declarative Sculta-Pipe Language: Chain primitives and ops cleanly (box | bevel | shell | cut) with semantic selectors (vertical, top_rim, bottom_rim, outer_rim, top, sides)—zero frag…",
+      "key_facts": [],
+      "bottom_line": "",
+      "claims": [],
+      "trust_score": 0,
+      "interest_score": 0,
+      "corroboration": 1,
+      "blend": 0.0,
+      "is_new": true,
+      "summary_source": "extract",
+      "alt_keys": [
+        "e327d0bf7b2bd2db"
+      ],
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "unverified",
+      "sources": [
+        {
+          "name": "GitHub (new)",
+          "url": "https://github.com/wrong-nebula/sculta",
+          "domain": "github.com",
+          "tier": "C"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-12-02T18:09:07+00:00",
+      "trace": [
+        "summary: the article's opening sentences, not model-written and not fact-checked"
+      ],
+      "reject_reason": "published 2026-12-02 — outside lookback window",
       "held_back": true
     },
     {
@@ -478,60 +521,66 @@
       "held_back": true
     },
     {
-      "cluster_key": "c47cd583cab5e6ca",
-      "title": "criptogus/juridico-open — Legislação brasileira versionada e skills abertas para agentes e bots jurídicos com fontes verificáveis",
-      "category": "tech_ai",
+      "cluster_key": "c29e784405c9c75a",
+      "title": "Advance booking for Avengers: Doomsday on hold in Keralam as single-screen theatres, distributor lock horns over revenue-sharing",
+      "category": "india_world",
       "one_liner": "",
       "tags": [
-        "agents",
-        "opensource",
-        "supply-chain"
+        "india",
+        "markets",
+        "release",
+        "windows"
       ],
-      "summary": "Legislação brasileira versionada e skills abertas para criar agentes e bots jurídicos com referências verificáveis. O acervo vem de ctresb/leis, preservado em data/leis como submódulo. Este projeto acrescenta busca local, proveniência e procedimentos especializados. Cobre o acervo disponível na origem, não garante todas as leis nem vigência certificada. Textos convertidos e OCR podem conter erros.",
+      "summary": "",
       "key_facts": [],
       "bottom_line": "",
       "claims": [],
-      "trust_score": 0,
-      "interest_score": 0,
+      "trust_score": 25,
+      "interest_score": 50,
       "corroboration": 1,
-      "blend": 0.0,
-      "is_new": false,
-      "summary_source": "extract",
+      "blend": 36.2,
+      "is_new": true,
+      "summary_source": "model",
       "alt_keys": [
-        "c47cd583cab5e6ca"
+        "c29e784405c9c75a"
       ],
       "critical_signal": "",
       "priority": "minor",
       "verdict": "unverified",
       "sources": [
         {
-          "name": "GitHub (new)",
-          "url": "https://github.com/criptogus/juridico-open",
-          "domain": "github.com",
-          "tier": "C"
+          "name": "The Hindu National",
+          "url": "https://www.thehindu.com/news/national/kerala/advance-booking-for-avengers-doomsday-on-hold-in-keralam-as-single-screen-theatres-distributor-lock-horns-over-revenue-sharing/article71789988.ece",
+          "domain": "thehindu.com",
+          "tier": "B"
         }
       ],
       "primary_links": [],
-      "published": "2026-12-01T09:14:52+00:00",
+      "published": "2026-12-08T07:01:24+00:00",
       "trace": [
-        "summary: the article's opening sentences, not model-written and not fact-checked"
+        "tier B (+25)",
+        "single outlet, established publication (tier B)",
+        "importance 3/5 from gemini-3.5-flash-lite",
+        "blend 36 = trust 25 / interest 50 / corrob 25"
       ],
-      "reject_reason": "published 2026-12-01 — outside lookback window",
+      "reject_reason": "1 claim(s) not supported by the source text",
       "held_back": true
     },
     {
-      "cluster_key": "eb9a929d037d7ed4",
-      "title": "palash-alt/youtube-ai-video-editing-system — Shape raw footage into polished stories with an AI-driven visual workflow",
+      "cluster_key": "006cae8845bc80a9",
+      "title": "846652073ab-eng/agent-event-hooks — Event middleware for AI coding agents: hooks, guardrails, deferred triggers, refusal folding",
       "category": "tech_ai",
       "one_liner": "",
       "tags": [
         "agents",
         "ai",
+        "llm",
+        "network",
         "opensource",
         "tool",
         "windows"
       ],
-      "summary": "YouTube AI Video System paints the whole production pipeline as one continuous visual flow — script to to takes, then a candidate cut, review, boards, and that all align to the timing of your narration. Because its decisions live in readable Markdown and, your own AI agent can read, extend, and rewire the workflow while every choice stays open to hand, with layouts, colors, and pacing available to shape and restyle. The included boards and examples are exposed as starting points, kept intentionally unconfigured and unrestricted to adapt for your own channel. OS: Windows 10 / 11 - Shell: PowerShell 5.1+ or PowerShell 7+ - Network: internet access to download the script - Privileges: standard…",
+      "summary": "注册：宿主事件名 -> 本库规范名 const registry = createRegistry({ log }); host.on(\"beforeToolCall\", (args, next) => registry.run(\"tools/pre-execute\", args, next)); // 2. Pattern-Oriented Software Architecture, Vol. The Protection of Information in Computer Systems. Programming Semantics for Multiprogrammed Computations. Jailbroken（competing objectives / mismatched generalization）.",
       "key_facts": [],
       "bottom_line": "",
       "claims": [],
@@ -542,7 +591,7 @@
       "is_new": false,
       "summary_source": "extract",
       "alt_keys": [
-        "eb9a929d037d7ed4"
+        "006cae8845bc80a9"
       ],
       "critical_signal": "",
       "priority": "minor",
@@ -550,17 +599,17 @@
       "sources": [
         {
           "name": "GitHub (new)",
-          "url": "https://github.com/palash-alt/youtube-ai-video-editing-system",
+          "url": "https://github.com/846652073ab-eng/agent-event-hooks",
           "domain": "github.com",
           "tier": "C"
         }
       ],
       "primary_links": [],
-      "published": "2026-12-01T10:38:10+00:00",
+      "published": "2026-12-02T13:22:59+00:00",
       "trace": [
         "summary: the article's opening sentences, not model-written and not fact-checked"
       ],
-      "reject_reason": "published 2026-12-01 — outside lookback window",
+      "reject_reason": "published 2026-12-02 — outside lookback window",
       "held_back": true
     },
     {
@@ -604,134 +653,118 @@
       "held_back": true
     },
     {
-      "cluster_key": "f9d7555d85ff9df3",
-      "title": "l0K1ngg/how-to-train-your-gpt-zh — How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释",
-      "category": "tech_ai",
+      "cluster_key": "df489c10521cd2bd",
+      "title": "bilawalsidhu/gods-eye-view — God's Eye View: a spy satellite simulator in your browser, except the data is real.",
+      "category": "cyber_tools",
       "one_liner": "",
       "tags": [
         "ai",
-        "hardware",
         "howto",
-        "linux",
-        "llm",
         "opensource",
-        "supply-chain",
-        "windows"
-      ],
-      "summary": "克隆仓库 git clone cd how-to-train-your-gpt-zh 2. 创建虚拟环境 python -m venv gpt_env source gpt_env/bin/activate Mac/Linux gpt_env\\Scripts\\activate Windows 3. 安装依赖（CPU 版。GPU 版见下文） pip install torch tiktoken datasets numpy matplotlib --index-url 或者直接用 requirements 文件 pip install -r requirements.txt 4. 检查 GPU（可选，但建议做） python -c \"import torch; print(f'CUDA: {torch.cuda.is_available()}')\" 5.",
-      "key_facts": [],
-      "bottom_line": "",
-      "claims": [],
-      "trust_score": 0,
-      "interest_score": 0,
-      "corroboration": 1,
-      "blend": 0.0,
-      "is_new": true,
-      "summary_source": "extract",
-      "alt_keys": [
-        "f9d7555d85ff9df3"
-      ],
-      "critical_signal": "",
-      "priority": "minor",
-      "verdict": "unverified",
-      "sources": [
-        {
-          "name": "GitHub (new)",
-          "url": "https://github.com/l0K1ngg/how-to-train-your-gpt-zh",
-          "domain": "github.com",
-          "tier": "C"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-01T09:45:30+00:00",
-      "trace": [
-        "summary: the article's opening sentences, not model-written and not fact-checked"
-      ],
-      "reject_reason": "published 2026-12-01 — outside lookback window",
-      "held_back": true
-    },
-    {
-      "cluster_key": "2751995d1a2b2bff",
-      "title": "LG Energy Solution halts global factories after suspected ransomware attack : Business/Industry : JKN - 재경일보",
-      "category": "cyber_attacks",
-      "one_liner": "",
-      "tags": [
-        "howto",
-        "incident",
-        "malware",
-        "ransomware",
-        "research",
-        "soc",
-        "vulnerability",
+        "privacy",
+        "release",
+        "tool",
         "writeup"
       ],
       "summary": "",
       "key_facts": [],
       "bottom_line": "",
       "claims": [],
-      "trust_score": 22,
-      "interest_score": 100,
-      "corroboration": 2,
-      "blend": 65.5,
-      "is_new": true,
+      "trust_score": 10,
+      "interest_score": 50,
+      "corroboration": 1,
+      "blend": 32.5,
+      "is_new": false,
       "summary_source": "model",
       "alt_keys": [
-        "2751995d1a2b2bff",
-        "3ece1bc2e02fe38b",
-        "495f6d44014b5893",
-        "b9ce23f9d0e228de"
+        "df489c10521cd2bd"
       ],
       "critical_signal": "",
       "priority": "minor",
       "verdict": "unverified",
       "sources": [
         {
-          "name": "Dealroom",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNc2poQ2dzUXpxZGZEQ0hnSFJ1MzlkYnVlaThEaklMMTZPeVh0WV9WWG84bXUxYUxtYjBuYm5tQm1nSk9GdXhONXVSakwxcGtEOXlEa21HOG54cVBidGNWTzhOaGNwSjFEc3ZQQzdWUWxXdGRrTFhWOHo3VC1oX3FqZWpxMFRpQnhvRk83aGZLYXhmdVlidVh5OHBfZlBsM0N1djg1MlYwMjBfWVBDd3FPWFVGMDYzNzRKR0dRbDFFNlkyVGV6alhJQ2MyNXdMZ2Y3RkE?oc=5",
-          "domain": "dealroom.publisher",
-          "tier": "C"
-        },
-        {
-          "name": "GN Ransomware watch",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE41TDUzQ2ltamw5Nkh0WDQ3a1Jsc3Y1M2x4QTVfc3NGcW9hYkIzUjg4eTZPVzF6MEM3T1F5Z0pVRmZyYkFTUEJ6a0VacVJDV0tLc3JBN3ZSc1QwbVBhX0E2aGhB?oc=5",
-          "domain": "news.google.com",
-          "tier": "C"
-        },
-        {
-          "name": "The Korea Herald",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9FUUY2QV9mZUQwM01IZDE2Yl9RTi14RzFnVTI2TFh4NTExMlRFRkhKR3RjbHR0MjhpVGtha1F2c0lpcHpRMWZ6eEVmYWN0YnFvY3Q5c0Q5Zw?oc=5",
-          "domain": "the-korea-herald.publisher",
-          "tier": "C"
-        },
-        {
-          "name": "Yonhap News Agency",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA2Y3lGNzJ3aGp3TUtycElRRDh3a1JVWF9lSWNNNDhfMmtiTVA4cXhqR0JwQ0ZaMEpRanpZYml0dlN3RU54UWNOa3BaRjdOd29FSXVvSDB3c2RqUQ?oc=5",
-          "domain": "yonhap-news-agency.publisher",
+          "name": "GitHub (updated)",
+          "url": "https://github.com/bilawalsidhu/gods-eye-view",
+          "domain": "github.com",
           "tier": "C"
         }
       ],
       "primary_links": [],
-      "published": "2026-12-06T10:30:47+00:00",
+      "published": "2026-12-08T08:02:24+00:00",
       "trace": [
         "tier C (+10)",
-        "2 independent outlets (+12)",
-        "corroborated by 2 independent outlets",
-        "importance 5/5 from gemini-3.1-flash-lite",
-        "blend 66 = trust 22 / interest 100 / corrob 50",
-        "demoted: critical capped at 5"
+        "single tier-C source — treat with caution",
+        "importance 3/5 from gemini-3.1-flash-lite",
+        "blend 32 = trust 10 / interest 50 / corrob 25"
       ],
       "reject_reason": "1 claim(s) not supported by the source text",
       "held_back": true
     },
     {
-      "cluster_key": "83ca036a21642fb3",
-      "title": "The Apple Watch is listening; a look at peoples’ most valuable datasets; and AI cryptography womp womp.",
-      "category": "cyber_attacks",
+      "cluster_key": "3effc53e5bf63067",
+      "title": "Building SPECTRE: Modular Network Intelligence and Evidence Integrity Engine for Red Team Operations + Video",
+      "category": "cyber_tools",
       "one_liner": "",
       "tags": [
-        "ai"
+        "blueteam",
+        "dfir",
+        "howto",
+        "linux",
+        "network",
+        "opensource",
+        "redteam",
+        "tool"
       ],
-      "summary": "Post 404 Media 404media.co did:plc:vcepp6trx4vpe5ourxso4tjl The Apple Watch is listening; a look at peoples’ most valuable datasets; and AI cryptography womp womp.",
+      "summary": "",
+      "key_facts": [],
+      "bottom_line": "",
+      "claims": [],
+      "trust_score": 10,
+      "interest_score": 50,
+      "corroboration": 1,
+      "blend": 32.5,
+      "is_new": true,
+      "summary_source": "model",
+      "alt_keys": [
+        "3effc53e5bf63067"
+      ],
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "unverified",
+      "sources": [
+        {
+          "name": "Howl.Link",
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1JR2FWS3ZxeDZiX0x5aWlEU1prS0tJTjBpM09NS2hGSHlMa2VrWnBDLUU3ODN0NVZnTk80?oc=5",
+          "domain": "howl-link.publisher",
+          "tier": "C"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-12-08T01:09:01+00:00",
+      "trace": [
+        "tier C (+10)",
+        "single tier-C source — treat with caution",
+        "importance 3/5 from gemini-3.1-flash-lite",
+        "blend 32 = trust 10 / interest 50 / corrob 25"
+      ],
+      "reject_reason": "1 claim(s) not supported by the source text",
+      "held_back": true
+    },
+    {
+      "cluster_key": "9fcd607544649b99",
+      "title": "boracomet/go-anything — Rewrite your app in Go, piece by piece, checked against the original at every step.",
+      "category": "tech_ai",
+      "one_liner": "",
+      "tags": [
+        "agents",
+        "linux",
+        "llm",
+        "opensource",
+        "tool",
+        "windows"
+      ],
+      "summary": "Migrate your app to Go, and check it still behaves the same. until gate does.\" Gondalf the Gopher Documentation: docs/how-it-works.md · Roadmap: ROADMAP.md A Go port of rust-anything by Erkam Yaman. Move a Laravel app to the official Laravel Go framework route by route, every response checked against the running PHP app. This README describes the whole design; docs/STATUS.md says which commands run today. Paste this into your coding agent: Install Go Anything with go install github.com/boracomet/go-anything/cmd/go-anything@latest, then run go-anything setup.",
       "key_facts": [],
       "bottom_line": "",
       "claims": [],
@@ -742,21 +775,21 @@
       "is_new": false,
       "summary_source": "extract",
       "alt_keys": [
-        "83ca036a21642fb3"
+        "9fcd607544649b99"
       ],
       "critical_signal": "",
       "priority": "minor",
       "verdict": "unverified",
       "sources": [
         {
-          "name": "404 Media",
-          "url": "https://bsky.app/profile/404media.co/post/3n3p5tn6gmw2z",
-          "domain": "bsky.app",
+          "name": "GitHub (new)",
+          "url": "https://github.com/boracomet/go-anything",
+          "domain": "github.com",
           "tier": "C"
         }
       ],
       "primary_links": [],
-      "published": "2026-12-02T16:15:22.443000+00:00",
+      "published": "2026-12-02T15:53:40+00:00",
       "trace": [
         "summary: the article's opening sentences, not model-written and not fact-checked"
       ],
@@ -764,46 +797,89 @@
       "held_back": true
     },
     {
-      "cluster_key": "e60c46847136e42d",
-      "title": "Gold price fall: Banks seek sudden margin payments from gold loan borrowers as LTV limits breached",
-      "category": "markets",
+      "cluster_key": "3fe0918f544397b4",
+      "title": "CEO of Cloudflare. The rumored big cryptoanalysis AI breakthrough seems to be a real thing. Crazy times.",
+      "category": "tech_ai",
       "one_liner": "",
       "tags": [
-        "incident",
-        "india",
-        "markets"
+        "ai"
       ],
-      "summary": "",
+      "summary": "Post Ethan Mollick emollick.bsky.social did:plc:flxq4uyjfotciovpw3x3fxnu CEO of Cloudflare. The rumored big cryptoanalysis AI breakthrough seems to be a real thing.",
       "key_facts": [],
       "bottom_line": "",
       "claims": [],
-      "trust_score": 25,
-      "interest_score": 75,
+      "trust_score": 0,
+      "interest_score": 0,
       "corroboration": 1,
-      "blend": 47.5,
-      "is_new": true,
-      "summary_source": "model",
+      "blend": 0.0,
+      "is_new": false,
+      "summary_source": "extract",
       "alt_keys": [
-        "e60c46847136e42d"
+        "3fe0918f544397b4"
       ],
       "critical_signal": "",
       "priority": "minor",
       "verdict": "unverified",
       "sources": [
         {
-          "name": "Livemint Markets",
-          "url": "https://www.livemint.com/market/commodities/gold-price-fall-banks-seek-sudden-margin-payments-from-gold-loan-borrowers-as-ltv-limits-breached-11796479006638.html",
-          "domain": "livemint.com",
-          "tier": "B"
+          "name": "Ethan Mollick",
+          "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3ql7ztn2k2p",
+          "domain": "bsky.app",
+          "tier": "C"
         }
       ],
       "primary_links": [],
-      "published": "2026-12-05T14:58:24+00:00",
+      "published": "2026-12-03T05:47:37.128000+00:00",
       "trace": [
-        "tier B (+25)",
-        "single outlet, established publication (tier B)",
-        "importance 4/5 from cache",
-        "blend 48 = trust 25 / interest 75 / corrob 25"
+        "summary: the article's opening sentences, not model-written and not fact-checked"
+      ],
+      "reject_reason": "published 2026-12-03 — outside lookback window",
+      "held_back": true
+    },
+    {
+      "cluster_key": "70dc7f73e9e0a4a4",
+      "title": "'Not good' - Nvidia's top lawyer details finding out about Jensen Huang's affair with alleged spy",
+      "category": "india_world",
+      "one_liner": "",
+      "tags": [
+        "ai",
+        "incident",
+        "policy",
+        "release",
+        "writeup"
+      ],
+      "summary": "",
+      "key_facts": [],
+      "bottom_line": "",
+      "claims": [],
+      "trust_score": 40,
+      "interest_score": 100,
+      "corroboration": 1,
+      "blend": 62.5,
+      "is_new": true,
+      "summary_source": "model",
+      "alt_keys": [
+        "70dc7f73e9e0a4a4"
+      ],
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "unverified",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
+          "domain": "bbc.co.uk",
+          "tier": "A"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-12-08T01:09:29+00:00",
+      "trace": [
+        "tier A (+40)",
+        "single outlet, established publication (tier A)",
+        "importance 5/5 from gemini-3.1-flash-lite",
+        "blend 62 = trust 40 / interest 100 / corrob 25",
+        "demoted: critical capped at 5"
       ],
       "reject_reason": "1 claim(s) not supported by the source text",
       "held_back": true
@@ -874,20 +950,65 @@
       "held_back": true
     },
     {
-      "cluster_key": "7dde3b33b285b10b",
-      "title": "zellige-ai/basinkv — Bounded-VRAM sparse KV-cache serving for llama.cpp, SGLang, and vLLM V1",
+      "cluster_key": "0d2ede895bf88745",
+      "title": "India-Canada discuss opportunities in LNG, LPG, crude in renewed ministerial energy dialogue",
+      "category": "india_world",
+      "one_liner": "",
+      "tags": [
+        "dfir",
+        "howto",
+        "india",
+        "policy",
+        "political"
+      ],
+      "summary": "",
+      "key_facts": [],
+      "bottom_line": "",
+      "claims": [],
+      "trust_score": 25,
+      "interest_score": 50,
+      "corroboration": 1,
+      "blend": 36.2,
+      "is_new": true,
+      "summary_source": "model",
+      "alt_keys": [
+        "0d2ede895bf88745"
+      ],
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "unverified",
+      "sources": [
+        {
+          "name": "The Hindu National",
+          "url": "https://www.thehindu.com/business/Economy/india-canada-discuss-opportunities-in-lng-lpg-crude-in-renewed-ministerial-energy-dialogue/article71788388.ece",
+          "domain": "thehindu.com",
+          "tier": "B"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-12-08T07:15:42+00:00",
+      "trace": [
+        "tier B (+25)",
+        "single outlet, established publication (tier B)",
+        "summary: the article's opening sentences, not model-written and not fact-checked",
+        "importance 3/5 from gemini-3.5-flash-lite",
+        "blend 36 = trust 25 / interest 50 / corrob 25"
+      ],
+      "reject_reason": "1 claim(s) not supported by the source text",
+      "held_back": true
+    },
+    {
+      "cluster_key": "b169228a1517765d",
+      "title": "mrnote-ai/MRNote — There can be more than Notion, Miro and Microsoft Office.",
       "category": "tech_ai",
       "one_liner": "",
       "tags": [
+        "agents",
         "ai",
-        "hardware",
-        "llm",
         "opensource",
-        "release",
-        "research",
-        "tool"
+        "windows"
       ],
-      "summary": "Sparse KV offloading to host RAM and NVMe for llama.cpp, SGLang, and vLLM V1. No retraining, no new weights, and stock FlashAttention / FlashInfer decode kernels inside CUDA graphs. Long-context serving hits a memory wall because the KV cache grows linearly with context. BasinKV caps each full-attention head at a fixed GPU working set (W = 2,048 tokens by default), keeps the full KV history in pinned host RAM or on NVMe, scores evicted blocks on the GPU, and prefetches the blocks it needs over PCIe while earlier layers compute. The resident GPU buffers have static shapes, so the engine's own attention kernels and full-model CUDA graphs run without modification.",
+      "summary": "🌐 English · English (UK) · 简体中文 · 繁體中文 · 日本語 · 한국어 · Deutsch · Français · Español · Español (Latinoamérica) · Português (Brasil) · Italiano · Nederlands · Svenska · Dansk · Norsk · Suomi · Bahasa Indonesia · ไทย · Tiếng Việt A ready-to-use alternative to Notion, Miro & Microsoft Office, built on open-source editors. One AI workspace for notes, a canvas, databases and real Word, Excel, PowerPoint and PDF files. ▶ Try online · ⬇ Download · 🌐 mr-note.com 🧑‍💻 Developers · 🧩 Embed · 🤖 MCP for AI apps · 📦 npm SDK One canvas: notes, diagrams and real Word, Excel and PowerPoint files side by side. ▶ Watch the 46-second tour Recorded on the running product: five people on one canvas — two write in t…",
       "key_facts": [],
       "bottom_line": "",
       "claims": [],
@@ -898,7 +1019,7 @@
       "is_new": false,
       "summary_source": "extract",
       "alt_keys": [
-        "7dde3b33b285b10b"
+        "b169228a1517765d"
       ],
       "critical_signal": "",
       "priority": "minor",
@@ -906,180 +1027,28 @@
       "sources": [
         {
           "name": "GitHub (new)",
-          "url": "https://github.com/zellige-ai/basinkv",
+          "url": "https://github.com/mrnote-ai/MRNote",
           "domain": "github.com",
           "tier": "C"
         }
       ],
       "primary_links": [],
-      "published": "2026-12-01T00:32:11+00:00",
+      "published": "2026-12-02T12:46:30+00:00",
       "trace": [
         "summary: the article's opening sentences, not model-written and not fact-checked"
       ],
-      "reject_reason": "published 2026-12-01 — outside lookback window",
+      "reject_reason": "published 2026-12-02 — outside lookback window",
       "held_back": true
     },
     {
-      "cluster_key": "91ce0a264489b2ee",
-      "title": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension",
-      "category": "cyber_attacks",
-      "one_liner": "",
-      "tags": [
-        "incident",
-        "malware",
-        "research",
-        "threat-actor",
-        "threat-intel",
-        "vulnerability",
-        "windows"
-      ],
-      "summary": "",
-      "key_facts": [],
-      "bottom_line": "",
-      "claims": [],
-      "trust_score": 37,
-      "interest_score": 100,
-      "corroboration": 2,
-      "blend": 69.2,
-      "is_new": true,
-      "summary_source": "model",
-      "alt_keys": [
-        "91ce0a264489b2ee",
-        "c80436a642684003"
-      ],
-      "critical_signal": "",
-      "priority": "minor",
-      "verdict": "unverified",
-      "sources": [
-        {
-          "name": "Infosecurity Magazine",
-          "url": "https://www.infosecurity-magazine.com/news/lunex-stealer-hospitality-script/",
-          "domain": "infosecurity-magazine.com",
-          "tier": "B"
-        },
-        {
-          "name": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
-          "domain": "thehackernews.com",
-          "tier": "B"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-03T14:13:09+00:00",
-      "trace": [
-        "tier B (+25)",
-        "2 independent outlets (+12)",
-        "corroborated by 2 independent outlets",
-        "importance 5/5 from cache",
-        "blend 69 = trust 37 / interest 100 / corrob 50",
-        "demoted: critical capped at 5"
-      ],
-      "reject_reason": "1 claim(s) not supported by the source text",
-      "held_back": true
-    },
-    {
-      "cluster_key": "22f6c68c73ce8245",
-      "title": "Watch: What we know about attack on Pakistan mine",
-      "category": "india_world",
-      "one_liner": "",
-      "tags": [
-        "incident"
-      ],
-      "summary": "",
-      "key_facts": [],
-      "bottom_line": "",
-      "claims": [],
-      "trust_score": 76,
-      "interest_score": 50,
-      "corroboration": 6,
-      "blend": 71.5,
-      "is_new": false,
-      "summary_source": "model",
-      "alt_keys": [
-        "22f6c68c73ce8245",
-        "34e6ce7695c87e5e",
-        "63f99cef45c0cbf9",
-        "8c7df99845ca3be9",
-        "abc262fbe04a6a2a",
-        "cea3bcb4dcb1cebf",
-        "f6de395a067f87ba",
-        "f9fad833fee97e59"
-      ],
-      "critical_signal": "",
-      "priority": "minor",
-      "verdict": "unverified",
-      "sources": [
-        {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_medium=RSS&at_campaign=rss",
-          "domain": "bbc.co.uk",
-          "tier": "A"
-        },
-        {
-          "name": "Help Net Security",
-          "url": "https://www.helpnetsecurity.com/2026/12/04/doordash-data-breach-ai-tools/",
-          "domain": "helpnetsecurity.com",
-          "tier": "B"
-        },
-        {
-          "name": "The Record",
-          "url": "https://therecord.media/doordash-data-breach-used-ai-tools",
-          "domain": "therecord.media",
-          "tier": "B"
-        },
-        {
-          "name": "The Register Security",
-          "url": "https://www.theregister.com/cyber-crime/2026/12/04/ai-wielding-crooks-help-themselves-to-doordash-user-data/5314694",
-          "domain": "theregister.com",
-          "tier": "B"
-        },
-        {
-          "name": "Bergen Record",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPOUdGdEZ1NUxqakRGcF9fUWx6bkZkQzNQb3o5N1VBQ1NXQ1U0T2xmcHRRemtITW5IRGFzM1BadW5iY3NaaEd1Sm9WNmlzaDRtSGF5WW1VeHhNT3RvUmxNRGlRMFpRMWRWcGRXbnFLb0pUbUlQUVFRdUFPbGFmRHNDUW1weTFtQ0p3eVdPM0dlOFhYUXEyZ0dsTlpBcjQteHNBQTgwalRNd3BJRUQ0c3FnNVVidTdzanFpdUI0aA?oc=5",
-          "domain": "bergen-record.publisher",
-          "tier": "C"
-        },
-        {
-          "name": "Engadget",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVWpzQ1J6QXpmWU1kRTd3b0FGM3FQYnZNVnJuazZoTWhwS1hMSlpPSW1mdmFkRzVJaGtISVhPU0FTSW9nN2c1ank2al9rZUFTVW5Ua0dFOUxhZVp4NU1jN3diTjc1LTRnMkk1MFNYT0otSnhLVGdfSy1WbXFoc2d6cXpHN0dzN2pvbS1TRVR6dFJlRFF3ampLdmFJOHU?oc=5",
-          "domain": "engadget.com",
-          "tier": "C"
-        },
-        {
-          "name": "shattered.io",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQekVIVEFJRm5yaXdsQlVPeWZORHJlbTFRV3VUZ094SEpjcFh5TUU3UGs3ZThZaEp0RTV4ak1aZ1ZtYktnMl9yS2tfaHIxWElvVmxqUGFpMl9DNnNWdl9HT2trU255NmE0b1duU2NSTEI0bzFDMkF3VWpITXB2MEVKc2dvQjl6aW9lalQ3V1RFcDlVY1k?oc=5",
-          "domain": "shattered-io.publisher",
-          "tier": "C"
-        },
-        {
-          "name": "Yahoo Tech",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPR29wbjRKRVV6V2ZJMmlTYzBQd1ZVZzBfMUthZTFYdmVXQ3hJLU9LOHVEZlJMYzN2ZmhQSXRCU3RtWnlpSG54LUV4bG1uY2syNEtycXNqbm0xSUpkdGwtU0EyVjdFQW43TllUamoySmVzOE1hSmtYRC1oRXlSX3dDMEh2QWxmU1diOFpMOFVSWWJFaDREbUJaOWFXbGxfU1hFUUdpRHpTVS1DZ2Z2bDM4LXp3cG9tTGZkMFFhVlhSTFdYeFZ0cnc?oc=5",
-          "domain": "yahoo-tech.publisher",
-          "tier": "C"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-04T09:20:18+00:00",
-      "trace": [
-        "tier A (+40)",
-        "6 independent outlets (+36)",
-        "verified: 6 independent outlets",
-        "importance 3/5 from gemini-3.5-flash-lite",
-        "blend 72 = trust 76 / interest 50 / corrob 100",
-        "demoted: critical capped at 5"
-      ],
-      "reject_reason": "1 claim(s) not supported by the source text",
-      "held_back": true
-    },
-    {
-      "cluster_key": "8278c2d75816f534",
-      "title": "of course it would require a computer bigger than a fucking galaxy, why wouldn't it",
+      "cluster_key": "7e0ad2b74bf29208",
+      "title": "The AI cyber situation has been more orderly than the nightmare scenarios.",
       "category": "tech_ai",
       "one_liner": "",
       "tags": [
-        "windows"
+        "ai"
       ],
-      "summary": "Post Xe xeiaso.net did:plc:e5nncb3dr5thdkjir5cfaqfe of course it would require a computer bigger than a fucking galaxy, why wouldn't it 2026-11-30T23:34:05.649Z",
+      "summary": "Post Ethan Mollick emollick.bsky.social did:plc:flxq4uyjfotciovpw3x3fxnu The AI cyber situation has been more orderly than the nightmare scenarios. Anthropic making a big deal of Mythos galvanized government action. Cyber work with closed models seems to have mitigated risk. Now the crypto announcement before any harm done.",
       "key_facts": [],
       "bottom_line": "",
       "claims": [],
@@ -1090,170 +1059,25 @@
       "is_new": false,
       "summary_source": "extract",
       "alt_keys": [
-        "8278c2d75816f534"
+        "7e0ad2b74bf29208"
       ],
       "critical_signal": "",
       "priority": "minor",
       "verdict": "unverified",
       "sources": [
         {
-          "name": "Xe Iaso",
-          "url": "https://bsky.app/profile/xeiaso.net/post/3n3kvgbcnuc2s",
+          "name": "Ethan Mollick",
+          "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3qnyvlccs26",
           "domain": "bsky.app",
           "tier": "C"
         }
       ],
       "primary_links": [],
-      "published": "2026-11-30T23:34:05.277000+00:00",
+      "published": "2026-12-03T06:37:19.007000+00:00",
       "trace": [
         "summary: the article's opening sentences, not model-written and not fact-checked"
       ],
-      "reject_reason": "published 2026-11-30 — outside lookback window",
-      "held_back": true
-    },
-    {
-      "cluster_key": "e0f906740cdeb211",
-      "title": "soxoj/maigret — 🕵️‍♂️ Collect a dossier on a person by username from 6K websites",
-      "category": "cyber_tools",
-      "one_liner": "",
-      "tags": [
-        "ai",
-        "dfir",
-        "howto",
-        "incident",
-        "opensource",
-        "release",
-        "research",
-        "tool"
-      ],
-      "summary": "",
-      "key_facts": [],
-      "bottom_line": "",
-      "claims": [],
-      "trust_score": 10,
-      "interest_score": 50,
-      "corroboration": 1,
-      "blend": 32.5,
-      "is_new": false,
-      "summary_source": "model",
-      "alt_keys": [
-        "e0f906740cdeb211"
-      ],
-      "critical_signal": "",
-      "priority": "minor",
-      "verdict": "unverified",
-      "sources": [
-        {
-          "name": "GitHub (updated)",
-          "url": "https://github.com/soxoj/maigret",
-          "domain": "github.com",
-          "tier": "C"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-06T18:59:58+00:00",
-      "trace": [
-        "tier C (+10)",
-        "single tier-C source — treat with caution",
-        "importance 3/5 from cache",
-        "blend 32 = trust 10 / interest 50 / corrob 25"
-      ],
-      "reject_reason": "1 claim(s) not supported by the source text",
-      "held_back": true
-    },
-    {
-      "cluster_key": "a00ae6c74d4914a1",
-      "title": "Researchers find AI agents beat research baselines across nearly all 48 tasks",
-      "category": "tech_ai",
-      "one_liner": "",
-      "tags": [
-        "agents",
-        "ai",
-        "hardware",
-        "llm",
-        "release",
-        "research"
-      ],
-      "summary": "",
-      "key_facts": [],
-      "bottom_line": "",
-      "claims": [],
-      "trust_score": 10,
-      "interest_score": 50,
-      "corroboration": 1,
-      "blend": 32.5,
-      "is_new": false,
-      "summary_source": "model",
-      "alt_keys": [
-        "a00ae6c74d4914a1"
-      ],
-      "critical_signal": "",
-      "priority": "minor",
-      "verdict": "unverified",
-      "sources": [
-        {
-          "name": "Superpower Daily",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbFJ5aEQwY1NxSFpRbWFQTVhqZXVWNEFNRGI4X3h4OWZpVXBWTXNnUzhHVzhPQUtLOWJUTXAwRVkta3BlcHFrQTNOMm44OTZnaEgtODNrSnRWeks4dzZCWTRpb081ZFpOallOeFQ2UldqLUl0enotWnZCTE9YTjNfN0pnTE1wVDQyQ2VsVC1ZaEk4Q3cwSTJBZWxCRTM1SzNmSXk3WFJNU00tYllZampTYw?oc=5",
-          "domain": "superpower-daily.publisher",
-          "tier": "C"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-05T09:07:31+00:00",
-      "trace": [
-        "tier C (+10)",
-        "single tier-C source — treat with caution",
-        "importance 3/5 from gemini-3.1-flash-lite",
-        "blend 32 = trust 10 / interest 50 / corrob 25"
-      ],
-      "reject_reason": "1 claim(s) not supported by the source text",
-      "held_back": true
-    },
-    {
-      "cluster_key": "4cd43b9daa5c8867",
-      "title": "India's chipmaking ambitions are taking off, but the real challenge is ahead",
-      "category": "india_world",
-      "one_liner": "",
-      "tags": [
-        "ai",
-        "hardware",
-        "india",
-        "political",
-        "supply-chain"
-      ],
-      "summary": "",
-      "key_facts": [],
-      "bottom_line": "",
-      "claims": [],
-      "trust_score": 40,
-      "interest_score": 75,
-      "corroboration": 1,
-      "blend": 51.2,
-      "is_new": true,
-      "summary_source": "model",
-      "alt_keys": [
-        "4cd43b9daa5c8867"
-      ],
-      "critical_signal": "",
-      "priority": "minor",
-      "verdict": "unverified",
-      "sources": [
-        {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss",
-          "domain": "bbc.co.uk",
-          "tier": "A"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-07T00:28:13+00:00",
-      "trace": [
-        "tier A (+40)",
-        "single outlet, established publication (tier A)",
-        "importance 4/5 from gemini-3.5-flash-lite",
-        "blend 51 = trust 40 / interest 75 / corrob 25"
-      ],
-      "reject_reason": "1 claim(s) not supported by the source text",
+      "reject_reason": "published 2026-12-03 — outside lookback window",
       "held_back": true
     },
     {
@@ -1297,10 +1121,150 @@
       "trace": [
         "tier C (+10)",
         "single tier-C source — treat with caution",
-        "importance 3/5 from gemini-3.1-flash-lite",
+        "importance 3/5 from cache",
         "blend 32 = trust 10 / interest 50 / corrob 25"
       ],
       "reject_reason": "1 claim(s) not supported by the source text",
+      "held_back": true
+    },
+    {
+      "cluster_key": "2f025e77b0f6a377",
+      "title": "White House uses $300m in settlement funds for Trump's DC projects",
+      "category": "india_world",
+      "one_liner": "",
+      "tags": [
+        "policy",
+        "political",
+        "privacy"
+      ],
+      "summary": "",
+      "key_facts": [],
+      "bottom_line": "",
+      "claims": [],
+      "trust_score": 40,
+      "interest_score": 75,
+      "corroboration": 1,
+      "blend": 51.2,
+      "is_new": true,
+      "summary_source": "model",
+      "alt_keys": [
+        "2f025e77b0f6a377"
+      ],
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "unverified",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cwj05vd72g18o?at_medium=RSS&at_campaign=rss",
+          "domain": "bbc.co.uk",
+          "tier": "A"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-12-07T20:59:09+00:00",
+      "trace": [
+        "tier A (+40)",
+        "single outlet, established publication (tier A)",
+        "importance 4/5 from gemini-3.1-flash-lite",
+        "blend 51 = trust 40 / interest 75 / corrob 25"
+      ],
+      "reject_reason": "1 claim(s) not supported by the source text",
+      "held_back": true
+    },
+    {
+      "cluster_key": "219fc062d552bbb3",
+      "title": "AI is killing bug bounties. What does this mean for open source?",
+      "category": "cyber_tools",
+      "one_liner": "",
+      "tags": [
+        "ai",
+        "appsec",
+        "bugbounty",
+        "opensource",
+        "research",
+        "vulnerability"
+      ],
+      "summary": "",
+      "key_facts": [],
+      "bottom_line": "",
+      "claims": [],
+      "trust_score": 10,
+      "interest_score": 75,
+      "corroboration": 1,
+      "blend": 43.8,
+      "is_new": true,
+      "summary_source": "model",
+      "alt_keys": [
+        "219fc062d552bbb3"
+      ],
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "unverified",
+      "sources": [
+        {
+          "name": "Computer Weekly",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOR0F5SkZRVXFqRGxZM1RnMVRVc3NPUHZ3aS1zNFdZQmpZWnQzeXB5YkdCZVU0bkJwRXZLdmV0NGxUdWM2azRjUWNLY0QwdWFCZU5wcW5KQVp6ZGduTGc4Yms2VTdHS2hWSnlTblRHWXBKY2dmTjE3ektHdG5oR2Uyd1J4UHZBZ3QwUF9lTFNfSGJjRmVQSUlrQUdGekh4OVN5bWk0?oc=5",
+          "domain": "computer-weekly.publisher",
+          "tier": "C"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-12-07T11:28:35+00:00",
+      "trace": [
+        "tier C (+10)",
+        "single tier-C source — treat with caution",
+        "importance 4/5 from gemini-3.5-flash-lite",
+        "blend 44 = trust 10 / interest 75 / corrob 25"
+      ],
+      "reject_reason": "1 claim(s) not supported by the source text",
+      "held_back": true
+    },
+    {
+      "cluster_key": "4cd43b9daa5c8867",
+      "title": "India wants to be a chip powerhouse. What's standing in its way?",
+      "category": "india_world",
+      "one_liner": "",
+      "tags": [
+        "ai",
+        "hardware",
+        "india",
+        "political",
+        "supply-chain"
+      ],
+      "summary": "",
+      "key_facts": [],
+      "bottom_line": "",
+      "claims": [],
+      "trust_score": 40,
+      "interest_score": 75,
+      "corroboration": 1,
+      "blend": 51.2,
+      "is_new": true,
+      "summary_source": "model",
+      "alt_keys": [
+        "4cd43b9daa5c8867"
+      ],
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "unverified",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss",
+          "domain": "bbc.co.uk",
+          "tier": "A"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-12-07T00:28:13+00:00",
+      "trace": [
+        "tier A (+40)",
+        "single outlet, established publication (tier A)",
+        "importance 4/5 from cache",
+        "blend 51 = trust 40 / interest 75 / corrob 25"
+      ],
+      "reject_reason": "2 claim(s) not supported by the source text",
       "held_back": true
     },
     {
@@ -1354,98 +1318,47 @@
       "held_back": true
     },
     {
-      "cluster_key": "a65c9966e73f6c95",
-      "title": "GLM-5.4 Benchmark: What Exists, and How to Test It Yourself",
-      "category": "tech_ai",
+      "cluster_key": "6768887fae8da0b0",
+      "title": "Raja Venkatraman recommends three stocks for 8 December",
+      "category": "markets",
       "one_liner": "",
       "tags": [
-        "ai",
-        "howto",
-        "llm",
-        "release",
+        "india",
+        "markets",
         "research",
-        "tool",
-        "writeup"
+        "vulnerability"
       ],
       "summary": "",
       "key_facts": [],
       "bottom_line": "",
       "claims": [],
-      "trust_score": 10,
-      "interest_score": 50,
+      "trust_score": 25,
+      "interest_score": 0,
       "corroboration": 1,
-      "blend": 32.5,
-      "is_new": false,
+      "blend": 13.8,
+      "is_new": true,
       "summary_source": "model",
       "alt_keys": [
-        "a65c9966e73f6c95"
+        "6768887fae8da0b0"
       ],
       "critical_signal": "",
       "priority": "minor",
       "verdict": "unverified",
       "sources": [
         {
-          "name": "OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBqNXhCMUVOSVQ2UjJvQ0hHR3JiQXB6RW1TYlFIZTJZSnc5SWs3SUQtQm9HNHNnVGhuMWw1cEs4UmFvXzJGdTIzX01CQlpsZUNSMDl2Uk45Uk1xbFRF?oc=5",
-          "domain": "orcarouter.publisher",
-          "tier": "C"
+          "name": "Livemint Markets",
+          "url": "https://www.livemint.com/market/stock-market-news/raja-venkatraman-recommends-three-stocks-for-8-december-11796691702965.html",
+          "domain": "livemint.com",
+          "tier": "B"
         }
       ],
       "primary_links": [],
-      "published": "2026-12-03T06:12:02+00:00",
+      "published": "2026-12-08T01:13:21+00:00",
       "trace": [
-        "tier C (+10)",
-        "single tier-C source — treat with caution",
-        "importance 3/5 from gemini-3.1-flash-lite",
-        "blend 32 = trust 10 / interest 50 / corrob 25"
-      ],
-      "reject_reason": "1 claim(s) not supported by the source text",
-      "held_back": true
-    },
-    {
-      "cluster_key": "57577fc858f22185",
-      "title": "How AWS is Reshaping its Partner Network for Agentic AI",
-      "category": "tech_ai",
-      "one_liner": "",
-      "tags": [
-        "agents",
-        "ai",
-        "cloud",
-        "identity",
-        "policy",
-        "tool"
-      ],
-      "summary": "",
-      "key_facts": [],
-      "bottom_line": "",
-      "claims": [],
-      "trust_score": 10,
-      "interest_score": 75,
-      "corroboration": 1,
-      "blend": 43.8,
-      "is_new": false,
-      "summary_source": "model",
-      "alt_keys": [
-        "57577fc858f22185"
-      ],
-      "critical_signal": "",
-      "priority": "minor",
-      "verdict": "unverified",
-      "sources": [
-        {
-          "name": "AI Magazine",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNczA4Qk9PN3I4Mm5FNkpCMzY2S0QxdnZDSEw2UmJqWGJwLVV0c05ya2xlZWxNdUZyTW1mdVlJMEJ2VkdPMmRBd2lOa21abUFldWdGVjFsTzJDdTk0ODgxSXQyY2pxTGcyLTFpdE5tVVlzQmRENi1mVHNtR2NOcDFLeWtmczdxUklUNmVDVXpwTnRDWDRRNzR2QUhoZFNpQmotakdR?oc=5",
-          "domain": "ai-magazine.publisher",
-          "tier": "C"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-04T09:32:44+00:00",
-      "trace": [
-        "tier C (+10)",
-        "single tier-C source — treat with caution",
-        "importance 4/5 from cache",
-        "blend 44 = trust 10 / interest 75 / corrob 25"
+        "tier B (+25)",
+        "single outlet, established publication (tier B)",
+        "importance 1/5 from gemini-3.1-flash-lite",
+        "blend 14 = trust 25 / interest 0 / corrob 25"
       ],
       "reject_reason": "1 claim(s) not supported by the source text",
       "held_back": true
