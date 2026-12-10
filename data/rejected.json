@@ -1,59 +1,103 @@
 {
-  "generated_at": "2026-12-09T07:59:02.297272+00:00",
+  "generated_at": "2026-12-10T11:35:56.132894+00:00",
   "items": [
     {
-      "cluster_key": "66970a0334b9138f",
-      "title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
-      "category": "tech_ai",
-      "one_liner": "",
+      "cluster_key": "8c6bd950a44d6ea3",
+      "title": "CVE-2026-137278 - Ultimate Classified Listings <= 2.5 - Authenticated (Subscriber+) Privilege Escalation to Administrator via allow_attachment_actions() 'user_has_cap' Callback",
+      "category": "cyber_attacks",
+      "one_liner": "CVE-2026-137278 allows WordPress subscribers to escalate to Administrator via an unvalidated capability filter in Ultimate Classified Listings.",
       "tags": [
-        "ai",
-        "tool"
+        "appsec",
+        "cve",
+        "exploit",
+        "vulnerability"
       ],
-      "summary": "4th December 2026 - Link Blog Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4). Datasette Lite at lite.datasette.io runs the server-side Datasette Python web application entirely in the browser, thanks to WebAssembly and Pyodide. Here's a video intro to what that can do and why it's useful. Also features data from the 2019 Squirrel Census! Here are those squirrels on a map in Datasette Lite.",
+      "summary": "The Ultimate Classified Listings plugin for WordPress in versions up to and including 2.5 contains an authenticated privilege escalation vulnerability tracked as CVE-2026-137278. The flaw exists because the allow_attachment_actions() function is registered globally on WordPress Core's user_has_cap hook without validating capabilities or caller roles. An attacker with subscriber-level access and above can leverage a matching numeric ID between an attachment row and a user record to elevate their privileges to Administrator. Exploitation grants full user management capabilities, including creating and deleting accounts.",
+      "key_facts": [
+        "CVE ID: CVE-2026-137278",
+        "Affected Product: Ultimate Classified Listings plugin for WordPress <= 2.5",
+        "Impact: Privilege Escalation to Administrator"
+      ],
+      "bottom_line": "Unvalidated capability hooks in WordPress plugins can allow low-privileged subscribers to achieve full site takeover if attachment IDs align with user records.",
+      "claims": [
+        {
+          "text": "The Ultimate Classified Listings – Classifieds, Directory & Marketplace plugin for WordPress is vulnerable to Privilege Escalation in all versions up to, and including, 2.5",
+          "support_span": "The Ultimate Classified Listings – Classifieds, Directory & Marketplace plugin for WordPress is vulnerable to Privilege Escalation in all versions up to, and including, 2.5",
+          "status": "entailed"
+        },
+        {
+          "text": "This makes it possible for authenticated attackers, with subscriber-level access and above, to elevate their privileges to Administrator by obtaining edit_users and promote_users capabilities",
+          "support_span": "This makes it possible for authenticated attackers, with subscriber-level access and above, to elevate their privileges to Administrator by obtaining edit_users and promote_users capabilities",
+          "status": "contradicted"
+        }
+      ],
+      "trust_score": 40,
+      "interest_score": 100,
+      "corroboration": 1,
+      "blend": 62.5,
+      "is_new": true,
+      "summary_source": "model",
+      "alt_keys": [
+        "8c6bd950a44d6ea3"
+      ],
+      "critical_signal": "",
+      "priority": "important",
+      "verdict": "rejected",
+      "sources": [
+        {
+          "name": "CVEFeed High",
+          "url": "https://cvefeed.io/vuln/detail/CVE-2026-137278",
+          "domain": "cvefeed.io",
+          "tier": "A"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-12-10T07:18:03+00:00",
+      "trace": [
+        "tier A (+40)",
+        "single outlet, established publication (tier A)",
+        "importance 5/5 from gemini-3.5-flash-lite",
+        "blend 62 = trust 40 / interest 100 / corrob 25",
+        "demoted: critical capped at 5"
+      ],
+      "reject_reason": "1 claim(s) not supported by the source text"
+    },
+    {
+      "cluster_key": "3010ced07bbac3f6",
+      "title": "Scientists have discovered a mysterious human lineage that lived in China 100,000 years ago and does not appear to belong to known species such as…",
+      "category": "cyber_attacks",
+      "one_liner": "",
+      "tags": [],
+      "summary": "Post 404 Media 404media.co did:plc:vcepp6trx4vpe5ourxso4tjl Scientists have discovered a mysterious human lineage that lived in China 100,000 years ago and does not appear to belong to known species such as Neanderthals, Denisovans, or our own group, Homo sapiens.",
       "key_facts": [],
       "bottom_line": "",
       "claims": [],
       "trust_score": 0,
       "interest_score": 0,
-      "corroboration": 2,
+      "corroboration": 1,
       "blend": 0.0,
       "is_new": false,
       "summary_source": "extract",
       "alt_keys": [
-        "66970a0334b9138f",
-        "7f224eaf48296a75",
-        "c7b309ef481b15bd"
+        "3010ced07bbac3f6"
       ],
       "critical_signal": "",
       "priority": "minor",
       "verdict": "rejected",
       "sources": [
         {
-          "name": "Simon Willison",
-          "url": "https://simonwillison.net/2026/Dec/4/datasette-lite/",
-          "domain": "simonwillison.net",
-          "tier": "B"
-        },
-        {
-          "name": "Simon Willison",
-          "url": "https://bsky.app/profile/simonwillison.net/post/3n3pzci2ri22t",
-          "domain": "bsky.app",
-          "tier": "C"
-        },
-        {
-          "name": "Simon Willison",
-          "url": "https://bsky.app/profile/simonwillison.net/post/3n3vaszbzls27",
+          "name": "404 Media",
+          "url": "https://bsky.app/profile/404media.co/post/3n3y5ebxspd2q",
           "domain": "bsky.app",
           "tier": "C"
         }
       ],
       "primary_links": [],
-      "published": "2026-12-03T00:26:51.800000+00:00",
+      "published": "2026-12-06T06:00:44.448000+00:00",
       "trace": [
         "summary: the article's opening sentences, not model-written and not fact-checked"
       ],
-      "reject_reason": "published 2026-12-03 — outside lookback window"
+      "reject_reason": "published 2026-12-06 — outside lookback window"
     },
     {
       "cluster_key": "9ceddafcec44602d",
@@ -96,34 +140,32 @@
       "reject_reason": "published 2026-12-04 — outside lookback window"
     },
     {
-      "cluster_key": "360e890db0b2e855",
-      "title": "sarvarbekabdupattoyev/dictator-win — Open-source Hermes AI agent for Windows. Control apps, files and Chrome, run in isolated Docker, send tasks…",
+      "cluster_key": "9b49ccf5ef245196",
+      "title": "scarletdonorhovel/kiri-agent-extended — Extended community fork of kiri — the fast-growing open-source agent built in Rust, with extra provider…",
       "category": "tech_ai",
       "one_liner": "",
       "tags": [
         "agents",
         "ai",
-        "hardware",
-        "howto",
+        "identity",
+        "linux",
         "llm",
         "opensource",
-        "privacy",
-        "release"
+        "release",
+        "windows"
       ],
-      "summary": "Dictator is a free, open-source AI agent for Windows. Ask it to work with desktop apps, Chrome and files, summarize a Telegram chat, or run a task on a schedule. Hermes Agent runs directly on your PC or in an isolated Docker environment. You can give it tasks from the desktop chat or your own Telegram bot. Download for Windows · Product tour · Guide for AI assistants · Privacy The project is an independent Windows port of Telegram's Dictator for macOS.",
+      "summary": "Community edition · Windows-friendly · Built on an open-source project Extended community fork of libracoder/kiri — the fastest-growing new open-source AI agent of the season (15k+ stars in under a month), rebuilt in Rust. 🔌 Broader provider matrix — GLM, DeepSeek, Kimi and Qwen native support alongside OpenAI, Anthropic and local inference. 🧠 Memory plugins — pluggable long-term memory backends (SQLite, in-memory, or any OpenAI-compatible retrieval endpoint). 🧰 MCP everywhere — first-class Model Context Protocol client, so your tools and resources work identically in scripts and in the TUI. 🪟 Portable Windows builds — upstream focuses on macOS/Linux; this fork ships signed installers and p…",
       "key_facts": [],
       "bottom_line": "",
       "claims": [],
       "trust_score": 0,
       "interest_score": 0,
-      "corroboration": 2,
+      "corroboration": 1,
       "blend": 0.0,
       "is_new": false,
       "summary_source": "extract",
       "alt_keys": [
-        "360e890db0b2e855",
-        "54e04b10eaa76502",
-        "c0c09ad0833d12bb"
+        "9b49ccf5ef245196"
       ],
       "critical_signal": "",
       "priority": "minor",
@@ -131,117 +173,203 @@
       "sources": [
         {
           "name": "GitHub (new)",
-          "url": "https://github.com/sarvarbekabdupattoyev/dictator-win",
+          "url": "https://github.com/scarletdonorhovel/kiri-agent-extended",
           "domain": "github.com",
-          "tier": "C"
-        },
-        {
-          "name": "Geeky Gadgets",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA1V3czVDNlWngxZTE0X0g0YlVVV0d1OUZPMWNPWXVELXgzSU1KRkRQSmxUelRBR1JhOFhTOHdvME1BWEdoVG5DWmhvUEZvSHJYZnRsRk9fOUMxaF9tZjhydE91TmtBaUtkMDBNcHF3?oc=5",
-          "domain": "geeky-gadgets.publisher",
-          "tier": "C"
-        },
-        {
-          "name": "The Defiant",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONmgzXzR2SWpDbGdFb3pUUEdZT19ZZUt1d0NlWThDSXFkSTk0Z2w3LXp6cWp1WWhFWDA1RzFKYjlJV2JpbEtNMW9oRXdlN19fZUxMMEpoa05mVjQwZmhieUNUQ0k5RlhaU0UxcERvYmVRZU5WMEFGV1BuQ1RKbWlIdnpfTTkwWWZIM21vWlN3?oc=5",
-          "domain": "the-defiant.publisher",
           "tier": "C"
         }
       ],
       "primary_links": [],
-      "published": "2026-12-03T11:33:09+00:00",
+      "published": "2026-12-04T00:15:53+00:00",
       "trace": [
         "summary: the article's opening sentences, not model-written and not fact-checked"
       ],
-      "reject_reason": "published 2026-12-03 — outside lookback window"
+      "reject_reason": "published 2026-12-04 — outside lookback window"
     },
     {
-      "cluster_key": "128c75797bb7b1d7",
-      "title": "Researcher Earns $75,000 for Google.com Vulnerability",
+      "cluster_key": "ec23f33f3bf425d0",
+      "title": "A pair of new studies probe the mysteries of anhydrobiosis, a state of suspended animation that allows tardigrades to endure without water for…",
       "category": "cyber_attacks",
-      "one_liner": "A critical server-side template injection flaw in Google's Formbox application allowed an unauthenticated researcher to achieve remote code execution and access broad cloud credentials.",
+      "one_liner": "",
+      "tags": [],
+      "summary": "Post 404 Media 404media.co did:plc:vcepp6trx4vpe5ourxso4tjl A pair of new studies probe the mysteries of anhydrobiosis, a state of suspended animation that allows tardigrades to endure without water for decades, or perhaps centuries.",
+      "key_facts": [],
+      "bottom_line": "",
+      "claims": [],
+      "trust_score": 0,
+      "interest_score": 0,
+      "corroboration": 1,
+      "blend": 0.0,
+      "is_new": false,
+      "summary_source": "extract",
+      "alt_keys": [
+        "ec23f33f3bf425d0"
+      ],
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "rejected",
+      "sources": [
+        {
+          "name": "404 Media",
+          "url": "https://bsky.app/profile/404media.co/post/3n3y2skadno26",
+          "domain": "bsky.app",
+          "tier": "C"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-12-06T05:15:02.295000+00:00",
+      "trace": [
+        "summary: the article's opening sentences, not model-written and not fact-checked"
+      ],
+      "reject_reason": "published 2026-12-06 — outside lookback window"
+    },
+    {
+      "cluster_key": "f53dc4869115b382",
+      "title": "Pretty wow: I asked Fable 5.2 \"I want an epic that takes humanity through all of deep time, from our origins to the end of the universe, with…",
+      "category": "tech_ai",
+      "one_liner": "",
+      "tags": [],
+      "summary": "Post Ethan Mollick emollick.bsky.social did:plc:flxq4uyjfotciovpw3x3fxnu Pretty wow: I asked Fable 5.2 \"I want an epic that takes humanity through all of deep time, from our origins to the end of the universe, with entropy as a theme. Include feats of cosmic engineering, everything should draw from academic papers. Only use code, no image generators.\" 2026-12-04T19:24:48.242Z",
+      "key_facts": [],
+      "bottom_line": "",
+      "claims": [],
+      "trust_score": 0,
+      "interest_score": 0,
+      "corroboration": 1,
+      "blend": 0.0,
+      "is_new": false,
+      "summary_source": "extract",
+      "alt_keys": [
+        "f53dc4869115b382"
+      ],
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "rejected",
+      "sources": [
+        {
+          "name": "Ethan Mollick",
+          "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3ujdzpxdc2d",
+          "domain": "bsky.app",
+          "tier": "C"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-12-04T19:24:42.698000+00:00",
+      "trace": [
+        "summary: the article's opening sentences, not model-written and not fact-checked"
+      ],
+      "reject_reason": "published 2026-12-04 — outside lookback window"
+    },
+    {
+      "cluster_key": "8873a386352407b9",
+      "title": "Six Payloads, No Outside Server: How CI Secrets, Likely Including a Release-Signing Key, Left Fivetran's Terraform Provider Through GitHub",
+      "category": "cyber_tools",
+      "one_liner": "Compromised write accounts on Fivetran's Terraform provider repository deployed secret-stealing payloads that likely exfiltrated release-signing keys.",
       "tags": [
         "appsec",
-        "bugbounty",
         "cloud",
         "dfir",
-        "exploit",
-        "identity",
-        "malware",
+        "incident",
+        "supply-chain",
         "vulnerability"
       ],
-      "summary": "Security researcher Simon Koeck earned a $75,000 bug bounty reward after discovering a vulnerability in google.com that allowed unauthenticated remote code execution. The issue originated in Formbox, an internal Django-based form hosting application, where unauthenticated form inputs were compiled as Django templates, leading to Server-Side Template Injection (SSTI). This allowed the researcher to read internal files, extract production credentials, access the Datastore client, and manipulate Python execution via eval(). Further analysis revealed that the associated service account possessed 58 broad cloud permissions across Datastore, Cloud Storage, SQL, Kubernetes secrets, and Artifact Registry. Google patched the flaw on November 26 by ensuring form answers are treated strictly as plain text.",
+      "summary": "Between December 8 and 9, 2026, three accounts with write access to Fivetran's Terraform provider repository pushed malicious code designed to exfiltrate CI secrets without utilizing an external server. The payloads leveraged GitHub Actions configurations, Go init functions, and existing job tokens to encrypt and commit stolen data back into the repository. Crucially, the fourth payload successfully dumped the release-signing GPG private key and its passphrase. Attackers executed these operations rapidly, deleting branches within minutes to evade review bots. Defenders are advised to pin provider versions, exclude signing keys from test environments, and use read-only workflow tokens.",
       "key_facts": [
-        "Bounty amount: $75,000",
-        "Report date: August 31",
-        "Fix date: November 26",
-        "Affected application: Formbox"
+        "Attack dates: 8 and 9 December 2026",
+        "Target repository: fivetran/terraform-provider-fivetran",
+        "Compromised component: Release-signing key (RSA-4096)",
+        "Recommended safe version: v1.9.58 or earlier"
       ],
-      "bottom_line": "Unauthenticated template injection in internal form applications can chain into full remote code execution and multi-service cloud credential exposure.",
+      "bottom_line": "Attackers can compromise software supply chains entirely within GitHub by abusing repository write access to exfiltrate CI secrets and release-signing keys via commits.",
       "claims": [
         {
-          "text": "Security researcher Simon Koeck was awarded a $75,000 bug bounty reward for a vulnerability in google.com that could lead to unauthenticated code execution.",
-          "support_span": "Security researcher Simon Koeck was awarded a $75,000 bug bounty reward for a vulnerability in google.com that could lead to unauthenticated code execution.",
+          "text": "On 8 and 9 December 2026, three accounts with write access to Fivetran’s Terraform provider, fivetran/terraform-provider-fivetran, pushed code that steals CI secrets.",
+          "support_span": "On 8 and 9 December 2026, three accounts with write access to Fivetran’s Terraform provider, fivetran/terraform-provider-fivetran, pushed code that steals CI secrets.",
           "status": "entailed"
         },
         {
-          "text": "Google marked the issue as fixed on November 26 after the researcher reported it on August 31.",
-          "support_span": "The researcher reported the security defect on August 31, and Google marked it as fixed on November 26.",
+          "text": "Each payload was built to encrypt what it collected to the attacker’s RSA key and leave it in a commit, a workflow artifact or a job log, all of which are public because the repository is",
+          "support_span": "Each payload was built to encrypt what it collected to the attacker’s RSA key and leave it in a commit, a workflow artifact or a job log, all of which are public because the repository is",
+          "status": "entailed"
+        },
+        {
+          "text": "added the release-signing key and its passphrase to the test job in the fourth payload.",
+          "support_span": "added the release-signing key and its passphrase to the test job in the fourth payload.",
+          "status": "entailed"
+        },
+        {
+          "text": "This dump holds about 7 KB more data than the one before it, close to the size of an armored GPG private key of the type the provider signs with: RSA-4096, with an RSA-4096 subkey;",
+          "support_span": "This dump holds about 7 KB more data than the one before it, close to the size of an armored GPG private key of the type the provider signs with: RSA-4096, with an RSA-4096 subkey;",
           "status": "contradicted"
         }
       ],
-      "trust_score": 49,
+      "trust_score": 10,
       "interest_score": 100,
-      "corroboration": 3,
-      "blend": 79.8,
+      "corroboration": 1,
+      "blend": 55.0,
       "is_new": true,
       "summary_source": "model",
       "alt_keys": [
-        "128c75797bb7b1d7",
-        "234988566c9a0a9c",
-        "9a80951573765f93",
-        "e33b1113c784ee44"
+        "8873a386352407b9"
       ],
       "critical_signal": "",
       "priority": "important",
       "verdict": "rejected",
       "sources": [
         {
-          "name": "SecurityWeek",
-          "url": "https://www.securityweek.com/researcher-earns-75000-for-google-com-vulnerability/",
-          "domain": "securityweek.com",
-          "tier": "B"
-        },
-        {
-          "name": "SecHarvester",
-          "url": "http://Google.com/",
-          "domain": "google.com",
-          "tier": "C"
-        },
-        {
-          "name": "Howl.Link",
-          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9mUzRnTWNkVEhaVDB2cXE3Tkh1MWROdTZXa05QNmVHX0xMaUhKOGlLekJFanVJZ0sweWI0?oc=5",
-          "domain": "howl-link.publisher",
-          "tier": "C"
-        },
-        {
-          "name": "SecurityWeek",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVE5NQ2d5QzJkUVpkY055X3l2R2dfTU9DZFhkQndld3loRE5TSWV6dXFPS0FydFRnTGlJTmJrU3ZzczlYS1lXdTJ1QlFkdXNUUlBVdVo4OW5wYnQ1WlZEX0VBMEM3ZElKeDZEY0NaZHVOZDM4TDlrQXR4Q3Vwa3ZSTHFXVEctSktVRW8zaTBn0gGOAUFVX3lxTE5UTk1DZ3lDMmRRWmRjTnlfeXZHZ19NT0NkWGRCd2V3eWhETlNJZXp1cU9LQXJ0VGdMaUlOYmtTdnNzOVhLWVd1MnVCUWR1c1RSUFV1Wjg5bnBidDVaVkRfRUEwQzdkSUp4NkRjQ1pkdU5kMzhMOWtBdHhDdXBrdlJMcVdURy1KS1VFbzNpMGc?oc=5",
-          "domain": "securityweek.com",
+          "name": "StepSecurity",
+          "url": "https://www.stepsecurity.io/blog/fivetran-ci-secret-theft-timeline",
+          "domain": "stepsecurity.io",
           "tier": "C"
         }
       ],
       "primary_links": [],
-      "published": "2026-12-08T10:40:24+00:00",
+      "published": "2026-12-10T09:12:48+00:00",
       "trace": [
-        "tier B (+25)",
-        "3 independent outlets (+24)",
-        "verified: 3 independent outlets",
+        "tier C (+10)",
+        "single tier-C source — treat with caution",
         "importance 5/5 from gemini-3.5-flash-lite",
-        "blend 80 = trust 49 / interest 100 / corrob 75",
-        "demoted: critical capped at 5"
+        "blend 55 = trust 10 / interest 100 / corrob 25"
       ],
       "reject_reason": "1 claim(s) not supported by the source text"
+    },
+    {
+      "cluster_key": "66970a0334b9138f",
+      "title": "Today's video demo covers Datasette Lite - which runs the full Python server-side Datasette web application entirely in the browser using…",
+      "category": "tech_ai",
+      "one_liner": "",
+      "tags": [
+        "windows"
+      ],
+      "summary": "Post Simon Willison simonwillison.net did:plc:kft6lu4trxowqmter2b6vg6z Today's video demo covers Datasette Lite - which runs the full Python server-side Datasette web application entirely in the browser using WebAssembly and Pyodide It even supports plugins!",
+      "key_facts": [],
+      "bottom_line": "",
+      "claims": [],
+      "trust_score": 0,
+      "interest_score": 0,
+      "corroboration": 1,
+      "blend": 0.0,
+      "is_new": false,
+      "summary_source": "extract",
+      "alt_keys": [
+        "66970a0334b9138f"
+      ],
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "rejected",
+      "sources": [
+        {
+          "name": "Simon Willison",
+          "url": "https://bsky.app/profile/simonwillison.net/post/3n3vaszbzls27",
+          "domain": "bsky.app",
+          "tier": "C"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-12-05T02:24:41.617000+00:00",
+      "trace": [
+        "summary: the article's opening sentences, not model-written and not fact-checked"
+      ],
+      "reject_reason": "published 2026-12-05 — outside lookback window"
     },
     {
       "cluster_key": "850280b4ee80b8ec",
@@ -285,216 +413,20 @@
       "reject_reason": "published 2026-12-04 — outside lookback window"
     },
     {
-      "cluster_key": "38f7493f628f8f92",
-      "title": "synvia-corp/Open-Higgsfield — Free, open-source alternative to Higgsfield: AI image, video and audio studio with 240+ models (Seedance…",
+      "cluster_key": "53ebc9d96de4cf5b",
+      "title": "kuraneko1/gemini-desktop-commander-mcp — Gemini に Desktop Commander を MCP 接続するための OAuth 認証プロキシと導入指南（トークン30日・リフレッシュ非ローテーション・承認ワンクリック化）",
       "category": "tech_ai",
       "one_liner": "",
       "tags": [
         "agents",
         "ai",
-        "hardware",
-        "llm",
-        "opensource",
-        "release",
-        "tool",
-        "writeup"
-      ],
-      "summary": "The free, open-source alternative to Higgsfield. Make images, videos, audio and finished clips with more than 240 image and video models and four production studios, from one app: no content filters of its own, no closed ecosystem, no subscription. You pay your model provider only for what you generate. What a model will make is up to the model and the host that runs it: some filter, and the app does not add to that. Then open paste a VideoRouter, OpenRouter or Vercel key in Settings, and make something.",
-      "key_facts": [],
-      "bottom_line": "",
-      "claims": [],
-      "trust_score": 0,
-      "interest_score": 0,
-      "corroboration": 2,
-      "blend": 0.0,
-      "is_new": false,
-      "summary_source": "extract",
-      "alt_keys": [
-        "38f7493f628f8f92",
-        "4860a5fce5e3b0b6",
-        "7e7e86b18dacc1c5",
-        "865f73c770c70278",
-        "b7444328845dfb1c",
-        "d5d026bd1f90f0a4"
-      ],
-      "critical_signal": "",
-      "priority": "minor",
-      "verdict": "rejected",
-      "sources": [
-        {
-          "name": "GitHub (new)",
-          "url": "https://github.com/synvia-corp/Open-Higgsfield",
-          "domain": "github.com",
-          "tier": "C"
-        },
-        {
-          "name": "BigGo Finance",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBxNkhsTHRuM3R1dTlkeW56bzNFb2szcTVaeTdKa3A3eUxMeEZxdG5DejFBT216ck4zbG5KSVp6azNWVGViTUhUZUNDMzVFeFZPY2VMQldXZHRfMDFVak1xWUY4NTk4eWVXTjZFZnhUVGM5azIxVVE?oc=5",
-          "domain": "biggo-finance.publisher",
-          "tier": "C"
-        },
-        {
-          "name": "Fello AI",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE51ZzZVb1llckpDajdIc0xua0d6VWU5SDJoN1dfR1hYQmtUTUZmdlZUN3Etd0cxY2FfcVMyVDlFTVl0YUNNT2hmOFVYMXV5SXJ5LTE5ME9qbGJRVWc?oc=5",
-          "domain": "fello-ai.publisher",
-          "tier": "C"
-        },
-        {
-          "name": "KarloBag.eu",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcV82NGhDTFdpT3B0d3h4Q093S3JZal9HUHFuY1kyd1pnNlptUGR3WGIzckFGdDBGeFpMeWlaNVIxM1ZvYzBGOE9DNlVLcWRuUWVzeVMzdnlLOGd6bzJuZWNxSDZfV1pySzMzbUg4NFV1a3lmRUpJQW1vMlFUVGFJVFJSZDJmQWhWOVFGWExja0RhcVFvaDJvcHFzUFhLeG5NTEVwWlo4UWh2UTNXRzdrbXpqSHlYWHVkeEZfSm53?oc=5",
-          "domain": "karlobag-eu.publisher",
-          "tier": "C"
-        },
-        {
-          "name": "openPR.com",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbGpyY3FCRG53X1lKTW0zd0Rta1UwQXRzdlpDdk1NYlpsTUd0RDZsRF91VEpOcldfQ3dhQnY5WjJ1Y3BtS1paYWVsRWhEWUthdE5WeDhYM1FMaUlwUVdKdnYtZ182bGdRM0RZNHJ5UnhPY1hpVnZpNmlsRXN5RkVyU1JuMVNNbVZUdHc4WnM2eTE?oc=5",
-          "domain": "openpr-com.publisher",
-          "tier": "C"
-        },
-        {
-          "name": "Wisevoter",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9XSnY4RFVMMkMzMTlBaUY1UVR0cVJnUFhoQTRWT3hrdDl5M1FQMWpQaUZPWm83RW5VeWFXZENEbUJWdlYteHlMRXg4QTVmN2JuZlhGbm9YU3FkeHc4NnNDSEhRaVRfNjRqcm5mMjg0eHE0Tzl5OW5UcTgzaw?oc=5",
-          "domain": "wisevoter.publisher",
-          "tier": "C"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-04T00:36:38+00:00",
-      "trace": [
-        "summary: the article's opening sentences, not model-written and not fact-checked"
-      ],
-      "reject_reason": "published 2026-12-04 — outside lookback window"
-    },
-    {
-      "cluster_key": "0fd73ec89871b6e1",
-      "title": "yoorrard/hangeul-gosu — 한글(HWPX) 문서를 AI로 제작하고 점검하는 오픈소스 도구. 보고서·계획서·제안서·안내문의 표·도식·그래프를 한글 표와 도형으로 그리고, 쪽을 아래까지 채우고, 문장·수치·개인정보를 점검합니다.",
-      "category": "tech_ai",
-      "one_liner": "An open-source tool enables AI agents to generate and audit standardized HWPX documents for the South Korean public sector.",
-      "tags": [
-        "agents",
-        "ai",
+        "identity",
         "linux",
         "llm",
         "opensource",
-        "tool",
         "windows"
       ],
-      "summary": "The 'hangeul-gosu' project is an open-source tool designed to help AI agents create, format, and audit HWPX documents, which are the standard for South Korean public sector documentation. The tool allows users to generate reports, proposals, and schedules that adhere to specific design themes and institutional standards. It integrates with LLMs like Claude and ChatGPT to automate the creation of complex tables, diagrams, and graphs within the HWPX format.",
-      "key_facts": [
-        "Format: HWPX",
-        "Target: South Korean public sector documents"
-      ],
-      "bottom_line": "Developers can now use this tool to automate the production of compliant, professionally formatted Korean public sector documents via AI agents.",
-      "claims": [
-        {
-          "text": "The 'hangeul-gosu' project is an open-source tool designed to help AI agents create, format, and audit HWPX documents",
-          "support_span": "한글(HWPX) 문서를 AI로 제작하고 점검하는 오픈소스 도구.",
-          "status": "contradicted"
-        }
-      ],
-      "trust_score": 10,
-      "interest_score": 25,
-      "corroboration": 1,
-      "blend": 21.2,
-      "is_new": true,
-      "summary_source": "model",
-      "alt_keys": [
-        "0fd73ec89871b6e1"
-      ],
-      "critical_signal": "",
-      "priority": "minor",
-      "verdict": "rejected",
-      "sources": [
-        {
-          "name": "GitHub (new)",
-          "url": "https://github.com/yoorrard/hangeul-gosu",
-          "domain": "github.com",
-          "tier": "C"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-06T13:43:54+00:00",
-      "trace": [
-        "tier C (+10)",
-        "single tier-C source — treat with caution",
-        "importance 2/5 from gemini-3.1-flash-lite",
-        "blend 21 = trust 10 / interest 25 / corrob 25"
-      ],
-      "reject_reason": "1 claim(s) not supported by the source text"
-    },
-    {
-      "cluster_key": "c3881ba3dbe52eb3",
-      "title": "Hearing on Thirupparankundram dargah LIVE: SC assures permission for Uroos, but will consider if restrictions needed on flag-hoisting",
-      "category": "india_world",
-      "one_liner": "The Supreme Court is mediating a local religious dispute in Tamil Nadu, balancing traditional festival practices with land-use concerns.",
-      "tags": [
-        "india",
-        "policy",
-        "political"
-      ],
-      "summary": "The Supreme Court of India is hearing a dispute regarding the Uroos festival at the Thirupparankundram dargah. While the court has assured that the festival can proceed, it is currently considering whether to impose restrictions on specific rituals like flag-hoisting. The court has requested the Archaeological Survey of India to provide precise measurements of the site to resolve conflicting claims about the location of religious structures and trees.",
-      "key_facts": [
-        "Event: Uroos festival",
-        "Location: Thirupparankundram dargah",
-        "Action: Supreme Court relisted case for December 10"
-      ],
-      "bottom_line": "The Supreme Court will issue a final order on the conduct of the Uroos festival, including potential restrictions on flag-hoisting, tomorrow morning.",
-      "claims": [
-        {
-          "text": "The Supreme Court is hearing a dispute regarding the Uroos festival at the Thirupparankundram dargah.",
-          "support_span": "SC assures permission for Uroos, but will consider if restrictions needed on flag-hoisting",
-          "status": "contradicted"
-        },
-        {
-          "text": "The court has requested the Archaeological Survey of India to provide precise measurements of the site.",
-          "support_span": "Justice Aravind Kumar asks the ASI to give the distance between the dargah, ‘deepathoon’, flag staff, tree, etc.",
-          "status": "entailed"
-        }
-      ],
-      "trust_score": 25,
-      "interest_score": 25,
-      "corroboration": 1,
-      "blend": 25.0,
-      "is_new": true,
-      "summary_source": "model",
-      "alt_keys": [
-        "c3881ba3dbe52eb3"
-      ],
-      "critical_signal": "",
-      "priority": "minor",
-      "verdict": "rejected",
-      "sources": [
-        {
-          "name": "The Hindu National",
-          "url": "https://www.thehindu.com/news/national/sc-thirupparankundram-dargah-hearing-live-updates-uroos-festival-flag-hoisting-december-9-2026/article71794275.ece",
-          "domain": "thehindu.com",
-          "tier": "B"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-09T07:30:54+00:00",
-      "trace": [
-        "tier B (+25)",
-        "single outlet, established publication (tier B)",
-        "importance 2/5 from gemini-3.1-flash-lite",
-        "blend 25 = trust 25 / interest 25 / corrob 25"
-      ],
-      "reject_reason": "1 claim(s) not supported by the source text"
-    },
-    {
-      "cluster_key": "7034eb09d531f13c",
-      "title": "jwuthri-cloud/QuireAi — An AI-native notebook IDE for Jupyter. Claude, Codex or opencode read your live kernel state, edit and run…",
-      "category": "tech_ai",
-      "one_liner": "",
-      "tags": [
-        "ai",
-        "linux",
-        "llm",
-        "opensource",
-        "release",
-        "supply-chain"
-      ],
-      "summary": "Quire opens plain .ipynb files on real Jupyter kernels, locally. Claude, Codex or opencode read your cells, outputs and live variables, then edit cells and run code within the permission mode you choose, or try several approaches side by side. Around them is a full workbench: a step debugger, a variables explorer, Git with diffs, a terminal, rich outputs and widgets, find and replace, and export. Website: jwuthri-cloud.github.io/QuireAi ▶ Watch the tour on YouTube · download the MP4 - Install · Requirements · How Claude is reached · The notebook's Python - Tour: files and tabs · cells · Claude · modes · mentions · chats · arms · outputs · rich output · widgets · outline · Git · find · varia…",
+      "summary": "Tailscale 導入と公開ホスト名（<マシン名>.<tailnet名>.ts.net）確認 (macOS/Windows は公式アプリから導入してログイン) curl -fsSL | sh sudo tailscale up tailscale status --self --json | grep DNSName Windows PowerShell: Select-String DNSName 2-3. リポジトリ取得とサービス起動（OS別。どれも配置・常駐登録・起動・疎通確認まで自動） git clone cd gemini-desktop-commander-mcp [Linux (systemd)] ./systemd/install.sh <マシン名>.<tailnet名>.ts.net [macOS (launchd)] ./launchd/install.sh <マシン名>.<tailnet名>.ts.net [Windows (PowerShell / Task Scheduler)] powershell -ExecutionPolicy Bypass -File .\\windows\\install-tasks.ps1 -PublicHost <マシン名>.<tailnet名>.ts.net owner_code の確認（自動生成のランダム文字列のまま推奨） cat ~/.config/mcp-auth-proxy/owner_code 4. Tailscale Funnel で公開・確認（443 推奨。macOS/Windows は sudo 不要）…",
       "key_facts": [],
       "bottom_line": "",
       "claims": [],
@@ -505,7 +437,7 @@
       "is_new": false,
       "summary_source": "extract",
       "alt_keys": [
-        "7034eb09d531f13c"
+        "53ebc9d96de4cf5b"
       ],
       "critical_signal": "",
       "priority": "minor",
@@ -513,17 +445,17 @@
       "sources": [
         {
           "name": "GitHub (new)",
-          "url": "https://github.com/jwuthri-cloud/QuireAi",
+          "url": "https://github.com/kuraneko1/gemini-desktop-commander-mcp",
           "domain": "github.com",
           "tier": "C"
         }
       ],
       "primary_links": [],
-      "published": "2026-12-03T20:01:52+00:00",
+      "published": "2026-12-05T00:51:42+00:00",
       "trace": [
         "summary: the article's opening sentences, not model-written and not fact-checked"
       ],
-      "reject_reason": "published 2026-12-03 — outside lookback window"
+      "reject_reason": "published 2026-12-05 — outside lookback window"
     },
     {
       "cluster_key": "d4ffde521bcdb806",
@@ -569,95 +501,6 @@
       "reject_reason": "published 2026-12-04 — outside lookback window"
     },
     {
-      "cluster_key": "4cc951f66ddf20d1",
-      "title": "ethanplusai/designtaste — Agent design skill, website design inspiration gallery, open zero-auth MCP server for AI agents, and…",
-      "category": "tech_ai",
-      "one_liner": "",
-      "tags": [
-        "agents",
-        "ai",
-        "llm",
-        "opensource",
-        "tool"
-      ],
-      "summary": "Your agent designs from real inspiration, not from its own defaults. DesignTaste is two things: the design-taste skill, which makes Claude Code, Codex, Cursor and other agents design the way good designers do, by starting from real websites; and the inspiration library it draws from, 274+ hand-picked sites in an open gallery and MCP server. npx skills add ethanplusai/designtaste Or in Claude Code: /plugin marketplace add ethanplusai/designtaste, then /plugin install design-taste@designtaste. Then ask for a design, or type /design-taste. Ask an agent to design a page and it designs from memory: an average of every site it has seen.",
-      "key_facts": [],
-      "bottom_line": "",
-      "claims": [],
-      "trust_score": 0,
-      "interest_score": 0,
-      "corroboration": 1,
-      "blend": 0.0,
-      "is_new": false,
-      "summary_source": "extract",
-      "alt_keys": [
-        "4cc951f66ddf20d1"
-      ],
-      "critical_signal": "",
-      "priority": "minor",
-      "verdict": "rejected",
-      "sources": [
-        {
-          "name": "GitHub (new)",
-          "url": "https://github.com/ethanplusai/designtaste",
-          "domain": "github.com",
-          "tier": "C"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-03T08:39:35+00:00",
-      "trace": [
-        "summary: the article's opening sentences, not model-written and not fact-checked"
-      ],
-      "reject_reason": "published 2026-12-03 — outside lookback window"
-    },
-    {
-      "cluster_key": "b738085289c8bdfb",
-      "title": "sungkue/FormFrame — Zero-dependency pure-Rust 37-op headless 3D CLI (CPU 0% GPU default + optional 5.5x OpenGL GPU): Forma…",
-      "category": "tech_ai",
-      "one_liner": "",
-      "tags": [
-        "ai",
-        "appsec",
-        "hardware",
-        "howto",
-        "linux",
-        "network",
-        "opensource",
-        "tool"
-      ],
-      "summary": "Zero-dependency pure-Rust headless 3D CLI for AI agents and automated game/video pipelines — Windows, macOS (Apple Silicon & Intel), and Linux. One JSON interface with 40 operations covering procedural modeling (bundled Forma v0.4.4), pure-Rust high-poly edge polishing, differential bevel hierarchies & parting micro-grooves (mesh-polish), 5-stage closed-loop quantitative modeling QA (mesh-qa, shape-diff, \"zebra\" / \"curvature\" AOV passes, \"modeling_catchlight\" preset), auto-rigging & geodesic voxel skinning (rig), skin-aware retopology & deterministic curvature/cavity/edge-wear PBR baking (bake-maps), multi-view & skeleton-free silhouette motion capture, reference-free creative motion QA (po…",
-      "key_facts": [],
-      "bottom_line": "",
-      "claims": [],
-      "trust_score": 0,
-      "interest_score": 0,
-      "corroboration": 1,
-      "blend": 0.0,
-      "is_new": false,
-      "summary_source": "extract",
-      "alt_keys": [
-        "b738085289c8bdfb"
-      ],
-      "critical_signal": "",
-      "priority": "minor",
-      "verdict": "rejected",
-      "sources": [
-        {
-          "name": "GitHub (new)",
-          "url": "https://github.com/sungkue/FormFrame",
-          "domain": "github.com",
-          "tier": "C"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-03T20:28:56+00:00",
-      "trace": [
-        "summary: the article's opening sentences, not model-written and not fact-checked"
-      ],
-      "reject_reason": "published 2026-12-03 — outside lookback window"
-    },
-    {
       "cluster_key": "3341113a63d3236a",
       "title": "I'm trying out this new service @bookhive.buzz for tracking my book reads. I like it so far! bookhive.buzz/profile/jare...",
       "category": "tech_ai",
@@ -697,76 +540,149 @@
       "reject_reason": "published 2026-12-03 — outside lookback window"
     },
     {
-      "cluster_key": "b2ae9932f0ff49dc",
-      "title": "Delta sued over alleged passport and credit card data breach, claims it used personal information to price flights",
-      "category": "cyber_attacks",
-      "one_liner": "Delta Air Lines faces federal lawsuits alleging both failure to protect customer data in a breach and the use of personal profiles for AI flight pricing.",
+      "cluster_key": "8c494a7f891f208e",
+      "title": "michaelheina/threejs-cinematic-skill-for-agents — Give an AI agent a picture, get a real-time cinematic three.js scene.",
+      "category": "tech_ai",
+      "one_liner": "",
       "tags": [
+        "agents",
         "ai",
-        "incident",
-        "markets",
-        "policy",
-        "privacy"
+        "hardware",
+        "llm",
+        "opensource"
       ],
-      "summary": "Delta Air Lines is facing two separate federal lawsuits in Atlanta concerning data privacy and a recent cybersecurity incident. The first lawsuit alleges that Delta, along with technology partners Fetcherr and Sabre, utilized personal customer information and website profiles to feed AI pricing systems and set ticket prices, which plaintiffs claim violates the airline's privacy policies. A second lawsuit filed by a California customer accuses Delta of failing to safeguard personal and financial data during a December 2 data breach that potentially exposed names, passport numbers, payment card details, and travel records. Delta stated that it is reviewing a limited cybersecurity incident involving voice phishing on November 18 that impacted a small subset of customers, while continuing to coordinate with law enforcement.",
+      "summary": "Give an AI agent a picture — get back a real-time cinematic scene in three.js. An open skill for coding agents (Claude, Codex, Cursor and others) that turns a reference image into a scene that reads as filmed through a cine lens, not rendered by a game engine: film-lens post chain, golden-hour atmosphere, volumetric clouds and god rays, weathered hero materials, camera language, shots cut to music, sound, testing and a frame-by-frame 4K render. ▶ Live demo: michaelheina.com/lab/last-autumn-on-earth — a 64-second trailer rendered live in your browser (use a laptop or desktop with a decent GPU; works on phones too). 🎬 Watch the trailer: 1080p MP4, 71 s with the end card — the same page render…",
+      "key_facts": [],
+      "bottom_line": "",
+      "claims": [],
+      "trust_score": 0,
+      "interest_score": 0,
+      "corroboration": 1,
+      "blend": 0.0,
+      "is_new": false,
+      "summary_source": "extract",
+      "alt_keys": [
+        "8c494a7f891f208e"
+      ],
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "rejected",
+      "sources": [
+        {
+          "name": "GitHub (new)",
+          "url": "https://github.com/michaelheina/threejs-cinematic-skill-for-agents",
+          "domain": "github.com",
+          "tier": "C"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-12-04T14:33:25+00:00",
+      "trace": [
+        "summary: the article's opening sentences, not model-written and not fact-checked"
+      ],
+      "reject_reason": "published 2026-12-04 — outside lookback window"
+    },
+    {
+      "cluster_key": "10748f192bea333e",
+      "title": "AgentApp: Bridging Personalized and Collective Patterns for Mobile App Usage Prediction via Collaborative LLM Agents",
+      "category": "tech_ai",
+      "one_liner": "AgentApp combines cloud-based collective patterns and local user profiling via collaborative LLM agents to improve mobile app usage prediction.",
+      "tags": [
+        "agents",
+        "ai",
+        "android",
+        "llm",
+        "privacy",
+        "research",
+        "tool"
+      ],
+      "summary": "Researchers have proposed AgentApp, a multi-agent framework that predicts mobile application usage by adaptively bridging personalized user patterns and collective behavioral knowledge. The system uses a cloud center-side collective pattern builder to retrieve shared usage data and a local user-side profiler to maintain short- and long-term habits. An adaptive collaboration reflector continuously optimizes agent coordination and updates the behavioral knowledge base. Evaluated across real-world datasets, AgentApp consistently outperformed state-of-the-art baselines with an average ACC@1 improvement exceeding 11%.",
       "key_facts": [
-        "Lawsuit filing dates: Dec. 1 and Dec. 4",
-        "Incident date: Nov. 18 and Dec. 2",
-        "Named third-party tech companies: Fetcherr and Sabre"
+        "Framework: AgentApp",
+        "Performance Improvement: Over 11% average ACC@1 gain"
       ],
-      "bottom_line": "Airlines and travel platforms face escalating legal scrutiny over how customer personal data from bookings and web profiles is protected and whether it influences dynamic pricing algorithms.",
+      "bottom_line": "Collaborative LLM agents bridging personalized and collective behavior patterns achieve superior mobile app usage prediction accuracy.",
       "claims": [
         {
-          "text": "Two federal lawsuits accuse Delta Air Lines of using customers' personal information to set ticket prices and failing to protect their data from hackers.",
-          "support_span": "Two federal lawsuits accuse Delta Air Lines of using customers' personal information to set ticket prices and failing to protect their data from hackers.",
+          "text": "In this paper, we propose AgentApp, a center-user multi-agent framework that bridges personalized and collective patterns via adaptive collaboration.",
+          "support_span": "In this paper, we propose AgentApp, a center-user multi-agent framework that bridges personalized and collective patterns via adaptive collaboration.",
           "status": "entailed"
         },
         {
-          "text": "In the first lawsuit, filed Dec. 1, eight customers accuse Delta and technology companies Fetcherr and Sabre of using personal information to help determine the fares customers see.",
-          "support_span": "In the first lawsuit, filed Dec. 1, eight customers accuse Delta and technology companies Fetcherr and Sabre of using personal information to help determine the fares customers see.",
-          "status": "entailed"
-        },
-        {
-          "text": "A separate lawsuit, filed Dec. 4 by California customer Leelannee Beckner Black, alleges Delta failed to protect personal and financial information from unauthorized access.",
-          "support_span": "A separate lawsuit, filed Dec. 4 by California customer Leelannee Beckner Black, alleges Delta failed to protect personal and financial information from unauthorized access.",
-          "status": "entailed"
-        },
-        {
-          "text": "The airline said its operational sys…",
-          "support_span": "The airline said its operational sys…",
+          "text": "Evaluated on two real-world datasets, AgentApp consistently outperforms state-of-the-art baselines, with an average ACC@1 improvement of over 11%.",
+          "support_span": "Evaluated on two real-world datasets, AgentApp consistently outperforms state-of-the-art baselines, with an average ACC@1 improvement of over 11%.",
           "status": "contradicted"
         }
       ],
-      "trust_score": 10,
-      "interest_score": 75,
+      "trust_score": 70,
+      "interest_score": 50,
       "corroboration": 1,
-      "blend": 43.8,
+      "blend": 47.5,
       "is_new": true,
       "summary_source": "model",
       "alt_keys": [
-        "b2ae9932f0ff49dc"
+        "10748f192bea333e"
       ],
       "critical_signal": "",
       "priority": "important",
       "verdict": "rejected",
       "sources": [
         {
-          "name": "CBS News",
-          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOR2NQcF9SRkUxTXpfTGRibUpadlJ1eWdpOUNPM0ljQ0h4T29PanZLdl9MVDlPalpndkNYS3Q3SHR0VGE2X0VsT19YM3VlVllCUGVxMzByaUkwUUpndEFWYXhkWHVVaGduU3MtSE1sdWd4WnZUV3FORlBBS0REUTZuRTNuazMwS1Q3T0t5S250SHNINzhaT29YSDdXSTIxcl9wdkE1bllHeGJQbXBXc0VsQmdjY2tYWEUxeTdER1U4R3BoUkJsdmRWVlVIQnVpT1hYUlF3Vng3RUk1SUJxR29WN1lZTDBTTmtLTlBMNXlaZw?oc=5",
-          "domain": "cbs-news.publisher",
+          "name": "arXiv cs.AI",
+          "url": "https://arxiv.org/abs/2612.14827",
+          "domain": "arxiv.org",
+          "tier": "A"
+        }
+      ],
+      "primary_links": [
+        "https://arxiv.org/abs/2612.14827"
+      ],
+      "published": "2026-12-10T05:00:00+00:00",
+      "trace": [
+        "tier A (+40)",
+        "primary source anchor (+30)",
+        "verified: primary source artifact",
+        "importance 3/5 from gemini-3.5-flash-lite",
+        "blend 48 = trust 70 / interest 50 / corrob 25"
+      ],
+      "reject_reason": "1 claim(s) not supported by the source text"
+    },
+    {
+      "cluster_key": "a70002a5ecc35db7",
+      "title": "Hey young people, you haven't been putting in enough effort to go out and have sex IRL! Young people: Ummmmmmm… 😳",
+      "category": "tech_ai",
+      "one_liner": "",
+      "tags": [],
+      "summary": "Post Jared White jaredwhite.com did:plc:e7a22esv2knusm7myyeyjdhf Hey young people, you haven't been putting in enough effort to go out and have sex IRL! Young people: Ummmmmmm… 😳 [contains quote post or other embedded content] 2026-12-05T00:39:40.743Z",
+      "key_facts": [],
+      "bottom_line": "",
+      "claims": [],
+      "trust_score": 0,
+      "interest_score": 0,
+      "corroboration": 1,
+      "blend": 0.0,
+      "is_new": false,
+      "summary_source": "extract",
+      "alt_keys": [
+        "a70002a5ecc35db7"
+      ],
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "rejected",
+      "sources": [
+        {
+          "name": "Jared White",
+          "url": "https://bsky.app/profile/jaredwhite.com/post/3n3v2xa3dvs2a",
+          "domain": "bsky.app",
           "tier": "C"
         }
       ],
       "primary_links": [],
-      "published": "2026-12-08T16:48:00+00:00",
+      "published": "2026-12-05T00:39:40.505000+00:00",
       "trace": [
-        "tier C (+10)",
-        "single tier-C source — treat with caution",
-        "summary: the article's opening sentences, not model-written and not fact-checked",
-        "importance 4/5 from gemini-3.5-flash-lite",
-        "blend 44 = trust 10 / interest 75 / corrob 25"
+        "summary: the article's opening sentences, not model-written and not fact-checked"
       ],
-      "reject_reason": "1 claim(s) not supported by the source text"
+      "reject_reason": "published 2026-12-05 — outside lookback window"
     },
     {
       "cluster_key": "df489c10521cd2bd",
@@ -820,7 +736,7 @@
         }
       ],
       "primary_links": [],
-      "published": "2026-12-09T07:15:24+00:00",
+      "published": "2026-12-10T10:59:35+00:00",
       "trace": [
         "tier C (+10)",
         "single tier-C source — treat with caution",
@@ -830,64 +746,47 @@
       "reject_reason": "1 claim(s) not supported by the source text"
     },
     {
-      "cluster_key": "7f06707e7f898331",
-      "title": "LIC, SBI Life, HDFC Life to Niva Bupa: Best insurance stock to buy after IRDAI's crackdown on mis-selling",
-      "category": "markets",
-      "one_liner": "IRDAI's upcoming distribution overhaul threatens third-party heavy insurers while positioning agency-driven giants like LIC favorably.",
+      "cluster_key": "092c9d192b3ce9ed",
+      "title": "NVlabs/nanolize — Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors.",
+      "category": "tech_ai",
+      "one_liner": "",
       "tags": [
-        "india",
-        "markets",
-        "policy",
-        "research"
+        "agents",
+        "llm",
+        "opensource",
+        "release",
+        "tool"
       ],
-      "summary": "Indian insurance stocks are reacting to the IRDAI's upcoming regulatory overhaul aimed at curbing mis-selling and reforming distribution economics. An expert committee chaired by former Aayushman Bharat CEO Dr Indu Bhushan is reviewing public feedback on the Recalibrating Economics of Insurance Distribution consultation paper, with a report due December 31, 2026, and final rules targeted for April 1, 2027. Analysts note that companies heavily dependent on third-party brokers and agents—such as SBI Life, ICICI Prudential, and Axis Max Life—will face short-term margin pressure, as intermediaries currently account for nearly 80% of new general insurance business. Conversely, Life Insurance Corporation (LIC) is viewed as a favorable long-term bet due to its exclusive reliance on an internal agency force rather than third-party distributors.",
-      "key_facts": [
-        "Expert committee report due date: December 31, 2026",
-        "Final rules target date: April 1, 2027",
-        "Intermediary share of new general insurance business: Nearly 80%"
-      ],
-      "bottom_line": "IRDAI's regulatory push to eliminate mis-selling and reform commission structures will pressure third-party dependent insurers while favoring firms with exclusive agency networks.",
-      "claims": [
-        {
-          "text": "The expert committee, headed by former Aayushman Bharat CEO Dr Indu Bhushan, is reviewing public feedback on the Recalibrating Economics of Insurance Distribution consultation paper, with final rules targeted around April 1, 2027.",
-          "support_span": "The expert committee, headed by former Aayushman Bharat CEO Dr Indu Bhushan, is reviewing public feedback on the Recalibrating Economics of Insurance Distribution consultation paper, with final rules targeted around April 1, 2027.",
-          "status": "entailed"
-        },
-        {
-          "text": "Anuj Gupta said that LIC shares are the most suitable long-term bet, as it has virtually zero reliance on banks or brokers.",
-          "support_span": "Anuj Gupta said that LIC shares are the most suitable long-term bet, as it has virtually zero reliance on banks or brokers.",
-          "status": "contradicted"
-        }
-      ],
-      "trust_score": 25,
-      "interest_score": 75,
+      "summary": "💡 TLDR: nanolize rewrites a repository from scratch into a nano one. Half the tokens, and preserve all (selected) behaviors. Agents write more of our code every day, and codebases bloat. Agents pay for it in tokens, every time they read, edit or run the code. nanolize rewrites the code so that every one of those tasks costs less.",
+      "key_facts": [],
+      "bottom_line": "",
+      "claims": [],
+      "trust_score": 0,
+      "interest_score": 0,
       "corroboration": 1,
-      "blend": 47.5,
-      "is_new": true,
-      "summary_source": "model",
+      "blend": 0.0,
+      "is_new": false,
+      "summary_source": "extract",
       "alt_keys": [
-        "7f06707e7f898331"
+        "092c9d192b3ce9ed"
       ],
       "critical_signal": "",
-      "priority": "important",
+      "priority": "minor",
       "verdict": "rejected",
       "sources": [
         {
-          "name": "Livemint Markets",
-          "url": "https://www.livemint.com/market/stock-market-news/lic-sbi-life-hdfc-life-niva-bupa-to-icici-pru-best-insurance-stock-to-buy-after-irdais-crackdown-on-misselling-11796790797357.html",
-          "domain": "livemint.com",
-          "tier": "B"
+          "name": "GitHub (new)",
+          "url": "https://github.com/NVlabs/nanolize",
+          "domain": "github.com",
+          "tier": "C"
         }
       ],
       "primary_links": [],
-      "published": "2026-12-09T05:24:56+00:00",
+      "published": "2026-12-04T16:03:58+00:00",
       "trace": [
-        "tier B (+25)",
-        "single outlet, established publication (tier B)",
-        "importance 4/5 from gemini-3.5-flash-lite",
-        "blend 48 = trust 25 / interest 75 / corrob 25"
+        "summary: the article's opening sentences, not model-written and not fact-checked"
       ],
-      "reject_reason": "1 claim(s) not supported by the source text"
+      "reject_reason": "published 2026-12-04 — outside lookback window"
     },
     {
       "cluster_key": "f62e36ccd75cfceb",
@@ -936,14 +835,17 @@
       "reject_reason": "published 2026-12-04 — outside lookback window"
     },
     {
-      "cluster_key": "3fe0918f544397b4",
-      "title": "CEO of Cloudflare. The rumored big cryptoanalysis AI breakthrough seems to be a real thing. Crazy times.",
+      "cluster_key": "512f3f3de6055486",
+      "title": "nazribenla/jastxmarket — JASTX Market - AI-native quantitative trading system by NOKI Research Group.",
       "category": "tech_ai",
       "one_liner": "",
       "tags": [
-        "ai"
+        "agents",
+        "ai",
+        "opensource",
+        "tool"
       ],
-      "summary": "Post Ethan Mollick emollick.bsky.social did:plc:flxq4uyjfotciovpw3x3fxnu CEO of Cloudflare. The rumored big cryptoanalysis AI breakthrough seems to be a real thing.",
+      "summary": "Pioneering the AI Era of Global Quantitative Trading. We are the JASTX Automated Quantitative Research Group—an elite engineering and quant team rooted directly within the TradingView ecosystem. For years, we have built and witnessed the charting and automated execution infrastructure relied upon by tens of millions of traders worldwide. Yet, as large language models and autonomous agents reshape the technological landscape, legacy rule-based frameworks are reaching their limits. Rising to meet this paradigm shift, we made a bold decision: to break free from conventional constraints, architect a next-generation AI quantitative trading platform from the ground up, and release it 100% open-so…",
       "key_facts": [],
       "bottom_line": "",
       "claims": [],
@@ -954,25 +856,25 @@
       "is_new": false,
       "summary_source": "extract",
       "alt_keys": [
-        "3fe0918f544397b4"
+        "512f3f3de6055486"
       ],
       "critical_signal": "",
       "priority": "minor",
       "verdict": "rejected",
       "sources": [
         {
-          "name": "Ethan Mollick",
-          "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3ql7ztn2k2p",
-          "domain": "bsky.app",
+          "name": "GitHub (new)",
+          "url": "https://github.com/nazribenla/jastxmarket",
+          "domain": "github.com",
           "tier": "C"
         }
       ],
       "primary_links": [],
-      "published": "2026-12-03T05:47:37.128000+00:00",
+      "published": "2026-12-05T05:08:53+00:00",
       "trace": [
         "summary: the article's opening sentences, not model-written and not fact-checked"
       ],
-      "reject_reason": "published 2026-12-03 — outside lookback window"
+      "reject_reason": "published 2026-12-05 — outside lookback window"
     },
     {
       "cluster_key": "4c32b5d655de354e",
@@ -1015,51 +917,6 @@
       "reject_reason": "published 2026-12-04 — outside lookback window"
     },
     {
-      "cluster_key": "d5274db56df2e98d",
-      "title": "michaelrubloff/splat-walkthrough — Turn a Gaussian splat into video that looks filmed on a phone.",
-      "category": "tech_ai",
-      "one_liner": "",
-      "tags": [
-        "agents",
-        "ai",
-        "hardware",
-        "howto",
-        "llm",
-        "opensource",
-        "windows"
-      ],
-      "summary": "A skill for AI coding agents that turns a Gaussian splat scan of a real place into a video that looks like someone walked through it holding a phone. Watch the video: how it works and what it makes Every picture here was rendered from a splat scan by this skill. The phone camera: focus and depth of field The walk is rendered through a simulated phone camera. It focuses on what the walker looks at, so as the camera comes up to the table the dessert turns sharp and the kitchen behind it goes soft. You can ask for a stronger or weaker blur, or none.",
-      "key_facts": [],
-      "bottom_line": "",
-      "claims": [],
-      "trust_score": 0,
-      "interest_score": 0,
-      "corroboration": 1,
-      "blend": 0.0,
-      "is_new": false,
-      "summary_source": "extract",
-      "alt_keys": [
-        "d5274db56df2e98d"
-      ],
-      "critical_signal": "",
-      "priority": "minor",
-      "verdict": "rejected",
-      "sources": [
-        {
-          "name": "GitHub (new)",
-          "url": "https://github.com/michaelrubloff/splat-walkthrough",
-          "domain": "github.com",
-          "tier": "C"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-03T17:30:47+00:00",
-      "trace": [
-        "summary: the article's opening sentences, not model-written and not fact-checked"
-      ],
-      "reject_reason": "published 2026-12-03 — outside lookback window"
-    },
-    {
       "cluster_key": "f10905a4588cd93d",
       "title": "We have only had real AI agents for a year or so. Moltbook and Gas Town both happened in 2026.",
       "category": "tech_ai",
@@ -1099,163 +956,26 @@
       "reject_reason": "published 2026-12-03 — outside lookback window"
     },
     {
-      "cluster_key": "05124d14c8fb40a1",
-      "title": "Insurers and Tech Partners Launch Open Protocol to Govern AI Insurance Shopping - citybuzz -",
+      "cluster_key": "2a6f8e49128230fb",
+      "title": "Adaptive Policy Orchestration Across Temporal Boundaries in BVR Air-Combat Simulation",
       "category": "tech_ai",
-      "one_liner": "Waniwani and launch partners launched the open Agentic Insurance Protocol to regulate AI-assisted insurance shopping and buying.",
+      "one_liner": "Properly aligning policy switching with information quality improves adaptive multi-agent performance in air-combat simulations.",
       "tags": [
         "agents",
         "ai",
-        "howto",
-        "llm",
-        "opensource",
-        "policy",
-        "privacy",
-        "tool"
+        "network",
+        "privacy"
       ],
-      "summary": "Technology company Waniwani, alongside 15 launch partners including Aviva and EverQuote, has introduced the Agentic Insurance Protocol (AIP) version 0.1. The open-source framework governs how AI agents assist users in shopping for insurance by establishing regulatory compliance checks, standardized transaction tools via the Model Context Protocol, and agent skill instructions. The initiative aims to protect consumers from unlicensed sellers and misinformed policy bindings while reducing compliance risks for insurers in the United States, United Kingdom, and France.",
+      "summary": "Adaptive control in multi-agent domains requires deciding whether to switch policies mid-episode for tactical responsiveness or between episodes based on full-trajectory evidence. Mid-episode switching is often brittle due to private temporal states and ambiguous early sensor histories. The authors evaluate both boundaries in a beyond-visual-range (BVR) air-combat simulator. For within-episode adaptation, they distill policies into timed hierarchical finite-state machines bound by a shared state contract, governed by a causal router and an out-of-distribution gate. For cross-episode adaptation, they pair Bayesian opponent inference with backward induction. Results show that shared temporal state makes mid-episode handoffs viable, while full-episode evidence unlocks strategic wins across matches.",
       "key_facts": [
-        "Protocol version: 0.1",
-        "Launch partners count: 15"
+        "Evaluated games: 396 held-out single-episode suite and 132 BO3 series",
+        "Series win rate: 91.67%"
       ],
-      "bottom_line": "Insurers and tech partners are attempting to establish standard safety rails for AI-driven insurance transactions.",
+      "bottom_line": "Effective multi-agent policy orchestration depends on the temporal boundary: shared temporal states enable successful mid-episode handoffs, while full-episode trajectories drive strategic cross-match gains.",
       "claims": [
         {
-          "text": "Waniwani, a technology company that connects AI assistants to insurers, has introduced the Agentic Insurance Protocol (AIP), an open framework designed to govern how AI agents help consumers and businesses shop for insurance.",
-          "support_span": "Waniwani, a technology company that connects AI assistants to insurers, has introduced the Agentic Insurance Protocol (AIP), an open framework designed to govern how AI agents help consumers and businesses shop for insurance.",
-          "status": "entailed"
-        },
-        {
-          "text": "The protocol brings together four components: a licensing registry that checks public regulatory registers to confirm a seller is licensed in the buyer’s market before any quote is provided...",
-          "support_span": "The protocol brings together four components: a licensing registry that checks public regulatory registers to confirm a seller is licensed in the buyer’s market before any quote is provided...",
-          "status": "contradicted"
-        }
-      ],
-      "trust_score": 22,
-      "interest_score": 50,
-      "corroboration": 2,
-      "blend": 43.0,
-      "is_new": true,
-      "summary_source": "model",
-      "alt_keys": [
-        "05124d14c8fb40a1",
-        "f9ecd22808aab1be"
-      ],
-      "critical_signal": "",
-      "priority": "important",
-      "verdict": "rejected",
-      "sources": [
-        {
-          "name": "GN AI agents",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUVoxa3o1N0Z6ZjN1RjFrOF9objJNblUxV0NJbjJTT2ZvOXMxbTJObjBYNXhhQ1dHbEN0X25EQnRQazA3b1hnQVJEZU9vcnlZN20zaWt0NzBac1ZMX29YUzdmUVdDTjBTWHZPemkwMTdoNXk3OWZtQnViWXF2b1hFcnFEbEx4S0o0WWNnbEFNN3RVNVdfcGpYZ29KZlNoZXZ1M2g3b3B0d2FqeGRtWnBlZW00eDdndw?oc=5",
-          "domain": "news.google.com",
-          "tier": "C"
-        },
-        {
-          "name": "TradingView",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSE9nd085RUZlRDNVWS1IQnlWV3RTNFB0dHVMcnQ0andHWmF1UkllNjg5ckhSeWdLa3lWYzFkX3VWY0tEQzFBNVJZenhGMUhIUzBBTWNBRy1GazJ2bXA1U3I4Tk5rNXFDNUY0LXh4aE9ZcktHYWpibzgzRW1YMXhOWnFGTTc3MmlMSWhnOFRRaVE2OW9wcmVVeDdTOVFMMVpVV19oa1JDb0ctOVZxY1hwa3BmbEdSa3dTb1BXaEZYT1h0Zw?oc=5",
-          "domain": "tradingview.publisher",
-          "tier": "C"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-08T13:00:22+00:00",
-      "trace": [
-        "tier C (+10)",
-        "2 independent outlets (+12)",
-        "corroborated by 2 independent outlets",
-        "importance 3/5 from gemini-3.5-flash-lite",
-        "blend 43 = trust 22 / interest 50 / corrob 50"
-      ],
-      "reject_reason": "1 claim(s) not supported by the source text"
-    },
-    {
-      "cluster_key": "c9152ac3da42a35f",
-      "title": "Union Cabinet likely to discuss passage of Sagarmala 2.0 with outlay of about ₹9,000 crore",
-      "category": "india_world",
-      "one_liner": "The Union Cabinet is set to discuss Sagarmala Phase 2 with a ₹9,000 crore outlay to boost port modernization and coastal shipping.",
-      "tags": [
-        "india",
-        "markets",
-        "policy",
-        "political"
-      ],
-      "summary": "The Union Cabinet is expected to consider the second phase of the Sagarmala Programme, involving an outlay of approximately ₹9,000 crore across a ten-year period from FY 2026-27 to FY 2035-36. The program focuses on modernizing existing ports, constructing new ones, enhancing rail and road connectivity, and encouraging public-private investments to drive logistics efficiency. The initiative aims to reduce transportation costs and promote coastal shipping and inland waterways. Since the first phase launched in March 2015, the program has undertaken around 845 projects totaling ₹6.06 lakh crore.",
-      "key_facts": [
-        "Outlay: Approximately ₹9,000 crore",
-        "Duration: FY 2026-27 to FY 2035-36 (10 years)",
-        "Phase 1 total projects: 845 projects totaling ₹6.06 lakh crore"
-      ],
-      "bottom_line": "Sagarmala Phase 2 aims to commit ₹9,000 crore over a decade to improve logistics efficiency and port infrastructure across India.",
-      "claims": [
-        {
-          "text": "The Union Cabinet is likely to discuss the passage of the second phase of the Sagarmala Programme for a period of ten years -- from FY 2026-27 to FY 2035-36 -- with an outlay of approximately ₹9,000 crore, according to an internal memo seen by The Hindu.",
-          "support_span": "The Union Cabinet is likely to discuss the passage of the second phase of the Sagarmala Programme for a period of ten years -- from FY 2026-27 to FY 2035-36 -- with an outlay of approximately ₹9,000 crore, according to an internal memo seen by The Hindu.",
-          "status": "contradicted"
-        },
-        {
-          "text": "Since the approval of the first phase in March 2015, the Sagarmala programme has undertaken about 845 projects, totalling ₹6.06 lakh crore.",
-          "support_span": "Since the approval of the first phase in March 2015, the Sagarmala programme has undertaken about 845 projects, totalling ₹6.06 lakh crore.",
-          "status": "entailed"
-        }
-      ],
-      "trust_score": 25,
-      "interest_score": 25,
-      "corroboration": 1,
-      "blend": 25.0,
-      "is_new": true,
-      "summary_source": "model",
-      "alt_keys": [
-        "c9152ac3da42a35f"
-      ],
-      "critical_signal": "",
-      "priority": "minor",
-      "verdict": "rejected",
-      "sources": [
-        {
-          "name": "The Hindu National",
-          "url": "https://www.thehindu.com/business/Industry/union-cabinet-sagarmala-programme-2-0-updates-on-december-9-2026/article71794219.ece",
-          "domain": "thehindu.com",
-          "tier": "B"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-09T06:36:07+00:00",
-      "trace": [
-        "tier B (+25)",
-        "single outlet, established publication (tier B)",
-        "importance 2/5 from gemini-3.5-flash-lite",
-        "blend 25 = trust 25 / interest 25 / corrob 25"
-      ],
-      "reject_reason": "1 claim(s) not supported by the source text"
-    },
-    {
-      "cluster_key": "36082c5d4a491883",
-      "title": "Beyond Scalar Fitness: Counterfactual Feedback for LLM-Driven Automated Heuristic Design",
-      "category": "tech_ai",
-      "one_liner": "CF-AHD uses lightweight counterfactual feedback instead of scalar fitness to improve sample efficiency in LLM-driven heuristic design.",
-      "tags": [
-        "ai",
-        "howto",
-        "llm",
-        "research",
-        "tool"
-      ],
-      "summary": "Researchers proposed CF-AHD, a counterfactual-feedback evolutionary framework for LLM-driven automated heuristic design (LLM-AHD) in combinatorial optimization. Traditional LLM-AHD frameworks rely on instance-level scalar fitness, obscuring which local decisions cause optimality gaps, while deep reinforcement learning teachers incur high training overhead. CF-AHD applies lightweight counterfactual interventions on a handful of offline reference solutions by locally overriding candidate decisions to measure true objective improvements. By filtering high-gain divergences, CF-AHD guides language models to formulate scale-invariant hypotheses, achieving over 2.5x higher sample efficiency and outperforming standard baselines across Job Shop Scheduling, Capacitated Vehicle Routing, and Bin Packing.",
-      "key_facts": [
-        "Sample efficiency gain: Over 2.5x higher",
-        "Evaluated benchmarks: JSSP, CVRPLib X, 1D Online Bin Packing"
-      ],
-      "bottom_line": "Counterfactual interventions provide granular local feedback that significantly boosts the sample efficiency and performance of LLM-driven automated heuristic design.",
-      "claims": [
-        {
-          "text": "Targeting the practical setting of few-shot, low-cost offline demonstrations, we propose CF-AHD, a counterfactual-feedback evolutionary framework.",
-          "support_span": "Targeting the practical setting of few-shot, low-cost offline demonstrations, we propose CF-AHD, a counterfactual-feedback evolutionary framework.",
-          "status": "entailed"
-        },
-        {
-          "text": "Across Job Shop Scheduling (JSSP), Capacitated Vehicle Routing (including real-world CVRPLib X), and 1D Online Bin Packing (3D-OOD), CF-AHD consistently outperforms fixed-budget EoH, ReEvo, and standard LACE in fewer rounds while achieving over $2.5\times$ higher sample efficiency.",
-          "support_span": "Across Job Shop Scheduling (JSSP), Capacitated Vehicle Routing (including real-world CVRPLib X), and 1D Online Bin Packing (3D-OOD), CF-AHD consistently outperforms fixed-budget EoH, ReEvo, and standard LACE in fewer rounds while achieving over $2.5\times$ higher sample efficiency.",
+          "text": "On 132 held-out best-of-three (BO3) series, cross-episode orchestration over the heterogeneous pool reaches a 92.05% score and 91.67% series win rate---a 9.85 percentage-point gain over the strongest fixed baseline (\\chi^2=7.579, p<0.01).",
+          "support_span": "On 132 held-out best-of-three (BO3) series, cross-episode orchestration over the heterogeneous pool reaches a 92.05% score and 91.67% series win rate---a 9.85 percentage-point gain over the strongest fixed baseline ($\\chi^2=7.579, p<0.01$).",
           "status": "contradicted"
         }
       ],
@@ -1266,7 +986,7 @@
       "is_new": true,
       "summary_source": "model",
       "alt_keys": [
-        "36082c5d4a491883"
+        "2a6f8e49128230fb"
       ],
       "critical_signal": "",
       "priority": "important",
@@ -1274,19 +994,20 @@
       "sources": [
         {
           "name": "arXiv cs.AI",
-          "url": "https://arxiv.org/abs/2612.11831",
+          "url": "https://arxiv.org/abs/2612.14393",
           "domain": "arxiv.org",
           "tier": "A"
         }
       ],
       "primary_links": [
-        "https://arxiv.org/abs/2612.11831"
+        "https://arxiv.org/abs/2612.14393"
       ],
-      "published": "2026-12-09T05:00:00+00:00",
+      "published": "2026-12-10T05:00:00+00:00",
       "trace": [
         "tier A (+40)",
         "primary source anchor (+30)",
         "verified: primary source artifact",
+        "summary: the article's opening sentences, not model-written and not fact-checked",
         "importance 3/5 from gemini-3.5-flash-lite",
         "blend 48 = trust 70 / interest 50 / corrob 25"
       ],
@@ -1343,143 +1064,20 @@
       "trace": [
         "tier C (+10)",
         "single tier-C source — treat with caution",
-        "importance 2/5 from gemini-3.5-flash-lite",
+        "importance 2/5 from cache",
         "blend 21 = trust 10 / interest 25 / corrob 25"
       ],
       "reject_reason": "1 claim(s) not supported by the source text"
     },
     {
-      "cluster_key": "133b5871cb9fea9e",
-      "title": "French right-winger Lisnard shakes up presidential race and challenges front-runners",
-      "category": "india_world",
-      "one_liner": "Cannes mayor David Lisnard's surge in French presidential polls disrupts the political landscape, putting a right-wing fiscal liberal neck-and-neck with Marine Le Pen.",
-      "tags": [
-        "policy",
-        "political",
-        "threat-intel"
-      ],
-      "summary": "David Lisnard, the 57-year-old mayor of Cannes and a right-wing small-state liberal, has emerged as a major contender in the French presidential race, challenging the expected duopoly of Marine Le Pen and Jean-Luc Mélenchon. Utilizing a digital social media campaign under the slogan 'Il se passe quelque chose', Lisnard built his party Nouvelle Energie to over 100,000 members and capitalized on a wide-open political center-right. Recent polling from Ipsos and Odoxa has placed Lisnard neck-and-neck with Le Pen, with some polls even predicting he would defeat her in a runoff. Lisnard now faces intense national scrutiny as he prepares for a major television interview and a large campaign rally in Lyon.",
-      "key_facts": [
-        "Candidate age: 57",
-        "Party name: Nouvelle Energie",
-        "Polling figures: 53% to 47% in Odoxa poll"
-      ],
-      "bottom_line": "A breakthrough campaign by conservative mayor David Lisnard has upended the French presidential race, challenging populist front-runners with a small-state liberal platform.",
-      "claims": [
-        {
-          "text": "David Lisnard, mayor of Cannes, has entered the electoral stage challenging the predicted duopoly of hard right and hard left in the French presidency race.",
-          "support_span": "David Lisnard, the 57-year-old mayor of the Riviera town of Cannes, is a right-wing small-state \"liberal\" – a political species traditionally regarded as an endangered minority in big-state France. And yet a gap in the market and canny footwork have suddenly propelled him into the headlines",
-          "status": "contradicted"
-        },
-        {
-          "text": "An Odoxa poll predicted that Lisnard would beat Marine Le Pen by 53% to 47%.",
-          "support_span": "A second poll by Odoxa on Tuesday went further – for the first time predicting that Lisnard would beat Le Pen, by 53% to 47%.",
-          "status": "entailed"
-        }
-      ],
-      "trust_score": 40,
-      "interest_score": 50,
-      "corroboration": 1,
-      "blend": 40.0,
-      "is_new": true,
-      "summary_source": "model",
-      "alt_keys": [
-        "133b5871cb9fea9e"
-      ],
-      "critical_signal": "",
-      "priority": "important",
-      "verdict": "rejected",
-      "sources": [
-        {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cr930x87qz7go?at_medium=RSS&at_campaign=rss",
-          "domain": "bbc.co.uk",
-          "tier": "A"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-08T15:16:32+00:00",
-      "trace": [
-        "tier A (+40)",
-        "single outlet, established publication (tier A)",
-        "importance 3/5 from gemini-3.5-flash-lite",
-        "blend 40 = trust 40 / interest 50 / corrob 25"
-      ],
-      "reject_reason": "1 claim(s) not supported by the source text"
-    },
-    {
-      "cluster_key": "04cd69e36341112a",
-      "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
-      "category": "tech_ai",
-      "one_liner": "Ask Advisor in Google Analytics uses Gemini to provide conversational diagnosis and year-end performance reviews for web properties.",
-      "tags": [
-        "agents",
-        "ai",
-        "llm",
-        "privacy",
-        "tool"
-      ],
-      "summary": "Google has introduced Ask Advisor in Google Analytics, an agentic and conversational tool powered by Gemini capabilities designed for year-end performance reviews. The feature allows marketers to query data by month, analyze conversion rates, and diagnose changes rather than just receiving raw metrics. Users can ask follow-up questions to understand drop-off points during peak shopping periods or get guidance on creating audiences and tracking data streams. The feature is currently available in beta for English-language properties in Google Analytics.",
-      "key_facts": [
-        "Product: Ask Advisor in Google Analytics",
-        "Underlying tech: Gemini capabilities",
-        "Availability: Beta for English-language properties"
-      ],
-      "bottom_line": "Google Analytics now includes an agentic Gemini-powered tool that diagnoses marketing conversion changes through conversational prompts.",
-      "claims": [
-        {
-          "text": "Ask Advisor in Google Analytics is an agentic, conversational experience built with Gemini capabilities -- a year end review partner that helps uncover clear learnings and insights.",
-          "support_span": "Ask Advisor in Google Analytics is an agentic, conversational experience built with Gemini capabilities -- a year end review partner that helps uncover clear learnings and insights.",
-          "status": "contradicted"
-        },
-        {
-          "text": "Ask Advisor is available in beta in Google Analytics for English-language properties.",
-          "support_span": "Ask Advisor is available in beta in Google Analytics for English-language properties.",
-          "status": "entailed"
-        }
-      ],
-      "trust_score": 70,
-      "interest_score": 25,
-      "corroboration": 1,
-      "blend": 36.2,
-      "is_new": true,
-      "summary_source": "model",
-      "alt_keys": [
-        "04cd69e36341112a"
-      ],
-      "critical_signal": "",
-      "priority": "minor",
-      "verdict": "rejected",
-      "sources": [
-        {
-          "name": "Google AI Blog",
-          "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
-          "domain": "blog.google",
-          "tier": "A"
-        }
-      ],
-      "primary_links": [
-        "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/"
-      ],
-      "published": "2026-12-08T17:00:00+00:00",
-      "trace": [
-        "tier A (+40)",
-        "primary source anchor (+30)",
-        "verified: primary source artifact",
-        "importance 2/5 from gemini-3.5-flash-lite",
-        "blend 36 = trust 70 / interest 25 / corrob 25"
-      ],
-      "reject_reason": "1 claim(s) not supported by the source text"
-    },
-    {
-      "cluster_key": "7e0ad2b74bf29208",
-      "title": "The AI cyber situation has been more orderly than the nightmare scenarios.",
+      "cluster_key": "b81ed20fa8c0cafa",
+      "title": "\"You run it locally on some computer that's always on and connected to the internet.",
       "category": "tech_ai",
       "one_liner": "",
       "tags": [
-        "ai"
+        "windows"
       ],
-      "summary": "Post Ethan Mollick emollick.bsky.social did:plc:flxq4uyjfotciovpw3x3fxnu The AI cyber situation has been more orderly than the nightmare scenarios. Anthropic making a big deal of Mythos galvanized government action. Cyber work with closed models seems to have mitigated risk. Now the crypto announcement before any harm done.",
+      "summary": "Post Simon Willison simonwillison.net did:plc:kft6lu4trxowqmter2b6vg6z \"You run it locally on some computer that's always on and connected to the internet. It's designed to connect to from all your devices over something like Tailscale.\" I'm very optimistic about this pattern of personal software [contains quote post or other embedded content] 2026-12-05T02:53:48.141Z",
       "key_facts": [],
       "bottom_line": "",
       "claims": [],
@@ -1490,223 +1088,156 @@
       "is_new": false,
       "summary_source": "extract",
       "alt_keys": [
-        "7e0ad2b74bf29208"
+        "b81ed20fa8c0cafa"
       ],
       "critical_signal": "",
       "priority": "minor",
       "verdict": "rejected",
       "sources": [
         {
-          "name": "Ethan Mollick",
-          "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3qnyvlccs26",
+          "name": "Simon Willison",
+          "url": "https://bsky.app/profile/simonwillison.net/post/3n3vch2cafc27",
           "domain": "bsky.app",
           "tier": "C"
         }
       ],
       "primary_links": [],
-      "published": "2026-12-03T06:37:19.007000+00:00",
+      "published": "2026-12-05T02:53:47.505000+00:00",
       "trace": [
         "summary: the article's opening sentences, not model-written and not fact-checked"
       ],
-      "reject_reason": "published 2026-12-03 — outside lookback window"
+      "reject_reason": "published 2026-12-05 — outside lookback window"
     },
     {
-      "cluster_key": "a60b0e34a163e075",
-      "title": "Three stocks that meet some of Benjamin Graham’s value investing criteria",
-      "category": "markets",
-      "one_liner": "Analyze how GE Shipping, PTC India, and Infosys align with Benjamin Graham's financial health and earnings consistency criteria.",
+      "cluster_key": "66767984690ef096",
+      "title": "Karnataka Congress Tables Bill To Scrap Anti-Conversion Law: What Will Change",
+      "category": "india_world",
+      "one_liner": "Karnataka Congress tables legislation to formally repeal the state's anti-conversion law.",
       "tags": [
-        "ai",
         "india",
-        "markets",
-        "political",
-        "tool"
+        "political"
       ],
-      "summary": "Evaluating selected Indian stocks against Benjamin Graham's value investing criteria highlights three major firms. GE Shipping, India's largest shipping and oilfield services provider, maintains a solid order book with strong historical profitability and an interim dividend of ₹14.4 per share. PTC India, a key public-private electricity trading company, saw trading volumes grow over 18% in the first half of FY27 while securing major solar power purchase agreements. Infosys reported Q2 revenue growth with AI revenue standing at 10.5% of total revenue and large deals reaching $5.2 billion.",
-      "key_facts": [
-        "PTC India traded volume growth: >18% to 58.25 bn units",
-        "Infosys AI revenue: 10.5% of total revenue",
-        "Infosys large deals: $5.2 bn"
-      ],
-      "bottom_line": "GE Shipping, PTC India, and Infosys demonstrate strong financial indicators and deal pipelines aligning with select value investing parameters.",
+      "summary": "The Karnataka Congress government has tabled a bill in the state legislature aimed at officially scraping the existing anti-conversion law. The legislative move follows debates questioning the differential legal treatment applied between religious conversions and reconversions.",
+      "key_facts": [],
+      "bottom_line": "Shifts in state legislative power frequently result in the repeal of controversial social policies like anti-conversion laws.",
       "claims": [
         {
-          "text": "PTC India is one of India's leading electricity trading companies.",
-          "support_span": "PTC India is one of India's leading electricity trading companies.",
-          "status": "entailed"
-        },
-        {
-          "text": "Infosys's Q2 revenue growth was 1.5% YoY and 1.2% sequentially in constant currency terms.",
-          "support_span": "Infosys's Q2 revenue growth was 1.5% YoY and 1.2% sequentially in constant currency terms.",
+          "text": "Karnataka Congress Tables Bill To Scrap Anti-Conversion Law: What Will Change",
+          "support_span": "Karnataka Congress Tables Bill To Scrap Anti-Conversion Law: What Will Change",
           "status": "contradicted"
         }
       ],
-      "trust_score": 25,
+      "trust_score": 37,
       "interest_score": 25,
-      "corroboration": 1,
-      "blend": 25.0,
+      "corroboration": 2,
+      "blend": 35.5,
       "is_new": true,
       "summary_source": "model",
       "alt_keys": [
-        "a60b0e34a163e075"
+        "66767984690ef096",
+        "b2a87f0cdf78a9a1"
       ],
       "critical_signal": "",
       "priority": "minor",
       "verdict": "rejected",
       "sources": [
         {
-          "name": "Livemint Markets",
-          "url": "https://www.livemint.com/market/stock-market-news/three-stocks-that-meet-some-of-benjamin-graham-s-value-investing-criteria-11796651453153.html",
-          "domain": "livemint.com",
+          "name": "NDTV India",
+          "url": "https://www.ndtv.com/india-news/karnataka-congress-tables-bill-to-scrap-anti-conversion-law-what-will-change-12444241#publisher=newsstand",
+          "domain": "ndtv.com",
+          "tier": "B"
+        },
+        {
+          "name": "The Hindu National",
+          "url": "https://www.thehindu.com/news/national/kerala/what-is-sidharthan-anti-ragging-bill-explained/article71791524.ece",
+          "domain": "thehindu.com",
           "tier": "B"
         }
       ],
       "primary_links": [],
-      "published": "2026-12-09T01:00:44+00:00",
+      "published": "2026-12-10T06:19:10+00:00",
       "trace": [
         "tier B (+25)",
-        "single outlet, established publication (tier B)",
+        "2 independent outlets (+12)",
+        "corroborated by 2 independent outlets",
         "importance 2/5 from gemini-3.5-flash-lite",
-        "blend 25 = trust 25 / interest 25 / corrob 25"
+        "blend 36 = trust 37 / interest 25 / corrob 50"
       ],
       "reject_reason": "1 claim(s) not supported by the source text"
     },
     {
-      "cluster_key": "68eaf2d5c550b330",
-      "title": "EL4CTEO/rust-blender-mcp — Blender MCP, in Rust. 20x faster tool calls.",
-      "category": "tech_ai",
-      "one_liner": "",
-      "tags": [
-        "agents",
-        "linux",
-        "llm",
-        "opensource",
-        "tool",
-        "windows"
-      ],
-      "summary": "21 typed tools for modelling, materials, UVs, baking, animation, rendering and export, so the model rarely has to write Python. batch runs up to 200 of them in one round trip, all or nothing. Every change is a transaction: one undo step, a diff of the scene in the reply, and a rollback if it fails. It renders: any pass, several cameras or saved viewpoints into one folder, in the background with progress and cancel, and every output checked before it counts. It can see: one image with labelled angles, the camera, the viewport, wireframe, clay, face orientation, material or UV diagnostics, a zoomed crop, a texture, or a difference between two images.",
-      "key_facts": [],
-      "bottom_line": "",
-      "claims": [],
-      "trust_score": 0,
-      "interest_score": 0,
-      "corroboration": 1,
-      "blend": 0.0,
-      "is_new": false,
-      "summary_source": "extract",
-      "alt_keys": [
-        "68eaf2d5c550b330"
-      ],
-      "critical_signal": "",
-      "priority": "minor",
-      "verdict": "rejected",
-      "sources": [
-        {
-          "name": "GitHub (new)",
-          "url": "https://github.com/EL4CTEO/rust-blender-mcp",
-          "domain": "github.com",
-          "tier": "C"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-03T19:33:16+00:00",
-      "trace": [
-        "summary: the article's opening sentences, not model-written and not fact-checked"
-      ],
-      "reject_reason": "published 2026-12-03 — outside lookback window"
-    },
-    {
-      "cluster_key": "116a76aaff446e4d",
-      "title": "The inventors of Groove Thing literally want the music inside of you...",
-      "category": "cyber_attacks",
-      "one_liner": "",
-      "tags": [],
-      "summary": "Post 404 Media 404media.co did:plc:vcepp6trx4vpe5ourxso4tjl The inventors of Groove Thing literally want the music inside of you...",
-      "key_facts": [],
-      "bottom_line": "",
-      "claims": [],
-      "trust_score": 0,
-      "interest_score": 0,
-      "corroboration": 1,
-      "blend": 0.0,
-      "is_new": false,
-      "summary_source": "extract",
-      "alt_keys": [
-        "116a76aaff446e4d"
-      ],
-      "critical_signal": "",
-      "priority": "minor",
-      "verdict": "rejected",
-      "sources": [
-        {
-          "name": "404 Media",
-          "url": "https://bsky.app/profile/404media.co/post/3n3u2djlzw22p",
-          "domain": "bsky.app",
-          "tier": "C"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-04T14:55:59.664000+00:00",
-      "trace": [
-        "summary: the article's opening sentences, not model-written and not fact-checked"
-      ],
-      "reject_reason": "published 2026-12-04 — outside lookback window"
-    },
-    {
-      "cluster_key": "2f025e77b0f6a377",
-      "title": "White House uses $300m in settlement funds for Trump's DC projects",
+      "cluster_key": "06881e771562f7cd",
+      "title": "Inter-state cyber fraud syndicate busted in Delhi, Bihar; 10 arrested",
       "category": "india_world",
-      "one_liner": "The Trump administration is using settlement funds from companies like TikTok to bypass Congress and fund DC beautification projects.",
+      "one_liner": "Delhi Police busts an inter-state cyber fraud syndicate operating mule accounts and impersonating solar and land officials, arresting 10.",
       "tags": [
-        "policy",
-        "political",
-        "privacy"
+        "incident",
+        "india",
+        "research"
       ],
-      "summary": "The Trump administration has utilized over $300 million in legal settlement funds, including a $400 million TikTok privacy settlement, to finance large-scale beautification projects in Washington DC. These projects, which include a new White House ballroom and a 'Triumphal Arch,' are being executed outside the standard congressional appropriations process. While the administration maintains the spending is legal, legal ethics experts have criticized the move as unprecedented.",
+      "summary": "Delhi Police has arrested ten members of an inter-state cyber fraud syndicate operating across Delhi and Bihar that cheated victims by impersonating representatives of solar energy companies, cement firms, and land mutation officers. The accused contacted victims via phone calls and messages to offer fraudulent dealership opportunities, solar panel installations, and land mutation assistance, directing them to transfer money into mule bank accounts. Investigation of a suspicious bank account in Delhi linked to ten cyber fraud complaints led officers to raid a location in Badli, arresting seven suspects, while two additional members were apprehended in Bihar's Nawada district. Police recovered fourteen mobile phones, a laptop, and five debit cards, and found that several syndicate members had manipulated their Aadhaar address details to open multiple fraudulent bank accounts.",
       "key_facts": [
-        "Settlement funds used: $300M",
-        "TikTok settlement: $400M"
+        "Arrests: 10 suspects",
+        "Locations: Delhi and Bihar",
+        "Recovered items: 14 mobile phones, 1 laptop, 5 debit cards",
+        "Linked NCRP complaints: 12"
       ],
-      "bottom_line": "The use of settlement funds for executive-led projects sets a controversial precedent for bypassing congressional oversight of federal spending.",
+      "bottom_line": "Inter-state cyber fraud syndicates utilizing manipulated Aadhaar details to open mule accounts for fake solar and land services can be dismantled through rigorous financial transaction tracing.",
       "claims": [
         {
-          "text": "The Trump administration has used over $300m (£230m) in legal settlement payments to help fund Donald Trump's large-scale \"beautification\" projects in Washington DC.",
-          "support_span": "The Trump administration has used over $300m (£230m) in legal settlement payments to help fund Donald Trump's large-scale \"beautification\" projects in Washington DC.",
+          "text": "Delhi Police has busted an inter-state cyber fraud syndicate allegedly involved in cheating people by impersonating representatives of solar energy companies and cement companies and land mutation officers, arresting 10 members from Delhi and Bihar, an official said on Thursday (December 10, 2026).",
+          "support_span": "Delhi Police has busted an inter-state cyber fraud syndicate allegedly involved in cheating people by impersonating representatives of solar energy companies and cement companies and land mutation officers, arresting 10 members from Delhi and Bihar, an official said on Thursday (December 10, 2026).",
           "status": "contradicted"
         },
         {
-          "text": "Among the sources of funds was TikTok, which agreed in August to pay $400m to settle a lawsuit alleging it violated children's privacy.",
-          "support_span": "Among the sources of funds was TikTok, which agreed in August to pay $400m to settle a lawsuit alleging it violated children's privacy.",
+          "text": "\"Fourteen mobile phones, a laptop and five debit cards have been recovered from the accused,\" a senior police officer said.",
+          "support_span": "\"Fourteen mobile phones, a laptop and five debit cards have been recovered from the accused,\" a senior police officer said.",
           "status": "entailed"
         }
       ],
-      "trust_score": 40,
+      "trust_score": 49,
       "interest_score": 75,
-      "corroboration": 1,
-      "blend": 51.2,
+      "corroboration": 3,
+      "blend": 68.5,
       "is_new": true,
       "summary_source": "model",
       "alt_keys": [
-        "2f025e77b0f6a377"
+        "06881e771562f7cd",
+        "28a0d2a7b2b11db9",
+        "e1c421dd0d9823be"
       ],
       "critical_signal": "",
       "priority": "important",
       "verdict": "rejected",
       "sources": [
         {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cwj05vd72g18o?at_medium=RSS&at_campaign=rss",
-          "domain": "bbc.co.uk",
-          "tier": "A"
+          "name": "The Hindu National",
+          "url": "https://www.thehindu.com/news/cities/Delhi/inter-state-cyber-fraud-syndicate-busted-in-delhi-bihar-10-arrested/article71798999.ece",
+          "domain": "thehindu.com",
+          "tier": "B"
+        },
+        {
+          "name": "CTI Now",
+          "url": "https://www.hindustantimes.com/india-news/interstate-cyber-fraud-syndicate-busted-in-delhi-bihar-10-arrested-101796891074309.html",
+          "domain": "hindustantimes.com",
+          "tier": "C"
+        },
+        {
+          "name": "CTI Now",
+          "url": "https://www.rediff.com/news/report/inter-state-cyber-fraud-syndicate-busted-in-delhi-bihar-10-arrested/20261210.htm",
+          "domain": "rediff.com",
+          "tier": "C"
         }
       ],
       "primary_links": [],
-      "published": "2026-12-07T20:59:09+00:00",
+      "published": "2026-12-10T08:44:13+00:00",
       "trace": [
-        "tier A (+40)",
-        "single outlet, established publication (tier A)",
-        "importance 4/5 from cache",
-        "blend 51 = trust 40 / interest 75 / corrob 25"
+        "tier B (+25)",
+        "3 independent outlets (+24)",
+        "verified: 3 independent outlets",
+        "importance 4/5 from gemini-3.5-flash-lite",
+        "blend 68 = trust 49 / interest 75 / corrob 75",
+        "demoted: critical capped at 5"
       ],
       "reject_reason": "1 claim(s) not supported by the source text"
     },
@@ -1764,127 +1295,8 @@
       "trace": [
         "tier B (+25)",
         "single outlet, established publication (tier B)",
-        "importance 4/5 from gemini-3.1-flash-lite",
+        "importance 4/5 from cache",
         "blend 48 = trust 25 / interest 75 / corrob 25"
-      ],
-      "reject_reason": "1 claim(s) not supported by the source text"
-    },
-    {
-      "cluster_key": "8134f5b43b050265",
-      "title": "Perundurai’s political shifts: a lookback at previous byelections",
-      "category": "india_world",
-      "one_liner": "A historical lookback at Perundurai's past byelections shows that ruling-party backed candidates have consistently won all prior contests in the constituency.",
-      "tags": [
-        "india",
-        "political",
-        "threat-intel"
-      ],
-      "summary": "The Perundurai Assembly constituency in Tamil Nadu, which is anticipated to face an upcoming byelection, has historically held three byelections since 1952, specifically in 1969, 1970, and 1994. On every historical occasion, the candidate backed by the ruling party emerged victorious. The maiden 1969 byelection served as an early electoral test for the DMK government led by M. Karunanidhi, who had recently succeeded C.N. Annadurai. The intense electoral contest pitted the Congress party against the DMK-led United Front, with prominent leaders from both sides campaigning vigorously in the region.",
-      "key_facts": [
-        "Constituency: Perundurai",
-        "Historical byelection years: 1969, 1970, 1994"
-      ],
-      "bottom_line": "Historical precedent in Perundurai shows that ruling parties consistently win the constituency's byelections, setting a pattern for upcoming polls.",
-      "claims": [
-        {
-          "text": "The Perundurai Assembly constituency has faced byelections thrice since the first general elections in 1952, in 1969, 1970, and 1994.",
-          "support_span": "The Perundurai Assembly constituency in Tamil Nadu, which is likely to witness a byelection shortly, has faced it thrice since the first general elections in 1952. ... Formed in 1957, the constituency saw byelections in 1969, 1970, and 1994.",
-          "status": "contradicted"
-        },
-        {
-          "text": "On all three previous occasions, the candidate backed by the ruling party won the seat.",
-          "support_span": "On all three occasions, the candidate backed by the ruling party won the seat.",
-          "status": "entailed"
-        }
-      ],
-      "trust_score": 25,
-      "interest_score": 0,
-      "corroboration": 1,
-      "blend": 13.8,
-      "is_new": true,
-      "summary_source": "model",
-      "alt_keys": [
-        "8134f5b43b050265"
-      ],
-      "critical_signal": "",
-      "priority": "minor",
-      "verdict": "rejected",
-      "sources": [
-        {
-          "name": "The Hindu National",
-          "url": "https://www.thehindu.com/news/national/tamil-nadu/perundurais-political-shifts-a-lookback-at-previous-byelections/article71790291.ece",
-          "domain": "thehindu.com",
-          "tier": "B"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-09T04:30:07+00:00",
-      "trace": [
-        "tier B (+25)",
-        "single outlet, established publication (tier B)",
-        "importance 1/5 from gemini-3.5-flash-lite",
-        "blend 14 = trust 25 / interest 0 / corrob 25"
-      ],
-      "reject_reason": "1 claim(s) not supported by the source text"
-    },
-    {
-      "cluster_key": "55e667c252598f98",
-      "title": "Concept raises $18M to teach AI agents how to be good coworkers",
-      "category": "tech_ai",
-      "one_liner": "Concept is tackling the 'coworker gap' in enterprise AI by creating agents that require formal onboarding and alignment training.",
-      "tags": [
-        "agents",
-        "ai",
-        "hardware",
-        "howto",
-        "llm",
-        "tool"
-      ],
-      "summary": "Concept, an applied AI research company, has emerged from stealth with $18 million in seed funding to develop 'Operator,' an AI agent designed to function as a productive coworker. Unlike plug-and-play agents, Operator requires a formal onboarding process, including a job description and access to internal tools, to align with company goals. The startup focuses on communication skills and context-awareness to bridge the gap between AI capabilities and enterprise utility. The funding will be used to expand the deployment of Operator across early-stage startups.",
-      "key_facts": [
-        "Funding: $18M seed",
-        "Lead investor: Andreessen Horowitz"
-      ],
-      "bottom_line": "The next phase of enterprise AI is shifting from generic task automation to role-specific agents that require structured onboarding to be effective in a business context.",
-      "claims": [
-        {
-          "text": "Concept emerged from stealth on Tuesday with $18 million in seed funding.",
-          "support_span": "Concept emerged from stealth on Tuesday with $18 million in seed funding.",
-          "status": "contradicted"
-        },
-        {
-          "text": "Operator requires a full onboarding process, similar to what you would provide to a new employee.",
-          "support_span": "Operator requires a full onboarding process, similar to what you would provide to a new employee.",
-          "status": "entailed"
-        }
-      ],
-      "trust_score": 25,
-      "interest_score": 50,
-      "corroboration": 1,
-      "blend": 36.2,
-      "is_new": true,
-      "summary_source": "model",
-      "alt_keys": [
-        "55e667c252598f98"
-      ],
-      "critical_signal": "",
-      "priority": "minor",
-      "verdict": "rejected",
-      "sources": [
-        {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
-          "domain": "techcrunch.com",
-          "tier": "B"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-08T20:32:13+00:00",
-      "trace": [
-        "tier B (+25)",
-        "single outlet, established publication (tier B)",
-        "importance 3/5 from gemini-3.1-flash-lite",
-        "blend 36 = trust 25 / interest 50 / corrob 25"
       ],
       "reject_reason": "1 claim(s) not supported by the source text"
     },
@@ -1988,129 +1400,6 @@
         "single outlet, established publication (tier A)",
         "importance 4/5 from cache",
         "blend 51 = trust 40 / interest 75 / corrob 25"
-      ],
-      "reject_reason": "1 claim(s) not supported by the source text"
-    },
-    {
-      "cluster_key": "13c17ae9fe60ac96",
-      "title": "Stock recommendations for 9 December from MarketSmith India",
-      "category": "markets",
-      "one_liner": "Indian indices closed flat on Tuesday amidst market caution ahead of the U.S. Federal Reserve's rate decision.",
-      "tags": [
-        "dfir",
-        "india",
-        "markets",
-        "research"
-      ],
-      "summary": "Indian equities finished a volatile trading session virtually unchanged on Tuesday as profit-taking eroded morning gains ahead of the U.S. Federal Reserve's anticipated rate decision. The Nifty 50 inched up 0.05% to close at 25,935.35, while the Sensex slipped 0.08% to 84,406.94, supported by gains in Consumer Durables, Realty, and Auto sectors. MarketSmith India issued buy recommendations for Marine Electricals and Galaxy Surfactants, citing strong technical breakouts and order pipelines.",
-      "key_facts": [
-        "Nifty 50 close: 25,935.35",
-        "Sensex close: 84,406.94",
-        "Rupee rate: 92.53 per dollar"
-      ],
-      "bottom_line": "Markets remain range-bound as investors await global monetary cues and balance near-term profit-taking.",
-      "claims": [
-        {
-          "text": "Indian equities ended a volatile session almost flat on Tuesday, as profit-taking at higher levels and caution ahead of the U.S. Federal Reserve's policy decision erased most of the morning gains.",
-          "support_span": "Indian equities ended a volatile session almost flat on Tuesday, as profit-taking at higher levels and caution ahead of the U.S. Federal Reserve's policy decision erased most of the morning gains.",
-          "status": "entailed"
-        },
-        {
-          "text": "Nifty 50 rose to an intraday high of 26,142.05 but gave up about 200 points from there to close just 14.15 points, or 0.05%, higher at 25,935.35...",
-          "support_span": "Nifty 50 rose to an intraday high of 26,142.05 but gave up about 200 points from there to close just 14.15 points, or 0.05%, higher at 25,935.35...",
-          "status": "contradicted"
-        }
-      ],
-      "trust_score": 25,
-      "interest_score": 50,
-      "corroboration": 1,
-      "blend": 36.2,
-      "is_new": true,
-      "summary_source": "model",
-      "alt_keys": [
-        "13c17ae9fe60ac96"
-      ],
-      "critical_signal": "",
-      "priority": "minor",
-      "verdict": "rejected",
-      "sources": [
-        {
-          "name": "Livemint Markets",
-          "url": "https://www.livemint.com/market/stock-market-news/stock-recommendations-for-9-december-from-marketsmith-india-11796736467729.html",
-          "domain": "livemint.com",
-          "tier": "B"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-09T01:30:23+00:00",
-      "trace": [
-        "tier B (+25)",
-        "single outlet, established publication (tier B)",
-        "importance 3/5 from gemini-3.5-flash-lite",
-        "blend 36 = trust 25 / interest 50 / corrob 25"
-      ],
-      "reject_reason": "1 claim(s) not supported by the source text"
-    },
-    {
-      "cluster_key": "4f797c34d820610d",
-      "title": "USN-9736-1: Docker vulnerabilities",
-      "category": "cyber_attacks",
-      "one_liner": "Critical Docker and BuildKit vulnerabilities require immediate patching to prevent container escapes and host-level compromise.",
-      "tags": [
-        "cloud",
-        "cve",
-        "exploit",
-        "linux",
-        "network",
-        "release",
-        "vulnerability"
-      ],
-      "summary": "Ubuntu has released security updates addressing multiple vulnerabilities in Docker and its BuildKit component. The flaws include privilege escalation, denial of service, and arbitrary code execution, with several issues specifically affecting Ubuntu 26.04 LTS. Attackers could exploit these vulnerabilities to escape container isolation, manipulate host files, or bypass authorization plugins. Administrators should update their Docker environments immediately to mitigate these risks.",
-      "key_facts": [
-        "CVE-2026-33747: BuildKit file path validation issue",
-        "CVE-2026-41567: Arbitrary code execution via malicious image",
-        "CVE-2026-34040: Authorization plugin bypass",
-        "Affected: Docker and BuildKit components"
-      ],
-      "bottom_line": "Update your Docker and BuildKit installations immediately to address multiple high-severity vulnerabilities including CVE-2026-41567 and CVE-2026-33747.",
-      "claims": [
-        {
-          "text": "Attackers could exploit these vulnerabilities to escape container isolation, manipulate host files, or bypass authorization plugins.",
-          "support_span": "An attacker in control of a container could possibly use these issues to create or overwrite files on the host, or cause a denial of…",
-          "status": "contradicted"
-        }
-      ],
-      "trust_score": 70,
-      "interest_score": 100,
-      "corroboration": 1,
-      "blend": 70.0,
-      "is_new": true,
-      "summary_source": "model",
-      "alt_keys": [
-        "4f797c34d820610d"
-      ],
-      "critical_signal": "",
-      "priority": "important",
-      "verdict": "rejected",
-      "sources": [
-        {
-          "name": "Ubuntu USN",
-          "url": "https://ubuntu.com/security/notices/USN-9736-1",
-          "domain": "ubuntu.com",
-          "tier": "A"
-        }
-      ],
-      "primary_links": [
-        "https://ubuntu.com/security/notices/USN-9736-1"
-      ],
-      "published": "2026-12-08T20:24:05+00:00",
-      "trace": [
-        "tier A (+40)",
-        "primary source anchor (+30)",
-        "verified: primary source artifact",
-        "importance 5/5 from gemini-3.1-flash-lite",
-        "blend 70 = trust 70 / interest 100 / corrob 25",
-        "demoted: critical capped at 5"
       ],
       "reject_reason": "1 claim(s) not supported by the source text"
     }
