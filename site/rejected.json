@@ -1,159 +1,82 @@
 {
-  "generated_at": "2026-12-10T11:35:56.132894+00:00",
+  "generated_at": "2026-12-11T12:18:13.910322+00:00",
   "items": [
     {
-      "cluster_key": "8c6bd950a44d6ea3",
-      "title": "CVE-2026-137278 - Ultimate Classified Listings <= 2.5 - Authenticated (Subscriber+) Privilege Escalation to Administrator via allow_attachment_actions() 'user_has_cap' Callback",
-      "category": "cyber_attacks",
+      "cluster_key": "ff1376f8f4e1f71b",
+      "title": "GitHub Copilot code review can now hide low-severity comments. How to set the filter, what each review costs in AI credits, and the new dependency scans",
+      "category": "cyber_tools",
       "one_liner": "",
       "tags": [
+        "agents",
+        "ai",
         "appsec",
-        "cve",
-        "exploit",
-        "vulnerability"
+        "cloud",
+        "howto",
+        "llm",
+        "release"
       ],
       "summary": "",
       "key_facts": [],
       "bottom_line": "",
       "claims": [],
-      "trust_score": 40,
-      "interest_score": 100,
+      "trust_score": 10,
+      "interest_score": 50,
       "corroboration": 1,
-      "blend": 62.5,
+      "blend": 32.5,
       "is_new": true,
       "summary_source": "model",
       "alt_keys": [
-        "8c6bd950a44d6ea3"
+        "ff1376f8f4e1f71b"
       ],
       "critical_signal": "",
       "priority": "minor",
       "verdict": "unverified",
       "sources": [
         {
-          "name": "CVEFeed High",
-          "url": "https://cvefeed.io/vuln/detail/CVE-2026-137278",
-          "domain": "cvefeed.io",
-          "tier": "A"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-10T07:18:03+00:00",
-      "trace": [
-        "tier A (+40)",
-        "single outlet, established publication (tier A)",
-        "importance 5/5 from gemini-3.5-flash-lite",
-        "blend 62 = trust 40 / interest 100 / corrob 25",
-        "demoted: critical capped at 5"
-      ],
-      "reject_reason": "1 claim(s) not supported by the source text",
-      "held_back": true
-    },
-    {
-      "cluster_key": "3010ced07bbac3f6",
-      "title": "Scientists have discovered a mysterious human lineage that lived in China 100,000 years ago and does not appear to belong to known species such as…",
-      "category": "cyber_attacks",
-      "one_liner": "",
-      "tags": [],
-      "summary": "Post 404 Media 404media.co did:plc:vcepp6trx4vpe5ourxso4tjl Scientists have discovered a mysterious human lineage that lived in China 100,000 years ago and does not appear to belong to known species such as Neanderthals, Denisovans, or our own group, Homo sapiens.",
-      "key_facts": [],
-      "bottom_line": "",
-      "claims": [],
-      "trust_score": 0,
-      "interest_score": 0,
-      "corroboration": 1,
-      "blend": 0.0,
-      "is_new": false,
-      "summary_source": "extract",
-      "alt_keys": [
-        "3010ced07bbac3f6"
-      ],
-      "critical_signal": "",
-      "priority": "minor",
-      "verdict": "unverified",
-      "sources": [
-        {
-          "name": "404 Media",
-          "url": "https://bsky.app/profile/404media.co/post/3n3y5ebxspd2q",
-          "domain": "bsky.app",
+          "name": "OpenTools",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNM19TWk93Nm1MQXFRdmY2NEllWnhyMzN3ZDY4ZUNHakptMHU4ZzhkTTRZczY0UHVtaU93TTA3alhFZjM0a0twbFdoVEw1WjA4UXl2UUpvcHJ0NW9KU1N3Q0xuMUFLS1BvenFURGducEVPVlRPaVIwd0JrZW5rclo1TFFVRXRYTkZnU01jVmNNMA?oc=5",
+          "domain": "opentools.publisher",
           "tier": "C"
         }
       ],
       "primary_links": [],
-      "published": "2026-12-06T06:00:44.448000+00:00",
+      "published": "2026-12-10T18:25:59+00:00",
       "trace": [
-        "summary: the article's opening sentences, not model-written and not fact-checked"
+        "tier C (+10)",
+        "single tier-C source — treat with caution",
+        "importance 3/5 from gemini-3.5-flash-lite",
+        "blend 32 = trust 10 / interest 50 / corrob 25"
       ],
-      "reject_reason": "published 2026-12-06 — outside lookback window",
+      "reject_reason": "2 claim(s) not supported by the source text",
       "held_back": true
     },
     {
-      "cluster_key": "9ceddafcec44602d",
-      "title": "Today's Datasette video shows the new create table / alter table / insert row / update row UI, plus how to configure foreign keys and many-to-many…",
-      "category": "tech_ai",
+      "cluster_key": "45bc9790ea47c707",
+      "title": "zero2504/unhooking-from-pre-frozen-process — Unhooking ntdll by reading clean syscall stubs from a process frozen via Job Object before usermode code…",
+      "category": "cyber_tools",
       "one_liner": "",
       "tags": [
+        "blueteam",
+        "exploit",
         "howto",
-        "windows"
-      ],
-      "summary": "Post Simon Willison simonwillison.net did:plc:kft6lu4trxowqmter2b6vg6z Today's Datasette video shows the new create table / alter table / insert row / update row UI, plus how to configure foreign keys and many-to-many relationships between tables It starts with \"uvx --pre datasette sightings.db --create --root\" - no install needed 2026-12-04T00:49:52.145Z",
-      "key_facts": [],
-      "bottom_line": "",
-      "claims": [],
-      "trust_score": 0,
-      "interest_score": 0,
-      "corroboration": 1,
-      "blend": 0.0,
-      "is_new": false,
-      "summary_source": "extract",
-      "alt_keys": [
-        "9ceddafcec44602d"
-      ],
-      "critical_signal": "",
-      "priority": "minor",
-      "verdict": "unverified",
-      "sources": [
-        {
-          "name": "Simon Willison",
-          "url": "https://bsky.app/profile/simonwillison.net/post/3n3sl2htb522o",
-          "domain": "bsky.app",
-          "tier": "C"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-04T00:49:49.948000+00:00",
-      "trace": [
-        "summary: the article's opening sentences, not model-written and not fact-checked"
-      ],
-      "reject_reason": "published 2026-12-04 — outside lookback window",
-      "held_back": true
-    },
-    {
-      "cluster_key": "9b49ccf5ef245196",
-      "title": "scarletdonorhovel/kiri-agent-extended — Extended community fork of kiri — the fast-growing open-source agent built in Rust, with extra provider…",
-      "category": "tech_ai",
-      "one_liner": "",
-      "tags": [
-        "agents",
-        "ai",
-        "identity",
         "linux",
-        "llm",
         "opensource",
+        "redteam",
         "release",
-        "windows"
+        "tool"
       ],
-      "summary": "Community edition · Windows-friendly · Built on an open-source project Extended community fork of libracoder/kiri — the fastest-growing new open-source AI agent of the season (15k+ stars in under a month), rebuilt in Rust. 🔌 Broader provider matrix — GLM, DeepSeek, Kimi and Qwen native support alongside OpenAI, Anthropic and local inference. 🧠 Memory plugins — pluggable long-term memory backends (SQLite, in-memory, or any OpenAI-compatible retrieval endpoint). 🧰 MCP everywhere — first-class Model Context Protocol client, so your tools and resources work identically in scripts and in the TUI. 🪟 Portable Windows builds — upstream focuses on macOS/Linux; this fork ships signed installers and p…",
+      "summary": "",
       "key_facts": [],
       "bottom_line": "",
       "claims": [],
-      "trust_score": 0,
-      "interest_score": 0,
+      "trust_score": 10,
+      "interest_score": 75,
       "corroboration": 1,
-      "blend": 0.0,
+      "blend": 43.8,
       "is_new": false,
-      "summary_source": "extract",
+      "summary_source": "model",
       "alt_keys": [
-        "9b49ccf5ef245196"
+        "45bc9790ea47c707"
       ],
       "critical_signal": "",
       "priority": "minor",
@@ -161,26 +84,86 @@
       "sources": [
         {
           "name": "GitHub (new)",
-          "url": "https://github.com/scarletdonorhovel/kiri-agent-extended",
+          "url": "https://github.com/zero2504/unhooking-from-pre-frozen-process",
           "domain": "github.com",
           "tier": "C"
         }
       ],
       "primary_links": [],
-      "published": "2026-12-04T00:15:53+00:00",
+      "published": "2026-12-07T12:11:27+00:00",
       "trace": [
-        "summary: the article's opening sentences, not model-written and not fact-checked"
+        "tier C (+10)",
+        "single tier-C source — treat with caution",
+        "importance 4/5 from gemini-3.1-flash-lite",
+        "blend 44 = trust 10 / interest 75 / corrob 25"
       ],
-      "reject_reason": "published 2026-12-04 — outside lookback window",
+      "reject_reason": "1 claim(s) not supported by the source text",
       "held_back": true
     },
     {
-      "cluster_key": "ec23f33f3bf425d0",
-      "title": "A pair of new studies probe the mysteries of anhydrobiosis, a state of suspended animation that allows tardigrades to endure without water for…",
-      "category": "cyber_attacks",
+      "cluster_key": "0b1772c9140605dd",
+      "title": "The Datasette JSON API (Datasette Advent Day 8)",
+      "category": "tech_ai",
       "one_liner": "",
-      "tags": [],
-      "summary": "Post 404 Media 404media.co did:plc:vcepp6trx4vpe5ourxso4tjl A pair of new studies probe the mysteries of anhydrobiosis, a state of suspended animation that allows tardigrades to endure without water for decades, or perhaps centuries.",
+      "tags": [
+        "ai"
+      ],
+      "summary": "8th December 2026 - Link Blog The Datasette JSON API (Datasette Advent Day 8). A video introduction to the Datasette 1.0 alpha JSON API, for both reading and modifying data. Data modifications require API keys, so I demonstrate the new interface for creating an API key that can take action on your behalf using all or a subset of your account's permissions. Recent articles - dbshare.town publishes SQLite databases via AT Protocol and Bluesky - 9th December 2026 - A web app for running live transcription through Cohere Transcribe 2 - 7th December 2026 - Lenny's Podcast: Coding is solved—now what do we do? 29th November 2026 - Code-driven AI illustrations are more useful than images from dedic…",
+      "key_facts": [],
+      "bottom_line": "",
+      "claims": [],
+      "trust_score": 0,
+      "interest_score": 0,
+      "corroboration": 2,
+      "blend": 0.0,
+      "is_new": false,
+      "summary_source": "extract",
+      "alt_keys": [
+        "0b1772c9140605dd",
+        "4054b79624bdd5ca",
+        "fefac0cf69fae934"
+      ],
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "unverified",
+      "sources": [
+        {
+          "name": "Simon Willison",
+          "url": "https://simonwillison.net/2026/Dec/8/the-datasette-json-api/",
+          "domain": "simonwillison.net",
+          "tier": "B"
+        },
+        {
+          "name": "Simon Willison",
+          "url": "https://bsky.app/profile/simonwillison.net/post/3n47c4wzel22z",
+          "domain": "bsky.app",
+          "tier": "C"
+        },
+        {
+          "name": "Simon Willison",
+          "url": "https://bsky.app/profile/simonwillison.net/post/3n3xjnfhork26",
+          "domain": "bsky.app",
+          "tier": "C"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-12-06T00:07:56.214000+00:00",
+      "trace": [
+        "summary: the article's opening sentences, not model-written and not fact-checked"
+      ],
+      "reject_reason": "published 2026-12-06 — outside lookback window",
+      "held_back": true
+    },
+    {
+      "cluster_key": "274ea8ffa39dd790",
+      "title": "There were two separate AI discoveries announced this week, the lattice one that was overhyped & \"weaknesses in some of the cryptography that…",
+      "category": "tech_ai",
+      "one_liner": "",
+      "tags": [
+        "ai",
+        "hardware"
+      ],
+      "summary": "Post Ethan Mollick emollick.bsky.social did:plc:flxq4uyjfotciovpw3x3fxnu There were two separate AI discoveries announced this week, the lattice one that was overhyped & \"weaknesses in some of the cryptography that protects the internet\" that caused the US government announcement The recommendation is to move migration to post-quantum cryptography in months, not years 2026-12-05T18:07:31.345Z",
       "key_facts": [],
       "bottom_line": "",
       "claims": [],
@@ -191,25 +174,25 @@
       "is_new": false,
       "summary_source": "extract",
       "alt_keys": [
-        "ec23f33f3bf425d0"
+        "274ea8ffa39dd790"
       ],
       "critical_signal": "",
       "priority": "minor",
       "verdict": "unverified",
       "sources": [
         {
-          "name": "404 Media",
-          "url": "https://bsky.app/profile/404media.co/post/3n3y2skadno26",
+          "name": "Ethan Mollick",
+          "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3wviv6m6c2d",
           "domain": "bsky.app",
           "tier": "C"
         }
       ],
       "primary_links": [],
-      "published": "2026-12-06T05:15:02.295000+00:00",
+      "published": "2026-12-05T18:07:30.085000+00:00",
       "trace": [
         "summary: the article's opening sentences, not model-written and not fact-checked"
       ],
-      "reject_reason": "published 2026-12-06 — outside lookback window",
+      "reject_reason": "published 2026-12-05 — outside lookback window",
       "held_back": true
     },
     {
@@ -292,7 +275,7 @@
       "trace": [
         "tier C (+10)",
         "single tier-C source — treat with caution",
-        "importance 5/5 from gemini-3.5-flash-lite",
+        "importance 5/5 from cache",
         "blend 55 = trust 10 / interest 100 / corrob 25"
       ],
       "reject_reason": "1 claim(s) not supported by the source text",
@@ -339,16 +322,67 @@
       "held_back": true
     },
     {
-      "cluster_key": "850280b4ee80b8ec",
-      "title": "ForceCarpenterHearth/freellmapi-hub — Community fork of FreeLLMAPI — 10 billion tokens per month across 87 free LLM providers behind one…",
+      "cluster_key": "a6ee8f75b602cf58",
+      "title": "CVE-2026-138024 (HIGH 8.7): In Eclipse Amlen versions before 1.1.1, the HTTP framer stores the `Content-Length` request header in a signe…",
+      "category": "cyber_attacks",
+      "one_liner": "",
+      "tags": [
+        "cve",
+        "exploit",
+        "vulnerability"
+      ],
+      "summary": "",
+      "key_facts": [],
+      "bottom_line": "",
+      "claims": [],
+      "trust_score": 70,
+      "interest_score": 75,
+      "corroboration": 1,
+      "blend": 58.8,
+      "is_new": true,
+      "summary_source": "model",
+      "alt_keys": [
+        "a6ee8f75b602cf58"
+      ],
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "unverified",
+      "sources": [
+        {
+          "name": "NVD",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138024",
+          "domain": "nist.gov",
+          "tier": "A"
+        }
+      ],
+      "primary_links": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-138024"
+      ],
+      "published": "2026-12-07T15:22:12.690000+00:00",
+      "trace": [
+        "tier A (+40)",
+        "primary source anchor (+30)",
+        "verified: primary source artifact",
+        "importance 4/5 from gemini-3.5-flash-lite",
+        "blend 59 = trust 70 / interest 75 / corrob 25",
+        "demoted: critical capped at 5"
+      ],
+      "reject_reason": "1 claim(s) not supported by the source text",
+      "held_back": true
+    },
+    {
+      "cluster_key": "4cf5b582a4751bdb",
+      "title": "Eas00000n/persona-loop — 把 AI 角色人设调到「像人在说话」的 skill：生成几百条样本 → agent 盲审 → 改人设 → 循环。Tune an AI character's persona until it sounds human.",
       "category": "tech_ai",
       "one_liner": "",
       "tags": [
+        "agents",
+        "ai",
         "llm",
         "opensource",
-        "windows"
+        "tool"
       ],
-      "summary": "Community edition · Windows-friendly · Built on an open-source project Community fork of tashfeenahmed/freellmapi — 10.1 billion tokens per month, 87 free LLM providers, 1,313 free model endpoints — all behind one /v1 endpoint, plus any custom OpenAI-compatible endpoint. The upstream project is a gateway you deploy yourself. FreeLLMAPI Hub turns it into a product you can run in one click: - 🖥️ Desktop server app — tray icon, start-on-boot, live request log. 🔁 Auto-recovery — providers go down constantly; the hub health-checks every provider every 30 seconds and reroutes instantly. 📊 Token dashboard — per-provider quota burn-down so you know exactly how much of your free pool is left today.",
+      "summary": "",
       "key_facts": [],
       "bottom_line": "",
       "claims": [],
@@ -359,7 +393,7 @@
       "is_new": false,
       "summary_source": "extract",
       "alt_keys": [
-        "850280b4ee80b8ec"
+        "4cf5b582a4751bdb"
       ],
       "critical_signal": "",
       "priority": "minor",
@@ -367,17 +401,17 @@
       "sources": [
         {
           "name": "GitHub (new)",
-          "url": "https://github.com/ForceCarpenterHearth/freellmapi-hub",
+          "url": "https://github.com/Eas00000n/persona-loop",
           "domain": "github.com",
           "tier": "C"
         }
       ],
       "primary_links": [],
-      "published": "2026-12-04T00:15:51+00:00",
+      "published": "2026-12-06T09:39:11+00:00",
       "trace": [
         "summary: the article's opening sentences, not model-written and not fact-checked"
       ],
-      "reject_reason": "published 2026-12-04 — outside lookback window",
+      "reject_reason": "published 2026-12-06 — outside lookback window",
       "held_back": true
     },
     {
@@ -427,58 +461,62 @@
       "held_back": true
     },
     {
-      "cluster_key": "d4ffde521bcdb806",
-      "title": "aporiafox/AI-Xue — Foundations of AI (《AI学》/ AI-Xue) — Free-to-read high-school AI & LLM math textbook (Typst + interactive labs).",
-      "category": "tech_ai",
+      "cluster_key": "01e478ba125afa0c",
+      "title": "mvanhorn/last30days-skill — The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube…",
+      "category": "cyber_tools",
       "one_liner": "",
       "tags": [
+        "agents",
         "ai",
         "llm",
         "opensource",
-        "release",
-        "windows"
+        "research",
+        "tool"
       ],
-      "summary": "极速编译原始母版 PDF（约 2-3 秒，输出至 output/） python scripts/build_fast.py 2. 2》（输出至 output/AI-Xue-Vol2-EN.pdf） python scripts/build_vol2_en.py 3. 如需重绘拆分高清原理图（输出至 assets/diagrams/ 与 assets/diagrams_en/） python scripts/build_split_diagrams_v1.py python scripts/build_split_diagrams_v2.py python scripts/build_split_diagrams_v2_en.py 5.",
+      "summary": "",
       "key_facts": [],
       "bottom_line": "",
       "claims": [],
-      "trust_score": 0,
-      "interest_score": 0,
+      "trust_score": 10,
+      "interest_score": 75,
       "corroboration": 1,
-      "blend": 0.0,
+      "blend": 43.8,
       "is_new": false,
-      "summary_source": "extract",
+      "summary_source": "model",
       "alt_keys": [
-        "d4ffde521bcdb806"
+        "01e478ba125afa0c"
       ],
       "critical_signal": "",
       "priority": "minor",
       "verdict": "unverified",
       "sources": [
         {
-          "name": "GitHub (new)",
-          "url": "https://github.com/aporiafox/AI-Xue",
+          "name": "GitHub (updated)",
+          "url": "https://github.com/mvanhorn/last30days-skill",
           "domain": "github.com",
           "tier": "C"
         }
       ],
       "primary_links": [],
-      "published": "2026-12-04T04:57:01+00:00",
+      "published": "2026-12-11T06:36:00+00:00",
       "trace": [
-        "summary: the article's opening sentences, not model-written and not fact-checked"
+        "tier C (+10)",
+        "single tier-C source — treat with caution",
+        "importance 4/5 from gemini-3.1-flash-lite",
+        "blend 44 = trust 10 / interest 75 / corrob 25"
       ],
-      "reject_reason": "published 2026-12-04 — outside lookback window",
+      "reject_reason": "1 claim(s) not supported by the source text",
       "held_back": true
     },
     {
-      "cluster_key": "3341113a63d3236a",
-      "title": "I'm trying out this new service @bookhive.buzz for tracking my book reads. I like it so far! bookhive.buzz/profile/jare...",
+      "cluster_key": "f05eb97d3a1e6d37",
+      "title": "The Datasette advent calendar is now live on the datasette.io homepage - four videos so far, will post another one later today",
       "category": "tech_ai",
       "one_liner": "",
       "tags": [
-        "privacy"
+        "windows"
       ],
-      "summary": "Post Jared White jaredwhite.com did:plc:e7a22esv2knusm7myyeyjdhf I'm trying out this new service @bookhive.buzz for tracking my book reads.",
+      "summary": "Post Simon Willison simonwillison.net did:plc:kft6lu4trxowqmter2b6vg6z The Datasette advent calendar is now live on the datasette.io homepage - four videos so far, will post another one later today 2026-12-05T19:30:16.945Z",
       "key_facts": [],
       "bottom_line": "",
       "claims": [],
@@ -489,81 +527,121 @@
       "is_new": false,
       "summary_source": "extract",
       "alt_keys": [
-        "3341113a63d3236a"
+        "f05eb97d3a1e6d37"
       ],
       "critical_signal": "",
       "priority": "minor",
       "verdict": "unverified",
       "sources": [
         {
-          "name": "Jared White",
-          "url": "https://bsky.app/profile/jaredwhite.com/post/3n3sgvpzk5s2h",
+          "name": "Simon Willison",
+          "url": "https://bsky.app/profile/simonwillison.net/post/3n3x24u2wn22x",
           "domain": "bsky.app",
           "tier": "C"
         }
       ],
       "primary_links": [],
-      "published": "2026-12-03T23:35:35.800000+00:00",
+      "published": "2026-12-05T19:30:14.970000+00:00",
       "trace": [
         "summary: the article's opening sentences, not model-written and not fact-checked"
       ],
-      "reject_reason": "published 2026-12-03 — outside lookback window",
+      "reject_reason": "published 2026-12-05 — outside lookback window",
       "held_back": true
     },
     {
-      "cluster_key": "8c494a7f891f208e",
-      "title": "michaelheina/threejs-cinematic-skill-for-agents — Give an AI agent a picture, get a real-time cinematic three.js scene.",
-      "category": "tech_ai",
-      "one_liner": "",
-      "tags": [
-        "agents",
-        "ai",
-        "hardware",
-        "llm",
-        "opensource"
-      ],
-      "summary": "Give an AI agent a picture — get back a real-time cinematic scene in three.js. An open skill for coding agents (Claude, Codex, Cursor and others) that turns a reference image into a scene that reads as filmed through a cine lens, not rendered by a game engine: film-lens post chain, golden-hour atmosphere, volumetric clouds and god rays, weathered hero materials, camera language, shots cut to music, sound, testing and a frame-by-frame 4K render. ▶ Live demo: michaelheina.com/lab/last-autumn-on-earth — a 64-second trailer rendered live in your browser (use a laptop or desktop with a decent GPU; works on phones too). 🎬 Watch the trailer: 1080p MP4, 71 s with the end card — the same page render…",
-      "key_facts": [],
-      "bottom_line": "",
-      "claims": [],
-      "trust_score": 0,
-      "interest_score": 0,
-      "corroboration": 1,
-      "blend": 0.0,
-      "is_new": false,
-      "summary_source": "extract",
-      "alt_keys": [
-        "8c494a7f891f208e"
-      ],
-      "critical_signal": "",
-      "priority": "minor",
-      "verdict": "unverified",
-      "sources": [
-        {
-          "name": "GitHub (new)",
-          "url": "https://github.com/michaelheina/threejs-cinematic-skill-for-agents",
-          "domain": "github.com",
-          "tier": "C"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-04T14:33:25+00:00",
-      "trace": [
-        "summary: the article's opening sentences, not model-written and not fact-checked"
-      ],
-      "reject_reason": "published 2026-12-04 — outside lookback window",
-      "held_back": true
-    },
-    {
-      "cluster_key": "10748f192bea333e",
-      "title": "AgentApp: Bridging Personalized and Collective Patterns for Mobile App Usage Prediction via Collaborative LLM Agents",
+      "cluster_key": "68b6b766d5fc0efc",
+      "title": "Fanzy27/AnywhereAI — Self-hosted personal AI workspace — coordinate Claude Code, Codex & 28+ local/SSH coding agents, live…",
       "category": "tech_ai",
       "one_liner": "",
       "tags": [
         "agents",
         "ai",
         "android",
+        "hardware",
+        "howto",
+        "linux",
         "llm",
+        "opensource"
+      ],
+      "summary": "English · 简体中文 AnywhereAI is an open-source, self-hosted personal agent platform for your work, life, and AI agents. It watches the emails and chats you choose, routes tasks to the right projects and sessions, brings finished work back to one Inbox with review deliverables, and keeps everything in a synced Markdown vault you own. Download: macOS (Apple Silicon) · macOS (Intel) · Windows · Linux · Android · iOS / 24/7 Server Or paste this repo URL into your agent and ask it to follow the install guide hero-loop-en.mp4 42-second 1080p promo trailer · unmute in the bottom-right corner for sound Once you run several AI tools alongside your email, chats, and notes, most of your time goes into sw…",
+      "key_facts": [],
+      "bottom_line": "",
+      "claims": [],
+      "trust_score": 0,
+      "interest_score": 0,
+      "corroboration": 1,
+      "blend": 0.0,
+      "is_new": true,
+      "summary_source": "extract",
+      "alt_keys": [
+        "68b6b766d5fc0efc"
+      ],
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "unverified",
+      "sources": [
+        {
+          "name": "GitHub (new)",
+          "url": "https://github.com/Fanzy27/AnywhereAI",
+          "domain": "github.com",
+          "tier": "C"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-12-05T11:20:23+00:00",
+      "trace": [
+        "summary: the article's opening sentences, not model-written and not fact-checked"
+      ],
+      "reject_reason": "published 2026-12-05 — outside lookback window",
+      "held_back": true
+    },
+    {
+      "cluster_key": "875ef9741d194e5d",
+      "title": "OpenRouter has endpoints labelled GPT-4 and GPT-3.5, but with Astra I found out that they actually go to GPT-4.1 mini/4o.",
+      "category": "tech_ai",
+      "one_liner": "",
+      "tags": [
+        "llm"
+      ],
+      "summary": "Post Ethan Mollick emollick.bsky.social did:plc:flxq4uyjfotciovpw3x3fxnu OpenRouter has endpoints labelled GPT-4 and GPT-3.5, but with Astra I found out that they actually go to GPT-4.1 mini/4o. Heads up for anyone doing research trying to replicate the many papers using GPT-4 or GPT-3.5. That is no longer possible (a general problem with research on older models).",
+      "key_facts": [],
+      "bottom_line": "",
+      "claims": [],
+      "trust_score": 0,
+      "interest_score": 0,
+      "corroboration": 1,
+      "blend": 0.0,
+      "is_new": false,
+      "summary_source": "extract",
+      "alt_keys": [
+        "875ef9741d194e5d"
+      ],
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "unverified",
+      "sources": [
+        {
+          "name": "Ethan Mollick",
+          "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d",
+          "domain": "bsky.app",
+          "tier": "C"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-12-05T17:35:02.369000+00:00",
+      "trace": [
+        "summary: the article's opening sentences, not model-written and not fact-checked"
+      ],
+      "reject_reason": "published 2026-12-05 — outside lookback window",
+      "held_back": true
+    },
+    {
+      "cluster_key": "77679770d14cbac1",
+      "title": "$\\mathrm{P}^{3}$CDA: Privacy-Preserving and Provably Secure Cross Domain Authentication Scheme for Internet of Drones",
+      "category": "tech_ai",
+      "one_liner": "",
+      "tags": [
+        "network",
         "privacy",
         "research",
         "tool"
@@ -579,28 +657,28 @@
       "is_new": true,
       "summary_source": "model",
       "alt_keys": [
-        "10748f192bea333e"
+        "77679770d14cbac1"
       ],
       "critical_signal": "",
       "priority": "minor",
       "verdict": "unverified",
       "sources": [
         {
-          "name": "arXiv cs.AI",
-          "url": "https://arxiv.org/abs/2612.14827",
+          "name": "arXiv cs.CR",
+          "url": "https://arxiv.org/abs/2607.12288",
           "domain": "arxiv.org",
           "tier": "A"
         }
       ],
       "primary_links": [
-        "https://arxiv.org/abs/2612.14827"
+        "https://arxiv.org/abs/2607.12288"
       ],
-      "published": "2026-12-10T05:00:00+00:00",
+      "published": "2026-12-11T05:00:00+00:00",
       "trace": [
         "tier A (+40)",
         "primary source anchor (+30)",
         "verified: primary source artifact",
-        "importance 3/5 from gemini-3.5-flash-lite",
+        "importance 3/5 from gemini-3.1-flash-lite",
         "blend 48 = trust 70 / interest 50 / corrob 25"
       ],
       "reject_reason": "1 claim(s) not supported by the source text",
@@ -683,7 +761,7 @@
         }
       ],
       "primary_links": [],
-      "published": "2026-12-10T10:59:35+00:00",
+      "published": "2026-12-11T07:23:32+00:00",
       "trace": [
         "tier C (+10)",
         "single tier-C source — treat with caution",
@@ -694,18 +772,16 @@
       "held_back": true
     },
     {
-      "cluster_key": "092c9d192b3ce9ed",
-      "title": "NVlabs/nanolize — Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors.",
+      "cluster_key": "e95a8f50308b0274",
+      "title": "d3xvn/pawn — A 0.94M-parameter chess transformer that plays without search: 74.6% on DeepMind's puzzle benchmark",
       "category": "tech_ai",
       "one_liner": "",
       "tags": [
-        "agents",
-        "llm",
         "opensource",
-        "release",
-        "tool"
+        "research",
+        "writeup"
       ],
-      "summary": "💡 TLDR: nanolize rewrites a repository from scratch into a nano one. Half the tokens, and preserve all (selected) behaviors. Agents write more of our code every day, and codebases bloat. Agents pay for it in tokens, every time they read, edit or run the code. nanolize rewrites the code so that every one of those tasks costs less.",
+      "summary": "A 0.94M-parameter chess transformer that plays without search: one forward pass per move, no tree search, no lookahead. It solves 74.6% of DeepMind's 10,000-puzzle benchmark, where DeepMind's 9M-parameter searchless model solves 85.5%, and plays at roughly 2000-level strength. Read how it was built, a technical write-up on Medium. It was trained from scratch on a single MacBook (M4 Pro) in about 10 hours, using Stockfish evaluations from the public Lichess evaluation database. One of Pawn's wins against Stockfish 19 at its limited-strength 2500 Elo setting.",
       "key_facts": [],
       "bottom_line": "",
       "claims": [],
@@ -716,7 +792,7 @@
       "is_new": false,
       "summary_source": "extract",
       "alt_keys": [
-        "092c9d192b3ce9ed"
+        "e95a8f50308b0274"
       ],
       "critical_signal": "",
       "priority": "minor",
@@ -724,35 +800,79 @@
       "sources": [
         {
           "name": "GitHub (new)",
-          "url": "https://github.com/NVlabs/nanolize",
+          "url": "https://github.com/d3xvn/pawn",
           "domain": "github.com",
           "tier": "C"
         }
       ],
       "primary_links": [],
-      "published": "2026-12-04T16:03:58+00:00",
+      "published": "2026-12-06T10:39:07+00:00",
       "trace": [
         "summary: the article's opening sentences, not model-written and not fact-checked"
       ],
-      "reject_reason": "published 2026-12-04 — outside lookback window",
+      "reject_reason": "published 2026-12-06 — outside lookback window",
       "held_back": true
     },
     {
-      "cluster_key": "f62e36ccd75cfceb",
-      "title": "pddamq/ReelFlow — Official douyin-open-cli GUI & Local AI Short-Video Factory + 11 MCP Tools | 抖音官方 CLI…",
+      "cluster_key": "e80fa732bae9d8bd",
+      "title": "Highway Infrastructure shares in top lane after  ₹108 crore order win! Up 85% in 6 months | Should you buy?",
+      "category": "markets",
+      "one_liner": "",
+      "tags": [
+        "india",
+        "markets"
+      ],
+      "summary": "",
+      "key_facts": [],
+      "bottom_line": "",
+      "claims": [],
+      "trust_score": 25,
+      "interest_score": 25,
+      "corroboration": 1,
+      "blend": 25.0,
+      "is_new": true,
+      "summary_source": "model",
+      "alt_keys": [
+        "e80fa732bae9d8bd"
+      ],
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "unverified",
+      "sources": [
+        {
+          "name": "Livemint Markets",
+          "url": "https://www.livemint.com/market/stock-market-news/highway-infrastructure-shares-in-top-lane-after-rs-108-crore-order-win-up-85-in-6-months-should-you-buy-11796970100963.html",
+          "domain": "livemint.com",
+          "tier": "B"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-12-11T07:17:45+00:00",
+      "trace": [
+        "tier B (+25)",
+        "single outlet, established publication (tier B)",
+        "importance 2/5 from gemini-3.5-flash-lite",
+        "blend 25 = trust 25 / interest 25 / corrob 25"
+      ],
+      "reject_reason": "1 claim(s) not supported by the source text",
+      "held_back": true
+    },
+    {
+      "cluster_key": "1741f50e6bd4b41e",
+      "title": "mingzi206-gh/GemBridge — Bridge cloud AI clients (Gemini Web, Claude Web) to your local repos over HTTPS.",
       "category": "tech_ai",
       "one_liner": "",
       "tags": [
         "agents",
         "ai",
+        "appsec",
         "identity",
         "linux",
         "llm",
         "opensource",
-        "tool",
-        "writeup"
+        "tool"
       ],
-      "summary": "抖音官方 CLI (douyin-open-cli) 可视化图形工作台 & 本地 AI 短视频工厂 — 支持抖音个人号零风控扫码发布、官方免下载秒提逐字稿、AI 爆款脚本拆解、直播高光 9:16 切片、六大平台分发（抖音 / 小红书 / B站 / 快手 / 视频号 / TikTok）与 11 个 Claude/Cursor MCP 工具。 🔥 Native Dec 2026 Official douyin-open-cli Integration: Zero-Risk Personal Account QR Auth · Official Instant Video Transcripts · --dry-run Write Safety Guardrails · AI Viral Script Lab · 9:16 Live Auto-Clipping · 6-Platform Publishing English | 简体中文 In one sentence: ReelFlow turns ByteDance's newly launched official douyin-open-cli into a full-featured, local-first AI short-video factory and multi-platform publishing studio. In December 2026, Douyin Open Platform released douyin-open-cli, officially opening compliant CLI…",
+      "summary": "English | 简体中文 | Security Policy | Changelog GemBridge is a local MCP server (/mcp, OAuth 2.1 + Bearer) and async task gateway (/v1/*, /jobs) that lets cloud AI web clients like Gemini Web, Claude Web, and Meta Muse work directly on your local repositories over HTTPS. Even when a cloud client has no native Windows/desktop app and runs inside an isolated cloud VM that cannot reach localhost, GemBridge bridges it straight to your local project files, test runners, and existing local stdio MCP servers with automatic pre-mutation snapshots and 1-click rollback. It requires no custom domain, runs with two Python dependencies (starlette, uvicorn), and includes a local web control console (loopbac…",
       "key_facts": [],
       "bottom_line": "",
       "claims": [],
@@ -763,7 +883,7 @@
       "is_new": false,
       "summary_source": "extract",
       "alt_keys": [
-        "f62e36ccd75cfceb"
+        "1741f50e6bd4b41e"
       ],
       "critical_signal": "",
       "priority": "minor",
@@ -771,17 +891,17 @@
       "sources": [
         {
           "name": "GitHub (new)",
-          "url": "https://github.com/pddamq/ReelFlow",
+          "url": "https://github.com/mingzi206-gh/GemBridge",
           "domain": "github.com",
           "tier": "C"
         }
       ],
       "primary_links": [],
-      "published": "2026-12-04T02:52:50+00:00",
+      "published": "2026-12-06T10:15:39+00:00",
       "trace": [
         "summary: the article's opening sentences, not model-written and not fact-checked"
       ],
-      "reject_reason": "published 2026-12-04 — outside lookback window",
+      "reject_reason": "published 2026-12-06 — outside lookback window",
       "held_back": true
     },
     {
@@ -869,14 +989,12 @@
       "held_back": true
     },
     {
-      "cluster_key": "f10905a4588cd93d",
-      "title": "We have only had real AI agents for a year or so. Moltbook and Gas Town both happened in 2026.",
-      "category": "tech_ai",
+      "cluster_key": "ae05fcb5ecd42279",
+      "title": "This now makes about a dozen breaches my family and I have been in over the last couple of weeks.",
+      "category": "cyber_attacks",
       "one_liner": "",
-      "tags": [
-        "ai"
-      ],
-      "summary": "Post Ethan Mollick emollick.bsky.social did:plc:flxq4uyjfotciovpw3x3fxnu We have only had real AI agents for a year or so. Moltbook and Gas Town both happened in 2026.",
+      "tags": [],
+      "summary": "Post Troy Hunt troyhunt.com did:plc:hg47czad2gksha3a7iyhwyan This now makes about a dozen breaches my family and I have been in over the last couple of weeks. The velocity of incidents like this has massively ramped up since about October, and it doesn't look like it's slowing down any time soon. [contains quote post or other embedded content] 2026-12-07T06:56:39.646Z",
       "key_facts": [],
       "bottom_line": "",
       "claims": [],
@@ -887,37 +1005,85 @@
       "is_new": false,
       "summary_source": "extract",
       "alt_keys": [
-        "f10905a4588cd93d"
+        "ae05fcb5ecd42279"
       ],
       "critical_signal": "",
       "priority": "minor",
       "verdict": "unverified",
       "sources": [
         {
-          "name": "Ethan Mollick",
-          "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3rquhaaqs25",
+          "name": "Troy Hunt",
+          "url": "https://bsky.app/profile/troyhunt.com/post/3n42qx5c7fk27",
           "domain": "bsky.app",
           "tier": "C"
         }
       ],
       "primary_links": [],
-      "published": "2026-12-03T17:01:10.710000+00:00",
+      "published": "2026-12-07T06:56:38.599000+00:00",
       "trace": [
         "summary: the article's opening sentences, not model-written and not fact-checked"
       ],
-      "reject_reason": "published 2026-12-03 — outside lookback window",
+      "reject_reason": "published 2026-12-07 — outside lookback window",
       "held_back": true
     },
     {
-      "cluster_key": "2a6f8e49128230fb",
-      "title": "Adaptive Policy Orchestration Across Temporal Boundaries in BVR Air-Combat Simulation",
+      "cluster_key": "f9bd5652e7a54077",
+      "title": "Naidu orders action plan to make Andhra Pradesh a green hydrogen hub ahead of second summit",
+      "category": "india_world",
+      "one_liner": "",
+      "tags": [
+        "india",
+        "markets",
+        "policy",
+        "political"
+      ],
+      "summary": "",
+      "key_facts": [],
+      "bottom_line": "",
+      "claims": [],
+      "trust_score": 25,
+      "interest_score": 50,
+      "corroboration": 1,
+      "blend": 36.2,
+      "is_new": true,
+      "summary_source": "model",
+      "alt_keys": [
+        "f9bd5652e7a54077"
+      ],
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "unverified",
+      "sources": [
+        {
+          "name": "The Hindu National",
+          "url": "https://www.thehindu.com/news/national/andhra-pradesh/naidu-orders-action-plan-to-make-andhra-pradesh-a-green-hydrogen-hub-ahead-of-second-summit/article71803620.ece",
+          "domain": "thehindu.com",
+          "tier": "B"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-12-11T11:09:38+00:00",
+      "trace": [
+        "tier B (+25)",
+        "single outlet, established publication (tier B)",
+        "importance 3/5 from gemini-3.5-flash-lite",
+        "blend 36 = trust 25 / interest 50 / corrob 25"
+      ],
+      "reject_reason": "1 claim(s) not supported by the source text",
+      "held_back": true
+    },
+    {
+      "cluster_key": "aa0486dffd350e14",
+      "title": "ExperienceReaderBench: Diagnosing Whether Language Models Can Apply Supplied Experience",
       "category": "tech_ai",
       "one_liner": "",
       "tags": [
         "agents",
         "ai",
-        "network",
-        "privacy"
+        "llm",
+        "privacy",
+        "research",
+        "tool"
       ],
       "summary": "",
       "key_facts": [],
@@ -930,7 +1096,7 @@
       "is_new": true,
       "summary_source": "model",
       "alt_keys": [
-        "2a6f8e49128230fb"
+        "aa0486dffd350e14"
       ],
       "critical_signal": "",
       "priority": "minor",
@@ -938,69 +1104,21 @@
       "sources": [
         {
           "name": "arXiv cs.AI",
-          "url": "https://arxiv.org/abs/2612.14393",
+          "url": "https://arxiv.org/abs/2612.16090",
           "domain": "arxiv.org",
           "tier": "A"
         }
       ],
       "primary_links": [
-        "https://arxiv.org/abs/2612.14393"
+        "https://arxiv.org/abs/2612.16090"
       ],
-      "published": "2026-12-10T05:00:00+00:00",
+      "published": "2026-12-11T05:00:00+00:00",
       "trace": [
         "tier A (+40)",
         "primary source anchor (+30)",
         "verified: primary source artifact",
-        "summary: the article's opening sentences, not model-written and not fact-checked",
         "importance 3/5 from gemini-3.5-flash-lite",
         "blend 48 = trust 70 / interest 50 / corrob 25"
-      ],
-      "reject_reason": "1 claim(s) not supported by the source text",
-      "held_back": true
-    },
-    {
-      "cluster_key": "9615ff2925b2625d",
-      "title": "BERTopic and Top2Vec Lead 47 Open Source Topic Modeling Tools Ranked by GitHub Stars",
-      "category": "cyber_tools",
-      "one_liner": "",
-      "tags": [
-        "ai",
-        "llm",
-        "opensource",
-        "research",
-        "tool"
-      ],
-      "summary": "",
-      "key_facts": [],
-      "bottom_line": "",
-      "claims": [],
-      "trust_score": 10,
-      "interest_score": 25,
-      "corroboration": 1,
-      "blend": 21.2,
-      "is_new": true,
-      "summary_source": "model",
-      "alt_keys": [
-        "9615ff2925b2625d"
-      ],
-      "critical_signal": "",
-      "priority": "minor",
-      "verdict": "unverified",
-      "sources": [
-        {
-          "name": "HackerNoon",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUnhTbzFLcUktd3BNZW83MDRSMzlEUXYyaWVaSXl1a3F5WEtYbkRGbU1ENEZPSmVvZ2ZqZGJpUTNiZm1LYlJvWTFIY3E1ZTZOUE9hT2pYQXJjdG5sZzU2OGVEMk9XQk1DMVJ2RGtKUjJKT3AtQXYtOW9yNnkxTzlLb2VXa1hlZExwWGxjSW53WVE0N3R3WEZRZHREQ3RDWVRaeTA1aGZiTmYyQlE?oc=5",
-          "domain": "hackernoon.publisher",
-          "tier": "C"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-09T05:36:25+00:00",
-      "trace": [
-        "tier C (+10)",
-        "single tier-C source — treat with caution",
-        "importance 2/5 from cache",
-        "blend 21 = trust 10 / interest 25 / corrob 25"
       ],
       "reject_reason": "1 claim(s) not supported by the source text",
       "held_back": true
@@ -1046,173 +1164,64 @@
       "held_back": true
     },
     {
-      "cluster_key": "66767984690ef096",
-      "title": "Karnataka Congress Tables Bill To Scrap Anti-Conversion Law: What Will Change",
-      "category": "india_world",
-      "one_liner": "",
-      "tags": [
-        "india",
-        "political"
-      ],
-      "summary": "",
-      "key_facts": [],
-      "bottom_line": "",
-      "claims": [],
-      "trust_score": 37,
-      "interest_score": 25,
-      "corroboration": 2,
-      "blend": 35.5,
-      "is_new": true,
-      "summary_source": "model",
-      "alt_keys": [
-        "66767984690ef096",
-        "b2a87f0cdf78a9a1"
-      ],
-      "critical_signal": "",
-      "priority": "minor",
-      "verdict": "unverified",
-      "sources": [
-        {
-          "name": "NDTV India",
-          "url": "https://www.ndtv.com/india-news/karnataka-congress-tables-bill-to-scrap-anti-conversion-law-what-will-change-12444241#publisher=newsstand",
-          "domain": "ndtv.com",
-          "tier": "B"
-        },
-        {
-          "name": "The Hindu National",
-          "url": "https://www.thehindu.com/news/national/kerala/what-is-sidharthan-anti-ragging-bill-explained/article71791524.ece",
-          "domain": "thehindu.com",
-          "tier": "B"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-10T06:19:10+00:00",
-      "trace": [
-        "tier B (+25)",
-        "2 independent outlets (+12)",
-        "corroborated by 2 independent outlets",
-        "importance 2/5 from gemini-3.5-flash-lite",
-        "blend 36 = trust 37 / interest 25 / corrob 50"
-      ],
-      "reject_reason": "1 claim(s) not supported by the source text",
-      "held_back": true
-    },
-    {
-      "cluster_key": "06881e771562f7cd",
-      "title": "Inter-state cyber fraud syndicate busted in Delhi, Bihar; 10 arrested",
-      "category": "india_world",
-      "one_liner": "",
-      "tags": [
-        "incident",
-        "india",
-        "research"
-      ],
-      "summary": "",
-      "key_facts": [],
-      "bottom_line": "",
-      "claims": [],
-      "trust_score": 49,
-      "interest_score": 75,
-      "corroboration": 3,
-      "blend": 68.5,
-      "is_new": true,
-      "summary_source": "model",
-      "alt_keys": [
-        "06881e771562f7cd",
-        "28a0d2a7b2b11db9",
-        "e1c421dd0d9823be"
-      ],
-      "critical_signal": "",
-      "priority": "minor",
-      "verdict": "unverified",
-      "sources": [
-        {
-          "name": "The Hindu National",
-          "url": "https://www.thehindu.com/news/cities/Delhi/inter-state-cyber-fraud-syndicate-busted-in-delhi-bihar-10-arrested/article71798999.ece",
-          "domain": "thehindu.com",
-          "tier": "B"
-        },
-        {
-          "name": "CTI Now",
-          "url": "https://www.hindustantimes.com/india-news/interstate-cyber-fraud-syndicate-busted-in-delhi-bihar-10-arrested-101796891074309.html",
-          "domain": "hindustantimes.com",
-          "tier": "C"
-        },
-        {
-          "name": "CTI Now",
-          "url": "https://www.rediff.com/news/report/inter-state-cyber-fraud-syndicate-busted-in-delhi-bihar-10-arrested/20261210.htm",
-          "domain": "rediff.com",
-          "tier": "C"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-10T08:44:13+00:00",
-      "trace": [
-        "tier B (+25)",
-        "3 independent outlets (+24)",
-        "verified: 3 independent outlets",
-        "importance 4/5 from gemini-3.5-flash-lite",
-        "blend 68 = trust 49 / interest 75 / corrob 75",
-        "demoted: critical capped at 5"
-      ],
-      "reject_reason": "1 claim(s) not supported by the source text",
-      "held_back": true
-    },
-    {
-      "cluster_key": "2d393fa6d66e4f30",
-      "title": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
-      "category": "markets",
-      "one_liner": "",
-      "tags": [
-        "hardware",
-        "india",
-        "markets",
-        "policy"
-      ],
-      "summary": "",
-      "key_facts": [],
-      "bottom_line": "",
-      "claims": [],
-      "trust_score": 25,
-      "interest_score": 75,
-      "corroboration": 1,
-      "blend": 47.5,
-      "is_new": true,
-      "summary_source": "model",
-      "alt_keys": [
-        "2d393fa6d66e4f30"
-      ],
-      "critical_signal": "",
-      "priority": "minor",
-      "verdict": "unverified",
-      "sources": [
-        {
-          "name": "CNBC Finance",
-          "url": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html",
-          "domain": "cnbc.com",
-          "tier": "B"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-09T02:19:47+00:00",
-      "trace": [
-        "tier B (+25)",
-        "single outlet, established publication (tier B)",
-        "importance 4/5 from cache",
-        "blend 48 = trust 25 / interest 75 / corrob 25"
-      ],
-      "reject_reason": "1 claim(s) not supported by the source text",
-      "held_back": true
-    },
-    {
-      "cluster_key": "429ca855af8b4a83",
-      "title": "Marion Tinsley, checkers \"Psyho\" Dębiak, heuristic programming.",
+      "cluster_key": "04cd69e36341112a",
+      "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
       "category": "tech_ai",
       "one_liner": "",
       "tags": [
-        "ai"
+        "agents",
+        "ai",
+        "llm",
+        "privacy",
+        "tool"
       ],
-      "summary": "Post Ethan Mollick emollick.bsky.social did:plc:flxq4uyjfotciovpw3x3fxnu Marion Tinsley, checkers \"Psyho\" Dębiak, heuristic programming. Lee Sedol, Go Ruslan Ponomariov, chess All are what I would call “John Henrys,” the last human to beat the best AI at a particular task. You can never know you are one at the time of the contest.",
+      "summary": "",
+      "key_facts": [],
+      "bottom_line": "",
+      "claims": [],
+      "trust_score": 70,
+      "interest_score": 25,
+      "corroboration": 1,
+      "blend": 36.2,
+      "is_new": false,
+      "summary_source": "model",
+      "alt_keys": [
+        "04cd69e36341112a"
+      ],
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "unverified",
+      "sources": [
+        {
+          "name": "Google AI Blog",
+          "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+          "domain": "blog.google",
+          "tier": "A"
+        }
+      ],
+      "primary_links": [
+        "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/"
+      ],
+      "published": "2026-12-08T17:00:00+00:00",
+      "trace": [
+        "tier A (+40)",
+        "primary source anchor (+30)",
+        "verified: primary source artifact",
+        "importance 2/5 from cache",
+        "blend 36 = trust 70 / interest 25 / corrob 25"
+      ],
+      "reject_reason": "1 claim(s) not supported by the source text",
+      "held_back": true
+    },
+    {
+      "cluster_key": "1320f441ded3b902",
+      "title": "Can we please make it actually illegal to publish cryptography news on weekends?",
+      "category": "tech_ai",
+      "one_liner": "",
+      "tags": [
+        "windows"
+      ],
+      "summary": "Post Xe xeiaso.net did:plc:e5nncb3dr5thdkjir5cfaqfe Can we please make it actually illegal to publish cryptography news on weekends?",
       "key_facts": [],
       "bottom_line": "",
       "claims": [],
@@ -1223,7 +1232,243 @@
       "is_new": false,
       "summary_source": "extract",
       "alt_keys": [
-        "429ca855af8b4a83"
+        "1320f441ded3b902"
+      ],
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "unverified",
+      "sources": [
+        {
+          "name": "Xe Iaso",
+          "url": "https://bsky.app/profile/xeiaso.net/post/3n3xa42bcrc2a",
+          "domain": "bsky.app",
+          "tier": "C"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-12-05T21:17:10.370000+00:00",
+      "trace": [
+        "summary: the article's opening sentences, not model-written and not fact-checked"
+      ],
+      "reject_reason": "published 2026-12-05 — outside lookback window",
+      "held_back": true
+    },
+    {
+      "cluster_key": "7582ca82a22351b7",
+      "title": "Probing agent overeagerness in realistic settings with continuation audits",
+      "category": "tech_ai",
+      "one_liner": "",
+      "tags": [
+        "agents",
+        "ai",
+        "llm",
+        "research",
+        "tool"
+      ],
+      "summary": "",
+      "key_facts": [],
+      "bottom_line": "",
+      "claims": [],
+      "trust_score": 70,
+      "interest_score": 75,
+      "corroboration": 1,
+      "blend": 58.8,
+      "is_new": false,
+      "summary_source": "model",
+      "alt_keys": [
+        "7582ca82a22351b7"
+      ],
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "unverified",
+      "sources": [
+        {
+          "name": "arXiv cs.CR",
+          "url": "https://arxiv.org/abs/2611.24491",
+          "domain": "arxiv.org",
+          "tier": "A"
+        }
+      ],
+      "primary_links": [
+        "https://arxiv.org/abs/2611.24491"
+      ],
+      "published": "2026-12-11T05:00:00+00:00",
+      "trace": [
+        "tier A (+40)",
+        "primary source anchor (+30)",
+        "verified: primary source artifact",
+        "importance 4/5 from gemini-3.5-flash-lite",
+        "blend 59 = trust 70 / interest 75 / corrob 25",
+        "demoted: critical capped at 5"
+      ],
+      "reject_reason": "1 claim(s) not supported by the source text",
+      "held_back": true
+    },
+    {
+      "cluster_key": "5fa8c54e04eafa54",
+      "title": "Microsoft Ends Year with Patches for 1541 CVEs Including Four Zero Days",
+      "category": "cyber_attacks",
+      "one_liner": "",
+      "tags": [
+        "cloud",
+        "cve",
+        "exploit",
+        "identity",
+        "research",
+        "tool",
+        "vulnerability",
+        "windows"
+      ],
+      "summary": "",
+      "key_facts": [],
+      "bottom_line": "",
+      "claims": [],
+      "trust_score": 25,
+      "interest_score": 100,
+      "corroboration": 1,
+      "blend": 58.8,
+      "is_new": false,
+      "summary_source": "model",
+      "alt_keys": [
+        "5fa8c54e04eafa54",
+        "fab1452f2bf298ad"
+      ],
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "unverified",
+      "sources": [
+        {
+          "name": "Infosecurity Magazine",
+          "url": "https://www.infosecurity-magazine.com/news/microsoft-ends-year-patches-1541/",
+          "domain": "infosecurity-magazine.com",
+          "tier": "B"
+        },
+        {
+          "name": "Infosecurity Magazine",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMWVFc1ZHX3RrbnJDdkdZaXlZM2lBUE5JZHAtcDQwNEZPampoMFdHWldRV0pxZS02YXVMYmlIWm85THk2U0U0WkpRTWFwZThLUThMcWJ3aEVTR0hvY1p1Z3RzVlFTQWVmS0o1dFJCTkxzUWI0TE9tQUhlb1g5YzdYVldn?oc=5",
+          "domain": "infosecurity-magazine.com",
+          "tier": "C"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-12-09T09:00:00+00:00",
+      "trace": [
+        "tier B (+25)",
+        "single outlet, established publication (tier B)",
+        "summary: the article's opening sentences, not model-written and not fact-checked",
+        "importance 5/5 from gemini-3.5-flash-lite",
+        "blend 59 = trust 25 / interest 100 / corrob 25",
+        "demoted: critical capped at 5"
+      ],
+      "reject_reason": "1 claim(s) not supported by the source text",
+      "held_back": true
+    },
+    {
+      "cluster_key": "1c04941d7a7a7d33",
+      "title": "India-Bangladesh water treaty set to expire with no deal in sight",
+      "category": "india_world",
+      "one_liner": "",
+      "tags": [
+        "india",
+        "policy",
+        "political"
+      ],
+      "summary": "",
+      "key_facts": [],
+      "bottom_line": "",
+      "claims": [],
+      "trust_score": 40,
+      "interest_score": 100,
+      "corroboration": 1,
+      "blend": 62.5,
+      "is_new": true,
+      "summary_source": "model",
+      "alt_keys": [
+        "1c04941d7a7a7d33"
+      ],
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "unverified",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cm62p1xjx365o?at_medium=RSS&at_campaign=rss",
+          "domain": "bbc.co.uk",
+          "tier": "A"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-12-11T00:42:04+00:00",
+      "trace": [
+        "tier A (+40)",
+        "single outlet, established publication (tier A)",
+        "importance 5/5 from gemini-3.5-flash-lite",
+        "blend 62 = trust 40 / interest 100 / corrob 25",
+        "demoted: critical capped at 5"
+      ],
+      "reject_reason": "1 claim(s) not supported by the source text",
+      "held_back": true
+    },
+    {
+      "cluster_key": "a8957376c9b4a00f",
+      "title": "HKUDS/Game-Anything — Game-Anything: Play Games. Learn Anything",
+      "category": "tech_ai",
+      "one_liner": "",
+      "tags": [
+        "agents",
+        "ai",
+        "opensource"
+      ],
+      "summary": "English · 简体中文 Turn anything you want to learn into an interactive game—with AI. \"寓教于乐，玩中学，学中玩\" AGX: Agent-native Gaming Platform for Learning Learn by Playing · Build Your Own Game · Explore GameHub · Quick Start · AI Practice Learn through play, and apply your knowledge in realistic interactive game environments. 🎮 Learn through decisions: Apply concepts directly instead of memorizing them. ⚡ Get immediate feedback: See how each choice affects the outcome. 🔁 Improve through replay: Experiment, adapt, and try different strategies.",
+      "key_facts": [],
+      "bottom_line": "",
+      "claims": [],
+      "trust_score": 0,
+      "interest_score": 0,
+      "corroboration": 1,
+      "blend": 0.0,
+      "is_new": false,
+      "summary_source": "extract",
+      "alt_keys": [
+        "a8957376c9b4a00f"
+      ],
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "unverified",
+      "sources": [
+        {
+          "name": "GitHub (new)",
+          "url": "https://github.com/HKUDS/Game-Anything",
+          "domain": "github.com",
+          "tier": "C"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-12-06T05:12:35+00:00",
+      "trace": [
+        "summary: the article's opening sentences, not model-written and not fact-checked"
+      ],
+      "reject_reason": "published 2026-12-06 — outside lookback window",
+      "held_back": true
+    },
+    {
+      "cluster_key": "586ab41501d9fb76",
+      "title": "In math, the pace of discovery is over the Dario Line.",
+      "category": "tech_ai",
+      "one_liner": "",
+      "tags": [],
+      "summary": "Post Ethan Mollick emollick.bsky.social did:plc:flxq4uyjfotciovpw3x3fxnu In math, the pace of discovery is over the Dario Line. He predicted 50-100 years of scientific progress in 5-10 years. This estimate suggests the past six months in math have been the equivalent of 25 years of human progress, or $1-$3B of mathematicians’ time.",
+      "key_facts": [],
+      "bottom_line": "",
+      "claims": [],
+      "trust_score": 0,
+      "interest_score": 0,
+      "corroboration": 1,
+      "blend": 0.0,
+      "is_new": false,
+      "summary_source": "extract",
+      "alt_keys": [
+        "586ab41501d9fb76"
       ],
       "critical_signal": "",
       "priority": "minor",
@@ -1231,67 +1476,17 @@
       "sources": [
         {
           "name": "Ethan Mollick",
-          "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3spraf5rc2z",
+          "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3y3qhd6x22k",
           "domain": "bsky.app",
           "tier": "C"
         }
       ],
       "primary_links": [],
-      "published": "2026-12-04T02:14:08.863000+00:00",
+      "published": "2026-12-06T05:31:46.178000+00:00",
       "trace": [
         "summary: the article's opening sentences, not model-written and not fact-checked"
       ],
-      "reject_reason": "published 2026-12-04 — outside lookback window",
-      "held_back": true
-    },
-    {
-      "cluster_key": "0bc637d93d756fdf",
-      "title": "How do you build securely when AI is writing more of the code?",
-      "category": "cyber_tools",
-      "one_liner": "",
-      "tags": [
-        "agents",
-        "ai",
-        "appsec",
-        "blueteam",
-        "howto",
-        "opensource",
-        "release",
-        "vulnerability"
-      ],
-      "summary": "",
-      "key_facts": [],
-      "bottom_line": "",
-      "claims": [],
-      "trust_score": 40,
-      "interest_score": 75,
-      "corroboration": 1,
-      "blend": 51.2,
-      "is_new": false,
-      "summary_source": "model",
-      "alt_keys": [
-        "0bc637d93d756fdf"
-      ],
-      "critical_signal": "",
-      "priority": "minor",
-      "verdict": "unverified",
-      "sources": [
-        {
-          "name": "GitHub Security Lab",
-          "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
-          "domain": "blog.github.com",
-          "tier": "A"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-02T18:30:34+00:00",
-      "trace": [
-        "tier A (+40)",
-        "single outlet, established publication (tier A)",
-        "importance 4/5 from cache",
-        "blend 51 = trust 40 / interest 75 / corrob 25"
-      ],
-      "reject_reason": "1 claim(s) not supported by the source text",
+      "reject_reason": "published 2026-12-06 — outside lookback window",
       "held_back": true
     }
   ]
