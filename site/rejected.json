@@ -1,55 +1,6 @@
 {
-  "generated_at": "2026-12-11T12:18:13.910322+00:00",
+  "generated_at": "2026-12-12T12:37:25.633412+00:00",
   "items": [
-    {
-      "cluster_key": "ff1376f8f4e1f71b",
-      "title": "GitHub Copilot code review can now hide low-severity comments. How to set the filter, what each review costs in AI credits, and the new dependency scans",
-      "category": "cyber_tools",
-      "one_liner": "",
-      "tags": [
-        "agents",
-        "ai",
-        "appsec",
-        "cloud",
-        "howto",
-        "llm",
-        "release"
-      ],
-      "summary": "",
-      "key_facts": [],
-      "bottom_line": "",
-      "claims": [],
-      "trust_score": 10,
-      "interest_score": 50,
-      "corroboration": 1,
-      "blend": 32.5,
-      "is_new": true,
-      "summary_source": "model",
-      "alt_keys": [
-        "ff1376f8f4e1f71b"
-      ],
-      "critical_signal": "",
-      "priority": "minor",
-      "verdict": "unverified",
-      "sources": [
-        {
-          "name": "OpenTools",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNM19TWk93Nm1MQXFRdmY2NEllWnhyMzN3ZDY4ZUNHakptMHU4ZzhkTTRZczY0UHVtaU93TTA3alhFZjM0a0twbFdoVEw1WjA4UXl2UUpvcHJ0NW9KU1N3Q0xuMUFLS1BvenFURGducEVPVlRPaVIwd0JrZW5rclo1TFFVRXRYTkZnU01jVmNNMA?oc=5",
-          "domain": "opentools.publisher",
-          "tier": "C"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-10T18:25:59+00:00",
-      "trace": [
-        "tier C (+10)",
-        "single tier-C source — treat with caution",
-        "importance 3/5 from gemini-3.5-flash-lite",
-        "blend 32 = trust 10 / interest 50 / corrob 25"
-      ],
-      "reject_reason": "2 claim(s) not supported by the source text",
-      "held_back": true
-    },
     {
       "cluster_key": "45bc9790ea47c707",
       "title": "zero2504/unhooking-from-pre-frozen-process — Unhooking ntdll by reading clean syscall stubs from a process frozen via Job Object before usermode code…",
@@ -94,7 +45,7 @@
       "trace": [
         "tier C (+10)",
         "single tier-C source — treat with caution",
-        "importance 4/5 from gemini-3.1-flash-lite",
+        "importance 4/5 from cache",
         "blend 44 = trust 10 / interest 75 / corrob 25"
       ],
       "reject_reason": "1 claim(s) not supported by the source text",
@@ -155,6 +106,103 @@
       "held_back": true
     },
     {
+      "cluster_key": "9dbf23d3f7ba0859",
+      "title": "Here's my video demo of Datasette Apps - think Claude Artifacts for Datasette, it lets you build HTML-JS apps inside Datasette that can run queries…",
+      "category": "tech_ai",
+      "one_liner": "",
+      "tags": [
+        "llm",
+        "windows"
+      ],
+      "summary": "Post Simon Willison simonwillison.net did:plc:kft6lu4trxowqmter2b6vg6z Here's my video demo of Datasette Apps - think Claude Artifacts for Datasette, it lets you build HTML-JS apps inside Datasette that can run queries against your data 2026-12-06T21:58:33.444Z",
+      "key_facts": [],
+      "bottom_line": "",
+      "claims": [],
+      "trust_score": 0,
+      "interest_score": 0,
+      "corroboration": 1,
+      "blend": 0.0,
+      "is_new": false,
+      "summary_source": "extract",
+      "alt_keys": [
+        "9dbf23d3f7ba0859"
+      ],
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "unverified",
+      "sources": [
+        {
+          "name": "Simon Willison",
+          "url": "https://bsky.app/profile/simonwillison.net/post/3n3zsuwm4fs2j",
+          "domain": "bsky.app",
+          "tier": "C"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-12-06T21:58:32.219000+00:00",
+      "trace": [
+        "summary: the article's opening sentences, not model-written and not fact-checked"
+      ],
+      "reject_reason": "published 2026-12-06 — outside lookback window",
+      "held_back": true
+    },
+    {
+      "cluster_key": "3eb28831be616e3d",
+      "title": "ThinkOffApp/tensorfold-android — Offline voice and text chat on Android: Qwen4-35B-A3B runs fully on the phone's GPU (Vulkan) with TensorFold.",
+      "category": "tech_ai",
+      "one_liner": "",
+      "tags": [
+        "ai",
+        "android",
+        "hardware",
+        "llm",
+        "opensource",
+        "release",
+        "tool"
+      ],
+      "summary": "",
+      "key_facts": [],
+      "bottom_line": "",
+      "claims": [],
+      "trust_score": 10,
+      "interest_score": 75,
+      "corroboration": 1,
+      "blend": 43.8,
+      "is_new": false,
+      "summary_source": "model",
+      "alt_keys": [
+        "3eb28831be616e3d",
+        "e48f91181da8f3d8"
+      ],
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "unverified",
+      "sources": [
+        {
+          "name": "GitHub (new)",
+          "url": "https://github.com/ThinkOffApp/tensorfold-android",
+          "domain": "github.com",
+          "tier": "C"
+        },
+        {
+          "name": "GitHub (new)",
+          "url": "https://github.com/ThinkOffApp/tensorfold-iphone",
+          "domain": "github.com",
+          "tier": "C"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-12-08T08:49:38+00:00",
+      "trace": [
+        "tier C (+10)",
+        "single tier-C source — treat with caution",
+        "importance 4/5 from gemini-3.5-flash-lite",
+        "blend 44 = trust 10 / interest 75 / corrob 25"
+      ],
+      "reject_reason": "1 claim(s) not supported by the source text",
+      "held_back": true
+    },
+    {
       "cluster_key": "274ea8ffa39dd790",
       "title": "There were two separate AI discoveries announced this week, the lattice one that was overhyped & \"weaknesses in some of the cryptography that…",
       "category": "tech_ai",
@@ -193,44 +241,6 @@
         "summary: the article's opening sentences, not model-written and not fact-checked"
       ],
       "reject_reason": "published 2026-12-05 — outside lookback window",
-      "held_back": true
-    },
-    {
-      "cluster_key": "f53dc4869115b382",
-      "title": "Pretty wow: I asked Fable 5.2 \"I want an epic that takes humanity through all of deep time, from our origins to the end of the universe, with…",
-      "category": "tech_ai",
-      "one_liner": "",
-      "tags": [],
-      "summary": "Post Ethan Mollick emollick.bsky.social did:plc:flxq4uyjfotciovpw3x3fxnu Pretty wow: I asked Fable 5.2 \"I want an epic that takes humanity through all of deep time, from our origins to the end of the universe, with entropy as a theme. Include feats of cosmic engineering, everything should draw from academic papers. Only use code, no image generators.\" 2026-12-04T19:24:48.242Z",
-      "key_facts": [],
-      "bottom_line": "",
-      "claims": [],
-      "trust_score": 0,
-      "interest_score": 0,
-      "corroboration": 1,
-      "blend": 0.0,
-      "is_new": false,
-      "summary_source": "extract",
-      "alt_keys": [
-        "f53dc4869115b382"
-      ],
-      "critical_signal": "",
-      "priority": "minor",
-      "verdict": "unverified",
-      "sources": [
-        {
-          "name": "Ethan Mollick",
-          "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3ujdzpxdc2d",
-          "domain": "bsky.app",
-          "tier": "C"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-04T19:24:42.698000+00:00",
-      "trace": [
-        "summary: the article's opening sentences, not model-written and not fact-checked"
-      ],
-      "reject_reason": "published 2026-12-04 — outside lookback window",
       "held_back": true
     },
     {
@@ -282,14 +292,18 @@
       "held_back": true
     },
     {
-      "cluster_key": "66970a0334b9138f",
-      "title": "Today's video demo covers Datasette Lite - which runs the full Python server-side Datasette web application entirely in the browser using…",
+      "cluster_key": "d930445f967b9849",
+      "title": "liebridunin1973/meshmuse — AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and…",
       "category": "tech_ai",
       "one_liner": "",
       "tags": [
+        "agents",
+        "ai",
+        "howto",
+        "opensource",
         "windows"
       ],
-      "summary": "Post Simon Willison simonwillison.net did:plc:kft6lu4trxowqmter2b6vg6z Today's video demo covers Datasette Lite - which runs the full Python server-side Datasette web application entirely in the browser using WebAssembly and Pyodide It even supports plugins!",
+      "summary": "An AI assistant and MCP bridge that lives inside Blender. Describe what you want in plain words, and a local or cloud model builds the objects, materials and lights for you, step by step, with a checkpoint before every change. Install · What it does · Features · Screenshots · First scene · External clients · Settings · FAQ · How it works - Download meshmuse.zip from Releases. Keep it as a ZIP, there is no need to unzip it. In Blender, open Edit → Preferences → Get Extensions → menu (˅) → Install from Disk.",
       "key_facts": [],
       "bottom_line": "",
       "claims": [],
@@ -300,74 +314,67 @@
       "is_new": false,
       "summary_source": "extract",
       "alt_keys": [
-        "66970a0334b9138f"
+        "d930445f967b9849"
       ],
       "critical_signal": "",
       "priority": "minor",
       "verdict": "unverified",
       "sources": [
         {
-          "name": "Simon Willison",
-          "url": "https://bsky.app/profile/simonwillison.net/post/3n3vaszbzls27",
-          "domain": "bsky.app",
+          "name": "GitHub (new)",
+          "url": "https://github.com/liebridunin1973/meshmuse",
+          "domain": "github.com",
           "tier": "C"
         }
       ],
       "primary_links": [],
-      "published": "2026-12-05T02:24:41.617000+00:00",
+      "published": "2026-12-07T01:16:07+00:00",
       "trace": [
         "summary: the article's opening sentences, not model-written and not fact-checked"
       ],
-      "reject_reason": "published 2026-12-05 — outside lookback window",
+      "reject_reason": "published 2026-12-07 — outside lookback window",
       "held_back": true
     },
     {
-      "cluster_key": "a6ee8f75b602cf58",
-      "title": "CVE-2026-138024 (HIGH 8.7): In Eclipse Amlen versions before 1.1.1, the HTTP framer stores the `Content-Length` request header in a signe…",
-      "category": "cyber_attacks",
+      "cluster_key": "08928c042022e31c",
+      "title": "gogoymh/ontology-anything — Turn any data (text, PDF, Office, HWP, images, audio, video) into a verified, schema-grounded ontology with…",
+      "category": "tech_ai",
       "one_liner": "",
       "tags": [
-        "cve",
-        "exploit",
-        "vulnerability"
+        "agents",
+        "ai",
+        "opensource"
       ],
-      "summary": "",
+      "summary": "Text, documents, images, audio, and video become schema-grounded entities and relations, with provenance for every fact, from one stateless Rust microservice. Trilogy · Start · Agents · Inputs · Pipeline · Swap · Formats · Benchmarks · API · Extend ontology-anything extract examples/mixed/ --offline a calendar, a chat export, contacts and codelaunch.ics (Alex Chen:Person) ──ORGANIZES──▶ (Ontology Engine launch review:Event) ──HELD_AT──▶ (Seoul HQ:Place) └─ provenance: launch.ics, line 10 standup.txt (Priya Natarajan:Person) ──POSTED──▶ (Priya Natarajan 2026-12-14T09:01:40:Message) ──POSTED_IN──▶ (standup:Conversation) └─ provenance: standup.txt, line 2, 2026-12-14T09:01:40 team.vcf (Mateo A…",
       "key_facts": [],
       "bottom_line": "",
       "claims": [],
-      "trust_score": 70,
-      "interest_score": 75,
+      "trust_score": 0,
+      "interest_score": 0,
       "corroboration": 1,
-      "blend": 58.8,
+      "blend": 0.0,
       "is_new": true,
-      "summary_source": "model",
+      "summary_source": "extract",
       "alt_keys": [
-        "a6ee8f75b602cf58"
+        "08928c042022e31c"
       ],
       "critical_signal": "",
       "priority": "minor",
       "verdict": "unverified",
       "sources": [
         {
-          "name": "NVD",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138024",
-          "domain": "nist.gov",
-          "tier": "A"
+          "name": "GitHub (new)",
+          "url": "https://github.com/gogoymh/ontology-anything",
+          "domain": "github.com",
+          "tier": "C"
         }
       ],
-      "primary_links": [
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-138024"
-      ],
-      "published": "2026-12-07T15:22:12.690000+00:00",
+      "primary_links": [],
+      "published": "2026-12-06T03:33:08+00:00",
       "trace": [
-        "tier A (+40)",
-        "primary source anchor (+30)",
-        "verified: primary source artifact",
-        "importance 4/5 from gemini-3.5-flash-lite",
-        "blend 59 = trust 70 / interest 75 / corrob 25",
-        "demoted: critical capped at 5"
+        "summary: the article's opening sentences, not model-written and not fact-checked"
       ],
-      "reject_reason": "1 claim(s) not supported by the source text",
+      "reject_reason": "published 2026-12-06 — outside lookback window",
       "held_back": true
     },
     {
@@ -415,20 +422,20 @@
       "held_back": true
     },
     {
-      "cluster_key": "53ebc9d96de4cf5b",
-      "title": "kuraneko1/gemini-desktop-commander-mcp — Gemini に Desktop Commander を MCP 接続するための OAuth 認証プロキシと導入指南（トークン30日・リフレッシュ非ローテーション・承認ワンクリック化）",
+      "cluster_key": "0fd73ec89871b6e1",
+      "title": "yoorrard/hangeul-gosu — 한글(HWPX) 문서를 AI로 제작하고 점검하는 오픈소스 도구. 보고서·계획서·제안서·안내문의 표·도식·그래프를 한글 표와 도형으로 그리고, 쪽을 아래까지 채우고, 문장·수치·개인정보를 점검합니다.",
       "category": "tech_ai",
       "one_liner": "",
       "tags": [
         "agents",
         "ai",
-        "identity",
         "linux",
         "llm",
         "opensource",
+        "tool",
         "windows"
       ],
-      "summary": "Tailscale 導入と公開ホスト名（<マシン名>.<tailnet名>.ts.net）確認 (macOS/Windows は公式アプリから導入してログイン) curl -fsSL | sh sudo tailscale up tailscale status --self --json | grep DNSName Windows PowerShell: Select-String DNSName 2-3. リポジトリ取得とサービス起動（OS別。どれも配置・常駐登録・起動・疎通確認まで自動） git clone cd gemini-desktop-commander-mcp [Linux (systemd)] ./systemd/install.sh <マシン名>.<tailnet名>.ts.net [macOS (launchd)] ./launchd/install.sh <マシン名>.<tailnet名>.ts.net [Windows (PowerShell / Task Scheduler)] powershell -ExecutionPolicy Bypass -File .\\windows\\install-tasks.ps1 -PublicHost <マシン名>.<tailnet名>.ts.net owner_code の確認（自動生成のランダム文字列のまま推奨） cat ~/.config/mcp-auth-proxy/owner_code 4. Tailscale Funnel で公開・確認（443 推奨。macOS/Windows は sudo 不要）…",
+      "summary": "b = Book(preset='casual', theme='mint-coral', fonts='handwrite') 설치는 위 바로 써 보기에 있습니다. 명령으로 쓰기 pip install -r requirements.txt Pillow, lxml, resvg-py, qrcode, numpy, olefile, pypdf, xlrd, python-hwpx python3 samples/make_diagrams.py out/diagrams.hwpx 사업 계획 도식 모음(정제형, 표지 + 6쪽) python3 samples/make_plan.py out/plan.hwpx 공모 사업 운영 계획서(격식형, 표지·차례 + 10쪽) python3 samples/make_report.py out/report.hwpx 운영 결과 보고서(정제형, 표지·차례 + 7쪽) python3 samples/make_themes.py out/themes.hwpx 색상 테마 32종 python3 tools/check_all.py out/report.hwpx --no-render 점검 한 번에 python3 tools/selftest.py 자체 시험 python3 tools/build.py samples/spec_letter.json out/letter.hwpx --check 코드 없이 JSON 설계서로(docs/spec.md) python3 tools/mcp_ser…",
       "key_facts": [],
       "bottom_line": "",
       "claims": [],
@@ -439,7 +446,7 @@
       "is_new": false,
       "summary_source": "extract",
       "alt_keys": [
-        "53ebc9d96de4cf5b"
+        "0fd73ec89871b6e1"
       ],
       "critical_signal": "",
       "priority": "minor",
@@ -447,65 +454,102 @@
       "sources": [
         {
           "name": "GitHub (new)",
-          "url": "https://github.com/kuraneko1/gemini-desktop-commander-mcp",
+          "url": "https://github.com/yoorrard/hangeul-gosu",
           "domain": "github.com",
           "tier": "C"
         }
       ],
       "primary_links": [],
-      "published": "2026-12-05T00:51:42+00:00",
+      "published": "2026-12-06T13:43:54+00:00",
       "trace": [
         "summary: the article's opening sentences, not model-written and not fact-checked"
       ],
-      "reject_reason": "published 2026-12-05 — outside lookback window",
+      "reject_reason": "published 2026-12-06 — outside lookback window",
       "held_back": true
     },
     {
-      "cluster_key": "01e478ba125afa0c",
-      "title": "mvanhorn/last30days-skill — The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube…",
-      "category": "cyber_tools",
+      "cluster_key": "56562284a4a23c58",
+      "title": "mirabase/mirabase — Agentic Dropbox. Files in, memory out: people and AI agents share files, knowledge and memory in one place…",
+      "category": "tech_ai",
       "one_liner": "",
       "tags": [
         "agents",
         "ai",
         "llm",
         "opensource",
-        "research",
+        "release",
         "tool"
       ],
-      "summary": "",
+      "summary": "English · 简体中文 · Español · 日本語 · 한국어 · Deutsch · Français Website · Docs · Roadmap · Engineering Overview Mirabase is the open-source agentic Dropbox: one engine that gives AI agents a file system, a knowledge base and long-term memory. An agent's context is scattered across files, knowledge and memory, and across the agents that share the work; each piece sits in its own store and drifts out of date. Mirabase manages context in one place, outside the agents: files, knowledge and memory are built on the same data and shared by every agent, so each one works from the same current, cited context. Agents write files and conversations over REST or MCP; every change is a version you can diff and…",
       "key_facts": [],
       "bottom_line": "",
       "claims": [],
-      "trust_score": 10,
-      "interest_score": 75,
+      "trust_score": 0,
+      "interest_score": 0,
       "corroboration": 1,
-      "blend": 43.8,
+      "blend": 0.0,
       "is_new": false,
-      "summary_source": "model",
+      "summary_source": "extract",
       "alt_keys": [
-        "01e478ba125afa0c"
+        "56562284a4a23c58"
       ],
       "critical_signal": "",
       "priority": "minor",
       "verdict": "unverified",
       "sources": [
         {
-          "name": "GitHub (updated)",
-          "url": "https://github.com/mvanhorn/last30days-skill",
+          "name": "GitHub (new)",
+          "url": "https://github.com/mirabase/mirabase",
           "domain": "github.com",
           "tier": "C"
         }
       ],
       "primary_links": [],
-      "published": "2026-12-11T06:36:00+00:00",
+      "published": "2026-12-07T09:34:39+00:00",
       "trace": [
-        "tier C (+10)",
-        "single tier-C source — treat with caution",
-        "importance 4/5 from gemini-3.1-flash-lite",
-        "blend 44 = trust 10 / interest 75 / corrob 25"
+        "summary: the article's opening sentences, not model-written and not fact-checked"
       ],
-      "reject_reason": "1 claim(s) not supported by the source text",
+      "reject_reason": "published 2026-12-07 — outside lookback window",
+      "held_back": true
+    },
+    {
+      "cluster_key": "0c8ee0581c7c1379",
+      "title": "I haven't seen enough discussion on the introduction of inline experiences to the answers given by ChatGPT, Claude, and Gemini.",
+      "category": "tech_ai",
+      "one_liner": "",
+      "tags": [
+        "llm"
+      ],
+      "summary": "Post Ethan Mollick emollick.bsky.social did:plc:flxq4uyjfotciovpw3x3fxnu I haven't seen enough discussion on the introduction of inline experiences to the answers given by ChatGPT, Claude, and Gemini. The idea of having little graphical simulations or visualizations to illustrate points is a long-time pedagogical dream, but now it is just a thing the big chatbots do.",
+      "key_facts": [],
+      "bottom_line": "",
+      "claims": [],
+      "trust_score": 0,
+      "interest_score": 0,
+      "corroboration": 1,
+      "blend": 0.0,
+      "is_new": false,
+      "summary_source": "extract",
+      "alt_keys": [
+        "0c8ee0581c7c1379"
+      ],
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "unverified",
+      "sources": [
+        {
+          "name": "Ethan Mollick",
+          "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3zr3ti6rk2l",
+          "domain": "bsky.app",
+          "tier": "C"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-12-06T21:26:36.341000+00:00",
+      "trace": [
+        "summary: the article's opening sentences, not model-written and not fact-checked"
+      ],
+      "reject_reason": "published 2026-12-06 — outside lookback window",
       "held_back": true
     },
     {
@@ -542,53 +586,6 @@
       ],
       "primary_links": [],
       "published": "2026-12-05T19:30:14.970000+00:00",
-      "trace": [
-        "summary: the article's opening sentences, not model-written and not fact-checked"
-      ],
-      "reject_reason": "published 2026-12-05 — outside lookback window",
-      "held_back": true
-    },
-    {
-      "cluster_key": "68b6b766d5fc0efc",
-      "title": "Fanzy27/AnywhereAI — Self-hosted personal AI workspace — coordinate Claude Code, Codex & 28+ local/SSH coding agents, live…",
-      "category": "tech_ai",
-      "one_liner": "",
-      "tags": [
-        "agents",
-        "ai",
-        "android",
-        "hardware",
-        "howto",
-        "linux",
-        "llm",
-        "opensource"
-      ],
-      "summary": "English · 简体中文 AnywhereAI is an open-source, self-hosted personal agent platform for your work, life, and AI agents. It watches the emails and chats you choose, routes tasks to the right projects and sessions, brings finished work back to one Inbox with review deliverables, and keeps everything in a synced Markdown vault you own. Download: macOS (Apple Silicon) · macOS (Intel) · Windows · Linux · Android · iOS / 24/7 Server Or paste this repo URL into your agent and ask it to follow the install guide hero-loop-en.mp4 42-second 1080p promo trailer · unmute in the bottom-right corner for sound Once you run several AI tools alongside your email, chats, and notes, most of your time goes into sw…",
-      "key_facts": [],
-      "bottom_line": "",
-      "claims": [],
-      "trust_score": 0,
-      "interest_score": 0,
-      "corroboration": 1,
-      "blend": 0.0,
-      "is_new": true,
-      "summary_source": "extract",
-      "alt_keys": [
-        "68b6b766d5fc0efc"
-      ],
-      "critical_signal": "",
-      "priority": "minor",
-      "verdict": "unverified",
-      "sources": [
-        {
-          "name": "GitHub (new)",
-          "url": "https://github.com/Fanzy27/AnywhereAI",
-          "domain": "github.com",
-          "tier": "C"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-05T11:20:23+00:00",
       "trace": [
         "summary: the article's opening sentences, not model-written and not fact-checked"
       ],
@@ -636,93 +633,6 @@
       "held_back": true
     },
     {
-      "cluster_key": "77679770d14cbac1",
-      "title": "$\\mathrm{P}^{3}$CDA: Privacy-Preserving and Provably Secure Cross Domain Authentication Scheme for Internet of Drones",
-      "category": "tech_ai",
-      "one_liner": "",
-      "tags": [
-        "network",
-        "privacy",
-        "research",
-        "tool"
-      ],
-      "summary": "",
-      "key_facts": [],
-      "bottom_line": "",
-      "claims": [],
-      "trust_score": 70,
-      "interest_score": 50,
-      "corroboration": 1,
-      "blend": 47.5,
-      "is_new": true,
-      "summary_source": "model",
-      "alt_keys": [
-        "77679770d14cbac1"
-      ],
-      "critical_signal": "",
-      "priority": "minor",
-      "verdict": "unverified",
-      "sources": [
-        {
-          "name": "arXiv cs.CR",
-          "url": "https://arxiv.org/abs/2607.12288",
-          "domain": "arxiv.org",
-          "tier": "A"
-        }
-      ],
-      "primary_links": [
-        "https://arxiv.org/abs/2607.12288"
-      ],
-      "published": "2026-12-11T05:00:00+00:00",
-      "trace": [
-        "tier A (+40)",
-        "primary source anchor (+30)",
-        "verified: primary source artifact",
-        "importance 3/5 from gemini-3.1-flash-lite",
-        "blend 48 = trust 70 / interest 50 / corrob 25"
-      ],
-      "reject_reason": "1 claim(s) not supported by the source text",
-      "held_back": true
-    },
-    {
-      "cluster_key": "a70002a5ecc35db7",
-      "title": "Hey young people, you haven't been putting in enough effort to go out and have sex IRL! Young people: Ummmmmmm… 😳",
-      "category": "tech_ai",
-      "one_liner": "",
-      "tags": [],
-      "summary": "Post Jared White jaredwhite.com did:plc:e7a22esv2knusm7myyeyjdhf Hey young people, you haven't been putting in enough effort to go out and have sex IRL! Young people: Ummmmmmm… 😳 [contains quote post or other embedded content] 2026-12-05T00:39:40.743Z",
-      "key_facts": [],
-      "bottom_line": "",
-      "claims": [],
-      "trust_score": 0,
-      "interest_score": 0,
-      "corroboration": 1,
-      "blend": 0.0,
-      "is_new": false,
-      "summary_source": "extract",
-      "alt_keys": [
-        "a70002a5ecc35db7"
-      ],
-      "critical_signal": "",
-      "priority": "minor",
-      "verdict": "unverified",
-      "sources": [
-        {
-          "name": "Jared White",
-          "url": "https://bsky.app/profile/jaredwhite.com/post/3n3v2xa3dvs2a",
-          "domain": "bsky.app",
-          "tier": "C"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-05T00:39:40.505000+00:00",
-      "trace": [
-        "summary: the article's opening sentences, not model-written and not fact-checked"
-      ],
-      "reject_reason": "published 2026-12-05 — outside lookback window",
-      "held_back": true
-    },
-    {
       "cluster_key": "df489c10521cd2bd",
       "title": "bilawalsidhu/gods-eye-view — God's Eye View: a spy satellite simulator in your browser, except the data is real.",
       "category": "cyber_tools",
@@ -761,7 +671,7 @@
         }
       ],
       "primary_links": [],
-      "published": "2026-12-11T07:23:32+00:00",
+      "published": "2026-12-12T07:15:11+00:00",
       "trace": [
         "tier C (+10)",
         "single tier-C source — treat with caution",
@@ -814,50 +724,6 @@
       "held_back": true
     },
     {
-      "cluster_key": "e80fa732bae9d8bd",
-      "title": "Highway Infrastructure shares in top lane after  ₹108 crore order win! Up 85% in 6 months | Should you buy?",
-      "category": "markets",
-      "one_liner": "",
-      "tags": [
-        "india",
-        "markets"
-      ],
-      "summary": "",
-      "key_facts": [],
-      "bottom_line": "",
-      "claims": [],
-      "trust_score": 25,
-      "interest_score": 25,
-      "corroboration": 1,
-      "blend": 25.0,
-      "is_new": true,
-      "summary_source": "model",
-      "alt_keys": [
-        "e80fa732bae9d8bd"
-      ],
-      "critical_signal": "",
-      "priority": "minor",
-      "verdict": "unverified",
-      "sources": [
-        {
-          "name": "Livemint Markets",
-          "url": "https://www.livemint.com/market/stock-market-news/highway-infrastructure-shares-in-top-lane-after-rs-108-crore-order-win-up-85-in-6-months-should-you-buy-11796970100963.html",
-          "domain": "livemint.com",
-          "tier": "B"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-11T07:17:45+00:00",
-      "trace": [
-        "tier B (+25)",
-        "single outlet, established publication (tier B)",
-        "importance 2/5 from gemini-3.5-flash-lite",
-        "blend 25 = trust 25 / interest 25 / corrob 25"
-      ],
-      "reject_reason": "1 claim(s) not supported by the source text",
-      "held_back": true
-    },
-    {
       "cluster_key": "1741f50e6bd4b41e",
       "title": "mingzi206-gh/GemBridge — Bridge cloud AI clients (Gemini Web, Claude Web) to your local repos over HTTPS.",
       "category": "tech_ai",
@@ -872,7 +738,7 @@
         "opensource",
         "tool"
       ],
-      "summary": "English | 简体中文 | Security Policy | Changelog GemBridge is a local MCP server (/mcp, OAuth 2.1 + Bearer) and async task gateway (/v1/*, /jobs) that lets cloud AI web clients like Gemini Web, Claude Web, and Meta Muse work directly on your local repositories over HTTPS. Even when a cloud client has no native Windows/desktop app and runs inside an isolated cloud VM that cannot reach localhost, GemBridge bridges it straight to your local project files, test runners, and existing local stdio MCP servers with automatic pre-mutation snapshots and 1-click rollback. It requires no custom domain, runs with two Python dependencies (starlette, uvicorn), and includes a local web control console (loopbac…",
+      "summary": "English | 简体中文 | 繁體中文 | 日本語 | Español | 한국어 | Security Policy | Changelog GemBridge is a local MCP server (/mcp, OAuth 2.1 + Bearer) and async task gateway (/v1/*, /jobs) that lets cloud AI web clients like Gemini Web, Claude Web, and Meta Muse work directly on your local repositories over HTTPS. Even when a cloud client has no native Windows/desktop app and runs inside an isolated cloud VM that cannot reach localhost, GemBridge bridges it straight to your local project files, test runners, and existing local stdio MCP servers with automatic pre-mutation snapshots and 1-click rollback. It requires no custom domain, runs with two Python dependencies (starlette, uvicorn), and includes a local…",
       "key_facts": [],
       "bottom_line": "",
       "claims": [],
@@ -905,87 +771,54 @@
       "held_back": true
     },
     {
-      "cluster_key": "512f3f3de6055486",
-      "title": "nazribenla/jastxmarket — JASTX Market - AI-native quantitative trading system by NOKI Research Group.",
-      "category": "tech_ai",
-      "one_liner": "",
-      "tags": [
-        "agents",
-        "ai",
-        "opensource",
-        "tool"
-      ],
-      "summary": "Pioneering the AI Era of Global Quantitative Trading. We are the JASTX Automated Quantitative Research Group—an elite engineering and quant team rooted directly within the TradingView ecosystem. For years, we have built and witnessed the charting and automated execution infrastructure relied upon by tens of millions of traders worldwide. Yet, as large language models and autonomous agents reshape the technological landscape, legacy rule-based frameworks are reaching their limits. Rising to meet this paradigm shift, we made a bold decision: to break free from conventional constraints, architect a next-generation AI quantitative trading platform from the ground up, and release it 100% open-so…",
-      "key_facts": [],
-      "bottom_line": "",
-      "claims": [],
-      "trust_score": 0,
-      "interest_score": 0,
-      "corroboration": 1,
-      "blend": 0.0,
-      "is_new": false,
-      "summary_source": "extract",
-      "alt_keys": [
-        "512f3f3de6055486"
-      ],
-      "critical_signal": "",
-      "priority": "minor",
-      "verdict": "unverified",
-      "sources": [
-        {
-          "name": "GitHub (new)",
-          "url": "https://github.com/nazribenla/jastxmarket",
-          "domain": "github.com",
-          "tier": "C"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-05T05:08:53+00:00",
-      "trace": [
-        "summary: the article's opening sentences, not model-written and not fact-checked"
-      ],
-      "reject_reason": "published 2026-12-05 — outside lookback window",
-      "held_back": true
-    },
-    {
-      "cluster_key": "4c32b5d655de354e",
-      "title": "13 years ago today, I started @haveibeenpwned.com as a pet project to support data breach victims.",
+      "cluster_key": "e947584d829ceb56",
+      "title": "ZDI-26-1223: Allegra importFile External XML Entity Processing Information Disclosure Vulnerability",
       "category": "cyber_attacks",
       "one_liner": "",
       "tags": [
-        "incident",
-        "release"
+        "appsec",
+        "cve",
+        "exploit",
+        "release",
+        "vulnerability"
       ],
-      "summary": "Post Troy Hunt troyhunt.com did:plc:hg47czad2gksha3a7iyhwyan 13 years ago today, I started @haveibeenpwned.com as a pet project to support data breach victims. Fortunately, all these years on we’ve finally fixed the cybersecurity problems and there are no more data breaches… right?",
+      "summary": "",
       "key_facts": [],
       "bottom_line": "",
       "claims": [],
-      "trust_score": 0,
-      "interest_score": 0,
+      "trust_score": 70,
+      "interest_score": 75,
       "corroboration": 1,
-      "blend": 0.0,
+      "blend": 58.8,
       "is_new": false,
-      "summary_source": "extract",
+      "summary_source": "model",
       "alt_keys": [
-        "4c32b5d655de354e"
+        "e947584d829ceb56"
       ],
       "critical_signal": "",
       "priority": "minor",
       "verdict": "unverified",
       "sources": [
         {
-          "name": "Troy Hunt",
-          "url": "https://bsky.app/profile/troyhunt.com/post/3n3u5bjrwrk2v",
-          "domain": "bsky.app",
-          "tier": "C"
+          "name": "ZDI Advisories",
+          "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1223/",
+          "domain": "zerodayinitiative.com",
+          "tier": "A"
         }
       ],
-      "primary_links": [],
-      "published": "2026-12-04T15:48:33.973000+00:00",
-      "trace": [
-        "summary: the article's opening sentences, not model-written and not fact-checked"
+      "primary_links": [
+        "http://www.zerodayinitiative.com/advisories/ZDI-26-1223/"
       ],
-      "reject_reason": "published 2026-12-04 — outside lookback window",
+      "published": "2026-12-09T06:00:00+00:00",
+      "trace": [
+        "tier A (+40)",
+        "primary source anchor (+30)",
+        "verified: primary source artifact",
+        "importance 4/5 from gemini-3.1-flash-lite",
+        "blend 59 = trust 70 / interest 75 / corrob 25",
+        "demoted: critical capped at 5"
+      ],
+      "reject_reason": "1 claim(s) not supported by the source text",
       "held_back": true
     },
     {
@@ -1027,140 +860,118 @@
       "held_back": true
     },
     {
-      "cluster_key": "f9bd5652e7a54077",
-      "title": "Naidu orders action plan to make Andhra Pradesh a green hydrogen hub ahead of second summit",
-      "category": "india_world",
+      "cluster_key": "16dd3de33e431722",
+      "title": "CVE-2026-144435: F5 F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability",
+      "category": "cyber_attacks",
       "one_liner": "",
       "tags": [
-        "india",
-        "markets",
-        "policy",
-        "political"
+        "ai",
+        "appsec",
+        "blueteam",
+        "cloud",
+        "cve",
+        "dfir",
+        "ransomware",
+        "vulnerability"
       ],
       "summary": "",
       "key_facts": [],
       "bottom_line": "",
       "claims": [],
-      "trust_score": 25,
-      "interest_score": 50,
-      "corroboration": 1,
-      "blend": 36.2,
-      "is_new": true,
+      "trust_score": 82,
+      "interest_score": 75,
+      "corroboration": 2,
+      "blend": 69.2,
+      "is_new": false,
       "summary_source": "model",
       "alt_keys": [
-        "f9bd5652e7a54077"
+        "16dd3de33e431722",
+        "d79d9076e64a67ff"
       ],
       "critical_signal": "",
       "priority": "minor",
       "verdict": "unverified",
       "sources": [
         {
-          "name": "The Hindu National",
-          "url": "https://www.thehindu.com/news/national/andhra-pradesh/naidu-orders-action-plan-to-make-andhra-pradesh-a-green-hydrogen-hub-ahead-of-second-summit/article71803620.ece",
-          "domain": "thehindu.com",
-          "tier": "B"
+          "name": "CISA KEV",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144435",
+          "domain": "cisa.gov",
+          "tier": "A"
+        },
+        {
+          "name": "CVEFeed High",
+          "url": "https://cvefeed.io/vuln/detail/CVE-2026-102348",
+          "domain": "cvefeed.io",
+          "tier": "A"
         }
       ],
-      "primary_links": [],
-      "published": "2026-12-11T11:09:38+00:00",
+      "primary_links": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-144435"
+      ],
+      "published": "2026-12-09T00:00:00+00:00",
       "trace": [
-        "tier B (+25)",
-        "single outlet, established publication (tier B)",
-        "importance 3/5 from gemini-3.5-flash-lite",
-        "blend 36 = trust 25 / interest 50 / corrob 25"
+        "tier A (+40)",
+        "2 independent outlets (+12)",
+        "primary source anchor (+30)",
+        "verified: primary source artifact",
+        "importance 4/5 from gemini-3.5-flash-lite",
+        "blend 69 = trust 82 / interest 75 / corrob 50",
+        "demoted: critical capped at 5"
       ],
       "reject_reason": "1 claim(s) not supported by the source text",
       "held_back": true
     },
     {
-      "cluster_key": "aa0486dffd350e14",
-      "title": "ExperienceReaderBench: Diagnosing Whether Language Models Can Apply Supplied Experience",
+      "cluster_key": "5d5ebd8a77e6936d",
+      "title": "Canva unveils Cora, the single AI agent it built after pausing its biggest launch ever",
       "category": "tech_ai",
       "one_liner": "",
       "tags": [
         "agents",
         "ai",
         "llm",
-        "privacy",
-        "research",
-        "tool"
+        "release"
       ],
       "summary": "",
       "key_facts": [],
       "bottom_line": "",
       "claims": [],
-      "trust_score": 70,
-      "interest_score": 50,
+      "trust_score": 10,
+      "interest_score": 75,
       "corroboration": 1,
-      "blend": 47.5,
-      "is_new": true,
+      "blend": 43.8,
+      "is_new": false,
       "summary_source": "model",
       "alt_keys": [
-        "aa0486dffd350e14"
+        "5d5ebd8a77e6936d",
+        "fed79aaa903d3cb2"
       ],
       "critical_signal": "",
       "priority": "minor",
       "verdict": "unverified",
       "sources": [
         {
-          "name": "arXiv cs.AI",
-          "url": "https://arxiv.org/abs/2612.16090",
-          "domain": "arxiv.org",
-          "tier": "A"
-        }
-      ],
-      "primary_links": [
-        "https://arxiv.org/abs/2612.16090"
-      ],
-      "published": "2026-12-11T05:00:00+00:00",
-      "trace": [
-        "tier A (+40)",
-        "primary source anchor (+30)",
-        "verified: primary source artifact",
-        "importance 3/5 from gemini-3.5-flash-lite",
-        "blend 48 = trust 70 / interest 50 / corrob 25"
-      ],
-      "reject_reason": "1 claim(s) not supported by the source text",
-      "held_back": true
-    },
-    {
-      "cluster_key": "b81ed20fa8c0cafa",
-      "title": "\"You run it locally on some computer that's always on and connected to the internet.",
-      "category": "tech_ai",
-      "one_liner": "",
-      "tags": [
-        "windows"
-      ],
-      "summary": "Post Simon Willison simonwillison.net did:plc:kft6lu4trxowqmter2b6vg6z \"You run it locally on some computer that's always on and connected to the internet. It's designed to connect to from all your devices over something like Tailscale.\" I'm very optimistic about this pattern of personal software [contains quote post or other embedded content] 2026-12-05T02:53:48.141Z",
-      "key_facts": [],
-      "bottom_line": "",
-      "claims": [],
-      "trust_score": 0,
-      "interest_score": 0,
-      "corroboration": 1,
-      "blend": 0.0,
-      "is_new": false,
-      "summary_source": "extract",
-      "alt_keys": [
-        "b81ed20fa8c0cafa"
-      ],
-      "critical_signal": "",
-      "priority": "minor",
-      "verdict": "unverified",
-      "sources": [
+          "name": "iTWire",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPQ2tHaFVRUUNTYVh4QnJHeVh5S1dsY3ZEb0s2cUJ1ZnR4VTZObUE3cFk0YkJ2b2hEcHJVVG9IWmtFYzNEc3I5TVdFZm5lZF9SRlZPY3diRjJ1bU5nOWtBTHlMZjRaeC16dUFZc2dKaW15WTl2UlZfa21TcjBNaHM0VDNnQWxZSVZNNW9NQk1XbGZGZzllZlRWYjhyU1hBVzBna3Vyd09aZjA2STFDb19SMEMyRDMtLTNtdFJUMUhXX19jUXRi?oc=5",
+          "domain": "itwire.publisher",
+          "tier": "C"
+        },
         {
-          "name": "Simon Willison",
-          "url": "https://bsky.app/profile/simonwillison.net/post/3n3vch2cafc27",
-          "domain": "bsky.app",
+          "name": "Meteora Web",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMkplZXViVlB4d2RueFprQWgtY214aU5RUllteExmM09NRFhRdE9qMjBjMVpzMm5WUXBnSkdYSWFJTS1NQzE4WFBwY082RlQyejNHb1NMVHRtRXdMcFgtM3BYVXhqV2xUMmZrNmNpY19rQk9SeF8zYXJrTmZNbXI2b0tUaXR3SEp6MzVRUzRkQ19iWUw1NVFLdWpZaVF5bWQtYjdUSQ?oc=5",
+          "domain": "meteora-web.publisher",
           "tier": "C"
         }
       ],
       "primary_links": [],
-      "published": "2026-12-05T02:53:47.505000+00:00",
+      "published": "2026-12-08T19:23:35+00:00",
       "trace": [
-        "summary: the article's opening sentences, not model-written and not fact-checked"
+        "tier C (+10)",
+        "single tier-C source — treat with caution",
+        "importance 4/5 from gemini-3.5-flash-lite",
+        "blend 44 = trust 10 / interest 75 / corrob 25"
       ],
-      "reject_reason": "published 2026-12-05 — outside lookback window",
+      "reject_reason": "1 claim(s) not supported by the source text",
       "held_back": true
     },
     {
@@ -1214,6 +1025,52 @@
       "held_back": true
     },
     {
+      "cluster_key": "ba0db8f40ab044df",
+      "title": "Rajnath Singh Gets 'SHER', India's 1st Fully Indigenous AK-203 Rifle In UP's Amethi",
+      "category": "india_world",
+      "one_liner": "",
+      "tags": [
+        "hardware",
+        "india",
+        "policy",
+        "political"
+      ],
+      "summary": "",
+      "key_facts": [],
+      "bottom_line": "",
+      "claims": [],
+      "trust_score": 25,
+      "interest_score": 50,
+      "corroboration": 1,
+      "blend": 36.2,
+      "is_new": true,
+      "summary_source": "model",
+      "alt_keys": [
+        "ba0db8f40ab044df"
+      ],
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "unverified",
+      "sources": [
+        {
+          "name": "NDTV India",
+          "url": "https://www.ndtv.com/india-news/sher-ak-203-rifle-handed-over-to-rajnath-singh-in-ups-amethi-marks-milestone-in-defence-self-reliance-12453853#publisher=newsstand",
+          "domain": "ndtv.com",
+          "tier": "B"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-12-12T09:37:35+00:00",
+      "trace": [
+        "tier B (+25)",
+        "single outlet, established publication (tier B)",
+        "importance 3/5 from gemini-3.5-flash-lite",
+        "blend 36 = trust 25 / interest 50 / corrob 25"
+      ],
+      "reject_reason": "1 claim(s) not supported by the source text",
+      "held_back": true
+    },
+    {
       "cluster_key": "1320f441ded3b902",
       "title": "Can we please make it actually illegal to publish cryptography news on weekends?",
       "category": "tech_ai",
@@ -1254,14 +1111,15 @@
       "held_back": true
     },
     {
-      "cluster_key": "7582ca82a22351b7",
-      "title": "Probing agent overeagerness in realistic settings with continuation audits",
+      "cluster_key": "33cb3a08de18d79d",
+      "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
       "category": "tech_ai",
       "one_liner": "",
       "tags": [
-        "agents",
         "ai",
         "llm",
+        "policy",
+        "privacy",
         "research",
         "tool"
       ],
@@ -1269,98 +1127,78 @@
       "key_facts": [],
       "bottom_line": "",
       "claims": [],
-      "trust_score": 70,
-      "interest_score": 75,
+      "trust_score": 40,
+      "interest_score": 50,
       "corroboration": 1,
-      "blend": 58.8,
-      "is_new": false,
+      "blend": 40.0,
+      "is_new": true,
       "summary_source": "model",
       "alt_keys": [
-        "7582ca82a22351b7"
+        "33cb3a08de18d79d"
       ],
       "critical_signal": "",
       "priority": "minor",
       "verdict": "unverified",
       "sources": [
         {
-          "name": "arXiv cs.CR",
-          "url": "https://arxiv.org/abs/2611.24491",
+          "name": "Hacker News 150+",
+          "url": "https://arxiv.org/abs/2509.24372",
           "domain": "arxiv.org",
-          "tier": "A"
+          "tier": "C"
         }
       ],
       "primary_links": [
-        "https://arxiv.org/abs/2611.24491"
+        "https://arxiv.org/abs/2509.24372"
       ],
-      "published": "2026-12-11T05:00:00+00:00",
+      "published": "2026-12-11T17:12:56+00:00",
       "trace": [
-        "tier A (+40)",
+        "tier C (+10)",
         "primary source anchor (+30)",
         "verified: primary source artifact",
-        "importance 4/5 from gemini-3.5-flash-lite",
-        "blend 59 = trust 70 / interest 75 / corrob 25",
-        "demoted: critical capped at 5"
+        "importance 3/5 from gemini-3.5-flash-lite",
+        "blend 40 = trust 40 / interest 50 / corrob 25"
       ],
       "reject_reason": "1 claim(s) not supported by the source text",
       "held_back": true
     },
     {
-      "cluster_key": "5fa8c54e04eafa54",
-      "title": "Microsoft Ends Year with Patches for 1541 CVEs Including Four Zero Days",
-      "category": "cyber_attacks",
+      "cluster_key": "10b1875a609cb5d9",
+      "title": "We will need to reconstruct the nature of science for our new AI era.",
+      "category": "tech_ai",
       "one_liner": "",
       "tags": [
-        "cloud",
-        "cve",
-        "exploit",
-        "identity",
-        "research",
-        "tool",
-        "vulnerability",
-        "windows"
+        "ai"
       ],
-      "summary": "",
+      "summary": "Post Ethan Mollick emollick.bsky.social did:plc:flxq4uyjfotciovpw3x3fxnu We will need to reconstruct the nature of science for our new AI era. Much of its institutional and intellectual structure was built around the strengths & limitations of human intelligence. What would we build if we were starting from scratch in a world with both human & artificial intelligence?",
       "key_facts": [],
       "bottom_line": "",
       "claims": [],
-      "trust_score": 25,
-      "interest_score": 100,
+      "trust_score": 0,
+      "interest_score": 0,
       "corroboration": 1,
-      "blend": 58.8,
+      "blend": 0.0,
       "is_new": false,
-      "summary_source": "model",
+      "summary_source": "extract",
       "alt_keys": [
-        "5fa8c54e04eafa54",
-        "fab1452f2bf298ad"
+        "10b1875a609cb5d9"
       ],
       "critical_signal": "",
       "priority": "minor",
       "verdict": "unverified",
       "sources": [
         {
-          "name": "Infosecurity Magazine",
-          "url": "https://www.infosecurity-magazine.com/news/microsoft-ends-year-patches-1541/",
-          "domain": "infosecurity-magazine.com",
-          "tier": "B"
-        },
-        {
-          "name": "Infosecurity Magazine",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMWVFc1ZHX3RrbnJDdkdZaXlZM2lBUE5JZHAtcDQwNEZPampoMFdHWldRV0pxZS02YXVMYmlIWm85THk2U0U0WkpRTWFwZThLUThMcWJ3aEVTR0hvY1p1Z3RzVlFTQWVmS0o1dFJCTkxzUWI0TE9tQUhlb1g5YzdYVldn?oc=5",
-          "domain": "infosecurity-magazine.com",
+          "name": "Ethan Mollick",
+          "url": "https://bsky.app/profile/emollick.bsky.social/post/3n42dqkrltc2d",
+          "domain": "bsky.app",
           "tier": "C"
         }
       ],
       "primary_links": [],
-      "published": "2026-12-09T09:00:00+00:00",
+      "published": "2026-12-07T03:00:19.210000+00:00",
       "trace": [
-        "tier B (+25)",
-        "single outlet, established publication (tier B)",
-        "summary: the article's opening sentences, not model-written and not fact-checked",
-        "importance 5/5 from gemini-3.5-flash-lite",
-        "blend 59 = trust 25 / interest 100 / corrob 25",
-        "demoted: critical capped at 5"
+        "summary: the article's opening sentences, not model-written and not fact-checked"
       ],
-      "reject_reason": "1 claim(s) not supported by the source text",
+      "reject_reason": "published 2026-12-07 — outside lookback window",
       "held_back": true
     },
     {
@@ -1402,9 +1240,54 @@
       "trace": [
         "tier A (+40)",
         "single outlet, established publication (tier A)",
-        "importance 5/5 from gemini-3.5-flash-lite",
+        "importance 5/5 from cache",
         "blend 62 = trust 40 / interest 100 / corrob 25",
         "demoted: critical capped at 5"
+      ],
+      "reject_reason": "1 claim(s) not supported by the source text",
+      "held_back": true
+    },
+    {
+      "cluster_key": "968eab5dbbfc2e79",
+      "title": "Gotye sues Doechii over sample from Somebody That I Used To Know",
+      "category": "india_world",
+      "one_liner": "",
+      "tags": [
+        "markets",
+        "policy",
+        "release"
+      ],
+      "summary": "",
+      "key_facts": [],
+      "bottom_line": "",
+      "claims": [],
+      "trust_score": 40,
+      "interest_score": 25,
+      "corroboration": 1,
+      "blend": 28.8,
+      "is_new": true,
+      "summary_source": "model",
+      "alt_keys": [
+        "968eab5dbbfc2e79"
+      ],
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "unverified",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o?at_medium=RSS&at_campaign=rss",
+          "domain": "bbc.co.uk",
+          "tier": "A"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-12-12T07:42:08+00:00",
+      "trace": [
+        "tier A (+40)",
+        "single outlet, established publication (tier A)",
+        "importance 2/5 from gemini-3.5-flash-lite",
+        "blend 29 = trust 40 / interest 25 / corrob 25"
       ],
       "reject_reason": "1 claim(s) not supported by the source text",
       "held_back": true
@@ -1449,6 +1332,108 @@
         "summary: the article's opening sentences, not model-written and not fact-checked"
       ],
       "reject_reason": "published 2026-12-06 — outside lookback window",
+      "held_back": true
+    },
+    {
+      "cluster_key": "0bc637d93d756fdf",
+      "title": "How do you build securely when AI is writing more of the code?",
+      "category": "cyber_tools",
+      "one_liner": "",
+      "tags": [
+        "agents",
+        "ai",
+        "appsec",
+        "blueteam",
+        "howto",
+        "opensource",
+        "release",
+        "vulnerability"
+      ],
+      "summary": "",
+      "key_facts": [],
+      "bottom_line": "",
+      "claims": [],
+      "trust_score": 40,
+      "interest_score": 75,
+      "corroboration": 1,
+      "blend": 51.2,
+      "is_new": false,
+      "summary_source": "model",
+      "alt_keys": [
+        "0bc637d93d756fdf"
+      ],
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "unverified",
+      "sources": [
+        {
+          "name": "GitHub Security Lab",
+          "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
+          "domain": "blog.github.com",
+          "tier": "A"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-12-02T18:30:34+00:00",
+      "trace": [
+        "tier A (+40)",
+        "single outlet, established publication (tier A)",
+        "importance 4/5 from cache",
+        "blend 51 = trust 40 / interest 75 / corrob 25"
+      ],
+      "reject_reason": "1 claim(s) not supported by the source text",
+      "held_back": true
+    },
+    {
+      "cluster_key": "1696059012c98de8",
+      "title": "GitLab Critical Patch Release: 19.6.1, 19.5.8, 19.4.10",
+      "category": "cyber_attacks",
+      "one_liner": "",
+      "tags": [
+        "appsec",
+        "cve",
+        "linux",
+        "release",
+        "vulnerability"
+      ],
+      "summary": "",
+      "key_facts": [],
+      "bottom_line": "",
+      "claims": [],
+      "trust_score": 70,
+      "interest_score": 100,
+      "corroboration": 1,
+      "blend": 70.0,
+      "is_new": false,
+      "summary_source": "model",
+      "alt_keys": [
+        "1696059012c98de8"
+      ],
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "unverified",
+      "sources": [
+        {
+          "name": "GitLab Security",
+          "url": "https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-6-1-released/",
+          "domain": "docs.gitlab.com",
+          "tier": "A"
+        }
+      ],
+      "primary_links": [
+        "https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-6-1-released/"
+      ],
+      "published": "2026-11-20T00:00:00+00:00",
+      "trace": [
+        "tier A (+40)",
+        "primary source anchor (+30)",
+        "verified: primary source artifact",
+        "summary: the article's opening sentences, not model-written and not fact-checked",
+        "importance 5/5 from gemini-3.5-flash-lite",
+        "blend 70 = trust 70 / interest 100 / corrob 25",
+        "demoted: critical capped at 5"
+      ],
+      "reject_reason": "1 claim(s) not supported by the source text",
       "held_back": true
     },
     {
