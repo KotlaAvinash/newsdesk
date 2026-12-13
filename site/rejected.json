@@ -1,6 +1,78 @@
 {
-  "generated_at": "2026-12-12T12:37:25.633412+00:00",
+  "generated_at": "2026-12-13T10:15:54.711654+00:00",
   "items": [
+    {
+      "cluster_key": "a998381d83f78eed",
+      "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+      "category": "cyber_attacks",
+      "one_liner": "",
+      "tags": [
+        "agents",
+        "ai",
+        "cve",
+        "exploit",
+        "research",
+        "threat-intel",
+        "tool",
+        "vulnerability"
+      ],
+      "summary": "",
+      "key_facts": [],
+      "bottom_line": "",
+      "claims": [],
+      "trust_score": 61,
+      "interest_score": 100,
+      "corroboration": 4,
+      "blend": 90.2,
+      "is_new": false,
+      "summary_source": "model",
+      "alt_keys": [
+        "a998381d83f78eed",
+        "b49d46fed7d6d548",
+        "dbddd0f53211aaa7",
+        "f7d6d24ac58bbd87"
+      ],
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "unverified",
+      "sources": [
+        {
+          "name": "DarkReading",
+          "url": "https://www.darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys",
+          "domain": "darkreading.com",
+          "tier": "B"
+        },
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+          "domain": "thehackernews.com",
+          "tier": "B"
+        },
+        {
+          "name": "SecHarvester",
+          "url": "http://ASP.NET/",
+          "domain": "asp.net",
+          "tier": "C"
+        },
+        {
+          "name": "SOC Prime",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxON2RIam5TWUV6dG1PN2tlckpzbllMcFF1TUt1MFBZZFBQSE5uUk5tUkgxamtuNXFrUEdzb3pQMG1NSjNvbDJXQUlDRDRrLS1OZ1BSS0czMGVxeVRmYWp0VnVrcW1YLWdZTUhwUXVYM1luU0t2Q1lOaFZIV0dTNUlnMy1HX1E5cThua2x6YUxkQTlUZUlfQ0NVM2Z6NjFnRFhTSlVuUm5iWWlwQld6bFlSaA?oc=5",
+          "domain": "soc-prime.publisher",
+          "tier": "C"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-12-10T17:34:18+00:00",
+      "trace": [
+        "tier B (+25)",
+        "4 independent outlets (+36)",
+        "verified: 4 independent outlets",
+        "importance 5/5 from gemini-3-flash-preview",
+        "blend 90 = trust 61 / interest 100 / corrob 100"
+      ],
+      "reject_reason": "1 claim(s) not supported by the source text",
+      "held_back": true
+    },
     {
       "cluster_key": "45bc9790ea47c707",
       "title": "zero2504/unhooking-from-pre-frozen-process — Unhooking ntdll by reading clean syscall stubs from a process frozen via Job Object before usermode code…",
@@ -52,27 +124,27 @@
       "held_back": true
     },
     {
-      "cluster_key": "0b1772c9140605dd",
-      "title": "The Datasette JSON API (Datasette Advent Day 8)",
+      "cluster_key": "6654282cf4c5bbe8",
+      "title": "I made a video covering what's new in my LLM CLI this year - most notable reasoning token display, arbitrary OpenAI-compatible endpoint support and…",
       "category": "tech_ai",
       "one_liner": "",
       "tags": [
-        "ai"
+        "llm",
+        "tool",
+        "windows"
       ],
-      "summary": "8th December 2026 - Link Blog The Datasette JSON API (Datasette Advent Day 8). A video introduction to the Datasette 1.0 alpha JSON API, for both reading and modifying data. Data modifications require API keys, so I demonstrate the new interface for creating an API key that can take action on your behalf using all or a subset of your account's permissions. Recent articles - dbshare.town publishes SQLite databases via AT Protocol and Bluesky - 9th December 2026 - A web app for running live transcription through Cohere Transcribe 2 - 7th December 2026 - Lenny's Podcast: Coding is solved—now what do we do? 29th November 2026 - Code-driven AI illustrations are more useful than images from dedic…",
+      "summary": "Post Simon Willison simonwillison.net did:plc:kft6lu4trxowqmter2b6vg6z I made a video covering what's new in my LLM CLI this year - most notable reasoning token display, arbitrary OpenAI-compatible endpoint support and deeper integration with Datasette 2026-12-08T01:35:53.848Z",
       "key_facts": [],
       "bottom_line": "",
       "claims": [],
       "trust_score": 0,
       "interest_score": 0,
-      "corroboration": 2,
+      "corroboration": 1,
       "blend": 0.0,
       "is_new": false,
       "summary_source": "extract",
       "alt_keys": [
-        "0b1772c9140605dd",
-        "4054b79624bdd5ca",
-        "fefac0cf69fae934"
+        "6654282cf4c5bbe8"
       ],
       "critical_signal": "",
       "priority": "minor",
@@ -80,29 +152,17 @@
       "sources": [
         {
           "name": "Simon Willison",
-          "url": "https://simonwillison.net/2026/Dec/8/the-datasette-json-api/",
-          "domain": "simonwillison.net",
-          "tier": "B"
-        },
-        {
-          "name": "Simon Willison",
-          "url": "https://bsky.app/profile/simonwillison.net/post/3n47c4wzel22z",
-          "domain": "bsky.app",
-          "tier": "C"
-        },
-        {
-          "name": "Simon Willison",
-          "url": "https://bsky.app/profile/simonwillison.net/post/3n3xjnfhork26",
+          "url": "https://bsky.app/profile/simonwillison.net/post/3n44pih4qfs2h",
           "domain": "bsky.app",
           "tier": "C"
         }
       ],
       "primary_links": [],
-      "published": "2026-12-06T00:07:56.214000+00:00",
+      "published": "2026-12-08T01:35:51.323000+00:00",
       "trace": [
         "summary: the article's opening sentences, not model-written and not fact-checked"
       ],
-      "reject_reason": "published 2026-12-06 — outside lookback window",
+      "reject_reason": "published 2026-12-08 — outside lookback window",
       "held_back": true
     },
     {
@@ -147,29 +207,106 @@
       "held_back": true
     },
     {
+      "cluster_key": "50e910dc27bd93be",
+      "title": "I have been asking various AIs to make a shader (a procedurally generated program using math) of a drowned neogothic city as a benchmark for years.",
+      "category": "tech_ai",
+      "one_liner": "",
+      "tags": [
+        "ai",
+        "research"
+      ],
+      "summary": "Post Ethan Mollick emollick.bsky.social did:plc:flxq4uyjfotciovpw3x3fxnu I have been asking various AIs to make a shader (a procedurally generated program using math) of a drowned neogothic city as a benchmark for years. With some help from Astra, here is a full gallery of 86 models, a useful way to see AI progress visually and compare: the-drowned-city.netlify.app 2026-12-08T01:13:25.647Z",
+      "key_facts": [],
+      "bottom_line": "",
+      "claims": [],
+      "trust_score": 0,
+      "interest_score": 0,
+      "corroboration": 1,
+      "blend": 0.0,
+      "is_new": false,
+      "summary_source": "extract",
+      "alt_keys": [
+        "50e910dc27bd93be"
+      ],
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "unverified",
+      "sources": [
+        {
+          "name": "Ethan Mollick",
+          "url": "https://bsky.app/profile/emollick.bsky.social/post/3n44oachdgk25",
+          "domain": "bsky.app",
+          "tier": "C"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-12-08T01:13:24.250000+00:00",
+      "trace": [
+        "summary: the article's opening sentences, not model-written and not fact-checked"
+      ],
+      "reject_reason": "published 2026-12-08 — outside lookback window",
+      "held_back": true
+    },
+    {
+      "cluster_key": "e6e4198e83965fcd",
+      "title": "What is happening in math is certainly a von Neumann Singularity (accelerating change that breaks old human ways of working) & seems a Vingean…",
+      "category": "tech_ai",
+      "one_liner": "",
+      "tags": [],
+      "summary": "Post Ethan Mollick emollick.bsky.social did:plc:flxq4uyjfotciovpw3x3fxnu What is happening in math is certainly a von Neumann Singularity (accelerating change that breaks old human ways of working) & seems a Vingean Singularity too (work passes beyond human comprehension: proofs we cannot understand) Math is easier with formal verification.",
+      "key_facts": [],
+      "bottom_line": "",
+      "claims": [],
+      "trust_score": 0,
+      "interest_score": 0,
+      "corroboration": 1,
+      "blend": 0.0,
+      "is_new": false,
+      "summary_source": "extract",
+      "alt_keys": [
+        "e6e4198e83965fcd"
+      ],
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "unverified",
+      "sources": [
+        {
+          "name": "Ethan Mollick",
+          "url": "https://bsky.app/profile/emollick.bsky.social/post/3n45bs23hps25",
+          "domain": "bsky.app",
+          "tier": "C"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-12-08T07:03:20.544000+00:00",
+      "trace": [
+        "summary: the article's opening sentences, not model-written and not fact-checked"
+      ],
+      "reject_reason": "published 2026-12-08 — outside lookback window",
+      "held_back": true
+    },
+    {
       "cluster_key": "3eb28831be616e3d",
       "title": "ThinkOffApp/tensorfold-android — Offline voice and text chat on Android: Qwen4-35B-A3B runs fully on the phone's GPU (Vulkan) with TensorFold.",
       "category": "tech_ai",
       "one_liner": "",
       "tags": [
-        "ai",
         "android",
         "hardware",
         "llm",
         "opensource",
-        "release",
-        "tool"
+        "release"
       ],
-      "summary": "",
+      "summary": "Offline voice and text chat for Android running Qwen4-35B-A3B (NVFP4) completely on device Measured Numbers · Build from Source · Model · Licences Three licences: the app in this repository (UI, voice, build scripts) is AGPL-3.0. The TensorFold engine that runs the model is Apache 2.0 and lives in its own repository; its NPU kernels are MIT. Measured on a Samsung Galaxy Z Fold8 and a Samsung Galaxy S26 Ultra only; no other phone has been tried yet. The app runs the model on the phone's GPU through Vulkan (no CPU path). The numbers below use the engine's speed settings (4-bit dense weights and two tokens per pass); see Measured Numbers.",
       "key_facts": [],
       "bottom_line": "",
       "claims": [],
-      "trust_score": 10,
-      "interest_score": 75,
+      "trust_score": 0,
+      "interest_score": 0,
       "corroboration": 1,
-      "blend": 43.8,
+      "blend": 0.0,
       "is_new": false,
-      "summary_source": "model",
+      "summary_source": "extract",
       "alt_keys": [
         "3eb28831be616e3d",
         "e48f91181da8f3d8"
@@ -194,24 +331,25 @@
       "primary_links": [],
       "published": "2026-12-08T08:49:38+00:00",
       "trace": [
-        "tier C (+10)",
-        "single tier-C source — treat with caution",
-        "importance 4/5 from gemini-3.5-flash-lite",
-        "blend 44 = trust 10 / interest 75 / corrob 25"
+        "summary: the article's opening sentences, not model-written and not fact-checked"
       ],
-      "reject_reason": "1 claim(s) not supported by the source text",
+      "reject_reason": "published 2026-12-08 — outside lookback window",
       "held_back": true
     },
     {
-      "cluster_key": "274ea8ffa39dd790",
-      "title": "There were two separate AI discoveries announced this week, the lattice one that was overhyped & \"weaknesses in some of the cryptography that…",
+      "cluster_key": "2e95b4879020d06e",
+      "title": "machina-exm/machinas-ugc-studio — Machina's UGC Studio — open-source local AI UGC production studio + 4 agent skills (teardown, ref-to-prompt…",
       "category": "tech_ai",
       "one_liner": "",
       "tags": [
+        "agents",
         "ai",
-        "hardware"
+        "howto",
+        "llm",
+        "opensource",
+        "research"
       ],
-      "summary": "Post Ethan Mollick emollick.bsky.social did:plc:flxq4uyjfotciovpw3x3fxnu There were two separate AI discoveries announced this week, the lattice one that was overhyped & \"weaknesses in some of the cryptography that protects the internet\" that caused the US government announcement The recommendation is to move migration to post-quantum cryptography in months, not years 2026-12-05T18:07:31.345Z",
+      "summary": "Open-source AI UGC production studio + 4 agent skills. Scrape winning ads, tear down what converts, generate original hyper-realistic creators, write direct-response scripts, lock @audio clip consistency, and cut organic 9:16 ads — all local-first on your machine. Everything from the full walkthrough merged into one repository: - The Visual Studio Dashboard (apps/studio + src/) — Local-first React 19 + Bun + SQLite + FFmpeg app ( covering all 6 production stages: Research → Script → Images → Clips → Audio → Montage. 4 Open-Source Agent Skills (skills/) — Drop straight into Google Antigravity, Claude Code, Codex, or any agent that reads SKILL.md: - skills/ugc-teardown — Native vision + audio…",
       "key_facts": [],
       "bottom_line": "",
       "claims": [],
@@ -222,25 +360,65 @@
       "is_new": false,
       "summary_source": "extract",
       "alt_keys": [
-        "274ea8ffa39dd790"
+        "2e95b4879020d06e"
       ],
       "critical_signal": "",
       "priority": "minor",
       "verdict": "unverified",
       "sources": [
         {
-          "name": "Ethan Mollick",
-          "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3wviv6m6c2d",
+          "name": "GitHub (new)",
+          "url": "https://github.com/machina-exm/machinas-ugc-studio",
+          "domain": "github.com",
+          "tier": "C"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-12-07T16:15:18+00:00",
+      "trace": [
+        "summary: the article's opening sentences, not model-written and not fact-checked"
+      ],
+      "reject_reason": "published 2026-12-07 — outside lookback window",
+      "held_back": true
+    },
+    {
+      "cluster_key": "f9c5fe685ff4a56b",
+      "title": "404 Media spoke with doctor Ira Helfand, who said “we appear to be making the exact same mistake with AI that we made with nuclear weapons.”",
+      "category": "cyber_attacks",
+      "one_liner": "",
+      "tags": [
+        "ai"
+      ],
+      "summary": "Post 404 Media 404media.co did:plc:vcepp6trx4vpe5ourxso4tjl 404 Media spoke with doctor Ira Helfand, who said “we appear to be making the exact same mistake with AI that we made with nuclear weapons.” 2026-12-08T20:15:06.044Z",
+      "key_facts": [],
+      "bottom_line": "",
+      "claims": [],
+      "trust_score": 0,
+      "interest_score": 0,
+      "corroboration": 1,
+      "blend": 0.0,
+      "is_new": false,
+      "summary_source": "extract",
+      "alt_keys": [
+        "f9c5fe685ff4a56b"
+      ],
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "unverified",
+      "sources": [
+        {
+          "name": "404 Media",
+          "url": "https://bsky.app/profile/404media.co/post/3n46nzs4shl2a",
           "domain": "bsky.app",
           "tier": "C"
         }
       ],
       "primary_links": [],
-      "published": "2026-12-05T18:07:30.085000+00:00",
+      "published": "2026-12-08T20:15:04.699000+00:00",
       "trace": [
         "summary: the article's opening sentences, not model-written and not fact-checked"
       ],
-      "reject_reason": "published 2026-12-05 — outside lookback window",
+      "reject_reason": "published 2026-12-08 — outside lookback window",
       "held_back": true
     },
     {
@@ -336,94 +514,8 @@
       "held_back": true
     },
     {
-      "cluster_key": "08928c042022e31c",
-      "title": "gogoymh/ontology-anything — Turn any data (text, PDF, Office, HWP, images, audio, video) into a verified, schema-grounded ontology with…",
-      "category": "tech_ai",
-      "one_liner": "",
-      "tags": [
-        "agents",
-        "ai",
-        "opensource"
-      ],
-      "summary": "Text, documents, images, audio, and video become schema-grounded entities and relations, with provenance for every fact, from one stateless Rust microservice. Trilogy · Start · Agents · Inputs · Pipeline · Swap · Formats · Benchmarks · API · Extend ontology-anything extract examples/mixed/ --offline a calendar, a chat export, contacts and codelaunch.ics (Alex Chen:Person) ──ORGANIZES──▶ (Ontology Engine launch review:Event) ──HELD_AT──▶ (Seoul HQ:Place) └─ provenance: launch.ics, line 10 standup.txt (Priya Natarajan:Person) ──POSTED──▶ (Priya Natarajan 2026-12-14T09:01:40:Message) ──POSTED_IN──▶ (standup:Conversation) └─ provenance: standup.txt, line 2, 2026-12-14T09:01:40 team.vcf (Mateo A…",
-      "key_facts": [],
-      "bottom_line": "",
-      "claims": [],
-      "trust_score": 0,
-      "interest_score": 0,
-      "corroboration": 1,
-      "blend": 0.0,
-      "is_new": true,
-      "summary_source": "extract",
-      "alt_keys": [
-        "08928c042022e31c"
-      ],
-      "critical_signal": "",
-      "priority": "minor",
-      "verdict": "unverified",
-      "sources": [
-        {
-          "name": "GitHub (new)",
-          "url": "https://github.com/gogoymh/ontology-anything",
-          "domain": "github.com",
-          "tier": "C"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-06T03:33:08+00:00",
-      "trace": [
-        "summary: the article's opening sentences, not model-written and not fact-checked"
-      ],
-      "reject_reason": "published 2026-12-06 — outside lookback window",
-      "held_back": true
-    },
-    {
-      "cluster_key": "4cf5b582a4751bdb",
-      "title": "Eas00000n/persona-loop — 把 AI 角色人设调到「像人在说话」的 skill：生成几百条样本 → agent 盲审 → 改人设 → 循环。Tune an AI character's persona until it sounds human.",
-      "category": "tech_ai",
-      "one_liner": "",
-      "tags": [
-        "agents",
-        "ai",
-        "llm",
-        "opensource",
-        "tool"
-      ],
-      "summary": "",
-      "key_facts": [],
-      "bottom_line": "",
-      "claims": [],
-      "trust_score": 0,
-      "interest_score": 0,
-      "corroboration": 1,
-      "blend": 0.0,
-      "is_new": false,
-      "summary_source": "extract",
-      "alt_keys": [
-        "4cf5b582a4751bdb"
-      ],
-      "critical_signal": "",
-      "priority": "minor",
-      "verdict": "unverified",
-      "sources": [
-        {
-          "name": "GitHub (new)",
-          "url": "https://github.com/Eas00000n/persona-loop",
-          "domain": "github.com",
-          "tier": "C"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-06T09:39:11+00:00",
-      "trace": [
-        "summary: the article's opening sentences, not model-written and not fact-checked"
-      ],
-      "reject_reason": "published 2026-12-06 — outside lookback window",
-      "held_back": true
-    },
-    {
-      "cluster_key": "0fd73ec89871b6e1",
-      "title": "yoorrard/hangeul-gosu — 한글(HWPX) 문서를 AI로 제작하고 점검하는 오픈소스 도구. 보고서·계획서·제안서·안내문의 표·도식·그래프를 한글 표와 도형으로 그리고, 쪽을 아래까지 채우고, 문장·수치·개인정보를 점검합니다.",
+      "cluster_key": "cd12b3aec284d6f5",
+      "title": "adam0307a/freemux — Save premium AI IDE credits: turn Antigravity, Claude Desktop, or Codex into a manager that offloads simple…",
       "category": "tech_ai",
       "one_liner": "",
       "tags": [
@@ -435,7 +527,7 @@
         "tool",
         "windows"
       ],
-      "summary": "b = Book(preset='casual', theme='mint-coral', fonts='handwrite') 설치는 위 바로 써 보기에 있습니다. 명령으로 쓰기 pip install -r requirements.txt Pillow, lxml, resvg-py, qrcode, numpy, olefile, pypdf, xlrd, python-hwpx python3 samples/make_diagrams.py out/diagrams.hwpx 사업 계획 도식 모음(정제형, 표지 + 6쪽) python3 samples/make_plan.py out/plan.hwpx 공모 사업 운영 계획서(격식형, 표지·차례 + 10쪽) python3 samples/make_report.py out/report.hwpx 운영 결과 보고서(정제형, 표지·차례 + 7쪽) python3 samples/make_themes.py out/themes.hwpx 색상 테마 32종 python3 tools/check_all.py out/report.hwpx --no-render 점검 한 번에 python3 tools/selftest.py 자체 시험 python3 tools/build.py samples/spec_letter.json out/letter.hwpx --check 코드 없이 JSON 설계서로(docs/spec.md) python3 tools/mcp_ser…",
+      "summary": "The orchestration & shared-memory layer above your coding CLIs — not another coding agent. Download one ~12 MB Rust binary, run fmx (short for freemux tui), and orchestrate 10 coding CLI agents (OpenCode, Kilo, Claude Code, Codex, Cline, DeepSeek Harness, GitHub Copilot CLI, Devin CLI, Kiro CLI, and Antigravity CLI) from a single terminal UI — with no MCP or config files required. Windows (PowerShell): irm | iex macOS / Linux: curl -fsSL | sh (Both installers verify release archives against SHA256SUMS.txt fail-closed. You can also download binaries from GitHub Releases or build with cargo build --release.) Launch the terminal UI or run one-shot commands directly from your shell: fmx Launch…",
       "key_facts": [],
       "bottom_line": "",
       "claims": [],
@@ -446,7 +538,7 @@
       "is_new": false,
       "summary_source": "extract",
       "alt_keys": [
-        "0fd73ec89871b6e1"
+        "cd12b3aec284d6f5"
       ],
       "critical_signal": "",
       "priority": "minor",
@@ -454,17 +546,17 @@
       "sources": [
         {
           "name": "GitHub (new)",
-          "url": "https://github.com/yoorrard/hangeul-gosu",
+          "url": "https://github.com/adam0307a/freemux",
           "domain": "github.com",
           "tier": "C"
         }
       ],
       "primary_links": [],
-      "published": "2026-12-06T13:43:54+00:00",
+      "published": "2026-12-07T22:17:10+00:00",
       "trace": [
         "summary: the article's opening sentences, not model-written and not fact-checked"
       ],
-      "reject_reason": "published 2026-12-06 — outside lookback window",
+      "reject_reason": "published 2026-12-07 — outside lookback window",
       "held_back": true
     },
     {
@@ -480,7 +572,7 @@
         "release",
         "tool"
       ],
-      "summary": "English · 简体中文 · Español · 日本語 · 한국어 · Deutsch · Français Website · Docs · Roadmap · Engineering Overview Mirabase is the open-source agentic Dropbox: one engine that gives AI agents a file system, a knowledge base and long-term memory. An agent's context is scattered across files, knowledge and memory, and across the agents that share the work; each piece sits in its own store and drifts out of date. Mirabase manages context in one place, outside the agents: files, knowledge and memory are built on the same data and shared by every agent, so each one works from the same current, cited context. Agents write files and conversations over REST or MCP; every change is a version you can diff and…",
+      "summary": "English · 简体中文 · Español · 日本語 · 한국어 · Deutsch · Français Website · Docs · Roadmap · Engineering Overview Mirabase is the open-source agentic Dropbox: one engine that gives AI agents a file system, a knowledge base and long-term memory. An agent's context is scattered across files, knowledge and memory, and across the agents that share the work; each piece sits in its own store and drifts out of date. Mirabase manages context in one place, outside the agents: files, knowledge and memory are built on the same data, and Claude Code, Codex and any other MCP client read and write the same Space. When you switch agents or hand work over, the next one starts from the same files, knowledge and mem…",
       "key_facts": [],
       "bottom_line": "",
       "claims": [],
@@ -553,83 +645,54 @@
       "held_back": true
     },
     {
-      "cluster_key": "f05eb97d3a1e6d37",
-      "title": "The Datasette advent calendar is now live on the datasette.io homepage - four videos so far, will post another one later today",
+      "cluster_key": "671194c990f6149e",
+      "title": "AFangTeam/TriBody-Agents — Multi-agent cockpit and 3D orbit with automatic Antigravity quota and activity tracking.",
       "category": "tech_ai",
       "one_liner": "",
       "tags": [
+        "agents",
+        "ai",
+        "howto",
+        "llm",
+        "opensource",
+        "privacy",
+        "tool",
         "windows"
       ],
-      "summary": "Post Simon Willison simonwillison.net did:plc:kft6lu4trxowqmter2b6vg6z The Datasette advent calendar is now live on the datasette.io homepage - four videos so far, will post another one later today 2026-12-05T19:30:16.945Z",
+      "summary": "",
       "key_facts": [],
       "bottom_line": "",
       "claims": [],
-      "trust_score": 0,
-      "interest_score": 0,
+      "trust_score": 10,
+      "interest_score": 50,
       "corroboration": 1,
-      "blend": 0.0,
+      "blend": 32.5,
       "is_new": false,
-      "summary_source": "extract",
+      "summary_source": "model",
       "alt_keys": [
-        "f05eb97d3a1e6d37"
+        "671194c990f6149e"
       ],
       "critical_signal": "",
       "priority": "minor",
       "verdict": "unverified",
       "sources": [
         {
-          "name": "Simon Willison",
-          "url": "https://bsky.app/profile/simonwillison.net/post/3n3x24u2wn22x",
-          "domain": "bsky.app",
+          "name": "GitHub (new)",
+          "url": "https://github.com/AFangTeam/TriBody-Agents",
+          "domain": "github.com",
           "tier": "C"
         }
       ],
       "primary_links": [],
-      "published": "2026-12-05T19:30:14.970000+00:00",
+      "published": "2026-12-08T16:25:20+00:00",
       "trace": [
-        "summary: the article's opening sentences, not model-written and not fact-checked"
+        "tier C (+10)",
+        "single tier-C source — treat with caution",
+        "summary: the article's opening sentences, not model-written and not fact-checked",
+        "importance 3/5 from gemini-3.1-flash-lite",
+        "blend 32 = trust 10 / interest 50 / corrob 25"
       ],
-      "reject_reason": "published 2026-12-05 — outside lookback window",
-      "held_back": true
-    },
-    {
-      "cluster_key": "875ef9741d194e5d",
-      "title": "OpenRouter has endpoints labelled GPT-4 and GPT-3.5, but with Astra I found out that they actually go to GPT-4.1 mini/4o.",
-      "category": "tech_ai",
-      "one_liner": "",
-      "tags": [
-        "llm"
-      ],
-      "summary": "Post Ethan Mollick emollick.bsky.social did:plc:flxq4uyjfotciovpw3x3fxnu OpenRouter has endpoints labelled GPT-4 and GPT-3.5, but with Astra I found out that they actually go to GPT-4.1 mini/4o. Heads up for anyone doing research trying to replicate the many papers using GPT-4 or GPT-3.5. That is no longer possible (a general problem with research on older models).",
-      "key_facts": [],
-      "bottom_line": "",
-      "claims": [],
-      "trust_score": 0,
-      "interest_score": 0,
-      "corroboration": 1,
-      "blend": 0.0,
-      "is_new": false,
-      "summary_source": "extract",
-      "alt_keys": [
-        "875ef9741d194e5d"
-      ],
-      "critical_signal": "",
-      "priority": "minor",
-      "verdict": "unverified",
-      "sources": [
-        {
-          "name": "Ethan Mollick",
-          "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d",
-          "domain": "bsky.app",
-          "tier": "C"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-05T17:35:02.369000+00:00",
-      "trace": [
-        "summary: the article's opening sentences, not model-written and not fact-checked"
-      ],
-      "reject_reason": "published 2026-12-05 — outside lookback window",
+      "reject_reason": "1 claim(s) not supported by the source text",
       "held_back": true
     },
     {
@@ -671,7 +734,7 @@
         }
       ],
       "primary_links": [],
-      "published": "2026-12-12T07:15:11+00:00",
+      "published": "2026-12-13T09:45:54+00:00",
       "trace": [
         "tier C (+10)",
         "single tier-C source — treat with caution",
@@ -682,16 +745,68 @@
       "held_back": true
     },
     {
-      "cluster_key": "e95a8f50308b0274",
-      "title": "d3xvn/pawn — A 0.94M-parameter chess transformer that plays without search: 74.6% on DeepMind's puzzle benchmark",
+      "cluster_key": "c30272c35bf47724",
+      "title": "Sakana AI's AutoSim lets coding agents write physics simulators from your data. How it works and how to run it",
       "category": "tech_ai",
       "one_liner": "",
       "tags": [
-        "opensource",
-        "research",
-        "writeup"
+        "agents",
+        "ai",
+        "howto",
+        "llm",
+        "network",
+        "policy",
+        "release",
+        "tool"
       ],
-      "summary": "A 0.94M-parameter chess transformer that plays without search: one forward pass per move, no tree search, no lookahead. It solves 74.6% of DeepMind's 10,000-puzzle benchmark, where DeepMind's 9M-parameter searchless model solves 85.5%, and plays at roughly 2000-level strength. Read how it was built, a technical write-up on Medium. It was trained from scratch on a single MacBook (M4 Pro) in about 10 hours, using Stockfish evaluations from the public Lichess evaluation database. One of Pawn's wins against Stockfish 19 at its limited-strength 2500 Elo setting.",
+      "summary": "",
+      "key_facts": [],
+      "bottom_line": "",
+      "claims": [],
+      "trust_score": 10,
+      "interest_score": 50,
+      "corroboration": 1,
+      "blend": 32.5,
+      "is_new": true,
+      "summary_source": "model",
+      "alt_keys": [
+        "c30272c35bf47724"
+      ],
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "unverified",
+      "sources": [
+        {
+          "name": "OpenTools",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdHBuRzNCWWNOQ3FkdXNiYmMxVGVfcW9STjBQZVJZNy10Z093ZUY1Z282blNfSldEaXJWZDNGUW1VVFF0NW1PTUdDcjlsM0Z5UTVFSXpRdk82c29DQWhoaks4YWlHQkdReFV5LUZDU0NUR0JMTVIzZHNscVZwT1Jlb24zNjVTZVdqX2p2aEJzWVkyZWo5X3doaldTeU1HS2FBSnNMZ3lR?oc=5",
+          "domain": "opentools.publisher",
+          "tier": "C"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-12-12T18:30:37+00:00",
+      "trace": [
+        "tier C (+10)",
+        "single tier-C source — treat with caution",
+        "importance 3/5 from gemini-3.1-flash-lite",
+        "blend 32 = trust 10 / interest 50 / corrob 25"
+      ],
+      "reject_reason": "1 claim(s) not supported by the source text",
+      "held_back": true
+    },
+    {
+      "cluster_key": "62fd9dc267c5ecfe",
+      "title": "lusor-ai/skills — Mobile infrastructure for AI agents. Official Lusor skills catalog for phone apps and MCP.",
+      "category": "tech_ai",
+      "one_liner": "",
+      "tags": [
+        "agents",
+        "ai",
+        "android",
+        "llm",
+        "opensource"
+      ],
+      "summary": "Official Lusor skills catalog for phone apps and MCP. GitHub repository lusor-ai/skills, 88 stars, language unspecified. Topics: agent-skills, ai-agents, android, claude-code, codex, cursor, iphone, lusor.",
       "key_facts": [],
       "bottom_line": "",
       "claims": [],
@@ -699,10 +814,10 @@
       "interest_score": 0,
       "corroboration": 1,
       "blend": 0.0,
-      "is_new": false,
+      "is_new": true,
       "summary_source": "extract",
       "alt_keys": [
-        "e95a8f50308b0274"
+        "62fd9dc267c5ecfe"
       ],
       "critical_signal": "",
       "priority": "minor",
@@ -710,113 +825,66 @@
       "sources": [
         {
           "name": "GitHub (new)",
-          "url": "https://github.com/d3xvn/pawn",
+          "url": "https://github.com/lusor-ai/skills",
           "domain": "github.com",
           "tier": "C"
         }
       ],
       "primary_links": [],
-      "published": "2026-12-06T10:39:07+00:00",
+      "published": "2026-12-08T07:02:17+00:00",
       "trace": [
         "summary: the article's opening sentences, not model-written and not fact-checked"
       ],
-      "reject_reason": "published 2026-12-06 — outside lookback window",
+      "reject_reason": "published 2026-12-08 — outside lookback window",
       "held_back": true
     },
     {
-      "cluster_key": "1741f50e6bd4b41e",
-      "title": "mingzi206-gh/GemBridge — Bridge cloud AI clients (Gemini Web, Claude Web) to your local repos over HTTPS.",
+      "cluster_key": "0148b92efb1f0dd2",
+      "title": "Databricks Smart Router cut its coding agent costs up to 50%. How it works in Claude Code and Codex",
       "category": "tech_ai",
       "one_liner": "",
       "tags": [
         "agents",
         "ai",
         "appsec",
-        "identity",
-        "linux",
+        "howto",
         "llm",
+        "network",
         "opensource",
         "tool"
-      ],
-      "summary": "English | 简体中文 | 繁體中文 | 日本語 | Español | 한국어 | Security Policy | Changelog GemBridge is a local MCP server (/mcp, OAuth 2.1 + Bearer) and async task gateway (/v1/*, /jobs) that lets cloud AI web clients like Gemini Web, Claude Web, and Meta Muse work directly on your local repositories over HTTPS. Even when a cloud client has no native Windows/desktop app and runs inside an isolated cloud VM that cannot reach localhost, GemBridge bridges it straight to your local project files, test runners, and existing local stdio MCP servers with automatic pre-mutation snapshots and 1-click rollback. It requires no custom domain, runs with two Python dependencies (starlette, uvicorn), and includes a local…",
-      "key_facts": [],
-      "bottom_line": "",
-      "claims": [],
-      "trust_score": 0,
-      "interest_score": 0,
-      "corroboration": 1,
-      "blend": 0.0,
-      "is_new": false,
-      "summary_source": "extract",
-      "alt_keys": [
-        "1741f50e6bd4b41e"
-      ],
-      "critical_signal": "",
-      "priority": "minor",
-      "verdict": "unverified",
-      "sources": [
-        {
-          "name": "GitHub (new)",
-          "url": "https://github.com/mingzi206-gh/GemBridge",
-          "domain": "github.com",
-          "tier": "C"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-06T10:15:39+00:00",
-      "trace": [
-        "summary: the article's opening sentences, not model-written and not fact-checked"
-      ],
-      "reject_reason": "published 2026-12-06 — outside lookback window",
-      "held_back": true
-    },
-    {
-      "cluster_key": "e947584d829ceb56",
-      "title": "ZDI-26-1223: Allegra importFile External XML Entity Processing Information Disclosure Vulnerability",
-      "category": "cyber_attacks",
-      "one_liner": "",
-      "tags": [
-        "appsec",
-        "cve",
-        "exploit",
-        "release",
-        "vulnerability"
       ],
       "summary": "",
       "key_facts": [],
       "bottom_line": "",
       "claims": [],
-      "trust_score": 70,
-      "interest_score": 75,
+      "trust_score": 10,
+      "interest_score": 50,
       "corroboration": 1,
-      "blend": 58.8,
-      "is_new": false,
+      "blend": 32.5,
+      "is_new": true,
       "summary_source": "model",
       "alt_keys": [
-        "e947584d829ceb56"
+        "0148b92efb1f0dd2"
       ],
       "critical_signal": "",
       "priority": "minor",
       "verdict": "unverified",
       "sources": [
         {
-          "name": "ZDI Advisories",
-          "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1223/",
-          "domain": "zerodayinitiative.com",
-          "tier": "A"
+          "name": "OpenTools",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNXN0R1M1cDNNMWdiTTBjU0VRMzZQWnA1dXJLQV9EN0owSW14SjNvMXBrelAtUzBNTy1nSDVtYnd1Ry1kcjZDZWRsZzA2dGNYWlRxcE9BemVRcWJHZkE3UUUyd0F5MzNDUnFDalpkZ0hfZjUzaWpxTnVubEJ1ZHNpLWEzOTg2a2gzNkNockktWDYwbjJrX2RyTlN2UnNIeDVBUkFVbjBNeDFUUnp2Um9NUlVB?oc=5",
+          "domain": "opentools.publisher",
+          "tier": "C"
         }
       ],
-      "primary_links": [
-        "http://www.zerodayinitiative.com/advisories/ZDI-26-1223/"
-      ],
-      "published": "2026-12-09T06:00:00+00:00",
+      "primary_links": [],
+      "published": "2026-12-12T18:26:17+00:00",
       "trace": [
-        "tier A (+40)",
-        "primary source anchor (+30)",
-        "verified: primary source artifact",
-        "importance 4/5 from gemini-3.1-flash-lite",
-        "blend 59 = trust 70 / interest 75 / corrob 25",
-        "demoted: critical capped at 5"
+        "tier C (+10)",
+        "single tier-C source — treat with caution",
+        "summary: the article's opening sentences, not model-written and not fact-checked",
+        "importance 3/5 from gemini-3.1-flash-lite",
+        "blend 32 = trust 10 / interest 50 / corrob 25"
       ],
       "reject_reason": "1 claim(s) not supported by the source text",
       "held_back": true
@@ -860,116 +928,56 @@
       "held_back": true
     },
     {
-      "cluster_key": "16dd3de33e431722",
-      "title": "CVE-2026-144435: F5 F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability",
-      "category": "cyber_attacks",
+      "cluster_key": "2aa41f7d5adb86c1",
+      "title": "US’s Vance tells CEOs that ‘era of globalism is over’",
+      "category": "india_world",
       "one_liner": "",
       "tags": [
         "ai",
-        "appsec",
-        "blueteam",
-        "cloud",
-        "cve",
-        "dfir",
-        "ransomware",
-        "vulnerability"
+        "markets",
+        "policy",
+        "political"
       ],
       "summary": "",
       "key_facts": [],
       "bottom_line": "",
       "claims": [],
-      "trust_score": 82,
+      "trust_score": 37,
       "interest_score": 75,
       "corroboration": 2,
-      "blend": 69.2,
-      "is_new": false,
+      "blend": 58.0,
+      "is_new": true,
       "summary_source": "model",
       "alt_keys": [
-        "16dd3de33e431722",
-        "d79d9076e64a67ff"
+        "2aa41f7d5adb86c1",
+        "d043f5cb45175ece"
       ],
       "critical_signal": "",
       "priority": "minor",
       "verdict": "unverified",
       "sources": [
         {
-          "name": "CISA KEV",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144435",
-          "domain": "cisa.gov",
-          "tier": "A"
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/13/uss-vance-tells-ceos-that-era-of-globalism-is-over?traffic_source=rss",
+          "domain": "aljazeera.com",
+          "tier": "B"
         },
         {
-          "name": "CVEFeed High",
-          "url": "https://cvefeed.io/vuln/detail/CVE-2026-102348",
-          "domain": "cvefeed.io",
-          "tier": "A"
-        }
-      ],
-      "primary_links": [
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-144435"
-      ],
-      "published": "2026-12-09T00:00:00+00:00",
-      "trace": [
-        "tier A (+40)",
-        "2 independent outlets (+12)",
-        "primary source anchor (+30)",
-        "verified: primary source artifact",
-        "importance 4/5 from gemini-3.5-flash-lite",
-        "blend 69 = trust 82 / interest 75 / corrob 50",
-        "demoted: critical capped at 5"
-      ],
-      "reject_reason": "1 claim(s) not supported by the source text",
-      "held_back": true
-    },
-    {
-      "cluster_key": "5d5ebd8a77e6936d",
-      "title": "Canva unveils Cora, the single AI agent it built after pausing its biggest launch ever",
-      "category": "tech_ai",
-      "one_liner": "",
-      "tags": [
-        "agents",
-        "ai",
-        "llm",
-        "release"
-      ],
-      "summary": "",
-      "key_facts": [],
-      "bottom_line": "",
-      "claims": [],
-      "trust_score": 10,
-      "interest_score": 75,
-      "corroboration": 1,
-      "blend": 43.8,
-      "is_new": false,
-      "summary_source": "model",
-      "alt_keys": [
-        "5d5ebd8a77e6936d",
-        "fed79aaa903d3cb2"
-      ],
-      "critical_signal": "",
-      "priority": "minor",
-      "verdict": "unverified",
-      "sources": [
-        {
-          "name": "iTWire",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPQ2tHaFVRUUNTYVh4QnJHeVh5S1dsY3ZEb0s2cUJ1ZnR4VTZObUE3cFk0YkJ2b2hEcHJVVG9IWmtFYzNEc3I5TVdFZm5lZF9SRlZPY3diRjJ1bU5nOWtBTHlMZjRaeC16dUFZc2dKaW15WTl2UlZfa21TcjBNaHM0VDNnQWxZSVZNNW9NQk1XbGZGZzllZlRWYjhyU1hBVzBna3Vyd09aZjA2STFDb19SMEMyRDMtLTNtdFJUMUhXX19jUXRi?oc=5",
-          "domain": "itwire.publisher",
-          "tier": "C"
-        },
-        {
-          "name": "Meteora Web",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMkplZXViVlB4d2RueFprQWgtY214aU5RUllteExmM09NRFhRdE9qMjBjMVpzMm5WUXBnSkdYSWFJTS1NQzE4WFBwY082RlQyejNHb1NMVHRtRXdMcFgtM3BYVXhqV2xUMmZrNmNpY19rQk9SeF8zYXJrTmZNbXI2b0tUaXR3SEp6MzVRUzRkQ19iWUw1NVFLdWpZaVF5bWQtYjdUSQ?oc=5",
-          "domain": "meteora-web.publisher",
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZDNZb0Eyam9MVHU1ZmlEYmh3RWF1RVhWRkVNMmFrWHJOYlZDQ2N3RWRsdU5meEhXSkxXQnh5OVRWUGhOcXZwT1Z1Q2pNdnZWR0RFa2h0OUZxVUhxQ0xvcUFDM2tWWEpxQVhOdXEzOEtuRmNSTzVlMWtmTXFfQXBGQV9xR0JSZDBZWlJRVUxaRnB2d0ZUMnNR?oc=5",
+          "domain": "reuters.com",
           "tier": "C"
         }
       ],
       "primary_links": [],
-      "published": "2026-12-08T19:23:35+00:00",
+      "published": "2026-12-13T02:42:51+00:00",
       "trace": [
-        "tier C (+10)",
-        "single tier-C source — treat with caution",
-        "importance 4/5 from gemini-3.5-flash-lite",
-        "blend 44 = trust 10 / interest 75 / corrob 25"
+        "tier B (+25)",
+        "2 independent outlets (+12)",
+        "corroborated by 2 independent outlets",
+        "importance 4/5 from gemini-3.1-flash-lite",
+        "blend 58 = trust 37 / interest 75 / corrob 50",
+        "demoted: critical capped at 5"
       ],
       "reject_reason": "1 claim(s) not supported by the source text",
       "held_back": true
@@ -1025,143 +1033,6 @@
       "held_back": true
     },
     {
-      "cluster_key": "ba0db8f40ab044df",
-      "title": "Rajnath Singh Gets 'SHER', India's 1st Fully Indigenous AK-203 Rifle In UP's Amethi",
-      "category": "india_world",
-      "one_liner": "",
-      "tags": [
-        "hardware",
-        "india",
-        "policy",
-        "political"
-      ],
-      "summary": "",
-      "key_facts": [],
-      "bottom_line": "",
-      "claims": [],
-      "trust_score": 25,
-      "interest_score": 50,
-      "corroboration": 1,
-      "blend": 36.2,
-      "is_new": true,
-      "summary_source": "model",
-      "alt_keys": [
-        "ba0db8f40ab044df"
-      ],
-      "critical_signal": "",
-      "priority": "minor",
-      "verdict": "unverified",
-      "sources": [
-        {
-          "name": "NDTV India",
-          "url": "https://www.ndtv.com/india-news/sher-ak-203-rifle-handed-over-to-rajnath-singh-in-ups-amethi-marks-milestone-in-defence-self-reliance-12453853#publisher=newsstand",
-          "domain": "ndtv.com",
-          "tier": "B"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-12T09:37:35+00:00",
-      "trace": [
-        "tier B (+25)",
-        "single outlet, established publication (tier B)",
-        "importance 3/5 from gemini-3.5-flash-lite",
-        "blend 36 = trust 25 / interest 50 / corrob 25"
-      ],
-      "reject_reason": "1 claim(s) not supported by the source text",
-      "held_back": true
-    },
-    {
-      "cluster_key": "1320f441ded3b902",
-      "title": "Can we please make it actually illegal to publish cryptography news on weekends?",
-      "category": "tech_ai",
-      "one_liner": "",
-      "tags": [
-        "windows"
-      ],
-      "summary": "Post Xe xeiaso.net did:plc:e5nncb3dr5thdkjir5cfaqfe Can we please make it actually illegal to publish cryptography news on weekends?",
-      "key_facts": [],
-      "bottom_line": "",
-      "claims": [],
-      "trust_score": 0,
-      "interest_score": 0,
-      "corroboration": 1,
-      "blend": 0.0,
-      "is_new": false,
-      "summary_source": "extract",
-      "alt_keys": [
-        "1320f441ded3b902"
-      ],
-      "critical_signal": "",
-      "priority": "minor",
-      "verdict": "unverified",
-      "sources": [
-        {
-          "name": "Xe Iaso",
-          "url": "https://bsky.app/profile/xeiaso.net/post/3n3xa42bcrc2a",
-          "domain": "bsky.app",
-          "tier": "C"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-05T21:17:10.370000+00:00",
-      "trace": [
-        "summary: the article's opening sentences, not model-written and not fact-checked"
-      ],
-      "reject_reason": "published 2026-12-05 — outside lookback window",
-      "held_back": true
-    },
-    {
-      "cluster_key": "33cb3a08de18d79d",
-      "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
-      "category": "tech_ai",
-      "one_liner": "",
-      "tags": [
-        "ai",
-        "llm",
-        "policy",
-        "privacy",
-        "research",
-        "tool"
-      ],
-      "summary": "",
-      "key_facts": [],
-      "bottom_line": "",
-      "claims": [],
-      "trust_score": 40,
-      "interest_score": 50,
-      "corroboration": 1,
-      "blend": 40.0,
-      "is_new": true,
-      "summary_source": "model",
-      "alt_keys": [
-        "33cb3a08de18d79d"
-      ],
-      "critical_signal": "",
-      "priority": "minor",
-      "verdict": "unverified",
-      "sources": [
-        {
-          "name": "Hacker News 150+",
-          "url": "https://arxiv.org/abs/2509.24372",
-          "domain": "arxiv.org",
-          "tier": "C"
-        }
-      ],
-      "primary_links": [
-        "https://arxiv.org/abs/2509.24372"
-      ],
-      "published": "2026-12-11T17:12:56+00:00",
-      "trace": [
-        "tier C (+10)",
-        "primary source anchor (+30)",
-        "verified: primary source artifact",
-        "importance 3/5 from gemini-3.5-flash-lite",
-        "blend 40 = trust 40 / interest 50 / corrob 25"
-      ],
-      "reject_reason": "1 claim(s) not supported by the source text",
-      "held_back": true
-    },
-    {
       "cluster_key": "10b1875a609cb5d9",
       "title": "We will need to reconstruct the nature of science for our new AI era.",
       "category": "tech_ai",
@@ -1199,52 +1070,6 @@
         "summary: the article's opening sentences, not model-written and not fact-checked"
       ],
       "reject_reason": "published 2026-12-07 — outside lookback window",
-      "held_back": true
-    },
-    {
-      "cluster_key": "1c04941d7a7a7d33",
-      "title": "India-Bangladesh water treaty set to expire with no deal in sight",
-      "category": "india_world",
-      "one_liner": "",
-      "tags": [
-        "india",
-        "policy",
-        "political"
-      ],
-      "summary": "",
-      "key_facts": [],
-      "bottom_line": "",
-      "claims": [],
-      "trust_score": 40,
-      "interest_score": 100,
-      "corroboration": 1,
-      "blend": 62.5,
-      "is_new": true,
-      "summary_source": "model",
-      "alt_keys": [
-        "1c04941d7a7a7d33"
-      ],
-      "critical_signal": "",
-      "priority": "minor",
-      "verdict": "unverified",
-      "sources": [
-        {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cm62p1xjx365o?at_medium=RSS&at_campaign=rss",
-          "domain": "bbc.co.uk",
-          "tier": "A"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-11T00:42:04+00:00",
-      "trace": [
-        "tier A (+40)",
-        "single outlet, established publication (tier A)",
-        "importance 5/5 from cache",
-        "blend 62 = trust 40 / interest 100 / corrob 25",
-        "demoted: critical capped at 5"
-      ],
-      "reject_reason": "1 claim(s) not supported by the source text",
       "held_back": true
     },
     {
@@ -1286,52 +1111,10 @@
       "trace": [
         "tier A (+40)",
         "single outlet, established publication (tier A)",
-        "importance 2/5 from gemini-3.5-flash-lite",
+        "importance 2/5 from cache",
         "blend 29 = trust 40 / interest 25 / corrob 25"
       ],
       "reject_reason": "1 claim(s) not supported by the source text",
-      "held_back": true
-    },
-    {
-      "cluster_key": "a8957376c9b4a00f",
-      "title": "HKUDS/Game-Anything — Game-Anything: Play Games. Learn Anything",
-      "category": "tech_ai",
-      "one_liner": "",
-      "tags": [
-        "agents",
-        "ai",
-        "opensource"
-      ],
-      "summary": "English · 简体中文 Turn anything you want to learn into an interactive game—with AI. \"寓教于乐，玩中学，学中玩\" AGX: Agent-native Gaming Platform for Learning Learn by Playing · Build Your Own Game · Explore GameHub · Quick Start · AI Practice Learn through play, and apply your knowledge in realistic interactive game environments. 🎮 Learn through decisions: Apply concepts directly instead of memorizing them. ⚡ Get immediate feedback: See how each choice affects the outcome. 🔁 Improve through replay: Experiment, adapt, and try different strategies.",
-      "key_facts": [],
-      "bottom_line": "",
-      "claims": [],
-      "trust_score": 0,
-      "interest_score": 0,
-      "corroboration": 1,
-      "blend": 0.0,
-      "is_new": false,
-      "summary_source": "extract",
-      "alt_keys": [
-        "a8957376c9b4a00f"
-      ],
-      "critical_signal": "",
-      "priority": "minor",
-      "verdict": "unverified",
-      "sources": [
-        {
-          "name": "GitHub (new)",
-          "url": "https://github.com/HKUDS/Game-Anything",
-          "domain": "github.com",
-          "tier": "C"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-06T05:12:35+00:00",
-      "trace": [
-        "summary: the article's opening sentences, not model-written and not fact-checked"
-      ],
-      "reject_reason": "published 2026-12-06 — outside lookback window",
       "held_back": true
     },
     {
@@ -1429,49 +1212,11 @@
         "primary source anchor (+30)",
         "verified: primary source artifact",
         "summary: the article's opening sentences, not model-written and not fact-checked",
-        "importance 5/5 from gemini-3.5-flash-lite",
+        "importance 5/5 from cache",
         "blend 70 = trust 70 / interest 100 / corrob 25",
         "demoted: critical capped at 5"
       ],
       "reject_reason": "1 claim(s) not supported by the source text",
-      "held_back": true
-    },
-    {
-      "cluster_key": "586ab41501d9fb76",
-      "title": "In math, the pace of discovery is over the Dario Line.",
-      "category": "tech_ai",
-      "one_liner": "",
-      "tags": [],
-      "summary": "Post Ethan Mollick emollick.bsky.social did:plc:flxq4uyjfotciovpw3x3fxnu In math, the pace of discovery is over the Dario Line. He predicted 50-100 years of scientific progress in 5-10 years. This estimate suggests the past six months in math have been the equivalent of 25 years of human progress, or $1-$3B of mathematicians’ time.",
-      "key_facts": [],
-      "bottom_line": "",
-      "claims": [],
-      "trust_score": 0,
-      "interest_score": 0,
-      "corroboration": 1,
-      "blend": 0.0,
-      "is_new": false,
-      "summary_source": "extract",
-      "alt_keys": [
-        "586ab41501d9fb76"
-      ],
-      "critical_signal": "",
-      "priority": "minor",
-      "verdict": "unverified",
-      "sources": [
-        {
-          "name": "Ethan Mollick",
-          "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3y3qhd6x22k",
-          "domain": "bsky.app",
-          "tier": "C"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-06T05:31:46.178000+00:00",
-      "trace": [
-        "summary: the article's opening sentences, not model-written and not fact-checked"
-      ],
-      "reject_reason": "published 2026-12-06 — outside lookback window",
       "held_back": true
     }
   ]
