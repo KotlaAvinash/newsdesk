@@ -1,15 +1,17 @@
 {
-  "generated_at": "2026-12-14T11:03:23.125591+00:00",
+  "generated_at": "2026-12-15T16:59:44.047230+00:00",
   "items": [
     {
-      "cluster_key": "e77e665c228531cf",
-      "title": "The entire purpose of iLands is for these AI agents to make money by doing gig work, however much of what they propose to do is not work at all and…",
-      "category": "cyber_attacks",
+      "cluster_key": "2acb719ee1ddb17c",
+      "title": "Qwen 3.5 4B and the new Qwen 4 35B-A3B can both be used as local models to power Datasette Agent - both handle SQL well, and the larger 35B can even…",
+      "category": "tech_ai",
       "one_liner": "",
       "tags": [
-        "ai"
+        "agents",
+        "llm",
+        "windows"
       ],
-      "summary": "Post 404 Media 404media.co did:plc:vcepp6trx4vpe5ourxso4tjl The entire purpose of iLands is for these AI agents to make money by doing gig work, however much of what they propose to do is not work at all and would not be something that anyone would ever pay for.",
+      "summary": "Post Simon Willison simonwillison.net did:plc:kft6lu4trxowqmter2b6vg6z Qwen 3.5 4B and the new Qwen 4 35B-A3B can both be used as local models to power Datasette Agent - both handle SQL well, and the larger 35B can even build custom HTML+JS dashboards My video also introduces a new datasette-llama-server plugin, to install and run local models youtu.be/_cUd4W6HMXI 2026-12-10T01:02:57.148Z",
       "key_facts": [],
       "bottom_line": "",
       "claims": [],
@@ -20,21 +22,21 @@
       "is_new": false,
       "summary_source": "extract",
       "alt_keys": [
-        "e77e665c228531cf"
+        "2acb719ee1ddb17c"
       ],
       "critical_signal": "",
       "priority": "minor",
       "verdict": "rejected",
       "sources": [
         {
-          "name": "404 Media",
-          "url": "https://bsky.app/profile/404media.co/post/3n4buqacdps2y",
+          "name": "Simon Willison",
+          "url": "https://bsky.app/profile/simonwillison.net/post/3n4bolfv4jk24",
           "domain": "bsky.app",
           "tier": "C"
         }
       ],
       "primary_links": [],
-      "published": "2026-12-10T02:53:00.003000+00:00",
+      "published": "2026-12-10T01:02:55.638000+00:00",
       "trace": [
         "summary: the article's opening sentences, not model-written and not fact-checked"
       ],
@@ -80,16 +82,14 @@
       "reject_reason": "published 2026-12-09 — outside lookback window"
     },
     {
-      "cluster_key": "6654282cf4c5bbe8",
-      "title": "I made a video covering what's new in my LLM CLI this year - most notable reasoning token display, arbitrary OpenAI-compatible endpoint support and…",
+      "cluster_key": "885ad91917556217",
+      "title": "I wrote about dbshare.town - @alexgarcia.xyz's new app for sharing SQLite databases built on top of AT Protocol and Bluesky, which stores the DB…",
       "category": "tech_ai",
       "one_liner": "",
       "tags": [
-        "llm",
-        "tool",
         "windows"
       ],
-      "summary": "Post Simon Willison simonwillison.net did:plc:kft6lu4trxowqmter2b6vg6z I made a video covering what's new in my LLM CLI this year - most notable reasoning token display, arbitrary OpenAI-compatible endpoint support and deeper integration with Datasette 2026-12-08T01:35:53.848Z",
+      "summary": "Post Simon Willison simonwillison.net did:plc:kft6lu4trxowqmter2b6vg6z I wrote about dbshare.town - @alexgarcia.xyz's new app for sharing SQLite databases built on top of AT Protocol and Bluesky, which stores the DB files in your PDS and can also support private sharing via the new AT Protocol Spaces mechanism 2026-12-09T20:59:31.343Z",
       "key_facts": [],
       "bottom_line": "",
       "claims": [],
@@ -100,7 +100,7 @@
       "is_new": false,
       "summary_source": "extract",
       "alt_keys": [
-        "6654282cf4c5bbe8"
+        "885ad91917556217"
       ],
       "critical_signal": "",
       "priority": "minor",
@@ -108,149 +108,27 @@
       "sources": [
         {
           "name": "Simon Willison",
-          "url": "https://bsky.app/profile/simonwillison.net/post/3n44pih4qfs2h",
+          "url": "https://bsky.app/profile/simonwillison.net/post/3n4bay4opkc2b",
           "domain": "bsky.app",
           "tier": "C"
         }
       ],
       "primary_links": [],
-      "published": "2026-12-08T01:35:51.323000+00:00",
-      "trace": [
-        "summary: the article's opening sentences, not model-written and not fact-checked"
-      ],
-      "reject_reason": "published 2026-12-08 — outside lookback window"
-    },
-    {
-      "cluster_key": "50e910dc27bd93be",
-      "title": "I have been asking various AIs to make a shader (a procedurally generated program using math) of a drowned neogothic city as a benchmark for years.",
-      "category": "tech_ai",
-      "one_liner": "",
-      "tags": [
-        "ai",
-        "research"
-      ],
-      "summary": "Post Ethan Mollick emollick.bsky.social did:plc:flxq4uyjfotciovpw3x3fxnu I have been asking various AIs to make a shader (a procedurally generated program using math) of a drowned neogothic city as a benchmark for years. With some help from Astra, here is a full gallery of 86 models, a useful way to see AI progress visually and compare: the-drowned-city.netlify.app 2026-12-08T01:13:25.647Z",
-      "key_facts": [],
-      "bottom_line": "",
-      "claims": [],
-      "trust_score": 0,
-      "interest_score": 0,
-      "corroboration": 1,
-      "blend": 0.0,
-      "is_new": false,
-      "summary_source": "extract",
-      "alt_keys": [
-        "50e910dc27bd93be"
-      ],
-      "critical_signal": "",
-      "priority": "minor",
-      "verdict": "rejected",
-      "sources": [
-        {
-          "name": "Ethan Mollick",
-          "url": "https://bsky.app/profile/emollick.bsky.social/post/3n44oachdgk25",
-          "domain": "bsky.app",
-          "tier": "C"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-08T01:13:24.250000+00:00",
-      "trace": [
-        "summary: the article's opening sentences, not model-written and not fact-checked"
-      ],
-      "reject_reason": "published 2026-12-08 — outside lookback window"
-    },
-    {
-      "cluster_key": "075ca970421f6c1f",
-      "title": "🚨New paper from our lab: After six months of work studying scaffolding to allow AI to make games, AIs got good enough that our work wasn't needed.",
-      "category": "tech_ai",
-      "one_liner": "",
-      "tags": [
-        "ai",
-        "research"
-      ],
-      "summary": "Post Ethan Mollick emollick.bsky.social did:plc:flxq4uyjfotciovpw3x3fxnu 🚨New paper from our lab: After six months of work studying scaffolding to allow AI to make games, AIs got good enough that our work wasn't needed. Our first Pre-Obsoleted Report of promising research lapped by AI: 2026-12-08T16:27:51.748Z",
-      "key_facts": [],
-      "bottom_line": "",
-      "claims": [],
-      "trust_score": 0,
-      "interest_score": 0,
-      "corroboration": 1,
-      "blend": 0.0,
-      "is_new": false,
-      "summary_source": "extract",
-      "alt_keys": [
-        "075ca970421f6c1f"
-      ],
-      "critical_signal": "",
-      "priority": "minor",
-      "verdict": "rejected",
-      "sources": [
-        {
-          "name": "Ethan Mollick",
-          "url": "https://bsky.app/profile/emollick.bsky.social/post/3n46bdfvy522a",
-          "domain": "bsky.app",
-          "tier": "C"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-08T16:27:49.372000+00:00",
-      "trace": [
-        "summary: the article's opening sentences, not model-written and not fact-checked"
-      ],
-      "reject_reason": "published 2026-12-08 — outside lookback window"
-    },
-    {
-      "cluster_key": "8ec9b414aed6f762",
-      "title": "SpaceZephyr/awesome-design-for-agents — 818 tagged UI & motion design inspirations with bilingual breakdowns, 50 open-source Design Agent Skills…",
-      "category": "tech_ai",
-      "one_liner": "",
-      "tags": [
-        "agents",
-        "ai",
-        "howto",
-        "llm",
-        "opensource",
-        "writeup"
-      ],
-      "summary": "Live GIF Showcase · Learn & Study Breakdowns · Full Catalog · Use Locally with Agents · SpaceDesign App & MCP · Why Open Source Curated by spacedesign.art: Explore all 818+ inspirations with looping HD video playback, 20+ daily new designs, 202 interactive Web & APP style systems (DESIGN.md + full source), and one-click SpaceDesign MCP for Claude Code, Codex & Cursor. Click any animated preview to open its full local Markdown design breakdown (bilingual tags, highlights, techniques, pitfalls, and ready-to-use Agent prompts), or click HD Video to inspect the interactive card on spacedesign.art. Browse all 125 items in catalog/product.md · Watch live on spacedesign.art Browse all 93 items in…",
-      "key_facts": [],
-      "bottom_line": "",
-      "claims": [],
-      "trust_score": 0,
-      "interest_score": 0,
-      "corroboration": 1,
-      "blend": 0.0,
-      "is_new": true,
-      "summary_source": "extract",
-      "alt_keys": [
-        "8ec9b414aed6f762"
-      ],
-      "critical_signal": "",
-      "priority": "minor",
-      "verdict": "rejected",
-      "sources": [
-        {
-          "name": "GitHub (new)",
-          "url": "https://github.com/SpaceZephyr/awesome-design-for-agents",
-          "domain": "github.com",
-          "tier": "C"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-09T09:35:58+00:00",
+      "published": "2026-12-09T20:59:29.813000+00:00",
       "trace": [
         "summary: the article's opening sentences, not model-written and not fact-checked"
       ],
       "reject_reason": "published 2026-12-09 — outside lookback window"
     },
     {
-      "cluster_key": "e6e4198e83965fcd",
-      "title": "What is happening in math is certainly a von Neumann Singularity (accelerating change that breaks old human ways of working) & seems a Vingean…",
+      "cluster_key": "7eda5e402380f692",
+      "title": "Ten days left to submit your talk proposals for PyCon US 2027 - the conference is in Long Beach, California from May 12th to 16th, call for…",
       "category": "tech_ai",
       "one_liner": "",
-      "tags": [],
-      "summary": "Post Ethan Mollick emollick.bsky.social did:plc:flxq4uyjfotciovpw3x3fxnu What is happening in math is certainly a von Neumann Singularity (accelerating change that breaks old human ways of working) & seems a Vingean Singularity too (work passes beyond human comprehension: proofs we cannot understand) Math is easier with formal verification.",
+      "tags": [
+        "windows"
+      ],
+      "summary": "Post Simon Willison simonwillison.net did:plc:kft6lu4trxowqmter2b6vg6z Ten days left to submit your talk proposals for PyCon US 2027 - the conference is in Long Beach, California from May 12th to 16th, call for proposals deadline is 19th December 2026-12-09T14:18:30.244Z",
       "key_facts": [],
       "bottom_line": "",
       "claims": [],
@@ -261,75 +139,25 @@
       "is_new": false,
       "summary_source": "extract",
       "alt_keys": [
-        "e6e4198e83965fcd"
+        "7eda5e402380f692"
       ],
       "critical_signal": "",
       "priority": "minor",
       "verdict": "rejected",
       "sources": [
         {
-          "name": "Ethan Mollick",
-          "url": "https://bsky.app/profile/emollick.bsky.social/post/3n45bs23hps25",
+          "name": "Simon Willison",
+          "url": "https://bsky.app/profile/simonwillison.net/post/3n4akl3dv6k2j",
           "domain": "bsky.app",
           "tier": "C"
         }
       ],
       "primary_links": [],
-      "published": "2026-12-08T07:03:20.544000+00:00",
+      "published": "2026-12-09T14:18:29.883000+00:00",
       "trace": [
         "summary: the article's opening sentences, not model-written and not fact-checked"
       ],
-      "reject_reason": "published 2026-12-08 — outside lookback window"
-    },
-    {
-      "cluster_key": "3eb28831be616e3d",
-      "title": "ThinkOffApp/tensorfold-android — Offline voice and text chat on Android: Qwen4-35B-A3B runs fully on the phone's GPU (Vulkan) with TensorFold.",
-      "category": "tech_ai",
-      "one_liner": "",
-      "tags": [
-        "android",
-        "hardware",
-        "llm",
-        "opensource",
-        "release"
-      ],
-      "summary": "Offline voice and text chat for Android running Qwen4-35B-A3B (NVFP4) completely on device Measured Numbers · Build from Source · Model · Licences Three licences: the app in this repository (UI, voice, build scripts) is AGPL-3.0. The TensorFold engine that runs the model is Apache 2.0 and lives in its own repository; its NPU kernels are MIT. Measured on a Samsung Galaxy Z Fold8 and a Samsung Galaxy S26 Ultra only; no other phone has been tried yet. The app runs the model on the phone's GPU through Vulkan (no CPU path). The numbers below use the engine's speed settings (4-bit dense weights and two tokens per pass); see Measured Numbers.",
-      "key_facts": [],
-      "bottom_line": "",
-      "claims": [],
-      "trust_score": 0,
-      "interest_score": 0,
-      "corroboration": 1,
-      "blend": 0.0,
-      "is_new": false,
-      "summary_source": "extract",
-      "alt_keys": [
-        "3eb28831be616e3d",
-        "e48f91181da8f3d8"
-      ],
-      "critical_signal": "",
-      "priority": "minor",
-      "verdict": "rejected",
-      "sources": [
-        {
-          "name": "GitHub (new)",
-          "url": "https://github.com/ThinkOffApp/tensorfold-android",
-          "domain": "github.com",
-          "tier": "C"
-        },
-        {
-          "name": "GitHub (new)",
-          "url": "https://github.com/ThinkOffApp/tensorfold-iphone",
-          "domain": "github.com",
-          "tier": "C"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-08T08:49:38+00:00",
-      "trace": [
-        "summary: the article's opening sentences, not model-written and not fact-checked"
-      ],
-      "reject_reason": "published 2026-12-08 — outside lookback window"
+      "reject_reason": "published 2026-12-09 — outside lookback window"
     },
     {
       "cluster_key": "8873a386352407b9",
@@ -405,337 +233,301 @@
       "reject_reason": "1 claim(s) not supported by the source text"
     },
     {
-      "cluster_key": "070ebba5b62e8da1",
-      "title": "GitLab Critical Patch Release: 19.6.1, 19.5.8, 19.4.10",
-      "category": "cyber_attacks",
-      "one_liner": "Update self-managed GitLab and underlying Ruby environments immediately to patch CVE-2026-132825.",
+      "cluster_key": "34d40a7d42d25467",
+      "title": "Joker-x-dev/DeftHand — An all-purpose phone agent: describe what you want and it operates your phone, or automate repeat work with…",
+      "category": "tech_ai",
+      "one_liner": "",
       "tags": [
-        "appsec",
-        "cve",
-        "linux",
-        "release",
-        "vulnerability"
+        "agents",
+        "ai",
+        "android",
+        "llm",
+        "opensource"
       ],
-      "summary": "GitLab has issued critical patch releases (versions 19.6.1, 19.5.8, and 19.4.10) along with backported fixes for older versions to address a high-severity heap-based buffer overflow vulnerability in Ruby string case conversion, tracked as CVE-2026-132825. Under specific conditions, changing the case of a crafted string can trigger an out-of-bounds issue. While official GitLab Linux packages and container images already bundle the patched Ruby runtime, self-compiled installations must manually rebuild their Ruby environment using version 3.3.14 or 3.4.13.",
-      "key_facts": [
-        "CVE-2026-132825: CVSS 7.4 (MITRE), Critical rating by Ruby security team",
-        "Affected GitLab versions patched: 19.4.10, 19.5.8, 19.6.1 (and backports to 19.3.10, 19.2.11, 19.1.11, 19.0.12, 18.11.15)",
-        "Required Ruby versions for self-compiled installs: 3.3.14 or 3.4.13"
-      ],
-      "bottom_line": "Unpatched self-managed GitLab instances running vulnerable Ruby runtimes risk heap-based buffer overflows during string case conversions.",
-      "claims": [
-        {
-          "text": "On November 20, 2026, we released versions 19.6.1, 19.5.8, and 19.4.10 for GitLab Community Edition and Enterprise Edition.",
-          "support_span": "On November 20, 2026, we released versions 19.6.1, 19.5.8, and 19.4.10 for GitLab Community Edition and Enterprise Edition.",
-          "status": "contradicted"
-        },
-        {
-          "text": "This release addresses the security issue CVE-2026-132825, a heap-based buffer overflow in the case conversion of strings in ruby",
-          "support_span": "This release addresses the security issue CVE-2026-132825 ( GHSA-34m4-m9fh-gqp5 ), a heap-based buffer overflow in the case conversion of strings in ruby , by updating the version of Ruby bundled with GitLab.",
-          "status": "entailed"
-        },
-        {
-          "text": "For self-compiled installations, you must rebuild the Ruby installation used to run GitLab with Ruby 3.3.14 or 3.4.13",
-          "support_span": "For self-compiled installations, you must rebuild the Ruby installation used to run GitLab with Ruby 3.3.14 or 3.4.13 (or a later release in the same minor series), which include the fixes for CVE-2026-132825",
-          "status": "entailed"
-        }
-      ],
-      "trust_score": 100,
-      "interest_score": 100,
-      "corroboration": 5,
-      "blend": 100.0,
-      "is_new": false,
-      "summary_source": "model",
-      "alt_keys": [
-        "070ebba5b62e8da1",
-        "148ef6cc27b29a91",
-        "1696059012c98de8",
-        "216be150931bc880",
-        "26d768f94c28260e",
-        "28764da87e9440b3",
-        "3bb882854d664eb2",
-        "4fd4a3a8606a7629",
-        "578e56911d0616c4",
-        "585d28010eccc972",
-        "5963a227cb4b640b",
-        "67ff8a4c33254854",
-        "74675459204375c6",
-        "84bf808b409ef42e",
-        "9675ffafb6dabb79",
-        "9ea45398a22777a8",
-        "a290c2fba07ffef4",
-        "a34aa53003676a8d",
-        "a607d0fbaac254f2",
-        "d21b8372a0645ba9",
-        "dda7120087e54304",
-        "ee4842eb212ff654",
-        "f281474a8090fc04",
-        "f2a57935b2ac25d6"
-      ],
-      "critical_signal": "actively exploited",
-      "priority": "critical",
-      "verdict": "rejected",
-      "sources": [
-        {
-          "name": "GitLab Security",
-          "url": "https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-6-1-released/",
-          "domain": "docs.gitlab.com",
-          "tier": "A"
-        },
-        {
-          "name": "DarkReading",
-          "url": "https://www.darkreading.com/cyberattacks-data-breaches/emperador-ransomware-attack-one-company-another",
-          "domain": "darkreading.com",
-          "tier": "B"
-        },
-        {
-          "name": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
-          "domain": "thehackernews.com",
-          "tier": "B"
-        },
-        {
-          "name": "CEO Economy",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTFh1MnFIZkpTM053aVpsN1FHYno5ZGwwU05Dd2tLR3NycTk5RDlubXN2Wmh2UEVfTU5uRnFZcTVmM3ZJdS04VWJOQVZWTjA3RlNuOTUtcHU3bzVEYktEMGN2Q005cHNHVGtvQWZ0dTg4bEkyQUliZ1g2OFl3b2FFRlZ1WE1rU21EYWZ6SmZpclJNZHAtdWQweW9vcTAxQUtoSmlR?oc=5",
-          "domain": "ceo-economy.publisher",
-          "tier": "C"
-        },
-        {
-          "name": "Crypto Briefing",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9Bb3ZRVlBWUHlqWGVTY0tRakNhMXJONC11UWtwUHdHYjdPd0dUMmRaNVRQSk1lVTJneTVFWkdybGdxczNqSmJROGdVTlZvR2s4YlNZZGxKTmRnTmNVdjdHNTZRb2VQQ0lkM1ctNDNFYWhzSWdRdkZwTWViQQ?oc=5",
-          "domain": "crypto-briefing.publisher",
-          "tier": "C"
-        },
-        {
-          "name": "Cyber Security Agency of Singapore",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9RRTd4RFl2T1BGVEtDdHU5YTJnbHpCa1cxSzNaLXRyZ1RxM1J5WnNvdi1TMXJraWlZX3R3TzZhOEw0dmRzTE5Tc1YzeFo3WFRFQXhoczVVNmlWYlAwc2lnaHBXWFhSaElPc19xdF9FX2hXQQ?oc=5",
-          "domain": "cyber-security-agency-of-singapore.publisher",
-          "tier": "C"
-        },
-        {
-          "name": "CyberSecurityNews",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1BX1RDYVBRU3hyTnU1VDlodlM5RkJjS01UU0xNNkdCaVJfZ3N0UXR6TzJ3Z0MzV1g3ZC1ibTBlM21nX21WYW1ib0NGZDdJZkFlZU05Q1NIZmlBNFFMb0HSAWNBVV95cUxNdno2eVY5VURSWURVOGhGeDBXLTU4SkRDUktrazl5YWttamRMTU5JLW1mTnhObGo2akIwSExORG1PbmxrbU5KcVdEeGczQnZRNG43bEhwcjBQS2c3STVxazJmbHM?oc=5",
-          "domain": "cybersecuritynews.publisher",
-          "tier": "C"
-        },
-        {
-          "name": "CyberSecurityNews",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE45d0RjcElZV0xNSWd2czk5VXY1ZW9kY3A1R1NfYTlXSHpOM0ViV2pBQ3BJc2dkQk43clRtaEtwV3NHNFJNZklBT0dxdHVvd3EyN3hCcW9TSzNoY1V5VDA4b3FTV3QwVjg4RmtuWFk5UFc2Wk1rN0l6bXdwMkTSAYIBQVVfeXFMUGNjS2tiM3N6Z0V0MGJ0cHA5QXhDMWNudGdrcDBaTkVzeElhdVlWemhfc2tuUW92UVktMFZjRjFPNkRzandXbzh6RTgyODZCeG9CMVQtMjN2RWljN3JsTmc4T0tHRXBiSl9mR1BURUxKMUJ3SGd5QjR1OHM5bkhFSnNRQQ?oc=5",
-          "domain": "cybersecuritynews.publisher",
-          "tier": "C"
-        },
-        {
-          "name": "Dark Reading",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPS3puMHU4c3N2amk1VE5kWndpc093cmRaNHUzWkFwMnNBMERscjU2MzF6UG0zOHR6OVNHVUc2M2ZWNmJiay1Nd2ppRElfSjF4THhTTE14TW5vcTc3UDBqSmhTU2FZSy1UcktEZ0FVMXltWUhIaWpyRi1TMUNmakxtSEhJeldna2dvRTZYRHc3bXItR2hoOTlGalNFU2lKZlJpVlpOMg?oc=5",
-          "domain": "darkreading.com",
-          "tier": "C"
-        },
-        {
-          "name": "Firstpost",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQX1BySE5mcjZKLUV3MXZyV1ZraW9yemVqdFpkT2ZNVTJQQ1U1VThhQkk3b3pRTEJQMUpQdHE1eHllaXdOZ043ZW9sbWExV3MwZUVPN3l1VldzNVB0a25ocktOcEI2UWVaWUxFWmc0bDRJTjhBVmNjWVFXZUtseUNXaExyV1IzY24zNjI5NFVuWE5NVTJ3RjlKdUFZSmJYMUY3Y096R05IS2pHS1pHQWQwZ3FZa2NGNFBZMGNHdWJoUE55TW9leVJFbzR1VDB0RmtYZ25zRtIB1AFBVV95cUxQX1BySE5mcjZKLUV3MXZyV1ZraW9yemVqdFpkT2ZNVTJQQ1U1VThhQkk3b3pRTEJQMUpQdHE1eHllaXdOZ043ZW9sbWExV3MwZUVPN3l1VldzNVB0a25ocktOcEI2UWVaWUxFWmc0bDRJTjhBVmNjWVFXZUtseUNXaExyV1IzY24zNjI5NFVuWE5NVTJ3RjlKdUFZSmJYMUY3Y096R05IS2pHS1pHQWQwZ3FZa2NGNFBZMGNHdWJoUE55TW9leVJFbzR1VDB0RmtYZ25zRg?oc=5",
-          "domain": "firstpost.publisher",
-          "tier": "C"
-        },
-        {
-          "name": "GBHackers News",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBlZkRMYVhyMVpNMkNFZ1FqbFpfNDNTVGkta0RvNEdOOTF5WktzaF90Z1FyZlJoaWI5Z1JyNlJEa045VDU3czFSbGpoRU8zMDdsUV9UTVF2TjZ6dUFDVWNZaGVpRzl4UThRb3h4XzVmaURGRTE1LTVkMtIBfkFVX3lxTE9veTBXSDNlMHJwSE51X244dHJaZExoUks3eEZNaDZKUEt5MzJrcFlTZG9tTXdWeVM4NnZzM2ZrSlRXUGJvM2NNYkdKcW53a0wyYVFBNEtJQjZHS1FZM2psUE0xWHplc0ROLTl3V2NteFQxVmxNbFJ4LWtEWWxRdw?oc=5",
-          "domain": "gbhackers-news.publisher",
-          "tier": "C"
-        },
-        {
-          "name": "GBHackers News",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBDYzMwWk9Ob2k3VE5wS1ZhUW5LVEdWWnppU0hoVk9PNWFWUmdMWUg2T09scTFaYTc2M2tFREpHNk5tYWtIZWg1UnFVV3B4U3ZrRzVEUDJXZkthTndRdVlyWFV3TmNqbnZPLUVxN1pUZXFwZnBVVk5qeWM5N1bSAYIBQVVfeXFMT3M4Zms0bmNPVjN3dXpNaGdPNXBSV3o5NEpDRnFtdFdraEQwYkoteVlfalo1UkFBLUE5RTVteFRVOTh6Q1N5b3ltVWp5dThrVFMzTjlKb3U1S0QyY2lIbWNFTE9aTGJhMWlJNTZWUFkwNHRfaGRUR21TLURfZE12RWNtdw?oc=5",
-          "domain": "gbhackers-news.publisher",
-          "tier": "C"
-        },
-        {
-          "name": "GuruFocus",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNblhZa3dibWNWR1d1OHkzdldMSXpkdVBPOE1TeHozLUQ1SEJuYVBoSkdHWWpHazRxcjJMRTVDdTBVSHU2a1ZGdnhXQkppV1JZVnhSVUxwQlpHdGxPQ29wb3hvVVJ0YWcwUXVwNDZCczd2Ylg1U2FGY1dhWGVuUUlBaGlIcXZXc0VuQ283WDd1SFp3eUIzMWRxbVpQNXMtN2dtWklyV08xV2tCVjB4dGZjbnVScUtxbURYNFZIWXRXYw?oc=5",
-          "domain": "gurufocus.publisher",
-          "tier": "C"
-        },
-        {
-          "name": "Inc.com",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxONDNwQ2doT3NsUl9SSktpTDZVaExuSU1HNjJ0MDZkSU8xY2o4WU5wcFFmNXpLLTV1aHVEWVV3MUhldlhYWEV4NVNOOUFhTHZ0SzZkbjA2S0hhNk1hUTlKQXRqZVZMN0tfTXJuUEVuLVZ5T3paclZRNzVuem1JRy1HRFdUUmQ2SjA0dGNGc2FqTlcwQzYwSnNWS1RYUHR6NXpRZ1RKZ2hnV25IS0VQbEZjNkZZYTBidW5aRXk5elV5NlhrQm5xYkRUQ01NUQ?oc=5",
-          "domain": "inc-com.publisher",
-          "tier": "C"
-        },
-        {
-          "name": "Intelligent CISO",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOR2JOTHNxWnRBTHphbHoyeVFLOVAzVFVvS291a3FwNHJqelpIb29TY0tmV0Y2ZzhGOGZtNlREb3pUNEk5a2RKS0o4OVN3d0otZmVFQklEWEVBU09SekNLRm9HOUR0TTN3aEhUdFJPMG0yOUNTNUxkc1Nad1BYamRLdDlHRzlkenhrS2YxSjhPMzFGV1B6a3JOMnlldUZOUkNKSTVzTHNWOFdSekw3UXM4MWVmX2RaSEE2Wk5veVhDUEg?oc=5",
-          "domain": "intelligent-ciso.publisher",
-          "tier": "C"
-        },
-        {
-          "name": "Nairametrics",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNMktHZVlHY3B1WjRiMzNIbHUyemlodnlvVk9qcDhWSVRlWGZiVkx6NXRSeDVoV2pZVnRHbUhvOGZpZ0czR05ueUh6bGRZOE9XdkR4ckZla1JLN3RhYVN1Y21XUDhwVVlJWUhTV2JCS21qdzFhbE1LNEpzZUY1dVFnS1VnNmN4RVlWUDRvRlZoVVZ2OXhNSmZzN1ZYaXkxaDk5R3RMLU1oQWlQYXU2dURZajF1RTljV29XejZNbFBCbk1wLXhQRjlBeg?oc=5",
-          "domain": "nairametrics.publisher",
-          "tier": "C"
-        },
-        {
-          "name": "SSBCrack",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPN293VGtTZl92N1Y4UFJRN0RtSU5wc2lVWkFzUFV1X05Tdlk4OGZacldKWDZYVUplTEFQb2FZbE1fcGUzcFZHUnNwWFJsakxBS0V5Vm9HSGdyQkVjMUtHQVVfVXZBTFNSNXdQaWNmX0pqTURwRGg1V09xUTkwd3dPcmt4NXBXRE04bjQ5Nmo0enhPQ2NqNTRHWklSNWFxNWpjUFpCWm1ISVNGM0VVQ0ZsaHhPM3Y5cDAzZkFWcWZUU1o?oc=5",
-          "domain": "ssbcrack.publisher",
-          "tier": "C"
-        },
-        {
-          "name": "SSBCrack",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTjJVRUt5UDdJZUVYRmtMYTZtaTZ0YlYxMmFLempzNW9qbUdmS01ZbGRIT2xOTEpoaV9LNG5vWGJRcnRDZFptd195ZFpnVHBoZGtuREZldmFYdFplRmFQaUNrcC1vcWU1OW1XSW04MjhZOWE5ZGFQRWNnbnVRZmZQTlV3UElkT0IyWEFYZ1hQYmNkeGRlMmNkOVl2NnFEX0JzY2FUb05TQW12X1B5OF9QYjRzMXFjQS01aEVGcQ?oc=5",
-          "domain": "ssbcrack.publisher",
-          "tier": "C"
-        },
-        {
-          "name": "TechRadar",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVjBWMF9QM2FhRTdnemZGU0ZfcHEtNTV5TkFMR014ZWtISENHQVpVbHhHbzRGV2dFTlFEdjgxc2dIV1Q2bkxBakU5UlNBTUpqUHN4YWxRVG5xcnJhZlNMeGJaOGZHSHM4by1FOUZSVW5oY3BXVXFYamM1Q2ZsUjNtbnlTbEQ2TU9TcTVMRUZtckZ2MWV2dmZVRWZuNDlWbjZ0bUxxWHdfVFp2M3ZmSGdWWkgwTWxMNGRLM0E?oc=5",
-          "domain": "techradar.publisher",
-          "tier": "C"
-        },
-        {
-          "name": "The Hacker News",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZldOTFVaOURoeXVyNUhLeUVRaGdzRk9la0plZFN1WWFueFZ6V2pMeFJEWElGanNRRi1wc3Y5MU8wUUo3dTJJQzdiTFJXN2FDYlgySFlZaVR2U1JNNGV4amNDQ09aRUJETWVNcGxFM1hSVTlzWE9PMThZcTFPRGZkWVdJZw?oc=5",
-          "domain": "thehackernews.com",
-          "tier": "C"
-        },
-        {
-          "name": "Thurrott.com",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQUjBweGtKc3ZZRTFPWXpRdW56blNxaXdWSGotaWlCQVAxODFWM3dLQTJPRVEwYkhUY2oydWNXZVlEWXU4MzUxTmRhcTdDUTFhY0JZMWdqVnN4b0ZzdzVOWVhfUzQ4Znl5UjNNWmpvR09fdDVlLUtpTHNXeE16eDItSk5VZkhaRFBpMlViZHlXVnRFT0lvRGlaZDVpM0hfMzczREgzb2haTzgtZ2JteWdMU3M3YUJ2dHFfYXlXTkVxWk8xR1NrN3VZ?oc=5",
-          "domain": "thurrott-com.publisher",
-          "tier": "C"
-        },
-        {
-          "name": "WinCentral",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSEtORGc1VG42VTg2dVFXMFVoS2ljdUNObFFEdGxjbk1fc19maFdURUNsRkxLNWI5OWc4ejNadUtyODV1YmVoX2VvbFJ6LThDU0NTX0ZzdlFhQ0FvdGI4bDRNbmE1U0FpUjZCVDU4TGxLam1BUGtvc20tRDNTNV80TElTcXJJTmJ5N0g0MlZnWmYtaXlUdnB6akY5X2haN2Z4WVlSZlNsX0RfNzlIT3ZqSmpoV3FHOGc?oc=5",
-          "domain": "wincentral.publisher",
-          "tier": "C"
-        },
-        {
-          "name": "Windows Central",
-          "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPTHQtLTlzR25INVg4VGs1Wm12Y1M0TzBJcFo3T1VKRHlYaHRlbVNnWFMxdS1PaGN2NnVHeEp2LUpqcnp1aGR6R1JxdFI3SndwZFUzbWhYS1RwMmRLZy1RSjJIb1RoeTJ0RUE1Ykx0V3pXamp6WHJBeGVXMUFLa29QOHJsekRpLWQ4UkNyRlhhYU9LQVdPM2F0Y2xXaU14d3QtdnlNUWF3dFNFX3VGZzFEelA3WmU4RnhFZEVMM19mdjhabWZoRWhYekVMWW9QdnppeGF0eGY0RDN3UGRHU3VpMjBEU3RYOE5MdlpIdFZRT1ZFU1VmR28xX0g5R25kZ3FsSS1tVGgwR01odVlxeTJlbHhB?oc=5",
-          "domain": "windows-central.publisher",
-          "tier": "C"
-        },
-        {
-          "name": "ZDNET",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTFFMaHZ0Q3J3aWtsRjBZLVpXZWY4OVRVczlxRkJzUmVWRDJSLTJNeDZHOHFiWlIzYVhHUW5BUzM0YnctdEFJam9xVXk1WWlFRjZCbF9Sb1YtczBZbzVXMkQwNjBsQ2FLSktpc1RSbVR1Z0xPUE5aRi10bVlZT2NhZ0NZWlk1aVcyeXVJTXZDMA?oc=5",
-          "domain": "zdnet.com",
-          "tier": "C"
-        }
-      ],
-      "primary_links": [
-        "https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-6-1-released/"
-      ],
-      "published": "2026-11-20T00:00:00+00:00",
-      "trace": [
-        "tier A (+40)",
-        "5 independent outlets (+36)",
-        "primary source anchor (+30)",
-        "verified: primary source artifact",
-        "importance 5/5 from cache",
-        "blend 100 = trust 100 / interest 100 / corrob 100"
-      ],
-      "reject_reason": "1 claim(s) not supported by the source text"
-    },
-    {
-      "cluster_key": "2a868891b64fa403",
-      "title": "CVE-2026-140279: Apache Airflow: Logout: revoked API token accepted again when revocation cleanup runs inside the expiry leeway",
-      "category": "cyber_attacks",
-      "one_liner": "A race condition in Apache Airflow's token revocation logic allows revoked API tokens to be reused, necessitating an upgrade.",
-      "tags": [
-        "cve",
-        "identity",
-        "opensource",
-        "release",
-        "vulnerability"
-      ],
-      "summary": "Apache Airflow versions before 3.4.1 are susceptible to an authentication bypass where revoked API tokens remain valid if cleanup occurs within the expiry leeway. If a token is revoked and the system's periodic cleanup runs within the 10-second 'jwt_leeway' window of the token's expiration, the API incorrectly accepts the token again. This allows an attacker possessing a revoked token to obtain a new valid token without re-authenticating. Upgrading to version 3.4.1 fixes this logic error.",
-      "key_facts": [
-        "CVE-2026-140279: Authentication bypass",
-        "Affected: Apache Airflow before 3.4.1",
-        "Fixed: Apache Airflow 3.4.1"
-      ],
-      "bottom_line": "Upgrade to Apache Airflow 3.4.1 to ensure revoked API tokens are correctly invalidated.",
-      "claims": [
-        {
-          "text": "In Apache Airflow, when the periodic revoked-token cleanup ran within [api_auth] jwt_leeway (default 10 seconds) of a logged-out token's expiry, the API accepted that token again.",
-          "support_span": "In Apache Airflow, when the periodic revoked-token cleanup ran within [api_auth] jwt_leeway (default 10 seconds) of a logged-out token's expiry, the API accepted that token again.",
-          "status": "contradicted"
-        }
-      ],
-      "trust_score": 40,
-      "interest_score": 75,
+      "summary": "Your all-purpose phone agent: understands goals, operates your phone, and turns repeated work into rules and macros. English · 简体中文 - A capable phone agent: describe a goal and it breaks it into steps, calls tools, and reads the screen to confirm the result. The app being operated appears in a small window, the dynamic island shows progress, and the task can be paused and resumed. Rule automation: build conditions and actions yourself; matching rules run, non-matching ones stay idle, and rules can run in the background. Rules are grouped by app and can be edited visually or installed from the market.",
+      "key_facts": [],
+      "bottom_line": "",
+      "claims": [],
+      "trust_score": 0,
+      "interest_score": 0,
       "corroboration": 1,
-      "blend": 51.2,
-      "is_new": true,
-      "summary_source": "model",
+      "blend": 0.0,
+      "is_new": false,
+      "summary_source": "extract",
       "alt_keys": [
-        "2a868891b64fa403",
-        "a225ee035c3621ca"
+        "34d40a7d42d25467",
+        "bb8725e5e0744004"
       ],
       "critical_signal": "",
-      "priority": "important",
+      "priority": "minor",
       "verdict": "rejected",
       "sources": [
         {
-          "name": "oss-security",
-          "url": "https://seclists.org/oss-sec/2026/q4/1147",
-          "domain": "seclists.org",
-          "tier": "A"
+          "name": "GitHub (new)",
+          "url": "https://github.com/Joker-x-dev/DeftHand",
+          "domain": "github.com",
+          "tier": "C"
         },
         {
-          "name": "oss-security",
-          "url": "https://seclists.org/oss-sec/2026/q4/1145",
-          "domain": "seclists.org",
-          "tier": "A"
+          "name": "GitHub (new)",
+          "url": "https://github.com/51bodila/all-uncensored-ai",
+          "domain": "github.com",
+          "tier": "C"
         }
       ],
       "primary_links": [],
-      "published": "2026-12-14T06:16:07+00:00",
+      "published": "2026-12-10T16:25:28+00:00",
       "trace": [
-        "tier A (+40)",
-        "single outlet, established publication (tier A)",
-        "importance 4/5 from gemini-3.1-flash-lite",
-        "blend 51 = trust 40 / interest 75 / corrob 25"
+        "summary: the article's opening sentences, not model-written and not fact-checked"
       ],
-      "reject_reason": "1 claim(s) not supported by the source text"
+      "reject_reason": "published 2026-12-10 — outside lookback window"
+    },
+    {
+      "cluster_key": "b3b746aad2ba6fc1",
+      "title": "The Python Software Foundation's annual fundraiser page has a fun snake avatar builder this year, I made myself as a karaoke snake!",
+      "category": "tech_ai",
+      "one_liner": "",
+      "tags": [
+        "windows"
+      ],
+      "summary": "Post Simon Willison simonwillison.net did:plc:kft6lu4trxowqmter2b6vg6z The Python Software Foundation's annual fundraiser page has a fun snake avatar builder this year, I made myself as a karaoke snake! Great work by Cristián Maureira-Fredes, Georgi Ker, and Marie Nordin Make your own (and donate to the PSF!) at donate.python.org 2026-12-09T20:57:34.149Z",
+      "key_facts": [],
+      "bottom_line": "",
+      "claims": [],
+      "trust_score": 0,
+      "interest_score": 0,
+      "corroboration": 1,
+      "blend": 0.0,
+      "is_new": false,
+      "summary_source": "extract",
+      "alt_keys": [
+        "b3b746aad2ba6fc1"
+      ],
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "rejected",
+      "sources": [
+        {
+          "name": "Simon Willison",
+          "url": "https://bsky.app/profile/simonwillison.net/post/3n4baumy4tc2c",
+          "domain": "bsky.app",
+          "tier": "C"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-12-09T20:57:32.680000+00:00",
+      "trace": [
+        "summary: the article's opening sentences, not model-written and not fact-checked"
+      ],
+      "reject_reason": "published 2026-12-09 — outside lookback window"
+    },
+    {
+      "cluster_key": "3291bfbecad86099",
+      "title": "bimproxy/bimproxy-mcp — Open source Revit MCP server: connect Claude and other AI assistants to Autodesk Revit to read, model and…",
+      "category": "tech_ai",
+      "one_liner": "",
+      "tags": [
+        "agents",
+        "ai",
+        "llm",
+        "opensource",
+        "release",
+        "research",
+        "tool",
+        "windows"
+      ],
+      "summary": "An MCP server and Revit add-in that give AI assistants such as Claude safe, anonymized access to the Revit model you have open. Free and open source (Apache-2.0), Windows only. Revit 2027 is tested; Revit 2024, 2025 and 2026 are built but not tested in this release (see Support). You ask your AI assistant a question about the model open in Revit (\"List the levels of my model\", \"Which doors have no fire rating?\", \"Rename these sheets\"). The assistant calls BIMproxy tools to read the model, check it, capture views and, when you ask for it, change it.",
+      "key_facts": [],
+      "bottom_line": "",
+      "claims": [],
+      "trust_score": 0,
+      "interest_score": 0,
+      "corroboration": 1,
+      "blend": 0.0,
+      "is_new": true,
+      "summary_source": "extract",
+      "alt_keys": [
+        "3291bfbecad86099"
+      ],
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "rejected",
+      "sources": [
+        {
+          "name": "GitHub (new)",
+          "url": "https://github.com/bimproxy/bimproxy-mcp",
+          "domain": "github.com",
+          "tier": "C"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-12-10T09:40:36+00:00",
+      "trace": [
+        "summary: the article's opening sentences, not model-written and not fact-checked"
+      ],
+      "reject_reason": "published 2026-12-10 — outside lookback window"
+    },
+    {
+      "cluster_key": "a71024fee4ad9af5",
+      "title": "corpdock-ai/corpdock — CorpDock (企坞) — 面向中小企业的轻量开源企业级 AI Agent 工作台｜2C4G 单机 Docker 3分钟部署 · 飞书/钉钉/企微三端融合 · 多模型/Ollama · 79% KV缓存 ·…",
+      "category": "tech_ai",
+      "one_liner": "",
+      "tags": [
+        "agents",
+        "ai",
+        "cloud",
+        "llm",
+        "opensource"
+      ],
+      "summary": "构建内置数据处理沙箱镜像（预装 Python / DuckDB / pandas 与中文字体） docker build -t corpdock/sandbox:latest ./sandbox 3. 启动数据库、对象存储、文档解析与联网搜索基础容器 docker compose up -d postgres rustfs docreader searxng 2. 启动 Go 1.26 后端（监听 :8080） cd server && go run ./cmd/corpdock 3.",
+      "key_facts": [],
+      "bottom_line": "",
+      "claims": [],
+      "trust_score": 0,
+      "interest_score": 0,
+      "corroboration": 1,
+      "blend": 0.0,
+      "is_new": true,
+      "summary_source": "extract",
+      "alt_keys": [
+        "a71024fee4ad9af5"
+      ],
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "rejected",
+      "sources": [
+        {
+          "name": "GitHub (new)",
+          "url": "https://github.com/corpdock-ai/corpdock",
+          "domain": "github.com",
+          "tier": "C"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-12-09T11:25:47+00:00",
+      "trace": [
+        "summary: the article's opening sentences, not model-written and not fact-checked"
+      ],
+      "reject_reason": "published 2026-12-09 — outside lookback window"
+    },
+    {
+      "cluster_key": "1aa79f0dcd545470",
+      "title": "future-agi/omega — Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams…",
+      "category": "tech_ai",
+      "one_liner": "",
+      "tags": [
+        "agents",
+        "ai",
+        "appsec",
+        "llm",
+        "opensource",
+        "tool"
+      ],
+      "summary": "Docs · Install · Quickstart · Code Examples · Evaluations · Comparisons · Architecture · Why Always Omega · Cookbook Many agent frameworks are built around a single request and response: you prompt, the agent answers, and the process ends. Work that spans hours or days, survives a crash, remembers across sessions, or involves a team of specialists needs more than that. Omega is built for that kind of work; Why Omega compares it with other frameworks, including where they lead. Omega is the next-generation open-source TypeScript framework for long-running, proactive, ever-running agent teams built to achieve goals and self-improve. Give an agent — or an entire autonomous organization — a goa…",
+      "key_facts": [],
+      "bottom_line": "",
+      "claims": [],
+      "trust_score": 0,
+      "interest_score": 0,
+      "corroboration": 2,
+      "blend": 0.0,
+      "is_new": false,
+      "summary_source": "extract",
+      "alt_keys": [
+        "1aa79f0dcd545470",
+        "d8ce408c4034d65e"
+      ],
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "rejected",
+      "sources": [
+        {
+          "name": "GitHub (new)",
+          "url": "https://github.com/future-agi/omega",
+          "domain": "github.com",
+          "tier": "C"
+        },
+        {
+          "name": "explainx.ai",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQU2Z5YXppYS12aVU5Uk5oMkdDZElYZHB2bXBMSVRLZmxoMlVyZVBISlNpWmxzSVl2Wm5ZYzZrVDFYeVFpQ3g1VHBRTmdzYTExUnM3RHhNdkdaM0JjNWw1dDlQdE0zeU9mMG1pSUc4OFdCek43ampFYUNRZGxvMHB5d0swMlBJT2dLS3N0UVFjYTQ0RjNsak9lX1V3ZVB3SXhlLWc3Rnc2UzBoSXYzdUF4RQ?oc=5",
+          "domain": "explainx-ai.publisher",
+          "tier": "C"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-12-10T07:24:56+00:00",
+      "trace": [
+        "summary: the article's opening sentences, not model-written and not fact-checked"
+      ],
+      "reject_reason": "published 2026-12-10 — outside lookback window"
+    },
+    {
+      "cluster_key": "71d0aba3ef5989e6",
+      "title": "liuhongran626/F2AX — An agent skill that turns Figma designs into editable Android XML layouts, with optional LLM matching to…",
+      "category": "tech_ai",
+      "one_liner": "",
+      "tags": [
+        "agents",
+        "ai",
+        "android",
+        "llm",
+        "opensource",
+        "windows"
+      ],
+      "summary": "",
+      "key_facts": [],
+      "bottom_line": "",
+      "claims": [],
+      "trust_score": 0,
+      "interest_score": 0,
+      "corroboration": 1,
+      "blend": 0.0,
+      "is_new": true,
+      "summary_source": "extract",
+      "alt_keys": [
+        "71d0aba3ef5989e6"
+      ],
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "rejected",
+      "sources": [
+        {
+          "name": "GitHub (new)",
+          "url": "https://github.com/liuhongran626/F2AX",
+          "domain": "github.com",
+          "tier": "C"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-12-09T15:24:54+00:00",
+      "trace": [
+        "summary: the article's opening sentences, not model-written and not fact-checked"
+      ],
+      "reject_reason": "published 2026-12-09 — outside lookback window"
     },
     {
       "cluster_key": "fa8ced3cde6f0598",
       "title": "HyunSeob/droidpod — Give your AI agent a real phone. Turn a spare Android into a remote MCP server — one APK, no PC, no root.",
       "category": "tech_ai",
-      "one_liner": "DroidPod provides a novel way to bridge AI agents with physical mobile environments, creating new automation possibilities for Android-based workflows.",
+      "one_liner": "",
       "tags": [
         "agents",
         "ai",
         "android",
         "identity",
         "llm",
-        "opensource",
-        "tool"
+        "opensource"
       ],
-      "summary": "DroidPod is a new open-source tool that turns a spare Android phone into a remote Model Context Protocol (MCP) server, allowing AI agents to interact with native mobile apps. The system runs locally on the device without requiring root access, enabling agents to read screens, reply to notifications, and perform actions like tapping or typing. It uses Tailscale for secure remote connectivity and supports OAuth for authentication. Users are advised to use a dedicated device, as the agent gains significant control over the phone's apps and accounts.",
-      "key_facts": [
-        "Requirements: Android 9+, Tailscale account",
-        "Capabilities: Screen reading, notification handling, app control"
-      ],
-      "bottom_line": "Granting an AI agent control over a physical mobile device via DroidPod creates a high-risk attack surface; use only with dedicated, non-sensitive hardware.",
-      "claims": [
-        {
-          "text": "DroidPod is a new open-source tool that turns a spare Android phone into a remote Model Context Protocol (MCP) server, allowing AI agents to interact with native mobile apps.",
-          "support_span": "Turn a spare Android into a remote MCP server",
-          "status": "contradicted"
-        },
-        {
-          "text": "The system runs locally on the device without requiring root access, enabling agents to read screens, reply to notifications, and perform actions like tapping or typing.",
-          "support_span": "One APK. No PC. No root. Turn a spare Android phone into a remote MCP server. Your agent can open native apps, read the screen and reply to notifications.",
-          "status": "entailed"
-        }
-      ],
-      "trust_score": 10,
-      "interest_score": 50,
+      "summary": "Turn a spare Android phone into a remote MCP server. Your agent can open native apps, read the screen and reply to notifications. Install & connect · Explore all three demos · Documentation Simulated demo · An agent finds a dinner reservation and shares it in a WhatsApp family chat. The examples depend on the apps and accounts on your phone. For event-driven workflows, a notification webhook can forward new alerts from selected apps to your own endpoint.",
+      "key_facts": [],
+      "bottom_line": "",
+      "claims": [],
+      "trust_score": 0,
+      "interest_score": 0,
       "corroboration": 1,
-      "blend": 32.5,
+      "blend": 0.0,
       "is_new": true,
-      "summary_source": "model",
+      "summary_source": "extract",
       "alt_keys": [
         "fa8ced3cde6f0598"
       ],
@@ -753,27 +545,60 @@
       "primary_links": [],
       "published": "2026-12-10T03:10:12+00:00",
       "trace": [
-        "tier C (+10)",
-        "single tier-C source — treat with caution",
-        "summary: the article's opening sentences, not model-written and not fact-checked",
-        "importance 3/5 from gemini-3.1-flash-lite",
-        "blend 32 = trust 10 / interest 50 / corrob 25"
+        "summary: the article's opening sentences, not model-written and not fact-checked"
       ],
-      "reject_reason": "1 claim(s) not supported by the source text"
+      "reject_reason": "published 2026-12-10 — outside lookback window"
     },
     {
-      "cluster_key": "71afd393c6af2f16",
-      "title": "erkamyaman/sleepytoken — Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
+      "cluster_key": "2fc72bd958f599af",
+      "title": "hg552/magpie-armor — Armor: prompt-hardening, refusal retry and optional best-of-N provider plugin for magpie / OpenCode",
       "category": "tech_ai",
       "one_liner": "",
       "tags": [
-        "agents",
-        "ai",
+        "blueteam",
         "llm",
-        "opensource",
-        "release"
+        "opensource"
       ],
-      "summary": "Your AI usage resets at 3am with 40% still unused. It reads your notes and agent sessions, picks the ideas you never got to, and your coding agents build them overnight. Install · Releases · Agents · Idea sources · Safety Made in Türkiye 🇹🇷 by erKam Yaman · ❤️ Sponsor me An example night (docs/demo-night), played back with sleepytoken replay. Your subscriptions reset whether you used them or not. Claude Pro and Max, ChatGPT Plus and Pro (Codex), Gemini, Grok, Cursor and Copilot all give you a window of usage, and whatever is left when it resets is gone.",
+      "summary": "It can change the text sent to a model and retry a request. A single chat message may incur multiple charges. Use it only in authorized evaluations and keep private data out of prompts and logs. You need Magpie 0.1.5918 or later and an existing model account. The installation section covers the graphical interface and terminal options.",
+      "key_facts": [],
+      "bottom_line": "",
+      "claims": [],
+      "trust_score": 0,
+      "interest_score": 0,
+      "corroboration": 1,
+      "blend": 0.0,
+      "is_new": true,
+      "summary_source": "extract",
+      "alt_keys": [
+        "2fc72bd958f599af"
+      ],
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "rejected",
+      "sources": [
+        {
+          "name": "GitHub (new)",
+          "url": "https://github.com/hg552/magpie-armor",
+          "domain": "github.com",
+          "tier": "C"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-12-10T08:32:12+00:00",
+      "trace": [
+        "summary: the article's opening sentences, not model-written and not fact-checked"
+      ],
+      "reject_reason": "published 2026-12-10 — outside lookback window"
+    },
+    {
+      "cluster_key": "cefc25c759801dec",
+      "title": "I have successfully rotated out my homelab's HTTP ingress to my own custom immutable distro and nothing has blown up yet",
+      "category": "tech_ai",
+      "one_liner": "",
+      "tags": [
+        "windows"
+      ],
+      "summary": "Post Xe xeiaso.net did:plc:e5nncb3dr5thdkjir5cfaqfe I have successfully rotated out my homelab's HTTP ingress to my own custom immutable distro and nothing has blown up yet 2026-12-10T16:10:26.853Z",
       "key_facts": [],
       "bottom_line": "",
       "claims": [],
@@ -784,7 +609,49 @@
       "is_new": false,
       "summary_source": "extract",
       "alt_keys": [
-        "71afd393c6af2f16"
+        "cefc25c759801dec"
+      ],
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "rejected",
+      "sources": [
+        {
+          "name": "Xe Iaso",
+          "url": "https://bsky.app/profile/xeiaso.net/post/3n4dbc6etw22w",
+          "domain": "bsky.app",
+          "tier": "C"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-12-10T16:10:26.608000+00:00",
+      "trace": [
+        "summary: the article's opening sentences, not model-written and not fact-checked"
+      ],
+      "reject_reason": "published 2026-12-10 — outside lookback window"
+    },
+    {
+      "cluster_key": "3150cc64f9be20f2",
+      "title": "Sasha-xdd/llm-jailbreak-hub — Probe prompt injection and social engineering, then compare model responses by technique.",
+      "category": "tech_ai",
+      "one_liner": "",
+      "tags": [
+        "ai",
+        "llm",
+        "opensource",
+        "tool"
+      ],
+      "summary": "LLM Jailbreak Hub — Security Tool Download requirement — an active internet connection. Our review workflow starts with JailbreakHub’s curated prompt set to probe a model’s handling of prompt injection, role framing, and social engineering. The collection brings together prompts, techniques, and methodologies from Reddit, Discord, and maintainer contributions. A reviewer can select a technique category and compare the model’s response with other test cases. It supports repeatable AI safety reviews and more.",
+      "key_facts": [],
+      "bottom_line": "",
+      "claims": [],
+      "trust_score": 0,
+      "interest_score": 0,
+      "corroboration": 1,
+      "blend": 0.0,
+      "is_new": true,
+      "summary_source": "extract",
+      "alt_keys": [
+        "3150cc64f9be20f2"
       ],
       "critical_signal": "",
       "priority": "minor",
@@ -792,31 +659,203 @@
       "sources": [
         {
           "name": "GitHub (new)",
-          "url": "https://github.com/erkamyaman/sleepytoken",
+          "url": "https://github.com/Sasha-xdd/llm-jailbreak-hub",
           "domain": "github.com",
           "tier": "C"
         }
       ],
       "primary_links": [],
-      "published": "2026-12-08T11:07:44+00:00",
+      "published": "2026-12-09T21:57:01+00:00",
       "trace": [
         "summary: the article's opening sentences, not model-written and not fact-checked"
       ],
-      "reject_reason": "published 2026-12-08 — outside lookback window"
+      "reject_reason": "published 2026-12-09 — outside lookback window"
     },
     {
-      "cluster_key": "671194c990f6149e",
-      "title": "AFangTeam/TriBody-Agents — Multi-agent cockpit and 3D orbit with automatic Antigravity quota and activity tracking.",
+      "cluster_key": "42fdbdb8a4195ef4",
+      "title": "warpdotdev/open-factory-spec — Open Factory Spec is an open, declarative specification for building software factories.",
       "category": "tech_ai",
       "one_liner": "",
       "tags": [
         "agents",
+        "dfir",
+        "linux",
+        "llm",
+        "opensource",
+        "release",
+        "windows"
+      ],
+      "summary": "An open specification for defining software factories as code. The Open Factory Spec is a declarative, version-controlled specification for describing the architecture and behavior of a software factory, independent of the infrastructure that runs it. A software factory centralizes a system of agents into one shared configuration to build high-quality software. This means progressing from localized agent setups on each contributor's machine to a single definition, so that a team can build, measure, and improve agent outputs together. The Open Factory Spec defines the infrastructure to make this possible.",
+      "key_facts": [],
+      "bottom_line": "",
+      "claims": [],
+      "trust_score": 0,
+      "interest_score": 0,
+      "corroboration": 1,
+      "blend": 0.0,
+      "is_new": false,
+      "summary_source": "extract",
+      "alt_keys": [
+        "42fdbdb8a4195ef4"
+      ],
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "rejected",
+      "sources": [
+        {
+          "name": "GitHub (new)",
+          "url": "https://github.com/warpdotdev/open-factory-spec",
+          "domain": "github.com",
+          "tier": "C"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-12-09T22:12:08+00:00",
+      "trace": [
+        "summary: the article's opening sentences, not model-written and not fact-checked"
+      ],
+      "reject_reason": "published 2026-12-09 — outside lookback window"
+    },
+    {
+      "cluster_key": "b33fe2be55381f5c",
+      "title": "snowfluke/snowgate — Let Gemini code in one folder on your computer, from the Gemini web app or Google AI Studio.",
+      "category": "tech_ai",
+      "one_liner": "",
+      "tags": [
+        "ai",
+        "hardware",
+        "linux",
+        "llm",
+        "opensource",
+        "release",
+        "windows"
+      ],
+      "summary": "Snowgate lets the Gemini web app work in one folder on your computer. Gemini can read, search, edit, and create files in the folder. Gemini can also run commands there, for example to build and test a project. Snowgate checks each command before it runs, and some commands run only after you approve them in Gemini. Snowgate uses ngrok, or your own domain on Cloudflare, to give Gemini a public HTTPS address.",
+      "key_facts": [],
+      "bottom_line": "",
+      "claims": [],
+      "trust_score": 0,
+      "interest_score": 0,
+      "corroboration": 1,
+      "blend": 0.0,
+      "is_new": true,
+      "summary_source": "extract",
+      "alt_keys": [
+        "b33fe2be55381f5c"
+      ],
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "rejected",
+      "sources": [
+        {
+          "name": "GitHub (new)",
+          "url": "https://github.com/snowfluke/snowgate",
+          "domain": "github.com",
+          "tier": "C"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-12-09T11:49:23+00:00",
+      "trace": [
+        "summary: the article's opening sentences, not model-written and not fact-checked"
+      ],
+      "reject_reason": "published 2026-12-09 — outside lookback window"
+    },
+    {
+      "cluster_key": "579691cb2272c17e",
+      "title": "AgriciDaniel/prompting-master-brain — Free prompt engineering brain for Claude, Gemini & ChatGPT/Codex.",
+      "category": "tech_ai",
+      "one_liner": "",
+      "tags": [
+        "agents",
+        "ai",
         "howto",
         "llm",
         "opensource",
-        "privacy"
+        "policy",
+        "tool"
       ],
-      "summary": "简体中文 · English TriBody Agents · Talk to Gemini 4 Neon in Antigravity. Delegate work to Sol or Astra 6.3 and reserve Claude Opus for key decisions. Track quotas, handoffs and progress in the web Cockpit and 3D Orbit. Language note: The Web App opens in Simplified Chinese. Click EN in the top bar (or open /?lang=en) to switch the entire Cockpit and 3D Orbit to English at any time.",
+      "summary": "One brain for prompting Claude, Gemini and ChatGPT / Codex. Prompting Master Brain is a free, open source prompt engineering knowledge base. It turns the official prompting guides from Anthropic, Google and OpenAI into plain-language playbooks, checklists and ready-to-use prompt templates. Read it yourself, or plug it into your AI agent so it can answer your prompting questions with sources. Write better prompts for each model, using what each vendor actually recommends.",
+      "key_facts": [],
+      "bottom_line": "",
+      "claims": [],
+      "trust_score": 0,
+      "interest_score": 0,
+      "corroboration": 1,
+      "blend": 0.0,
+      "is_new": true,
+      "summary_source": "extract",
+      "alt_keys": [
+        "579691cb2272c17e"
+      ],
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "rejected",
+      "sources": [
+        {
+          "name": "GitHub (new)",
+          "url": "https://github.com/AgriciDaniel/prompting-master-brain",
+          "domain": "github.com",
+          "tier": "C"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-12-10T15:14:51+00:00",
+      "trace": [
+        "summary: the article's opening sentences, not model-written and not fact-checked"
+      ],
+      "reject_reason": "published 2026-12-10 — outside lookback window"
+    },
+    {
+      "cluster_key": "5ce83252d8c2b48b",
+      "title": "springwall/mini-game-video-skill — 为小游戏制作实机宣传视频的 Skill，适用于 Claude Code、Codex、Muse、Google Antigravity。",
+      "category": "tech_ai",
+      "one_liner": "",
+      "tags": [
+        "agents",
+        "ai",
+        "howto",
+        "llm",
+        "opensource"
+      ],
+      "summary": "",
+      "key_facts": [],
+      "bottom_line": "",
+      "claims": [],
+      "trust_score": 0,
+      "interest_score": 0,
+      "corroboration": 1,
+      "blend": 0.0,
+      "is_new": true,
+      "summary_source": "extract",
+      "alt_keys": [
+        "5ce83252d8c2b48b"
+      ],
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "rejected",
+      "sources": [
+        {
+          "name": "GitHub (new)",
+          "url": "https://github.com/springwall/mini-game-video-skill",
+          "domain": "github.com",
+          "tier": "C"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-12-10T09:40:45+00:00",
+      "trace": [
+        "summary: the article's opening sentences, not model-written and not fact-checked"
+      ],
+      "reject_reason": "published 2026-12-10 — outside lookback window"
+    },
+    {
+      "cluster_key": "f3cc0a7f0a90fa66",
+      "title": "An explainer on The Two Singularities happening in math, via Fable 5.2, executed entirely in code.",
+      "category": "tech_ai",
+      "one_liner": "",
+      "tags": [],
+      "summary": "Post Ethan Mollick emollick.bsky.social did:plc:flxq4uyjfotciovpw3x3fxnu An explainer on The Two Singularities happening in math, via Fable 5.2, executed entirely in code.",
       "key_facts": [],
       "bottom_line": "",
       "claims": [],
@@ -827,7 +866,53 @@
       "is_new": false,
       "summary_source": "extract",
       "alt_keys": [
-        "671194c990f6149e"
+        "f3cc0a7f0a90fa66"
+      ],
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "rejected",
+      "sources": [
+        {
+          "name": "Ethan Mollick",
+          "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4b6ws6ks22a",
+          "domain": "bsky.app",
+          "tier": "C"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-12-09T20:22:57.759000+00:00",
+      "trace": [
+        "summary: the article's opening sentences, not model-written and not fact-checked"
+      ],
+      "reject_reason": "published 2026-12-09 — outside lookback window"
+    },
+    {
+      "cluster_key": "61bd04cba34fe76d",
+      "title": "Generated-Computers/GCPU — The operating system for AI agents, running entirely inside the GPU.",
+      "category": "tech_ai",
+      "one_liner": "",
+      "tags": [
+        "agents",
+        "ai",
+        "hardware",
+        "linux",
+        "llm",
+        "opensource",
+        "release",
+        "tool"
+      ],
+      "summary": "A secure and fast computer for your AI-generated code. The model, the agent and its sandbox share one GPU, so the code never has to leave it. How it works · What you can build · Quick start · Use with Claude Code or Cursor · Benchmarks Every computer you have used puts the CPU in charge, with the GPU as its helper. The CPU hands the GPU work, waits, takes the results back and decides what happens next. An agent thinks on the GPU, but every time it acts (runs a test, edits a file, calls git), the work has to travel to the CPU and back: GPU → HTTP → Python serving loop → orchestrator → container → disk → HTTP → GPU An agent makes this trip on every turn, hundreds of times per task.",
+      "key_facts": [],
+      "bottom_line": "",
+      "claims": [],
+      "trust_score": 0,
+      "interest_score": 0,
+      "corroboration": 1,
+      "blend": 0.0,
+      "is_new": false,
+      "summary_source": "extract",
+      "alt_keys": [
+        "61bd04cba34fe76d"
       ],
       "critical_signal": "",
       "priority": "minor",
@@ -835,56 +920,96 @@
       "sources": [
         {
           "name": "GitHub (new)",
-          "url": "https://github.com/AFangTeam/TriBody-Agents",
+          "url": "https://github.com/Generated-Computers/GCPU",
           "domain": "github.com",
           "tier": "C"
         }
       ],
       "primary_links": [],
-      "published": "2026-12-08T16:25:20+00:00",
+      "published": "2026-12-09T23:58:25+00:00",
       "trace": [
         "summary: the article's opening sentences, not model-written and not fact-checked"
       ],
-      "reject_reason": "published 2026-12-08 — outside lookback window"
+      "reject_reason": "published 2026-12-09 — outside lookback window"
     },
     {
-      "cluster_key": "c2cda184c5b1ea27",
-      "title": "RedRSI-Serve: A Trustworthy, High-Efficiency, and Self-Evolving Multi-Agent RSI System for Production LLM Serving",
+      "cluster_key": "82451129123ef95a",
+      "title": "For years, I’ve been writing on how AI collapses our systems for assessing humans.",
       "category": "tech_ai",
-      "one_liner": "Deploy RedRSI-Serve to accelerate LLM infrastructure self-improvement while maintaining lossless execution fidelity.",
+      "one_liner": "",
       "tags": [
-        "agents",
         "ai",
-        "linux",
+        "research"
+      ],
+      "summary": "Post Ethan Mollick emollick.bsky.social did:plc:flxq4uyjfotciovpw3x3fxnu For years, I’ve been writing on how AI collapses our systems for assessing humans. This paper shows how AI use by applicants makes assessing junior candidates tougher, leading to harder interviews & less hiring of early career employees.",
+      "key_facts": [],
+      "bottom_line": "",
+      "claims": [],
+      "trust_score": 0,
+      "interest_score": 0,
+      "corroboration": 1,
+      "blend": 0.0,
+      "is_new": false,
+      "summary_source": "extract",
+      "alt_keys": [
+        "82451129123ef95a"
+      ],
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "rejected",
+      "sources": [
+        {
+          "name": "Ethan Mollick",
+          "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4an2wot422g",
+          "domain": "bsky.app",
+          "tier": "C"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-12-09T15:03:09.348000+00:00",
+      "trace": [
+        "summary: the article's opening sentences, not model-written and not fact-checked"
+      ],
+      "reject_reason": "published 2026-12-09 — outside lookback window"
+    },
+    {
+      "cluster_key": "6c2108ef58a00493",
+      "title": "Measuring Rare Events with LLM Judges: Challenges and Practical Mitigations",
+      "category": "tech_ai",
+      "one_liner": "New research quantifies the high error rates in LLM-based rare event monitoring and provides practical strategies to improve estimation accuracy.",
+      "tags": [
+        "ai",
         "llm",
+        "privacy",
         "research",
         "tool"
       ],
-      "summary": "Deploying large language models across heterogeneous hardware requires coordinated optimization across operator kernels, computational graphs, and request schedulers, but existing infrastructure recursive self-improvement (Infra RSI) pipelines remain fragile and slow. To overcome unconstrained agent edits, mutual-waiting loops, and heavy restart delays, researchers introduced RedRSI-Serve, a co-designed serving optimization system coupled with a dual-evolving multi-agent framework. RedRSI-Serve confines agent modifications strictly within valid engine layers, overlaps CPU validation behind accelerator runs under a lossless fidelity gate, and maintains persistent weight caches that update policies live without engine restarts—cutting per-trial verification latency by up to 90%.",
+      "summary": "Large platforms rely on LLM judges and human sampling to monitor rare events, but limited budgets often lead to unreliable prevalence estimates. This research quantifies how sampling variance, annotation discrepancies, and judge performance contribute to high error rates, noting that uncertainty about missed events can account for over 99% of sampling variance. The authors propose three mitigations: using auxiliary classifier scores for review allocation, pooling unflagged reviews across weeks, and applying intervals that account for unobserved misses. These findings help practitioners better plan review budgets and interpret metrics for rare-event detection.",
       "key_facts": [
-        "Latency reduction: Up to 90%"
+        "Relative standard error: 37%",
+        "Variance source: 99% from missed events"
       ],
-      "bottom_line": "RedRSI-Serve combines multi-agent recursive self-improvement with live graph and weight caches to update LLM serving engines without restarts, cutting verification latency by up to 90%.",
+      "bottom_line": "Practitioners should shift from simple sampling to the proposed mitigation strategies to avoid significant underestimation of rare event prevalence.",
       "claims": [
         {
-          "text": "RedRSI-Serve is a co-designed serving optimization system paired with a dual-evolving multi-agent Infra RSI workflow.",
-          "support_span": "To address these limitations, we propose a dual-evolving multi-agent Infra RSI workflow... together with RedRSI-Serve, a co-designed serving optimization system.",
-          "status": "contradicted"
+          "text": "Large platforms use LLM judges and sampled human review to monitor rare events, but limited review budgets can make prevalence estimates hard to interpret.",
+          "support_span": "Large platforms use LLM judges and sampled human review to monitor rare events, but limited review budgets can make prevalence estimates hard to interpret.",
+          "status": "entailed"
         },
         {
-          "text": "RedRSI-Serve updates policies and kernel code live without restarts while cutting per-trial verification latency by up to 90%.",
-          "support_span": "updating policies and kernel code live without restarts while cutting per-trial verification latency by up to 90%.",
-          "status": "entailed"
+          "text": "In an illustrative base case, uncertainty about missed events accounts for over 99% of sampling variance, giving a 37% relative standard error despite a million scored items.",
+          "support_span": "In an illustrative base case, uncertainty about missed events accounts for over 99% of sampling variance, giving a 37% relative standard error despite a million scored items",
+          "status": "contradicted"
         }
       ],
       "trust_score": 70,
-      "interest_score": 75,
+      "interest_score": 50,
       "corroboration": 1,
-      "blend": 58.8,
+      "blend": 47.5,
       "is_new": true,
       "summary_source": "model",
       "alt_keys": [
-        "c2cda184c5b1ea27"
+        "6c2108ef58a00493"
       ],
       "critical_signal": "",
       "priority": "important",
@@ -892,253 +1017,33 @@
       "sources": [
         {
           "name": "arXiv cs.AI",
-          "url": "https://arxiv.org/abs/2612.18163",
+          "url": "https://arxiv.org/abs/2612.19275",
           "domain": "arxiv.org",
           "tier": "A"
         }
       ],
       "primary_links": [
-        "https://arxiv.org/abs/2612.18163"
+        "https://arxiv.org/abs/2612.19275"
       ],
-      "published": "2026-12-14T05:00:00+00:00",
+      "published": "2026-12-15T05:00:00+00:00",
       "trace": [
         "tier A (+40)",
         "primary source anchor (+30)",
         "verified: primary source artifact",
-        "importance 4/5 from gemini-3.5-flash-lite",
-        "blend 59 = trust 70 / interest 75 / corrob 25",
-        "demoted: critical capped at 5"
+        "importance 3/5 from gemini-3.1-flash-lite",
+        "blend 48 = trust 70 / interest 50 / corrob 25"
       ],
       "reject_reason": "1 claim(s) not supported by the source text"
     },
     {
-      "cluster_key": "df489c10521cd2bd",
-      "title": "bilawalsidhu/gods-eye-view — God's Eye View: a spy satellite simulator in your browser, except the data is real.",
-      "category": "cyber_tools",
-      "one_liner": "An open-source, modular 3D globe simulator that fuses real-time public tracking data for global situational awareness.",
-      "tags": [
-        "ai",
-        "howto",
-        "opensource",
-        "privacy",
-        "release",
-        "tool",
-        "writeup"
-      ],
-      "summary": "God's Eye View is an open-source browser-based simulator that aggregates real-time public data feeds, including flight transponders, ship beacons, and satellite imagery. The tool allows users to track global movements on a 3D globe, enter cockpit views, and apply various sensor overlays like FLIR or thermal imaging. It is designed to be modular, allowing users to add their own data sources and extend functionality via agents.",
-      "key_facts": [
-        "Data sources: Flight transponders, ship beacons, orbital elements, seismographs, public cameras"
-      ],
-      "bottom_line": "This tool provides a highly accessible, visual interface for real-time global tracking data, useful for OSINT and situational awareness workflows.",
-      "claims": [
-        {
-          "text": "God's Eye View brings public signals into one explorable globe.",
-          "support_span": "God’s Eye View brings public signals into one explorable globe.",
-          "status": "contradicted"
-        },
-        {
-          "text": "It runs locally in your browser, with source code you can inspect and extend.",
-          "support_span": "It runs locally in your browser, with source code you can inspect and extend.",
-          "status": "entailed"
-        }
-      ],
-      "trust_score": 10,
-      "interest_score": 50,
-      "corroboration": 1,
-      "blend": 32.5,
-      "is_new": false,
-      "summary_source": "model",
-      "alt_keys": [
-        "df489c10521cd2bd"
-      ],
-      "critical_signal": "",
-      "priority": "minor",
-      "verdict": "rejected",
-      "sources": [
-        {
-          "name": "GitHub (updated)",
-          "url": "https://github.com/bilawalsidhu/gods-eye-view",
-          "domain": "github.com",
-          "tier": "C"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-14T06:16:44+00:00",
-      "trace": [
-        "tier C (+10)",
-        "single tier-C source — treat with caution",
-        "importance 3/5 from cache",
-        "blend 32 = trust 10 / interest 50 / corrob 25"
-      ],
-      "reject_reason": "1 claim(s) not supported by the source text"
-    },
-    {
-      "cluster_key": "62fd9dc267c5ecfe",
-      "title": "lusor-ai/skills — Mobile infrastructure for AI agents. Official Lusor skills catalog for phone apps and MCP.",
+      "cluster_key": "efe8f58f50354a47",
+      "title": "New data from OpenAI on energy & water use for a sample of actual queries.",
       "category": "tech_ai",
       "one_liner": "",
       "tags": [
-        "agents",
-        "ai",
-        "android",
-        "llm",
-        "opensource"
+        "ai"
       ],
-      "summary": "Official Lusor skills catalog for phone apps and MCP. GitHub repository lusor-ai/skills, 88 stars, language unspecified. Topics: agent-skills, ai-agents, android, claude-code, codex, cursor, iphone, lusor.",
-      "key_facts": [],
-      "bottom_line": "",
-      "claims": [],
-      "trust_score": 0,
-      "interest_score": 0,
-      "corroboration": 1,
-      "blend": 0.0,
-      "is_new": true,
-      "summary_source": "extract",
-      "alt_keys": [
-        "62fd9dc267c5ecfe"
-      ],
-      "critical_signal": "",
-      "priority": "minor",
-      "verdict": "rejected",
-      "sources": [
-        {
-          "name": "GitHub (new)",
-          "url": "https://github.com/lusor-ai/skills",
-          "domain": "github.com",
-          "tier": "C"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-08T07:02:17+00:00",
-      "trace": [
-        "summary: the article's opening sentences, not model-written and not fact-checked"
-      ],
-      "reject_reason": "published 2026-12-08 — outside lookback window"
-    },
-    {
-      "cluster_key": "8f74eb3163edba37",
-      "title": "New Mac malware hides your browser from you while hackers use it",
-      "category": "cyber_attacks",
-      "one_liner": "",
-      "tags": [
-        "malware",
-        "opensource",
-        "privacy",
-        "research"
-      ],
-      "summary": ".kadence-column496493_aace00-3d > .kt-inside-inner-col{padding-top:20px;padding-right:20px;padding-bottom:10px;padding-left:20px;}.kadence-column496493_aace00-3d > .kt-inside-inner-col{column-gap:var(--global-kb-gap-sm, 1rem);}.kadence-column496493_aace00-3d > .kt-inside-inner-col{flex-direction:column;}.kadence-column496493_aace00-3d > .kt-inside-inner-col > .aligncenter{width:100%;}.kadence-column496493_aace00-3d > .kt-inside-inner-col{background-color:rgba(255, 229, 229, 0.83);}.kadence-column496493_aace00-3d > .kt-inside-inner-col:before{opacity:0.3;}.kadence-column496493_aace00-3d{position:relative;}@media all and (max-width: 1024px){.kadence-column496493_aace00-3d > .kt-inside-inner-c…",
-      "key_facts": [],
-      "bottom_line": "",
-      "claims": [],
-      "trust_score": 0,
-      "interest_score": 0,
-      "corroboration": 2,
-      "blend": 0.0,
-      "is_new": false,
-      "summary_source": "extract",
-      "alt_keys": [
-        "8f74eb3163edba37",
-        "db92893b6c6b8343"
-      ],
-      "critical_signal": "",
-      "priority": "minor",
-      "verdict": "rejected",
-      "sources": [
-        {
-          "name": "Malwarebytes Labs",
-          "url": "https://www.malwarebytes.com/blog/threat-intel/2026/12/new-mac-malware-hides-your-browser-from-you-while-hackers-use-it",
-          "domain": "malwarebytes.com",
-          "tier": "B"
-        },
-        {
-          "name": "GitHub (new)",
-          "url": "https://github.com/browser-use/ui-harness",
-          "domain": "github.com",
-          "tier": "C"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-08T17:47:54+00:00",
-      "trace": [
-        "summary: the article's opening sentences, not model-written and not fact-checked"
-      ],
-      "reject_reason": "published 2026-12-08 — outside lookback window"
-    },
-    {
-      "cluster_key": "0148b92efb1f0dd2",
-      "title": "Databricks Smart Router cut its coding agent costs up to 50%. How it works in Claude Code and Codex",
-      "category": "tech_ai",
-      "one_liner": "New AI agent tools from Databricks, Google, Cloudflare, and Wiz focus on cost reduction and integrated security scanning.",
-      "tags": [
-        "agents",
-        "ai",
-        "appsec",
-        "howto",
-        "llm",
-        "network",
-        "opensource",
-        "tool"
-      ],
-      "summary": "Recent developments in AI agent tooling include Databricks' Smart Router, which reduced coding agent costs by 50%, and Google's new Gemini Deferred tier for off-peak agent tasks. Additionally, Cloudflare has open-sourced a security-audit skill for agents, and Wiz has introduced a Dev Companion for real-time security scanning within coding environments. These tools aim to improve cost-efficiency and security integration for developers using AI coding assistants.",
-      "key_facts": [
-        "Cost reduction: Up to 50% for coding agents",
-        "New tools: Wiz Dev Companion, Cloudflare security-audit skill"
-      ],
-      "bottom_line": "Developers can now leverage new tools to significantly lower AI agent costs and integrate automated security audits directly into their coding workflows.",
-      "claims": [
-        {
-          "text": "Databricks Smart Router cut its coding agent costs up to 50%.",
-          "support_span": "Databricks Smart Router cut its coding agent costs up to 50%.",
-          "status": "contradicted"
-        },
-        {
-          "text": "Cloudflare's open-source security-audit skill: how to run it in Claude Code, Codex and OpenCode",
-          "support_span": "Cloudflare's open-source security-audit skill: how to run it in Claude Code, Codex and OpenCode",
-          "status": "entailed"
-        }
-      ],
-      "trust_score": 10,
-      "interest_score": 50,
-      "corroboration": 1,
-      "blend": 32.5,
-      "is_new": true,
-      "summary_source": "model",
-      "alt_keys": [
-        "0148b92efb1f0dd2"
-      ],
-      "critical_signal": "",
-      "priority": "minor",
-      "verdict": "rejected",
-      "sources": [
-        {
-          "name": "OpenTools",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNXN0R1M1cDNNMWdiTTBjU0VRMzZQWnA1dXJLQV9EN0owSW14SjNvMXBrelAtUzBNTy1nSDVtYnd1Ry1kcjZDZWRsZzA2dGNYWlRxcE9BemVRcWJHZkE3UUUyd0F5MzNDUnFDalpkZ0hfZjUzaWpxTnVubEJ1ZHNpLWEzOTg2a2gzNkNockktWDYwbjJrX2RyTlN2UnNIeDVBUkFVbjBNeDFUUnp2Um9NUlVB?oc=5",
-          "domain": "opentools.publisher",
-          "tier": "C"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-12T18:26:17+00:00",
-      "trace": [
-        "tier C (+10)",
-        "single tier-C source — treat with caution",
-        "importance 3/5 from cache",
-        "blend 32 = trust 10 / interest 50 / corrob 25"
-      ],
-      "reject_reason": "1 claim(s) not supported by the source text"
-    },
-    {
-      "cluster_key": "b6a50253cecb23d0",
-      "title": "EH-bitcoin/true-story-video — An agent skill for turning primary sources into short documentaries.",
-      "category": "tech_ai",
-      "one_liner": "",
-      "tags": [
-        "agents",
-        "ai",
-        "opensource",
-        "tool"
-      ],
-      "summary": "Turn a primary source into a short documentary with an AI agent. The skill gives the editor a question to open on, a detail the viewer can inspect, and a way to check the exported film. Finished films · Play the logbook demo · Download the skill · Agent instructions · 中文说明 Can you find the bug? In 1947, the Harvard Mark II team taped a moth into its logbook. The twelve-second film gives you the page, a clue and time to find the insect.",
+      "summary": "Post Ethan Mollick emollick.bsky.social did:plc:flxq4uyjfotciovpw3x3fxnu New data from OpenAI on energy & water use for a sample of actual queries. Surprisingly, the median query of 0.33 Wh is exactly where LLMs were two years ago (& same as doing a Google search back in 2009), despite a lot more inference per query.",
       "key_facts": [],
       "bottom_line": "",
       "claims": [],
@@ -1149,293 +1054,25 @@
       "is_new": false,
       "summary_source": "extract",
       "alt_keys": [
-        "b6a50253cecb23d0"
+        "efe8f58f50354a47"
       ],
       "critical_signal": "",
       "priority": "minor",
       "verdict": "rejected",
       "sources": [
         {
-          "name": "GitHub (new)",
-          "url": "https://github.com/EH-bitcoin/true-story-video",
-          "domain": "github.com",
-          "tier": "C"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-08T14:02:09+00:00",
-      "trace": [
-        "summary: the article's opening sentences, not model-written and not fact-checked"
-      ],
-      "reject_reason": "published 2026-12-08 — outside lookback window"
-    },
-    {
-      "cluster_key": "2cd3d89180e8191b",
-      "title": "Crypto bros want you to think that Cloudflare has been hacked or is working for the NSA.",
-      "category": "cyber_attacks",
-      "one_liner": "",
-      "tags": [
-        "ai",
-        "incident"
-      ],
-      "summary": "Post 404 Media 404media.co did:plc:vcepp6trx4vpe5ourxso4tjl Crypto bros want you to think that Cloudflare has been hacked or is working for the NSA. The wave came after Matthew Prince vague posted his way through the AI encryption hype.",
-      "key_facts": [],
-      "bottom_line": "",
-      "claims": [],
-      "trust_score": 0,
-      "interest_score": 0,
-      "corroboration": 1,
-      "blend": 0.0,
-      "is_new": false,
-      "summary_source": "extract",
-      "alt_keys": [
-        "2cd3d89180e8191b"
-      ],
-      "critical_signal": "",
-      "priority": "minor",
-      "verdict": "rejected",
-      "sources": [
-        {
-          "name": "404 Media",
-          "url": "https://bsky.app/profile/404media.co/post/3n4axsyrli72a",
+          "name": "Ethan Mollick",
+          "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4bcingo722v",
           "domain": "bsky.app",
           "tier": "C"
         }
       ],
       "primary_links": [],
-      "published": "2026-12-09T18:15:33.695000+00:00",
+      "published": "2026-12-09T21:26:37.988000+00:00",
       "trace": [
         "summary: the article's opening sentences, not model-written and not fact-checked"
       ],
       "reject_reason": "published 2026-12-09 — outside lookback window"
-    },
-    {
-      "cluster_key": "71af74a91a334931",
-      "title": "UP Launches Women Empowerment Financial Aid Scheme, 3 Crore To Be Benefited",
-      "category": "india_world",
-      "one_liner": "Uttar Pradesh is rolling out a major financial aid initiative targeting 30 million women to boost workforce participation.",
-      "tags": [
-        "india",
-        "policy",
-        "political",
-        "release"
-      ],
-      "summary": "The Uttar Pradesh government has launched a financial aid scheme aimed at empowering women, with an expected beneficiary count of 3 crore people. Chief Minister Yogi Adityanath emphasized that the initiative is part of broader efforts to increase female participation in the workforce. The program reflects ongoing state-level policy shifts regarding social welfare and economic inclusion in India.",
-      "key_facts": [],
-      "bottom_line": "This large-scale financial aid program signals a significant push by the UP government to integrate more women into the formal economy.",
-      "claims": [
-        {
-          "text": "UP Launches Women Empowerment Financial Aid Scheme, 3 Crore To Be Benefited",
-          "support_span": "UP Launches Women Empowerment Financial Aid Scheme, 3 Crore To Be Benefited",
-          "status": "contradicted"
-        },
-        {
-          "text": "Yogi Adityanath highlighted the improvement in women's participation in the workforce.",
-          "support_span": "Yogi Adityanath highlighted the improvement in women's participation in the workforce.",
-          "status": "entailed"
-        }
-      ],
-      "trust_score": 25,
-      "interest_score": 25,
-      "corroboration": 1,
-      "blend": 25.0,
-      "is_new": true,
-      "summary_source": "model",
-      "alt_keys": [
-        "71af74a91a334931"
-      ],
-      "critical_signal": "",
-      "priority": "minor",
-      "verdict": "rejected",
-      "sources": [
-        {
-          "name": "NDTV India",
-          "url": "https://www.ndtv.com/india-news/up-launches-women-empowerment-financial-aid-scheme-3-crore-to-be-benefited-12459703#publisher=newsstand",
-          "domain": "ndtv.com",
-          "tier": "B"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-14T08:20:59+00:00",
-      "trace": [
-        "tier B (+25)",
-        "single outlet, established publication (tier B)",
-        "importance 2/5 from gemini-3.1-flash-lite",
-        "blend 25 = trust 25 / interest 25 / corrob 25"
-      ],
-      "reject_reason": "1 claim(s) not supported by the source text"
-    },
-    {
-      "cluster_key": "5522c7f309ec14e2",
-      "title": "Suspected Bangladeshi Man, Wife, Their 4 Kids Detained In Assam Near Border",
-      "category": "india_world",
-      "one_liner": "Six individuals suspected of being Bangladeshi nationals were detained by authorities in Assam near the border.",
-      "tags": [
-        "india",
-        "policy"
-      ],
-      "summary": "Authorities in Assam have detained a family of six, including two adults and four children, near the border. The group is suspected of being Bangladeshi nationals. The incident is currently being handled by local security and border enforcement agencies.",
-      "key_facts": [],
-      "bottom_line": "Border security enforcement in Assam remains active, with recent detentions highlighting ongoing migration control efforts.",
-      "claims": [
-        {
-          "text": "Suspected Bangladeshi Man, Wife, Their 4 Kids Detained In Assam Near Border",
-          "support_span": "Suspected Bangladeshi Man, Wife, Their 4 Kids Detained In Assam Near Border",
-          "status": "contradicted"
-        }
-      ],
-      "trust_score": 25,
-      "interest_score": 25,
-      "corroboration": 1,
-      "blend": 25.0,
-      "is_new": true,
-      "summary_source": "model",
-      "alt_keys": [
-        "5522c7f309ec14e2"
-      ],
-      "critical_signal": "",
-      "priority": "minor",
-      "verdict": "rejected",
-      "sources": [
-        {
-          "name": "NDTV India",
-          "url": "https://www.ndtv.com/india-news/bangladeshi-man-wife-their-4-kids-detained-in-assam-near-bangladesh-border-12461020#publisher=newsstand",
-          "domain": "ndtv.com",
-          "tier": "B"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-14T08:16:31+00:00",
-      "trace": [
-        "tier B (+25)",
-        "single outlet, established publication (tier B)",
-        "importance 2/5 from gemini-3.1-flash-lite",
-        "blend 25 = trust 25 / interest 25 / corrob 25"
-      ],
-      "reject_reason": "1 claim(s) not supported by the source text"
-    },
-    {
-      "cluster_key": "340c885b566dec8c",
-      "title": "Israeli arms firms expand overseas factories to skirt boycotts, sanctions",
-      "category": "india_world",
-      "one_liner": "Israeli defense firms are expanding their global manufacturing footprint to bypass sanctions and boycotts, according to an Al Jazeera investigation.",
-      "tags": [
-        "india",
-        "political",
-        "research"
-      ],
-      "summary": "An Al Jazeera investigation has revealed that Israeli defense companies have established at least 54 overseas manufacturing and ownership arrangements across 18 countries, including the US, India, and several European nations. These arrangements, which include joint ventures and new factories, are reportedly being used to circumvent boycotts and sanctions related to the war in Gaza. Despite public opposition in some countries, governments continue to allow these facilities to operate, citing military and security relations. The network of production hubs is expanding, with 25 additional operations currently planned.",
-      "key_facts": [
-        "Overseas arrangements: 54",
-        "Countries involved: 18",
-        "US arrangements: 17",
-        "India arrangements: 9"
-      ],
-      "bottom_line": "The proliferation of Israeli-owned arms factories globally suggests that international restrictions on arms exports to Israel are often cosmetic, allowing the country's war economy to continue despite local political opposition.",
-      "claims": [
-        {
-          "text": "Since Israel launched its war on Gaza in October 2023, Israeli defence companies have entered into at least 54 overseas manufacturing and ownership arrangements in 18 countries on six continents",
-          "support_span": "Since Israel launched its war on Gaza in October 2023, Israeli defence companies have entered into at least 54 overseas manufacturing and ownership arrangements in 18 countries on six continents",
-          "status": "entailed"
-        },
-        {
-          "text": "Israeli companies have 17 overseas arrangements with firms in the US, nine in India and seven in Ge…",
-          "support_span": "Israeli companies have 17 overseas arrangements with firms in the US, nine in India and seven in Ge…",
-          "status": "contradicted"
-        }
-      ],
-      "trust_score": 25,
-      "interest_score": 75,
-      "corroboration": 1,
-      "blend": 47.5,
-      "is_new": true,
-      "summary_source": "model",
-      "alt_keys": [
-        "340c885b566dec8c"
-      ],
-      "critical_signal": "",
-      "priority": "important",
-      "verdict": "rejected",
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/14/israeli-arms-firms-expand-overseas-factories-to-skirt-boycotts-sanctions?traffic_source=rss",
-          "domain": "aljazeera.com",
-          "tier": "B"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-14T09:46:51+00:00",
-      "trace": [
-        "tier B (+25)",
-        "single outlet, established publication (tier B)",
-        "importance 4/5 from gemini-3.1-flash-lite",
-        "blend 48 = trust 25 / interest 75 / corrob 25"
-      ],
-      "reject_reason": "1 claim(s) not supported by the source text"
-    },
-    {
-      "cluster_key": "6eaa0c3a9ec9035c",
-      "title": "R3DRUN3/loop — Autonomous, Kubernetes-native offensive security framework",
-      "category": "cyber_tools",
-      "one_liner": "R3DRUN3/loop is a new Kubernetes-native, sandboxed autonomous offensive security framework powered by LLM agent planners.",
-      "tags": [
-        "agents",
-        "ai",
-        "blueteam",
-        "cloud",
-        "exploit",
-        "llm",
-        "network",
-        "tool"
-      ],
-      "summary": "R3DRUN3/loop is an autonomous, Kubernetes-native offensive security framework built on kagent and gVisor. The system utilizes an event-driven loop where an event engine wakes a planner agent that dispatches intents to parallel sandboxed worker agents, all sharing state through a graph database on SQLite. Designed with least-privilege toolsets and network guards, the framework allows authorized external security assessments and web recon while preventing internal cluster access.",
-      "key_facts": [
-        "Base substrates: Kubernetes, kagent, gVisor",
-        "Storage: SQLite graph database"
-      ],
-      "bottom_line": "Kubernetes-native agent orchestration frameworks can safely execute autonomous offensive security tasks when isolated via gVisor sandboxing and strict network guardrails.",
-      "claims": [
-        {
-          "text": "An Autonomous, Kubernetes-native Offensive Security Framework.",
-          "support_span": "An Autonomous, Kubernetes-native Offensive Security Framework.",
-          "status": "entailed"
-        },
-        {
-          "text": "The loop is built on kagent and its gVisor agent substrate, so the agents that touch the outside world run sandboxed, and anything they read back is treated as untrusted data.",
-          "support_span": "The loop is built on kagent and its gVisor agent substrate, so the agents that touch the outside world run sandboxed, and anything they read back is treated as untrusted data.",
-          "status": "contradicted"
-        }
-      ],
-      "trust_score": 10,
-      "interest_score": 75,
-      "corroboration": 1,
-      "blend": 43.8,
-      "is_new": false,
-      "summary_source": "model",
-      "alt_keys": [
-        "6eaa0c3a9ec9035c"
-      ],
-      "critical_signal": "",
-      "priority": "important",
-      "verdict": "rejected",
-      "sources": [
-        {
-          "name": "GitHub (new)",
-          "url": "https://github.com/R3DRUN3/loop",
-          "domain": "github.com",
-          "tier": "C"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-10T09:49:31+00:00",
-      "trace": [
-        "tier C (+10)",
-        "single tier-C source — treat with caution",
-        "importance 4/5 from gemini-3.5-flash-lite",
-        "blend 44 = trust 10 / interest 75 / corrob 25"
-      ],
-      "reject_reason": "1 claim(s) not supported by the source text"
     },
     {
       "cluster_key": "0bc637d93d756fdf",
@@ -1500,72 +1137,6 @@
         "blend 51 = trust 40 / interest 75 / corrob 25"
       ],
       "reject_reason": "1 claim(s) not supported by the source text"
-    },
-    {
-      "cluster_key": "5bf384cbf3b567e7",
-      "title": "Burnham says he will call out Putin if he joins G20 via video",
-      "category": "india_world",
-      "one_liner": "UK Prime Minister Andy Burnham will stay in G20 remote sessions with Vladimir Putin to challenge Russia's invasion and advocate using frozen assets.",
-      "tags": [
-        "policy",
-        "political"
-      ],
-      "summary": "UK Prime Minister Andy Burnham announced he will remain in meetings at the G20 summit in Miami even if Russian President Vladimir Putin participates remotely, choosing to directly challenge Russia's invasion of Ukraine rather than staging a walkout. Burnham plans to push G20 allies to utilize frozen Russian assets worth £300bn for Ukraine's defence, building on confirmation that the Russian FSB was responsible for a June cyberattack against a UK energy sector target. Meanwhile, Kremlin spokesman Dmitry Peskov confirmed Putin will join the summit via video following an invitation from US President Donald Trump.",
-      "key_facts": [
-        "Frozen Russian assets: £300bn",
-        "Summit location: Miami"
-      ],
-      "bottom_line": "The UK government is prioritizing direct diplomatic confrontation and the reallocation of £300bn in frozen Russian assets for Ukrainian defense during the G20 summit.",
-      "claims": [
-        {
-          "text": "Andy Burnham has said he will call out Vladimir Putin and not walk out of meetings at the G20 summit attended remotely by Russia's president, having 'thought carefully about this'.",
-          "support_span": "Andy Burnham has said he will call out Vladimir Putin and not walk out of meetings at the G20 summit attended remotely by Russia's president, having 'thought carefully about this'.",
-          "status": "contradicted"
-        },
-        {
-          "text": "The government has also confirmed the Russian FSB was 'almost certainly' behind the attack against a UK energy sector target in June, and had been sanctioned.",
-          "support_span": "The government has also confirmed the Russian FSB was 'almost certainly' behind the attack against a UK energy sector target in June, and had been sanctioned.",
-          "status": "contradicted"
-        }
-      ],
-      "trust_score": 52,
-      "interest_score": 75,
-      "corroboration": 2,
-      "blend": 61.8,
-      "is_new": true,
-      "summary_source": "model",
-      "alt_keys": [
-        "5bf384cbf3b567e7",
-        "a92f511787db63bd"
-      ],
-      "critical_signal": "",
-      "priority": "important",
-      "verdict": "rejected",
-      "sources": [
-        {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
-          "domain": "bbc.co.uk",
-          "tier": "A"
-        },
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPYUZsU0ZfM0ViWkNOVDhKUmw5Um5MODU5TEU0em9wV0pzZ3BvQzlzMkp4aC1YTU00Rl9ueElNSU90NDFlb1hNYU5iWFBuSmVSQkNRelkxNUF0aUpLSTRudmxIaUFnNGpkV2pMNDdvQndGbUhhX0xCdFpRQ2lueEJfVkUwdnFsSHVNUFpRSFpUSlU1LWktX05NaQ?oc=5",
-          "domain": "reuters.com",
-          "tier": "C"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-14T04:21:45+00:00",
-      "trace": [
-        "tier A (+40)",
-        "2 independent outlets (+12)",
-        "corroborated by 2 independent outlets",
-        "importance 4/5 from gemini-3.5-flash-lite",
-        "blend 62 = trust 52 / interest 75 / corrob 50",
-        "demoted: critical capped at 5"
-      ],
-      "reject_reason": "2 claim(s) not supported by the source text"
     }
   ]
 }
