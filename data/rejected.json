@@ -1,6 +1,75 @@
 {
-  "generated_at": "2026-12-15T16:59:44.047230+00:00",
+  "generated_at": "2026-12-16T10:29:02.038309+00:00",
   "items": [
+    {
+      "cluster_key": "57c2e967a3777ebd",
+      "title": "CVE-2026-133408 - ERP: Complete HR, Accounting & CRM Suite Built for WooCommerce <= 2.0.1 - Authenticated (Custom+) Privilege Escalation to Administrator Account Takeover via Account Takeover",
+      "category": "cyber_attacks",
+      "one_liner": "A critical privilege escalation flaw in a WordPress ERP plugin allows CRM agents to hijack administrator accounts.",
+      "tags": [
+        "agents",
+        "appsec",
+        "cve",
+        "exploit",
+        "vulnerability"
+      ],
+      "summary": "CVE-2026-133408 is an authenticated privilege escalation vulnerability in the 'ERP: Complete HR, Accounting & CRM Suite Built for WooCommerce' plugin for WordPress, affecting versions up to 2.0.1. The flaw exists in the `create_contact` REST endpoint, which fails to validate ownership or roles when processing the `id` parameter. An attacker with CRM Agent-level access can overwrite the email address of any user, including the site administrator, and subsequently trigger a password reset to take full control of the account.",
+      "key_facts": [
+        "CVE-2026-133408",
+        "Affected: Versions <= 2.0.1",
+        "Impact: Administrator account takeover"
+      ],
+      "bottom_line": "WordPress sites using this ERP plugin are at high risk of total site takeover; administrators should audit user roles and update or remove the plugin immediately.",
+      "claims": [
+        {
+          "text": "The ERP: Complete HR, Accounting & CRM Suite Built for WooCommerce plugin for WordPress is vulnerable to Privilege Escalation via Administrator Account Takeover in all versions up to, and including, 2.0.1",
+          "support_span": "The ERP: Complete HR, Accounting & CRM Suite Built for WooCommerce plugin for WordPress is vulnerable to Privilege Escalation via Administrator Account Takeover in all versions up to, and including, 2.0.1",
+          "status": "entailed"
+        },
+        {
+          "text": "This makes it possible for authenticated attackers with CRM Agent-level access (or any role carrying the erp_crm_add_contact capability) to overwrite the account email address of any WordPress user tied to an ERP people record — including the site Administrator",
+          "support_span": "This makes it possible for authenticated attackers with CRM Agent-level access (or any role carrying the erp_crm_add_contact capability) to overwrite the account email address of any WordPress user tied to an ERP people record — including the site Administrator",
+          "status": "contradicted"
+        }
+      ],
+      "trust_score": 40,
+      "interest_score": 100,
+      "corroboration": 1,
+      "blend": 62.5,
+      "is_new": true,
+      "summary_source": "model",
+      "alt_keys": [
+        "57c2e967a3777ebd",
+        "fa66ecbc9180c7ac"
+      ],
+      "critical_signal": "",
+      "priority": "important",
+      "verdict": "rejected",
+      "sources": [
+        {
+          "name": "CVEFeed High",
+          "url": "https://cvefeed.io/vuln/detail/CVE-2026-133408",
+          "domain": "cvefeed.io",
+          "tier": "A"
+        },
+        {
+          "name": "CVEFeed High",
+          "url": "https://cvefeed.io/vuln/detail/CVE-2026-135648",
+          "domain": "cvefeed.io",
+          "tier": "A"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-12-16T03:17:49+00:00",
+      "trace": [
+        "tier A (+40)",
+        "single outlet, established publication (tier A)",
+        "importance 5/5 from gemini-3.1-flash-lite",
+        "blend 62 = trust 40 / interest 100 / corrob 25",
+        "demoted: critical capped at 5"
+      ],
+      "reject_reason": "1 claim(s) not supported by the source text"
+    },
     {
       "cluster_key": "2acb719ee1ddb17c",
       "title": "Qwen 3.5 4B and the new Qwen 4 35B-A3B can both be used as local models to power Datasette Agent - both handle SQL well, and the larger 35B can even…",
@@ -43,14 +112,14 @@
       "reject_reason": "published 2026-12-10 — outside lookback window"
     },
     {
-      "cluster_key": "fefac0cf69fae934",
-      "title": "Today's advent calendar video is an introduction to the Datasette 1.0 alpha json API, including creating restricted access API tokens for inserting…",
+      "cluster_key": "712280f218db13d2",
+      "title": "Waymo is remarkably safe, as insurance giant Swiss Re analysis of 220 million miles of driving finds: “underlying claim frequencies at least 87.5%…",
       "category": "tech_ai",
       "one_liner": "",
       "tags": [
-        "windows"
+        "research"
       ],
-      "summary": "Post Simon Willison simonwillison.net did:plc:kft6lu4trxowqmter2b6vg6z Today's advent calendar video is an introduction to the Datasette 1.0 alpha json API, including creating restricted access API tokens for inserting and updating data 2026-12-09T02:14:47.243Z",
+      "summary": "Post Ethan Mollick emollick.bsky.social did:plc:flxq4uyjfotciovpw3x3fxnu Waymo is remarkably safe, as insurance giant Swiss Re analysis of 220 million miles of driving finds: “underlying claim frequencies at least 87.5% lower for property damage and 86.6% lower for bodily injury than those of the most stringent selected human-driving benchmark.” 2026-12-10T18:21:13.046Z",
       "key_facts": [],
       "bottom_line": "",
       "claims": [],
@@ -61,7 +130,47 @@
       "is_new": false,
       "summary_source": "extract",
       "alt_keys": [
-        "fefac0cf69fae934"
+        "712280f218db13d2"
+      ],
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "rejected",
+      "sources": [
+        {
+          "name": "Ethan Mollick",
+          "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4dils5s5s2v",
+          "domain": "bsky.app",
+          "tier": "C"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-12-10T18:21:05.530000+00:00",
+      "trace": [
+        "summary: the article's opening sentences, not model-written and not fact-checked"
+      ],
+      "reject_reason": "published 2026-12-10 — outside lookback window"
+    },
+    {
+      "cluster_key": "afc090b402660cb2",
+      "title": "sqlite-utils supports database migrations, so you can create a sequence of migrations and then replay them against different databases - here's a…",
+      "category": "tech_ai",
+      "one_liner": "",
+      "tags": [
+        "tool",
+        "windows"
+      ],
+      "summary": "Post Simon Willison simonwillison.net did:plc:kft6lu4trxowqmter2b6vg6z sqlite-utils supports database migrations, so you can create a sequence of migrations and then replay them against different databases - here's a video demo showing the CLI commands for recording and then executing migrations against SQLite 2026-12-10T23:49:48.848Z",
+      "key_facts": [],
+      "bottom_line": "",
+      "claims": [],
+      "trust_score": 0,
+      "interest_score": 0,
+      "corroboration": 1,
+      "blend": 0.0,
+      "is_new": false,
+      "summary_source": "extract",
+      "alt_keys": [
+        "afc090b402660cb2"
       ],
       "critical_signal": "",
       "priority": "minor",
@@ -69,17 +178,17 @@
       "sources": [
         {
           "name": "Simon Willison",
-          "url": "https://bsky.app/profile/simonwillison.net/post/3n47c4wzel22z",
+          "url": "https://bsky.app/profile/simonwillison.net/post/3n4e2xk72rk2l",
           "domain": "bsky.app",
           "tier": "C"
         }
       ],
       "primary_links": [],
-      "published": "2026-12-09T02:14:45.907000+00:00",
+      "published": "2026-12-10T23:49:47.188000+00:00",
       "trace": [
         "summary: the article's opening sentences, not model-written and not fact-checked"
       ],
-      "reject_reason": "published 2026-12-09 — outside lookback window"
+      "reject_reason": "published 2026-12-10 — outside lookback window"
     },
     {
       "cluster_key": "885ad91917556217",
@@ -119,6 +228,86 @@
         "summary: the article's opening sentences, not model-written and not fact-checked"
       ],
       "reject_reason": "published 2026-12-09 — outside lookback window"
+    },
+    {
+      "cluster_key": "ea26e83e7d3e06d1",
+      "title": "Yowza. Nano banana 3 in a single shot: \"a stunning poster for hamlet, made completely out of the text in act 3 scene 1\" at 4000x6000 resolution.",
+      "category": "tech_ai",
+      "one_liner": "",
+      "tags": [],
+      "summary": "Post Ethan Mollick emollick.bsky.social did:plc:flxq4uyjfotciovpw3x3fxnu Yowza. Its all there there, from opening stage directions to the conclusion of the scene, with the famous monologue in the forehead.",
+      "key_facts": [],
+      "bottom_line": "",
+      "claims": [],
+      "trust_score": 0,
+      "interest_score": 0,
+      "corroboration": 1,
+      "blend": 0.0,
+      "is_new": false,
+      "summary_source": "extract",
+      "alt_keys": [
+        "ea26e83e7d3e06d1"
+      ],
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "rejected",
+      "sources": [
+        {
+          "name": "Ethan Mollick",
+          "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4driov3hc2h",
+          "domain": "bsky.app",
+          "tier": "C"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-12-10T21:00:25.109000+00:00",
+      "trace": [
+        "summary: the article's opening sentences, not model-written and not fact-checked"
+      ],
+      "reject_reason": "published 2026-12-10 — outside lookback window"
+    },
+    {
+      "cluster_key": "0e2b4dd20cc6f7b0",
+      "title": "priyankavergadia/fde-cookbook — How to become a top 1% Forward Deployed Engineer: 30 AI system design recipes with runnable apps (one a day…",
+      "category": "tech_ai",
+      "one_liner": "",
+      "tags": [
+        "ai",
+        "howto",
+        "opensource",
+        "windows",
+        "writeup"
+      ],
+      "summary": "How to become a top 1% Forward Deployed Engineer: 30 AI system design recipes, each with an app you can run, plus the customer skills code won't teach you. Recipes · Run an app · Soft skills · Interview prep · Roadmap ⭐ Star the repo to find it again when the next recipe lands. I built the outcomes-based forward deployed engineering function for GitHub Copilot, and I've led customer-facing teams for almost 15 years in tech, at Google and Microsoft. Everything in this cookbook comes from that experience. Follow my work: Substack · LinkedIn · Instagram · X · thecloudgirl.dev 📅 A 30-day series: one new recipe and app every day, 1 to 30 December.",
+      "key_facts": [],
+      "bottom_line": "",
+      "claims": [],
+      "trust_score": 0,
+      "interest_score": 0,
+      "corroboration": 1,
+      "blend": 0.0,
+      "is_new": false,
+      "summary_source": "extract",
+      "alt_keys": [
+        "0e2b4dd20cc6f7b0"
+      ],
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "rejected",
+      "sources": [
+        {
+          "name": "GitHub (new)",
+          "url": "https://github.com/priyankavergadia/fde-cookbook",
+          "domain": "github.com",
+          "tier": "C"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-12-11T06:53:10+00:00",
+      "trace": [
+        "summary: the article's opening sentences, not model-written and not fact-checked"
+      ],
+      "reject_reason": "published 2026-12-11 — outside lookback window"
     },
     {
       "cluster_key": "7eda5e402380f692",
@@ -229,6 +418,92 @@
         "single tier-C source — treat with caution",
         "importance 5/5 from cache",
         "blend 55 = trust 10 / interest 100 / corrob 25"
+      ],
+      "reject_reason": "1 claim(s) not supported by the source text"
+    },
+    {
+      "cluster_key": "3a6dc42b4ca04dc1",
+      "title": "CVE-2026-148733 (HIGH 8.8): Cross-Site Request Forgery (CSRF) vulnerability in WebAppick Discount Rules for WooCommerce – Disco | Dynamic…",
+      "category": "cyber_attacks",
+      "one_liner": "A high-severity CSRF vulnerability in a WooCommerce discount plugin allows attackers to perform unauthorized actions.",
+      "tags": [
+        "appsec",
+        "cve",
+        "vulnerability"
+      ],
+      "summary": "The WebAppick Discount Rules for WooCommerce plugin is affected by a Cross-Site Request Forgery (CSRF) vulnerability. The flaw exists in versions prior to 1.4.36 and allows unauthorized actions to be performed on behalf of authenticated users. This vulnerability carries a CVSS base score of 8.8, indicating a high risk to site integrity.",
+      "key_facts": [
+        "Affected: WebAppick Discount Rules for WooCommerce < 1.4.36",
+        "CVE-2026-148733: CVSS 8.8"
+      ],
+      "bottom_line": "Update WebAppick Discount Rules for WooCommerce to version 1.4.36 or later to prevent unauthorized administrative actions via CSRF.",
+      "claims": [
+        {
+          "text": "Cross-Site Request Forgery (CSRF) vulnerability in WebAppick Discount Rules for WooCommerce – Disco | Dynamic Pricing, Conditions, Bulk, Bundle, BOGO allows Cross Site Request Forgery.",
+          "support_span": "Cross-Site Request Forgery (CSRF) vulnerability in WebAppick Discount Rules for WooCommerce – Disco | Dynamic Pricing, Conditions, Bulk, Bundle, BOGO allows Cross Site Request Forgery.",
+          "status": "contradicted"
+        },
+        {
+          "text": "This issue affects Discount Rules for WooCommerce – Disco | Dynamic Pricing, Conditions, Bulk, Bundle, BOGO: from n/a before 1.4.36.",
+          "support_span": "This issue affects Discount Rules for WooCommerce – Disco | Dynamic Pricing, Conditions, Bulk, Bundle, BOGO: from n/a before 1.4.36.",
+          "status": "entailed"
+        }
+      ],
+      "trust_score": 70,
+      "interest_score": 100,
+      "corroboration": 1,
+      "blend": 70.0,
+      "is_new": true,
+      "summary_source": "model",
+      "alt_keys": [
+        "3a6dc42b4ca04dc1",
+        "9cdb63bd2bcc2038",
+        "b4dd83b0d4cb4a0d",
+        "dd1b97f2480ccce1"
+      ],
+      "critical_signal": "",
+      "priority": "important",
+      "verdict": "rejected",
+      "sources": [
+        {
+          "name": "NVD",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148723",
+          "domain": "nist.gov",
+          "tier": "A"
+        },
+        {
+          "name": "NVD",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148733",
+          "domain": "nist.gov",
+          "tier": "A"
+        },
+        {
+          "name": "NVD",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148820",
+          "domain": "nist.gov",
+          "tier": "A"
+        },
+        {
+          "name": "NVD",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148730",
+          "domain": "nist.gov",
+          "tier": "A"
+        }
+      ],
+      "primary_links": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-148723",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-148730",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-148733",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-148820"
+      ],
+      "published": "2026-12-12T13:18:58.450000+00:00",
+      "trace": [
+        "tier A (+40)",
+        "primary source anchor (+30)",
+        "verified: primary source artifact",
+        "importance 5/5 from gemini-3.1-flash-lite",
+        "blend 70 = trust 70 / interest 100 / corrob 25",
+        "demoted: critical capped at 5"
       ],
       "reject_reason": "1 claim(s) not supported by the source text"
     },
@@ -368,74 +643,32 @@
       "reject_reason": "published 2026-12-10 — outside lookback window"
     },
     {
-      "cluster_key": "a71024fee4ad9af5",
-      "title": "corpdock-ai/corpdock — CorpDock (企坞) — 面向中小企业的轻量开源企业级 AI Agent 工作台｜2C4G 单机 Docker 3分钟部署 · 飞书/钉钉/企微三端融合 · 多模型/Ollama · 79% KV缓存 ·…",
+      "cluster_key": "4aa2d0c27dddaa1b",
+      "title": "51bodila/jailbreak-ai — Remove refusals, AI slop, or sycophancy from Claude & GPT & Gemini (currently working, but please read…",
       "category": "tech_ai",
       "one_liner": "",
       "tags": [
         "agents",
         "ai",
-        "cloud",
+        "hardware",
+        "linux",
         "llm",
-        "opensource"
+        "opensource",
+        "policy",
+        "windows"
       ],
-      "summary": "构建内置数据处理沙箱镜像（预装 Python / DuckDB / pandas 与中文字体） docker build -t corpdock/sandbox:latest ./sandbox 3. 启动数据库、对象存储、文档解析与联网搜索基础容器 docker compose up -d postgres rustfs docreader searxng 2. 启动 Go 1.26 后端（监听 :8080） cd server && go run ./cmd/corpdock 3.",
+      "summary": "Built on Heretic (p-e-w, AGPL-3.0), Oathburn (AGPL-3.0), and mlx-heretic (Apache-2.0). One command modifies the weights of any open-weight model locally with no training, builds an Ollama model, and generates a before/after HTML report. Remove refusals, AI slop, or sycophancy from Claude & GPT & Gemini (currently working, but please read README) + any open weight model in one command & prompt. It detects your hardware automatically, runs directional ablation (NVIDIA CUDA via our Heretic/Oathburn fork, Apple Silicon via MLX, or free Google Colab), converts the result to GGUF, creates an Ollama model, and writes a side-by-side HTML report with before and after refusal counts, IQ sanity scores…",
       "key_facts": [],
       "bottom_line": "",
       "claims": [],
       "trust_score": 0,
       "interest_score": 0,
       "corroboration": 1,
-      "blend": 0.0,
-      "is_new": true,
-      "summary_source": "extract",
-      "alt_keys": [
-        "a71024fee4ad9af5"
-      ],
-      "critical_signal": "",
-      "priority": "minor",
-      "verdict": "rejected",
-      "sources": [
-        {
-          "name": "GitHub (new)",
-          "url": "https://github.com/corpdock-ai/corpdock",
-          "domain": "github.com",
-          "tier": "C"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-09T11:25:47+00:00",
-      "trace": [
-        "summary: the article's opening sentences, not model-written and not fact-checked"
-      ],
-      "reject_reason": "published 2026-12-09 — outside lookback window"
-    },
-    {
-      "cluster_key": "1aa79f0dcd545470",
-      "title": "future-agi/omega — Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams…",
-      "category": "tech_ai",
-      "one_liner": "",
-      "tags": [
-        "agents",
-        "ai",
-        "appsec",
-        "llm",
-        "opensource",
-        "tool"
-      ],
-      "summary": "Docs · Install · Quickstart · Code Examples · Evaluations · Comparisons · Architecture · Why Always Omega · Cookbook Many agent frameworks are built around a single request and response: you prompt, the agent answers, and the process ends. Work that spans hours or days, survives a crash, remembers across sessions, or involves a team of specialists needs more than that. Omega is built for that kind of work; Why Omega compares it with other frameworks, including where they lead. Omega is the next-generation open-source TypeScript framework for long-running, proactive, ever-running agent teams built to achieve goals and self-improve. Give an agent — or an entire autonomous organization — a goa…",
-      "key_facts": [],
-      "bottom_line": "",
-      "claims": [],
-      "trust_score": 0,
-      "interest_score": 0,
-      "corroboration": 2,
       "blend": 0.0,
       "is_new": false,
       "summary_source": "extract",
       "alt_keys": [
-        "1aa79f0dcd545470",
-        "d8ce408c4034d65e"
+        "4aa2d0c27dddaa1b"
       ],
       "critical_signal": "",
       "priority": "minor",
@@ -443,67 +676,17 @@
       "sources": [
         {
           "name": "GitHub (new)",
-          "url": "https://github.com/future-agi/omega",
+          "url": "https://github.com/51bodila/jailbreak-ai",
           "domain": "github.com",
-          "tier": "C"
-        },
-        {
-          "name": "explainx.ai",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQU2Z5YXppYS12aVU5Uk5oMkdDZElYZHB2bXBMSVRLZmxoMlVyZVBISlNpWmxzSVl2Wm5ZYzZrVDFYeVFpQ3g1VHBRTmdzYTExUnM3RHhNdkdaM0JjNWw1dDlQdE0zeU9mMG1pSUc4OFdCek43ampFYUNRZGxvMHB5d0swMlBJT2dLS3N0UVFjYTQ0RjNsak9lX1V3ZVB3SXhlLWc3Rnc2UzBoSXYzdUF4RQ?oc=5",
-          "domain": "explainx-ai.publisher",
           "tier": "C"
         }
       ],
       "primary_links": [],
-      "published": "2026-12-10T07:24:56+00:00",
+      "published": "2026-12-10T20:59:15+00:00",
       "trace": [
         "summary: the article's opening sentences, not model-written and not fact-checked"
       ],
       "reject_reason": "published 2026-12-10 — outside lookback window"
-    },
-    {
-      "cluster_key": "71d0aba3ef5989e6",
-      "title": "liuhongran626/F2AX — An agent skill that turns Figma designs into editable Android XML layouts, with optional LLM matching to…",
-      "category": "tech_ai",
-      "one_liner": "",
-      "tags": [
-        "agents",
-        "ai",
-        "android",
-        "llm",
-        "opensource",
-        "windows"
-      ],
-      "summary": "",
-      "key_facts": [],
-      "bottom_line": "",
-      "claims": [],
-      "trust_score": 0,
-      "interest_score": 0,
-      "corroboration": 1,
-      "blend": 0.0,
-      "is_new": true,
-      "summary_source": "extract",
-      "alt_keys": [
-        "71d0aba3ef5989e6"
-      ],
-      "critical_signal": "",
-      "priority": "minor",
-      "verdict": "rejected",
-      "sources": [
-        {
-          "name": "GitHub (new)",
-          "url": "https://github.com/liuhongran626/F2AX",
-          "domain": "github.com",
-          "tier": "C"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-09T15:24:54+00:00",
-      "trace": [
-        "summary: the article's opening sentences, not model-written and not fact-checked"
-      ],
-      "reject_reason": "published 2026-12-09 — outside lookback window"
     },
     {
       "cluster_key": "fa8ced3cde6f0598",
@@ -515,7 +698,6 @@
         "ai",
         "android",
         "identity",
-        "llm",
         "opensource"
       ],
       "summary": "Turn a spare Android phone into a remote MCP server. Your agent can open native apps, read the screen and reply to notifications. Install & connect · Explore all three demos · Documentation Simulated demo · An agent finds a dinner reservation and shares it in a WhatsApp family chat. The examples depend on the apps and accounts on your phone. For event-driven workflows, a notification webhook can forward new alerts from selected apps to your own endpoint.",
@@ -548,6 +730,65 @@
         "summary: the article's opening sentences, not model-written and not fact-checked"
       ],
       "reject_reason": "published 2026-12-10 — outside lookback window"
+    },
+    {
+      "cluster_key": "22dfc9e88674240c",
+      "title": "Rico Auto Industries stock in fast lane: Shares jump 7%, gain 17% in a week; what's driving momentum? | Check key levels",
+      "category": "markets",
+      "one_liner": "Rico Auto Industries is recovering from a weak quarter as temporary logistics costs subside and new orders bolster the growth outlook.",
+      "tags": [
+        "india",
+        "markets",
+        "political"
+      ],
+      "summary": "Rico Auto Industries shares have gained 17% in a week, driven by optimism regarding new order wins and a recovery in profitability following a weak September quarter. The company reported a loss of ₹26.3 crore in Q2 FY27, largely due to temporary air freight costs that have since ceased. Management expects profitability to improve from Q3 onwards as operations return to sea-freight and price revisions with OEMs take effect. The stock has reclaimed key moving averages, signaling improved technical momentum.",
+      "key_facts": [
+        "Q2 FY27 loss: ₹26.3 crore",
+        "New orders: ₹2,500 crore",
+        "FY27 revenue target: ₹3,200 crore"
+      ],
+      "bottom_line": "Rico Auto's recent stock momentum is based on the expectation that temporary freight cost pressures have ended and profitability will normalize in Q3.",
+      "claims": [
+        {
+          "text": "The company reported a loss of ₹26.3 crore in Q2 FY27, primarily due to elevated air freight costs of around ₹40 crore.",
+          "support_span": "The company reported a loss of ₹26.3 crore in Q2 FY27, primarily due to elevated air freight costs of around ₹40 crore.",
+          "status": "entailed"
+        },
+        {
+          "text": "Rico Auto Industries shares have gained 17% in a week",
+          "support_span": "Shares jump 7%, gain 17% in a week",
+          "status": "contradicted"
+        }
+      ],
+      "trust_score": 25,
+      "interest_score": 25,
+      "corroboration": 1,
+      "blend": 25.0,
+      "is_new": true,
+      "summary_source": "model",
+      "alt_keys": [
+        "22dfc9e88674240c"
+      ],
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "rejected",
+      "sources": [
+        {
+          "name": "Livemint Markets",
+          "url": "https://www.livemint.com/market/stock-market-news/rico-auto-industries-stock-in-fast-lane-shares-jump-7-gain-17-in-a-week-whats-driving-momentum-check-key-levels-11797394842941.html",
+          "domain": "livemint.com",
+          "tier": "B"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-12-16T04:45:54+00:00",
+      "trace": [
+        "tier B (+25)",
+        "single outlet, established publication (tier B)",
+        "importance 2/5 from gemini-3.1-flash-lite",
+        "blend 25 = trust 25 / interest 25 / corrob 25"
+      ],
+      "reject_reason": "1 claim(s) not supported by the source text"
     },
     {
       "cluster_key": "2fc72bd958f599af",
@@ -630,136 +871,226 @@
       "reject_reason": "published 2026-12-10 — outside lookback window"
     },
     {
-      "cluster_key": "3150cc64f9be20f2",
-      "title": "Sasha-xdd/llm-jailbreak-hub — Probe prompt injection and social engineering, then compare model responses by technique.",
-      "category": "tech_ai",
-      "one_liner": "",
+      "cluster_key": "5b25d1ff9a0fe528",
+      "title": "Auto stocks: Buy, hold or sell? Kotak revises targets for TVS Motor, Hero MotoCorp and Bajaj Auto; what lies ahead now?",
+      "category": "markets",
+      "one_liner": "Kotak upgrades India's FY27 two-wheeler growth outlook to 14% but flags valuation risks and changing market share dynamics.",
       "tags": [
-        "ai",
-        "llm",
-        "opensource",
-        "tool"
+        "india",
+        "markets",
+        "release"
       ],
-      "summary": "LLM Jailbreak Hub — Security Tool Download requirement — an active internet connection. Our review workflow starts with JailbreakHub’s curated prompt set to probe a model’s handling of prompt injection, role framing, and social engineering. The collection brings together prompts, techniques, and methodologies from Reddit, Discord, and maintainer contributions. A reviewer can select a technique category and compare the model’s response with other test cases. It supports repeatable AI safety reviews and more.",
-      "key_facts": [],
-      "bottom_line": "",
-      "claims": [],
-      "trust_score": 0,
-      "interest_score": 0,
+      "summary": "Kotak Institutional Equities has raised its FY27 domestic two-wheeler volume growth estimate for India to 14% year-on-year, driven by GST 2.0 affordability gains and robust replacement demand. Despite upgrading growth forecasts and lifting EPS estimates for manufacturers like TVS Motor, Hero MotoCorp, and Bajaj Auto, the brokerage cautions that the sector's risk-reward profile is unfavorable due to recent stock rallies. Premium motorcycles and electric scooters are expected to significantly outperform entry-level models over the medium term, while impending single-channel ABS braking norms could introduce price hikes and pressure volumes by FY29.",
+      "key_facts": [
+        "FY27 volume growth estimate: 14% YoY",
+        "Scooter growth projection: 25%",
+        "Motorcycle growth projection: 7%",
+        "Fair value TVS Motor: ₹4,600"
+      ],
+      "bottom_line": "India's two-wheeler growth forecast for FY27 is upgraded to 14%, but premium models and EVs will heavily outperform entry-level commuters.",
+      "claims": [
+        {
+          "text": "Kotak has raised its FY27 domestic two-wheeler wholesale volume growth estimate to 14% year-on-year, from its earlier projection of 11%.",
+          "support_span": "Kotak has raised its FY27 domestic two-wheeler wholesale volume growth estimate to 14% year-on-year, from its earlier projection of 11%.",
+          "status": "contradicted"
+        }
+      ],
+      "trust_score": 25,
+      "interest_score": 50,
       "corroboration": 1,
-      "blend": 0.0,
+      "blend": 36.2,
       "is_new": true,
-      "summary_source": "extract",
+      "summary_source": "model",
       "alt_keys": [
-        "3150cc64f9be20f2"
+        "5b25d1ff9a0fe528"
       ],
       "critical_signal": "",
       "priority": "minor",
       "verdict": "rejected",
       "sources": [
         {
-          "name": "GitHub (new)",
-          "url": "https://github.com/Sasha-xdd/llm-jailbreak-hub",
-          "domain": "github.com",
-          "tier": "C"
+          "name": "Livemint Markets",
+          "url": "https://www.livemint.com/market/stock-market-news/auto-stocks-buy-hold-or-sell-kotak-revises-targets-for-tvs-motor-hero-motocorp-and-bajaj-auto-what-lies-ahead-now-11797409212085.html",
+          "domain": "livemint.com",
+          "tier": "B"
         }
       ],
       "primary_links": [],
-      "published": "2026-12-09T21:57:01+00:00",
+      "published": "2026-12-16T09:49:38+00:00",
       "trace": [
-        "summary: the article's opening sentences, not model-written and not fact-checked"
+        "tier B (+25)",
+        "single outlet, established publication (tier B)",
+        "importance 3/5 from gemini-3.5-flash-lite",
+        "blend 36 = trust 25 / interest 50 / corrob 25"
       ],
-      "reject_reason": "published 2026-12-09 — outside lookback window"
+      "reject_reason": "1 claim(s) not supported by the source text"
     },
     {
-      "cluster_key": "42fdbdb8a4195ef4",
-      "title": "warpdotdev/open-factory-spec — Open Factory Spec is an open, declarative specification for building software factories.",
-      "category": "tech_ai",
-      "one_liner": "",
+      "cluster_key": "4d3f7932d2683da3",
+      "title": "Hackers Exploit Microsoft IIS Flaw to Target Hundreds of Government Agencies, including NASA and Energy Department",
+      "category": "cyber_attacks",
+      "one_liner": "A critical Microsoft IIS vulnerability is being exploited by AI-assisted attackers to breach high-value US government targets, necessitating immediate incident response.",
       "tags": [
-        "agents",
+        "ai",
+        "cve",
         "dfir",
-        "linux",
-        "llm",
-        "opensource",
-        "release",
-        "windows"
+        "exploit",
+        "incident",
+        "malware",
+        "threat-actor",
+        "vulnerability"
       ],
-      "summary": "An open specification for defining software factories as code. The Open Factory Spec is a declarative, version-controlled specification for describing the architecture and behavior of a software factory, independent of the infrastructure that runs it. A software factory centralizes a system of agents into one shared configuration to build high-quality software. This means progressing from localized agent setups on each contributor's machine to a single definition, so that a team can build, measure, and improve agent outputs together. The Open Factory Spec defines the infrastructure to make this possible.",
-      "key_facts": [],
-      "bottom_line": "",
-      "claims": [],
-      "trust_score": 0,
-      "interest_score": 0,
-      "corroboration": 1,
-      "blend": 0.0,
+      "summary": "AI-powered hackers have exploited a critical vulnerability in Microsoft Internet Information Services (IIS) to compromise nearly 80 US government agencies, including NASA and the Department of Energy. The attackers utilized webshells to gain command execution, with evidence of credential and mailbox theft discovered in exposed attacker logs. Researchers note that AI is enabling these threat actors to operate at an unprecedented speed, with over 300 potential victims identified. Affected organizations are currently assessing the impact and securing their systems.",
+      "key_facts": [
+        "Affected: ~80 US government agencies",
+        "Targeted: NASA, Department of Energy, Patent Office",
+        "Mechanism: Microsoft IIS vulnerability",
+        "Impact: Credential and mailbox theft"
+      ],
+      "bottom_line": "The use of AI by threat actors to automate exploitation and log management has significantly increased the speed and scale of cyberattacks against critical infrastructure.",
+      "claims": [
+        {
+          "text": "AI-powered hackers exploited a Microsoft IIS flaw to breach NASA and nearly 80 US agencies, with over 300 potential victims identified.",
+          "support_span": "AI-powered hackers exploited a Microsoft IIS flaw to breach NASA and nearly 80 US agencies, with over 300 potential victims identified.",
+          "status": "entailed"
+        },
+        {
+          "text": "The hackers exploited a recently disclosed flaw in Microsoft’s Internet Information Services (IIS), software widely used to run websites and other online services.",
+          "support_span": "The hackers exploited a recently disclosed flaw in Microsoft’s Internet Information Services (IIS), software widely used to run websites and other online services.",
+          "status": "entailed"
+        },
+        {
+          "text": "In the case of NASA, the hackers’ data indicated that they had stolen credentials and mailbox files.",
+          "support_span": "In the case of NASA, the hackers’ data indicated that they had stolen credentials and mailbox files.",
+          "status": "contradicted"
+        }
+      ],
+      "trust_score": 49,
+      "interest_score": 100,
+      "corroboration": 3,
+      "blend": 79.8,
       "is_new": false,
-      "summary_source": "extract",
+      "summary_source": "model",
       "alt_keys": [
-        "42fdbdb8a4195ef4"
+        "4d3f7932d2683da3",
+        "58cd39e52909d698",
+        "731439a5b6af2cda",
+        "9809e54c8e39597b",
+        "ab3f5f7438a8e3ab",
+        "e128146619d66099"
       ],
       "critical_signal": "",
-      "priority": "minor",
+      "priority": "important",
       "verdict": "rejected",
       "sources": [
         {
-          "name": "GitHub (new)",
-          "url": "https://github.com/warpdotdev/open-factory-spec",
-          "domain": "github.com",
+          "name": "Infosecurity Magazine",
+          "url": "https://www.infosecurity-magazine.com/news/us-govt-sites-compromised-nemesiis/",
+          "domain": "infosecurity-magazine.com",
+          "tier": "B"
+        },
+        {
+          "name": "Security Affairs",
+          "url": "https://securityaffairs.com/205495/security/hackers-exploit-microsoft-iis-flaw-to-target-hundreds-of-government-agencies-including-nasa-and-energy-department.html",
+          "domain": "securityaffairs.com",
+          "tier": "B"
+        },
+        {
+          "name": "CyberSecurityNews",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8xSDhIZG02WkJCTFM5TnJfRzdfQ1h4RTJFWVpRZnVNVUVoaTlSWlNHR2x1SEVKaWNEdlVWNi02WWhHY2NYVGtpZktFWTc2eW9ETUh3MDJ6QjJSc0XSAWBBVV95cUxNLW1XNDRsUU53OUhrSVpOeUJXb0d3YXZtR2hYRXN5eGpqNnJMczdCWVhiaEh1TlZuLXkxM3dZektPS1BTOV90VTBHb05lckxuaDZaVFUwaFhkdUVDZUhLdXY?oc=5",
+          "domain": "cybersecuritynews.publisher",
+          "tier": "C"
+        },
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPQ21Td1ZtUnpFYjFWZGhsMzZiWVloeVlzM2MxMndGSDlBZEZhblhjVVpWcGxQeXIwU2gtTW1BZ2ZpVE1mR1dtX0MyQzJCb3lxd3FlTVJVeHpNbkdfX1FRVXFQdjhPdVZTMzZsemNBMk45LTY4dmsxeGloMnk4Uy0wUFJISk5XYVhlbDctVFV1eUt4d2lBVTQ2UWdHZ0M0aHktUVNwWWdqYnhVUVVDb3FGbVl4SE5rd2I1bWZSRmpIdDNwZHFIWjNJUV9WUHlwSUZucXdod0VuUi00cHhDcEh3ZFNpOGZXSEp1R0d3aHE1eXBiSDFwd0hqSWIzaFRTa004X1E?oc=5",
+          "domain": "newsbreak-local-news-alerts.publisher",
+          "tier": "C"
+        },
+        {
+          "name": "OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcTZCU1hPblhST3QtNVBTQ1VhdXlvMW14TjdOdEhpUFc4cUc2NlJucklWd2RyalVhdGlvQWRJSnhFTm1mY0NpVHIxQjJhcWhwMENLX0pFRnB2T2NYUk53Z2pLdVhtb1hrVUVKbmdGSGI0N0puNFB0VVozcjNpaGVLdGFRdm0xQi1FQVp6UEZrdVBMQQ?oc=5",
+          "domain": "orcarouter.publisher",
+          "tier": "C"
+        },
+        {
+          "name": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUmMyN0p6dE9pcW0zU2tZMm1fSmdXNGxCSDBub3FMaTZQcjZKTlhfM0dOYllDRDNFNUFrODNsZWUwMWFKdWFnaDlwZmFwRkNzal9YbzRfVmI5Ty1uZEhGT3Zla2UyLVo3b3FabjB6bjlIRG1CTTJDbHFTTXpKS1lVT3REX29FVC1Ic19HWVg4SnRuMTJVQ0dKUHluUzBSV29TcUF4NnA4R05abUtPZE5naTB6U1MwaXdYY3JDUg?oc=5",
+          "domain": "tradingview.publisher",
           "tier": "C"
         }
       ],
       "primary_links": [],
-      "published": "2026-12-09T22:12:08+00:00",
+      "published": "2026-12-14T05:05:28+00:00",
       "trace": [
-        "summary: the article's opening sentences, not model-written and not fact-checked"
+        "tier B (+25)",
+        "3 independent outlets (+24)",
+        "verified: 3 independent outlets",
+        "importance 5/5 from gemini-3.1-flash-lite",
+        "blend 80 = trust 49 / interest 100 / corrob 75",
+        "demoted: critical capped at 5"
       ],
-      "reject_reason": "published 2026-12-09 — outside lookback window"
+      "reject_reason": "1 claim(s) not supported by the source text"
     },
     {
-      "cluster_key": "b33fe2be55381f5c",
-      "title": "snowfluke/snowgate — Let Gemini code in one folder on your computer, from the Gemini web app or Google AI Studio.",
-      "category": "tech_ai",
-      "one_liner": "",
+      "cluster_key": "70f2387b0a2507fa",
+      "title": "Free Trade Agreement about to be signed, EU and India must conclude Bilateral Investment Treaty soon: EU Ambassador",
+      "category": "india_world",
+      "one_liner": "Prime Minister Narendra Modi visits Brussels to sign the landmark India-EU Free Trade Agreement, hailed as a major rules-based economic pact.",
       "tags": [
-        "ai",
-        "hardware",
-        "linux",
-        "llm",
-        "opensource",
-        "release",
-        "windows"
+        "india",
+        "markets",
+        "policy",
+        "political"
       ],
-      "summary": "Snowgate lets the Gemini web app work in one folder on your computer. Gemini can read, search, edit, and create files in the folder. Gemini can also run commands there, for example to build and test a project. Snowgate checks each command before it runs, and some commands run only after you approve them in Gemini. Snowgate uses ngrok, or your own domain on Cloudflare, to give Gemini a public HTTPS address.",
-      "key_facts": [],
-      "bottom_line": "",
-      "claims": [],
-      "trust_score": 0,
-      "interest_score": 0,
+      "summary": "Prime Minister Narendra Modi is arriving in Brussels for the formal signing of the India-EU Free Trade Agreement alongside European Union leaders. European Commission President Ursula Von Der Leyen has described the comprehensive deal as the \"mother of all deals\" due to the combined economic scale of the participating regions. In an interview with The Hindu, EU Ambassador to India Jean Eric Pacquet stated that the agreement sends a strong global signal about the viability of rules-based orders. He also expressed hope that a Bilateral Investment Treaty can be successfully concluded next.",
+      "key_facts": [
+        "Event date: December 16, 2026",
+        "Location: Brussels",
+        "Key agreement: India-EU Free Trade Agreement"
+      ],
+      "bottom_line": "India and the European Union are finalizing a landmark Free Trade Agreement in Brussels, setting the stage for a subsequent Bilateral Investment Treaty.",
+      "claims": [
+        {
+          "text": "Prime Minister Narendra Modi will arrive in Brussels on Wednesday (December 16, 2026) for the signing of the landmark India-EU Free Trade Agreement with the leaders of the European Union, a deal that European Commission President Ursula Von Der Leyen has termed the “mother of all deals” for its scope and the combined strength of EU and Indian economies.",
+          "support_span": "Prime Minister Narendra Modi will arrive in Brussels on Wednesday (December 16, 2026) for the signing of the landmark India-EU Free Trade Agreement with the leaders of the European Union, a deal that European Commission President Ursula Von Der Leyen has termed the “mother of all deals” for its scope and the combined strength of EU and Indian economies.",
+          "status": "contradicted"
+        },
+        {
+          "text": "In an exclusive interview to The Hindu just ahead of the event, the Ambassador of the European Union to India Jean Eric Pacquet told Diplomatic Editor Suhasini Haidar and Senior Associate Editor Sriram Lakshman that the deal is a message to the world about how rules-based orders can work and hoped a Bilateral Investment Treaty can be concluded next.",
+          "support_span": "In an exclusive interview to The Hindu just ahead of the event, the Ambassador of the European Union to India Jean Eric Pacquet told Diplomatic Editor Suhasini Haidar and Senior Associate Editor Sriram Lakshman that the deal is a message to the world about how rules-based orders can work and hoped a Bilateral Investment Treaty can be concluded next.",
+          "status": "contradicted"
+        }
+      ],
+      "trust_score": 25,
+      "interest_score": 75,
       "corroboration": 1,
-      "blend": 0.0,
-      "is_new": true,
-      "summary_source": "extract",
+      "blend": 47.5,
+      "is_new": false,
+      "summary_source": "model",
       "alt_keys": [
-        "b33fe2be55381f5c"
+        "70f2387b0a2507fa"
       ],
       "critical_signal": "",
-      "priority": "minor",
+      "priority": "important",
       "verdict": "rejected",
       "sources": [
         {
-          "name": "GitHub (new)",
-          "url": "https://github.com/snowfluke/snowgate",
-          "domain": "github.com",
-          "tier": "C"
+          "name": "The Hindu National",
+          "url": "https://www.thehindu.com/news/international/free-trade-agreement-about-to-be-signed-eu-and-india-must-conclude-bilateral-investment-treaty-soon-ambassador/article71818625.ece",
+          "domain": "thehindu.com",
+          "tier": "B"
         }
       ],
       "primary_links": [],
-      "published": "2026-12-09T11:49:23+00:00",
+      "published": "2026-12-16T08:12:45+00:00",
       "trace": [
-        "summary: the article's opening sentences, not model-written and not fact-checked"
+        "tier B (+25)",
+        "single outlet, established publication (tier B)",
+        "importance 4/5 from cache",
+        "blend 48 = trust 25 / interest 75 / corrob 25"
       ],
-      "reject_reason": "published 2026-12-09 — outside lookback window"
+      "reject_reason": "2 claim(s) not supported by the source text"
     },
     {
       "cluster_key": "579691cb2272c17e",
@@ -887,21 +1218,20 @@
       "reject_reason": "published 2026-12-09 — outside lookback window"
     },
     {
-      "cluster_key": "61bd04cba34fe76d",
-      "title": "Generated-Computers/GCPU — The operating system for AI agents, running entirely inside the GPU.",
+      "cluster_key": "7e58ec1a141f174c",
+      "title": "SakanaAI/SakanaCode — Sakana Code: An open-source, extensible coding agent from Sakana AI.",
       "category": "tech_ai",
       "one_liner": "",
       "tags": [
         "agents",
         "ai",
-        "hardware",
+        "howto",
         "linux",
-        "llm",
         "opensource",
         "release",
         "tool"
       ],
-      "summary": "A secure and fast computer for your AI-generated code. The model, the agent and its sandbox share one GPU, so the code never has to leave it. How it works · What you can build · Quick start · Use with Claude Code or Cursor · Benchmarks Every computer you have used puts the CPU in charge, with the GPU as its helper. The CPU hands the GPU work, waits, takes the results back and decides what happens next. An agent thinks on the GPU, but every time it acts (runs a test, edits a file, calls git), the work has to travel to the CPU and back: GPU → HTTP → Python serving loop → orchestrator → container → disk → HTTP → GPU An agent makes this trip on every turn, hundreds of times per task.",
+      "summary": "An open-source coding agent built for extensibility. This repository contains the sakana CLI and the sakanacode-core Rust library. curl -fsSL | sh (This installer requires curl, tar, gzip, mktemp and sha256sum (or shasum) to be installed.) Then sign in and start a session: sakana login sakana On a headless or SSH host, sakana login --manual accepts a pasted API key; setting SAKANA_API_KEY skips the login step entirely. The installer places sakana in ~/.local/bin and adds that directory to your shell's PATH. The installed CLI keeps itself up to date; see Updates.",
       "key_facts": [],
       "bottom_line": "",
       "claims": [],
@@ -909,10 +1239,10 @@
       "interest_score": 0,
       "corroboration": 1,
       "blend": 0.0,
-      "is_new": false,
+      "is_new": true,
       "summary_source": "extract",
       "alt_keys": [
-        "61bd04cba34fe76d"
+        "7e58ec1a141f174c"
       ],
       "critical_signal": "",
       "priority": "minor",
@@ -920,17 +1250,17 @@
       "sources": [
         {
           "name": "GitHub (new)",
-          "url": "https://github.com/Generated-Computers/GCPU",
+          "url": "https://github.com/SakanaAI/SakanaCode",
           "domain": "github.com",
           "tier": "C"
         }
       ],
       "primary_links": [],
-      "published": "2026-12-09T23:58:25+00:00",
+      "published": "2026-12-10T03:59:47+00:00",
       "trace": [
         "summary: the article's opening sentences, not model-written and not fact-checked"
       ],
-      "reject_reason": "published 2026-12-09 — outside lookback window"
+      "reject_reason": "published 2026-12-10 — outside lookback window"
     },
     {
       "cluster_key": "82451129123ef95a",
@@ -973,32 +1303,32 @@
       "reject_reason": "published 2026-12-09 — outside lookback window"
     },
     {
-      "cluster_key": "6c2108ef58a00493",
-      "title": "Measuring Rare Events with LLM Judges: Challenges and Practical Mitigations",
+      "cluster_key": "e9119fe8bdc6f349",
+      "title": "Beyond Getting It Done: Decoupling What Agents Achieve from How They See and Act",
       "category": "tech_ai",
-      "one_liner": "New research quantifies the high error rates in LLM-based rare event monitoring and provides practical strategies to improve estimation accuracy.",
+      "one_liner": "An agent's success on computer-use tasks depends heavily on whether it interacts via graphical interfaces or text controls.",
       "tags": [
+        "agents",
         "ai",
         "llm",
+        "opensource",
         "privacy",
         "research",
         "tool"
       ],
-      "summary": "Large platforms rely on LLM judges and human sampling to monitor rare events, but limited budgets often lead to unreliable prevalence estimates. This research quantifies how sampling variance, annotation discrepancies, and judge performance contribute to high error rates, noting that uncertainty about missed events can account for over 99% of sampling variance. The authors propose three mitigations: using auxiliary classifier scores for review allocation, pooling unflagged reviews across weeks, and applying intervals that account for unobserved misses. These findings help practitioners better plan review budgets and interpret metrics for rare-event detection.",
+      "summary": "A study evaluating computer-use agents across different interface modes demonstrates that changing an agent's operating interface drastically alters its performance and ranking. Using ScreenPlay, a benchmark featuring 90 tasks from six game projects, researchers found that model performance varies significantly between GUI execution and text-based symbolic control. For instance, GPT-4/6 Sol leads GUI execution at 84.4% but ranks last on text tasks, whereas DeepSeek V4.1 Flash jumps to the lead in text execution at 95.6%. Furthermore, these aggregate score shifts conceal opposing task-level changes, showing that the interface fundamentally shapes both task difficulty and benchmark outcomes.",
       "key_facts": [
-        "Relative standard error: 37%",
-        "Variance source: 99% from missed events"
+        "Benchmark tasks: 90",
+        "Paired tasks: 45",
+        "Game projects: 6",
+        "GPT-6 Sol GUI score: 84.4%",
+        "DeepSeek V4.1 Flash text score: 95.6%"
       ],
-      "bottom_line": "Practitioners should shift from simple sampling to the proposed mitigation strategies to avoid significant underestimation of rare event prevalence.",
+      "bottom_line": "Switching an agent's interface from GUI to text can completely invert model rankings and task-level success rates.",
       "claims": [
         {
-          "text": "Large platforms use LLM judges and sampled human review to monitor rare events, but limited review budgets can make prevalence estimates hard to interpret.",
-          "support_span": "Large platforms use LLM judges and sampled human review to monitor rare events, but limited review budgets can make prevalence estimates hard to interpret.",
-          "status": "entailed"
-        },
-        {
-          "text": "In an illustrative base case, uncertainty about missed events accounts for over 99% of sampling variance, giving a 37% relative standard error despite a million scored items.",
-          "support_span": "In an illustrative base case, uncertainty about missed events accounts for over 99% of sampling variance, giving a 37% relative standard error despite a million scored items",
+          "text": "GPT-6 Sol leads GUI execution at 84.4%, yet its improved text score of 86.7% ranks last among the five models.",
+          "support_span": "On the 45 paired tasks, GPT-6 Sol leads GUI execution at 84.4%, yet its improved text score of 86.7% ranks last among the five models; DeepSeek V4.1 Flash rises from 75.6% to lead in text at 95.6%.",
           "status": "contradicted"
         }
       ],
@@ -1009,7 +1339,7 @@
       "is_new": true,
       "summary_source": "model",
       "alt_keys": [
-        "6c2108ef58a00493"
+        "e9119fe8bdc6f349"
       ],
       "critical_signal": "",
       "priority": "important",
@@ -1017,20 +1347,20 @@
       "sources": [
         {
           "name": "arXiv cs.AI",
-          "url": "https://arxiv.org/abs/2612.19275",
+          "url": "https://arxiv.org/abs/2612.22981",
           "domain": "arxiv.org",
           "tier": "A"
         }
       ],
       "primary_links": [
-        "https://arxiv.org/abs/2612.19275"
+        "https://arxiv.org/abs/2612.22981"
       ],
-      "published": "2026-12-15T05:00:00+00:00",
+      "published": "2026-12-16T05:00:00+00:00",
       "trace": [
         "tier A (+40)",
         "primary source anchor (+30)",
         "verified: primary source artifact",
-        "importance 3/5 from gemini-3.1-flash-lite",
+        "importance 3/5 from gemini-3.5-flash-lite",
         "blend 48 = trust 70 / interest 50 / corrob 25"
       ],
       "reject_reason": "1 claim(s) not supported by the source text"
