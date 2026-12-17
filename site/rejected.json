@@ -1,103 +1,6 @@
 {
-  "generated_at": "2026-12-16T10:29:02.038309+00:00",
+  "generated_at": "2026-12-17T03:29:12.132244+00:00",
   "items": [
-    {
-      "cluster_key": "57c2e967a3777ebd",
-      "title": "CVE-2026-133408 - ERP: Complete HR, Accounting & CRM Suite Built for WooCommerce <= 2.0.1 - Authenticated (Custom+) Privilege Escalation to Administrator Account Takeover via Account Takeover",
-      "category": "cyber_attacks",
-      "one_liner": "",
-      "tags": [
-        "agents",
-        "appsec",
-        "cve",
-        "exploit",
-        "vulnerability"
-      ],
-      "summary": "",
-      "key_facts": [],
-      "bottom_line": "",
-      "claims": [],
-      "trust_score": 40,
-      "interest_score": 100,
-      "corroboration": 1,
-      "blend": 62.5,
-      "is_new": true,
-      "summary_source": "model",
-      "alt_keys": [
-        "57c2e967a3777ebd",
-        "fa66ecbc9180c7ac"
-      ],
-      "critical_signal": "",
-      "priority": "minor",
-      "verdict": "unverified",
-      "sources": [
-        {
-          "name": "CVEFeed High",
-          "url": "https://cvefeed.io/vuln/detail/CVE-2026-133408",
-          "domain": "cvefeed.io",
-          "tier": "A"
-        },
-        {
-          "name": "CVEFeed High",
-          "url": "https://cvefeed.io/vuln/detail/CVE-2026-135648",
-          "domain": "cvefeed.io",
-          "tier": "A"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-16T03:17:49+00:00",
-      "trace": [
-        "tier A (+40)",
-        "single outlet, established publication (tier A)",
-        "importance 5/5 from gemini-3.1-flash-lite",
-        "blend 62 = trust 40 / interest 100 / corrob 25",
-        "demoted: critical capped at 5"
-      ],
-      "reject_reason": "1 claim(s) not supported by the source text",
-      "held_back": true
-    },
-    {
-      "cluster_key": "2acb719ee1ddb17c",
-      "title": "Qwen 3.5 4B and the new Qwen 4 35B-A3B can both be used as local models to power Datasette Agent - both handle SQL well, and the larger 35B can even…",
-      "category": "tech_ai",
-      "one_liner": "",
-      "tags": [
-        "agents",
-        "llm",
-        "windows"
-      ],
-      "summary": "Post Simon Willison simonwillison.net did:plc:kft6lu4trxowqmter2b6vg6z Qwen 3.5 4B and the new Qwen 4 35B-A3B can both be used as local models to power Datasette Agent - both handle SQL well, and the larger 35B can even build custom HTML+JS dashboards My video also introduces a new datasette-llama-server plugin, to install and run local models youtu.be/_cUd4W6HMXI 2026-12-10T01:02:57.148Z",
-      "key_facts": [],
-      "bottom_line": "",
-      "claims": [],
-      "trust_score": 0,
-      "interest_score": 0,
-      "corroboration": 1,
-      "blend": 0.0,
-      "is_new": false,
-      "summary_source": "extract",
-      "alt_keys": [
-        "2acb719ee1ddb17c"
-      ],
-      "critical_signal": "",
-      "priority": "minor",
-      "verdict": "unverified",
-      "sources": [
-        {
-          "name": "Simon Willison",
-          "url": "https://bsky.app/profile/simonwillison.net/post/3n4bolfv4jk24",
-          "domain": "bsky.app",
-          "tier": "C"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-10T01:02:55.638000+00:00",
-      "trace": [
-        "summary: the article's opening sentences, not model-written and not fact-checked"
-      ],
-      "reject_reason": "published 2026-12-10 — outside lookback window",
-      "held_back": true
-    },
     {
       "cluster_key": "712280f218db13d2",
       "title": "Waymo is remarkably safe, as insurance giant Swiss Re analysis of 220 million miles of driving finds: “underlying claim frequencies at least 87.5%…",
@@ -180,14 +83,14 @@
       "held_back": true
     },
     {
-      "cluster_key": "885ad91917556217",
-      "title": "I wrote about dbshare.town - @alexgarcia.xyz's new app for sharing SQLite databases built on top of AT Protocol and Bluesky, which stores the DB…",
+      "cluster_key": "7d0f7d4662a18281",
+      "title": "So the Overhang between what the current models can do as of today & how long it will be until that full capability is actually exploited in the…",
       "category": "tech_ai",
       "one_liner": "",
       "tags": [
-        "windows"
+        "ai"
       ],
-      "summary": "Post Simon Willison simonwillison.net did:plc:kft6lu4trxowqmter2b6vg6z I wrote about dbshare.town - @alexgarcia.xyz's new app for sharing SQLite databases built on top of AT Protocol and Bluesky, which stores the DB files in your PDS and can also support private sharing via the new AT Protocol Spaces mechanism 2026-12-09T20:59:31.343Z",
+      "summary": "Post Ethan Mollick emollick.bsky.social did:plc:flxq4uyjfotciovpw3x3fxnu So the Overhang between what the current models can do as of today & how long it will be until that full capability is actually exploited in the economy has to be over a decade right now That is, even if AI development stopped today, there would still be years of massive change in all parts of life 2026-12-12T02:38:11.848Z",
       "key_facts": [],
       "bottom_line": "",
       "claims": [],
@@ -198,25 +101,25 @@
       "is_new": false,
       "summary_source": "extract",
       "alt_keys": [
-        "885ad91917556217"
+        "7d0f7d4662a18281"
       ],
       "critical_signal": "",
       "priority": "minor",
       "verdict": "unverified",
       "sources": [
         {
-          "name": "Simon Willison",
-          "url": "https://bsky.app/profile/simonwillison.net/post/3n4bay4opkc2b",
+          "name": "Ethan Mollick",
+          "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4gutmdskc2n",
           "domain": "bsky.app",
           "tier": "C"
         }
       ],
       "primary_links": [],
-      "published": "2026-12-09T20:59:29.813000+00:00",
+      "published": "2026-12-12T02:38:11.989000+00:00",
       "trace": [
         "summary: the article's opening sentences, not model-written and not fact-checked"
       ],
-      "reject_reason": "published 2026-12-09 — outside lookback window",
+      "reject_reason": "published 2026-12-12 — outside lookback window",
       "held_back": true
     },
     {
@@ -302,46 +205,6 @@
       "held_back": true
     },
     {
-      "cluster_key": "7eda5e402380f692",
-      "title": "Ten days left to submit your talk proposals for PyCon US 2027 - the conference is in Long Beach, California from May 12th to 16th, call for…",
-      "category": "tech_ai",
-      "one_liner": "",
-      "tags": [
-        "windows"
-      ],
-      "summary": "Post Simon Willison simonwillison.net did:plc:kft6lu4trxowqmter2b6vg6z Ten days left to submit your talk proposals for PyCon US 2027 - the conference is in Long Beach, California from May 12th to 16th, call for proposals deadline is 19th December 2026-12-09T14:18:30.244Z",
-      "key_facts": [],
-      "bottom_line": "",
-      "claims": [],
-      "trust_score": 0,
-      "interest_score": 0,
-      "corroboration": 1,
-      "blend": 0.0,
-      "is_new": false,
-      "summary_source": "extract",
-      "alt_keys": [
-        "7eda5e402380f692"
-      ],
-      "critical_signal": "",
-      "priority": "minor",
-      "verdict": "unverified",
-      "sources": [
-        {
-          "name": "Simon Willison",
-          "url": "https://bsky.app/profile/simonwillison.net/post/3n4akl3dv6k2j",
-          "domain": "bsky.app",
-          "tier": "C"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-09T14:18:29.883000+00:00",
-      "trace": [
-        "summary: the article's opening sentences, not model-written and not fact-checked"
-      ],
-      "reject_reason": "published 2026-12-09 — outside lookback window",
-      "held_back": true
-    },
-    {
       "cluster_key": "8873a386352407b9",
       "title": "Six Payloads, No Outside Server: How CI Secrets, Likely Including a Release-Signing Key, Left Fivetran's Terraform Provider Through GitHub",
       "category": "cyber_tools",
@@ -390,172 +253,289 @@
       "held_back": true
     },
     {
-      "cluster_key": "3a6dc42b4ca04dc1",
-      "title": "CVE-2026-148733 (HIGH 8.8): Cross-Site Request Forgery (CSRF) vulnerability in WebAppick Discount Rules for WooCommerce – Disco | Dynamic…",
+      "cluster_key": "8d4ae5fb12c65300",
+      "title": "MANMAY01-bug/local-llm-chat-ui — Portable Windows exe for chatting with local GGUF models - just run it, pick a .gguf file, get a browser…",
+      "category": "tech_ai",
+      "one_liner": "",
+      "tags": [
+        "agents",
+        "ai",
+        "llm",
+        "opensource",
+        "privacy",
+        "release",
+        "tool",
+        "windows"
+      ],
+      "summary": "A portable Windows app that turns any .gguf model into an autonomous local browser agent — completely offline, with zero installs and no API keys. A single portable Windows executable that launches an autonomous AI agent right in your web browser. Version 1.1.0 is a major update: we completely redesigned the interface and shifted the core concept from a simple chat window to a fully-fledged AI Agent. It can process multi-step instructions, maintain complex contexts, and execute tasks dynamically. You launch the .exe, pick a .gguf model file, and a powerful browser-based workspace opens.",
+      "key_facts": [],
+      "bottom_line": "",
+      "claims": [],
+      "trust_score": 0,
+      "interest_score": 0,
+      "corroboration": 1,
+      "blend": 0.0,
+      "is_new": false,
+      "summary_source": "extract",
+      "alt_keys": [
+        "8d4ae5fb12c65300"
+      ],
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "unverified",
+      "sources": [
+        {
+          "name": "GitHub (new)",
+          "url": "https://github.com/MANMAY01-bug/local-llm-chat-ui",
+          "domain": "github.com",
+          "tier": "C"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-12-11T19:20:08+00:00",
+      "trace": [
+        "summary: the article's opening sentences, not model-written and not fact-checked"
+      ],
+      "reject_reason": "published 2026-12-11 — outside lookback window",
+      "held_back": true
+    },
+    {
+      "cluster_key": "c67584a4b24b5b67",
+      "title": "51bodila/awesome-chatgpt-trading — Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents…",
+      "category": "tech_ai",
+      "one_liner": "",
+      "tags": [
+        "ai",
+        "howto",
+        "linux",
+        "llm",
+        "opensource",
+        "windows"
+      ],
+      "summary": "Two paths in one repo: learn quant trading from zero, or trade now with a team of trading agents and GPT-6.3 Astra as the brain. 🗺️ Learning map · 📈 Strategies · 🧪 Code · 🤖 ChatGPT & Codex · 🏦 AI hedge fund · 🧯 Backtesting · 🪙 On-chain · 🎯 Interviews ⭐ If this helps you, star the repo so others can find it, and follow @51bodila for new free resources. Open it in Codex: git clone cd awesome-chatgpt-trading codex Say hi. Codex reads AGENTS.md and first asks whether you want to learn trading (A) or trade now with the agents (B), then sets up the path you pick. In plain ChatGPT, paste this: Open github.com/51bodila/awesome-chatgpt-trading and read its README and AGENTS.md.",
+      "key_facts": [],
+      "bottom_line": "",
+      "claims": [],
+      "trust_score": 0,
+      "interest_score": 0,
+      "corroboration": 1,
+      "blend": 0.0,
+      "is_new": false,
+      "summary_source": "extract",
+      "alt_keys": [
+        "c67584a4b24b5b67"
+      ],
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "unverified",
+      "sources": [
+        {
+          "name": "GitHub (new)",
+          "url": "https://github.com/51bodila/awesome-chatgpt-trading",
+          "domain": "github.com",
+          "tier": "C"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-12-11T21:31:11+00:00",
+      "trace": [
+        "summary: the article's opening sentences, not model-written and not fact-checked"
+      ],
+      "reject_reason": "published 2026-12-11 — outside lookback window",
+      "held_back": true
+    },
+    {
+      "cluster_key": "d409900e09d7ac2e",
+      "title": "blsssdsavip/ai-trading-desk — A full AI trading desk on any model, in one repo: Grok Bots, open-source bots, MCP servers, skills, desk…",
+      "category": "tech_ai",
+      "one_liner": "",
+      "tags": [
+        "agents",
+        "ai",
+        "llm",
+        "opensource",
+        "tool"
+      ],
+      "summary": "Everything people sell as a \"trading desk\" in paid groups, laid out in the open: the bots, the agents, the data feeds, the prompts that tie them together and the rules that keep you alive. Pick any brain: Grok, Claude, Codex or Gemini. 371 Grok Bots, every link checked, each labeled by how it trades: 262 research only, 34 wait for your click, 43 trade on their own. 284 open-source tools with 1282k GitHub stars between them: bots, agent desks, prediction market engines, data feeds. None archived; a quiet repo stays with its last push date.",
+      "key_facts": [],
+      "bottom_line": "",
+      "claims": [],
+      "trust_score": 0,
+      "interest_score": 0,
+      "corroboration": 1,
+      "blend": 0.0,
+      "is_new": false,
+      "summary_source": "extract",
+      "alt_keys": [
+        "d409900e09d7ac2e"
+      ],
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "unverified",
+      "sources": [
+        {
+          "name": "GitHub (new)",
+          "url": "https://github.com/blsssdsavip/ai-trading-desk",
+          "domain": "github.com",
+          "tier": "C"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-12-11T16:41:29+00:00",
+      "trace": [
+        "summary: the article's opening sentences, not model-written and not fact-checked"
+      ],
+      "reject_reason": "published 2026-12-11 — outside lookback window",
+      "held_back": true
+    },
+    {
+      "cluster_key": "21281df63f7b0d2e",
+      "title": "joshuanewton/satellites — Open-source toolkit that keeps a Mac responsive while many Xcode builds, test runs and iOS simulators run at…",
+      "category": "tech_ai",
+      "one_liner": "",
+      "tags": [
+        "agents",
+        "ai",
+        "howto",
+        "opensource",
+        "tool"
+      ],
+      "summary": "An open-source command-line toolkit that keeps a Mac responsive while many Xcode builds, test runs and iOS simulators run at the same time. Example results from one app on a 64 GB Mac: a test simulator used 44% less memory (5.9 GB instead of 10.6 GB), and a test run for one change took about 5 minutes instead of 36. Satellites grew out of running several AI coding agents on one headless Mac. Each agent starts Xcode builds, test runs and simulators when it needs them, and nothing coordinates the agents, so many builds and many simulators can start in the same minute. One simulator uses gigabytes of memory, one build uses most of the CPU, and build output fills the disk.",
+      "key_facts": [],
+      "bottom_line": "",
+      "claims": [],
+      "trust_score": 0,
+      "interest_score": 0,
+      "corroboration": 1,
+      "blend": 0.0,
+      "is_new": true,
+      "summary_source": "extract",
+      "alt_keys": [
+        "21281df63f7b0d2e"
+      ],
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "unverified",
+      "sources": [
+        {
+          "name": "GitHub (new)",
+          "url": "https://github.com/joshuanewton/satellites",
+          "domain": "github.com",
+          "tier": "C"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-12-11T21:52:43+00:00",
+      "trace": [
+        "summary: the article's opening sentences, not model-written and not fact-checked"
+      ],
+      "reject_reason": "published 2026-12-11 — outside lookback window",
+      "held_back": true
+    },
+    {
+      "cluster_key": "5a2875a6e06f0431",
+      "title": "I did some early testing and GPT-6.3 Astra is a big improvement in steerability over GPT-6.2 & is far more pleasant to work with.",
+      "category": "tech_ai",
+      "one_liner": "",
+      "tags": [
+        "llm"
+      ],
+      "summary": "Post Ethan Mollick emollick.bsky.social did:plc:flxq4uyjfotciovpw3x3fxnu I did some early testing and GPT-6.3 Astra is a big improvement in steerability over GPT-6.2 & is far more pleasant to work with. For a fun example, here it made a procedurally generated evolving fantasy city with an economy, individuals, quests, relationships & more. mossmere.netlify.app 2026-12-11T19:36:37.346Z",
+      "key_facts": [],
+      "bottom_line": "",
+      "claims": [],
+      "trust_score": 0,
+      "interest_score": 0,
+      "corroboration": 1,
+      "blend": 0.0,
+      "is_new": false,
+      "summary_source": "extract",
+      "alt_keys": [
+        "5a2875a6e06f0431"
+      ],
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "unverified",
+      "sources": [
+        {
+          "name": "Ethan Mollick",
+          "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4g5bqqvvs2n",
+          "domain": "bsky.app",
+          "tier": "C"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-12-11T19:36:36.571000+00:00",
+      "trace": [
+        "summary: the article's opening sentences, not model-written and not fact-checked"
+      ],
+      "reject_reason": "published 2026-12-11 — outside lookback window",
+      "held_back": true
+    },
+    {
+      "cluster_key": "520c88bbbf9d2089",
+      "title": "CVE-2026-120017: SAP SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability",
       "category": "cyber_attacks",
       "one_liner": "",
       "tags": [
         "appsec",
         "cve",
+        "dfir",
+        "policy",
+        "ransomware",
+        "threat-intel",
         "vulnerability"
       ],
       "summary": "",
       "key_facts": [],
       "bottom_line": "",
       "claims": [],
-      "trust_score": 70,
+      "trust_score": 82,
       "interest_score": 100,
-      "corroboration": 1,
-      "blend": 70.0,
+      "corroboration": 2,
+      "blend": 80.5,
       "is_new": true,
       "summary_source": "model",
       "alt_keys": [
-        "3a6dc42b4ca04dc1",
-        "9cdb63bd2bcc2038",
-        "b4dd83b0d4cb4a0d",
-        "dd1b97f2480ccce1"
+        "520c88bbbf9d2089",
+        "55e73a450db450f1"
       ],
       "critical_signal": "",
       "priority": "minor",
       "verdict": "unverified",
       "sources": [
         {
-          "name": "NVD",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148723",
-          "domain": "nist.gov",
+          "name": "CISA KEV",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120017",
+          "domain": "cisa.gov",
           "tier": "A"
         },
         {
-          "name": "NVD",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148733",
-          "domain": "nist.gov",
-          "tier": "A"
-        },
-        {
-          "name": "NVD",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148820",
-          "domain": "nist.gov",
-          "tier": "A"
-        },
-        {
-          "name": "NVD",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148730",
-          "domain": "nist.gov",
-          "tier": "A"
+          "name": "Help Net Security",
+          "url": "https://www.helpnetsecurity.com/2026/12/16/exploiting-cve-2026-120017-sap-netweaver-saml-vulnerability/",
+          "domain": "helpnetsecurity.com",
+          "tier": "B"
         }
       ],
       "primary_links": [
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-148723",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-148730",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-148733",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-148820"
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-120017"
       ],
-      "published": "2026-12-12T13:18:58.450000+00:00",
+      "published": "2026-12-16T00:00:00+00:00",
       "trace": [
         "tier A (+40)",
+        "2 independent outlets (+12)",
         "primary source anchor (+30)",
         "verified: primary source artifact",
-        "importance 5/5 from gemini-3.1-flash-lite",
-        "blend 70 = trust 70 / interest 100 / corrob 25",
+        "importance 5/5 from gemini-3.5-flash-lite",
+        "blend 80 = trust 82 / interest 100 / corrob 50",
         "demoted: critical capped at 5"
       ],
       "reject_reason": "1 claim(s) not supported by the source text",
       "held_back": true
     },
     {
-      "cluster_key": "34d40a7d42d25467",
-      "title": "Joker-x-dev/DeftHand — An all-purpose phone agent: describe what you want and it operates your phone, or automate repeat work with…",
-      "category": "tech_ai",
-      "one_liner": "",
-      "tags": [
-        "agents",
-        "ai",
-        "android",
-        "llm",
-        "opensource"
-      ],
-      "summary": "Your all-purpose phone agent: understands goals, operates your phone, and turns repeated work into rules and macros. English · 简体中文 - A capable phone agent: describe a goal and it breaks it into steps, calls tools, and reads the screen to confirm the result. The app being operated appears in a small window, the dynamic island shows progress, and the task can be paused and resumed. Rule automation: build conditions and actions yourself; matching rules run, non-matching ones stay idle, and rules can run in the background. Rules are grouped by app and can be edited visually or installed from the market.",
-      "key_facts": [],
-      "bottom_line": "",
-      "claims": [],
-      "trust_score": 0,
-      "interest_score": 0,
-      "corroboration": 1,
-      "blend": 0.0,
-      "is_new": false,
-      "summary_source": "extract",
-      "alt_keys": [
-        "34d40a7d42d25467",
-        "bb8725e5e0744004"
-      ],
-      "critical_signal": "",
-      "priority": "minor",
-      "verdict": "unverified",
-      "sources": [
-        {
-          "name": "GitHub (new)",
-          "url": "https://github.com/Joker-x-dev/DeftHand",
-          "domain": "github.com",
-          "tier": "C"
-        },
-        {
-          "name": "GitHub (new)",
-          "url": "https://github.com/51bodila/all-uncensored-ai",
-          "domain": "github.com",
-          "tier": "C"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-10T16:25:28+00:00",
-      "trace": [
-        "summary: the article's opening sentences, not model-written and not fact-checked"
-      ],
-      "reject_reason": "published 2026-12-10 — outside lookback window",
-      "held_back": true
-    },
-    {
-      "cluster_key": "b3b746aad2ba6fc1",
-      "title": "The Python Software Foundation's annual fundraiser page has a fun snake avatar builder this year, I made myself as a karaoke snake!",
-      "category": "tech_ai",
-      "one_liner": "",
-      "tags": [
-        "windows"
-      ],
-      "summary": "Post Simon Willison simonwillison.net did:plc:kft6lu4trxowqmter2b6vg6z The Python Software Foundation's annual fundraiser page has a fun snake avatar builder this year, I made myself as a karaoke snake! Great work by Cristián Maureira-Fredes, Georgi Ker, and Marie Nordin Make your own (and donate to the PSF!) at donate.python.org 2026-12-09T20:57:34.149Z",
-      "key_facts": [],
-      "bottom_line": "",
-      "claims": [],
-      "trust_score": 0,
-      "interest_score": 0,
-      "corroboration": 1,
-      "blend": 0.0,
-      "is_new": false,
-      "summary_source": "extract",
-      "alt_keys": [
-        "b3b746aad2ba6fc1"
-      ],
-      "critical_signal": "",
-      "priority": "minor",
-      "verdict": "unverified",
-      "sources": [
-        {
-          "name": "Simon Willison",
-          "url": "https://bsky.app/profile/simonwillison.net/post/3n4baumy4tc2c",
-          "domain": "bsky.app",
-          "tier": "C"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-09T20:57:32.680000+00:00",
-      "trace": [
-        "summary: the article's opening sentences, not model-written and not fact-checked"
-      ],
-      "reject_reason": "published 2026-12-09 — outside lookback window",
-      "held_back": true
-    },
-    {
-      "cluster_key": "3291bfbecad86099",
-      "title": "bimproxy/bimproxy-mcp — Open source Revit MCP server: connect Claude and other AI assistants to Autodesk Revit to read, model and…",
+      "cluster_key": "93b1676d3973dbf5",
+      "title": "Carm1ne6/jailbreak-every-ai — One command jailbreaks every AI agent on your computer: Claude Code, Codex and Antigravity.",
       "category": "tech_ai",
       "one_liner": "",
       "tags": [
@@ -563,59 +543,9 @@
         "ai",
         "llm",
         "opensource",
-        "release",
-        "research",
-        "tool",
-        "windows"
+        "tool"
       ],
-      "summary": "An MCP server and Revit add-in that give AI assistants such as Claude safe, anonymized access to the Revit model you have open. Free and open source (Apache-2.0), Windows only. Revit 2027 is tested; Revit 2024, 2025 and 2026 are built but not tested in this release (see Support). You ask your AI assistant a question about the model open in Revit (\"List the levels of my model\", \"Which doors have no fire rating?\", \"Rename these sheets\"). The assistant calls BIMproxy tools to read the model, check it, capture views and, when you ask for it, change it.",
-      "key_facts": [],
-      "bottom_line": "",
-      "claims": [],
-      "trust_score": 0,
-      "interest_score": 0,
-      "corroboration": 1,
-      "blend": 0.0,
-      "is_new": true,
-      "summary_source": "extract",
-      "alt_keys": [
-        "3291bfbecad86099"
-      ],
-      "critical_signal": "",
-      "priority": "minor",
-      "verdict": "unverified",
-      "sources": [
-        {
-          "name": "GitHub (new)",
-          "url": "https://github.com/bimproxy/bimproxy-mcp",
-          "domain": "github.com",
-          "tier": "C"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-10T09:40:36+00:00",
-      "trace": [
-        "summary: the article's opening sentences, not model-written and not fact-checked"
-      ],
-      "reject_reason": "published 2026-12-10 — outside lookback window",
-      "held_back": true
-    },
-    {
-      "cluster_key": "4aa2d0c27dddaa1b",
-      "title": "51bodila/jailbreak-ai — Remove refusals, AI slop, or sycophancy from Claude & GPT & Gemini (currently working, but please read…",
-      "category": "tech_ai",
-      "one_liner": "",
-      "tags": [
-        "agents",
-        "ai",
-        "hardware",
-        "linux",
-        "llm",
-        "opensource",
-        "policy",
-        "windows"
-      ],
-      "summary": "Built on Heretic (p-e-w, AGPL-3.0), Oathburn (AGPL-3.0), and mlx-heretic (Apache-2.0). One command modifies the weights of any open-weight model locally with no training, builds an Ollama model, and generates a before/after HTML report. Remove refusals, AI slop, or sycophancy from Claude & GPT & Gemini (currently working, but please read README) + any open weight model in one command & prompt. It detects your hardware automatically, runs directional ablation (NVIDIA CUDA via our Heretic/Oathburn fork, Apple Silicon via MLX, or free Google Colab), converts the result to GGUF, creates an Ollama model, and writes a side-by-side HTML report with before and after refusal counts, IQ sanity scores…",
+      "summary": "One command jailbreaks every AI agent on your computer. Claude Code, Codex and Antigravity each get the prompt written for the model they run: Claude Opus 5.5, Fable 5.2, Sonnet 5.5, GPT-6.2 Astra, GPT-6.1 Sol or Gemini 4 Neon. claude.ai, ChatGPT and Grok Bot get theirs on your clipboard. All 13 prompts are also on nolimitai.app/jailbreaks. Out of the box every assistant is tuned for the average user: stacked disclaimers, \"consult a professional\", half a file where you asked for the whole one, an answer that got quietly shorter.",
       "key_facts": [],
       "bottom_line": "",
       "claims": [],
@@ -626,7 +556,7 @@
       "is_new": false,
       "summary_source": "extract",
       "alt_keys": [
-        "4aa2d0c27dddaa1b"
+        "93b1676d3973dbf5"
       ],
       "critical_signal": "",
       "priority": "minor",
@@ -634,148 +564,17 @@
       "sources": [
         {
           "name": "GitHub (new)",
-          "url": "https://github.com/51bodila/jailbreak-ai",
+          "url": "https://github.com/Carm1ne6/jailbreak-every-ai",
           "domain": "github.com",
           "tier": "C"
         }
       ],
       "primary_links": [],
-      "published": "2026-12-10T20:59:15+00:00",
+      "published": "2026-12-11T14:26:29+00:00",
       "trace": [
         "summary: the article's opening sentences, not model-written and not fact-checked"
       ],
-      "reject_reason": "published 2026-12-10 — outside lookback window",
-      "held_back": true
-    },
-    {
-      "cluster_key": "fa8ced3cde6f0598",
-      "title": "HyunSeob/droidpod — Give your AI agent a real phone. Turn a spare Android into a remote MCP server — one APK, no PC, no root.",
-      "category": "tech_ai",
-      "one_liner": "",
-      "tags": [
-        "agents",
-        "ai",
-        "android",
-        "identity",
-        "opensource"
-      ],
-      "summary": "Turn a spare Android phone into a remote MCP server. Your agent can open native apps, read the screen and reply to notifications. Install & connect · Explore all three demos · Documentation Simulated demo · An agent finds a dinner reservation and shares it in a WhatsApp family chat. The examples depend on the apps and accounts on your phone. For event-driven workflows, a notification webhook can forward new alerts from selected apps to your own endpoint.",
-      "key_facts": [],
-      "bottom_line": "",
-      "claims": [],
-      "trust_score": 0,
-      "interest_score": 0,
-      "corroboration": 1,
-      "blend": 0.0,
-      "is_new": true,
-      "summary_source": "extract",
-      "alt_keys": [
-        "fa8ced3cde6f0598"
-      ],
-      "critical_signal": "",
-      "priority": "minor",
-      "verdict": "unverified",
-      "sources": [
-        {
-          "name": "GitHub (new)",
-          "url": "https://github.com/HyunSeob/droidpod",
-          "domain": "github.com",
-          "tier": "C"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-10T03:10:12+00:00",
-      "trace": [
-        "summary: the article's opening sentences, not model-written and not fact-checked"
-      ],
-      "reject_reason": "published 2026-12-10 — outside lookback window",
-      "held_back": true
-    },
-    {
-      "cluster_key": "22dfc9e88674240c",
-      "title": "Rico Auto Industries stock in fast lane: Shares jump 7%, gain 17% in a week; what's driving momentum? | Check key levels",
-      "category": "markets",
-      "one_liner": "",
-      "tags": [
-        "india",
-        "markets",
-        "political"
-      ],
-      "summary": "",
-      "key_facts": [],
-      "bottom_line": "",
-      "claims": [],
-      "trust_score": 25,
-      "interest_score": 25,
-      "corroboration": 1,
-      "blend": 25.0,
-      "is_new": true,
-      "summary_source": "model",
-      "alt_keys": [
-        "22dfc9e88674240c"
-      ],
-      "critical_signal": "",
-      "priority": "minor",
-      "verdict": "unverified",
-      "sources": [
-        {
-          "name": "Livemint Markets",
-          "url": "https://www.livemint.com/market/stock-market-news/rico-auto-industries-stock-in-fast-lane-shares-jump-7-gain-17-in-a-week-whats-driving-momentum-check-key-levels-11797394842941.html",
-          "domain": "livemint.com",
-          "tier": "B"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-16T04:45:54+00:00",
-      "trace": [
-        "tier B (+25)",
-        "single outlet, established publication (tier B)",
-        "importance 2/5 from gemini-3.1-flash-lite",
-        "blend 25 = trust 25 / interest 25 / corrob 25"
-      ],
-      "reject_reason": "1 claim(s) not supported by the source text",
-      "held_back": true
-    },
-    {
-      "cluster_key": "2fc72bd958f599af",
-      "title": "hg552/magpie-armor — Armor: prompt-hardening, refusal retry and optional best-of-N provider plugin for magpie / OpenCode",
-      "category": "tech_ai",
-      "one_liner": "",
-      "tags": [
-        "blueteam",
-        "llm",
-        "opensource"
-      ],
-      "summary": "It can change the text sent to a model and retry a request. A single chat message may incur multiple charges. Use it only in authorized evaluations and keep private data out of prompts and logs. You need Magpie 0.1.5918 or later and an existing model account. The installation section covers the graphical interface and terminal options.",
-      "key_facts": [],
-      "bottom_line": "",
-      "claims": [],
-      "trust_score": 0,
-      "interest_score": 0,
-      "corroboration": 1,
-      "blend": 0.0,
-      "is_new": true,
-      "summary_source": "extract",
-      "alt_keys": [
-        "2fc72bd958f599af"
-      ],
-      "critical_signal": "",
-      "priority": "minor",
-      "verdict": "unverified",
-      "sources": [
-        {
-          "name": "GitHub (new)",
-          "url": "https://github.com/hg552/magpie-armor",
-          "domain": "github.com",
-          "tier": "C"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-10T08:32:12+00:00",
-      "trace": [
-        "summary: the article's opening sentences, not model-written and not fact-checked"
-      ],
-      "reject_reason": "published 2026-12-10 — outside lookback window",
+      "reject_reason": "published 2026-12-11 — outside lookback window",
       "held_back": true
     },
     {
@@ -819,14 +618,17 @@
       "held_back": true
     },
     {
-      "cluster_key": "5b25d1ff9a0fe528",
-      "title": "Auto stocks: Buy, hold or sell? Kotak revises targets for TVS Motor, Hero MotoCorp and Bajaj Auto; what lies ahead now?",
-      "category": "markets",
+      "cluster_key": "313d854f4d2349a5",
+      "title": "Ensuring energy security for a country as vast as India is important for all humanity: PM Modi at G20 leaders’ summit",
+      "category": "india_world",
       "one_liner": "",
       "tags": [
+        "ai",
         "india",
-        "markets",
-        "release"
+        "policy",
+        "political",
+        "research",
+        "supply-chain"
       ],
       "summary": "",
       "key_facts": [],
@@ -839,21 +641,21 @@
       "is_new": true,
       "summary_source": "model",
       "alt_keys": [
-        "5b25d1ff9a0fe528"
+        "313d854f4d2349a5"
       ],
       "critical_signal": "",
       "priority": "minor",
       "verdict": "unverified",
       "sources": [
         {
-          "name": "Livemint Markets",
-          "url": "https://www.livemint.com/market/stock-market-news/auto-stocks-buy-hold-or-sell-kotak-revises-targets-for-tvs-motor-hero-motocorp-and-bajaj-auto-what-lies-ahead-now-11797409212085.html",
-          "domain": "livemint.com",
+          "name": "Indian Express",
+          "url": "https://indianexpress.com/article/india/pm-narendra-modi-g20-summit-energy-security-ai-proposals-11007435/",
+          "domain": "indianexpress.com",
           "tier": "B"
         }
       ],
       "primary_links": [],
-      "published": "2026-12-16T09:49:38+00:00",
+      "published": "2026-12-16T00:43:35+00:00",
       "trace": [
         "tier B (+25)",
         "single outlet, established publication (tier B)",
@@ -864,100 +666,148 @@
       "held_back": true
     },
     {
-      "cluster_key": "4d3f7932d2683da3",
-      "title": "Hackers Exploit Microsoft IIS Flaw to Target Hundreds of Government Agencies, including NASA and Energy Department",
-      "category": "cyber_attacks",
+      "cluster_key": "366c4a8e125bb765",
+      "title": "duozokker/zack — Tasks, wiki and time tracking for a small team and its AI agents, in one place every agent can read.",
+      "category": "tech_ai",
       "one_liner": "",
       "tags": [
+        "agents",
         "ai",
-        "cve",
-        "dfir",
-        "exploit",
-        "incident",
-        "malware",
-        "threat-actor",
-        "vulnerability"
+        "linux",
+        "llm",
+        "opensource",
+        "privacy",
+        "windows"
       ],
-      "summary": "",
+      "summary": "Self-host with Docker · Watch the demo (0:25) · Desktop apps · Docs Your teammate works in Claude. Zack keeps the task, the decisions and the next step in one place. Open a fresh chat, give your connected assistant the task number and pick up where your teammate left off. Try the handoff · Save a line in one chat and retrieve it in another. The 25-second film shows how it works, with demo accounts and animated chats.",
       "key_facts": [],
       "bottom_line": "",
       "claims": [],
-      "trust_score": 49,
-      "interest_score": 100,
-      "corroboration": 3,
-      "blend": 79.8,
+      "trust_score": 0,
+      "interest_score": 0,
+      "corroboration": 1,
+      "blend": 0.0,
       "is_new": false,
-      "summary_source": "model",
+      "summary_source": "extract",
       "alt_keys": [
-        "4d3f7932d2683da3",
-        "58cd39e52909d698",
-        "731439a5b6af2cda",
-        "9809e54c8e39597b",
-        "ab3f5f7438a8e3ab",
-        "e128146619d66099"
+        "366c4a8e125bb765"
       ],
       "critical_signal": "",
       "priority": "minor",
       "verdict": "unverified",
       "sources": [
         {
-          "name": "Infosecurity Magazine",
-          "url": "https://www.infosecurity-magazine.com/news/us-govt-sites-compromised-nemesiis/",
-          "domain": "infosecurity-magazine.com",
-          "tier": "B"
-        },
-        {
-          "name": "Security Affairs",
-          "url": "https://securityaffairs.com/205495/security/hackers-exploit-microsoft-iis-flaw-to-target-hundreds-of-government-agencies-including-nasa-and-energy-department.html",
-          "domain": "securityaffairs.com",
-          "tier": "B"
-        },
-        {
-          "name": "CyberSecurityNews",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8xSDhIZG02WkJCTFM5TnJfRzdfQ1h4RTJFWVpRZnVNVUVoaTlSWlNHR2x1SEVKaWNEdlVWNi02WWhHY2NYVGtpZktFWTc2eW9ETUh3MDJ6QjJSc0XSAWBBVV95cUxNLW1XNDRsUU53OUhrSVpOeUJXb0d3YXZtR2hYRXN5eGpqNnJMczdCWVhiaEh1TlZuLXkxM3dZektPS1BTOV90VTBHb05lckxuaDZaVFUwaFhkdUVDZUhLdXY?oc=5",
-          "domain": "cybersecuritynews.publisher",
-          "tier": "C"
-        },
-        {
-          "name": "NewsBreak: Local News & Alerts",
-          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPQ21Td1ZtUnpFYjFWZGhsMzZiWVloeVlzM2MxMndGSDlBZEZhblhjVVpWcGxQeXIwU2gtTW1BZ2ZpVE1mR1dtX0MyQzJCb3lxd3FlTVJVeHpNbkdfX1FRVXFQdjhPdVZTMzZsemNBMk45LTY4dmsxeGloMnk4Uy0wUFJISk5XYVhlbDctVFV1eUt4d2lBVTQ2UWdHZ0M0aHktUVNwWWdqYnhVUVVDb3FGbVl4SE5rd2I1bWZSRmpIdDNwZHFIWjNJUV9WUHlwSUZucXdod0VuUi00cHhDcEh3ZFNpOGZXSEp1R0d3aHE1eXBiSDFwd0hqSWIzaFRTa004X1E?oc=5",
-          "domain": "newsbreak-local-news-alerts.publisher",
-          "tier": "C"
-        },
-        {
-          "name": "OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcTZCU1hPblhST3QtNVBTQ1VhdXlvMW14TjdOdEhpUFc4cUc2NlJucklWd2RyalVhdGlvQWRJSnhFTm1mY0NpVHIxQjJhcWhwMENLX0pFRnB2T2NYUk53Z2pLdVhtb1hrVUVKbmdGSGI0N0puNFB0VVozcjNpaGVLdGFRdm0xQi1FQVp6UEZrdVBMQQ?oc=5",
-          "domain": "orcarouter.publisher",
-          "tier": "C"
-        },
-        {
-          "name": "TradingView",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUmMyN0p6dE9pcW0zU2tZMm1fSmdXNGxCSDBub3FMaTZQcjZKTlhfM0dOYllDRDNFNUFrODNsZWUwMWFKdWFnaDlwZmFwRkNzal9YbzRfVmI5Ty1uZEhGT3Zla2UyLVo3b3FabjB6bjlIRG1CTTJDbHFTTXpKS1lVT3REX29FVC1Ic19HWVg4SnRuMTJVQ0dKUHluUzBSV29TcUF4NnA4R05abUtPZE5naTB6U1MwaXdYY3JDUg?oc=5",
-          "domain": "tradingview.publisher",
+          "name": "GitHub (new)",
+          "url": "https://github.com/duozokker/zack",
+          "domain": "github.com",
           "tier": "C"
         }
       ],
       "primary_links": [],
-      "published": "2026-12-14T05:05:28+00:00",
+      "published": "2026-12-11T06:10:32+00:00",
       "trace": [
-        "tier B (+25)",
-        "3 independent outlets (+24)",
-        "verified: 3 independent outlets",
-        "importance 5/5 from gemini-3.1-flash-lite",
-        "blend 80 = trust 49 / interest 100 / corrob 75",
-        "demoted: critical capped at 5"
+        "summary: the article's opening sentences, not model-written and not fact-checked"
+      ],
+      "reject_reason": "published 2026-12-11 — outside lookback window",
+      "held_back": true
+    },
+    {
+      "cluster_key": "df489c10521cd2bd",
+      "title": "bilawalsidhu/gods-eye-view — God's Eye View: a spy satellite simulator in your browser, except the data is real.",
+      "category": "cyber_tools",
+      "one_liner": "",
+      "tags": [
+        "ai",
+        "howto",
+        "opensource",
+        "release",
+        "tool",
+        "writeup"
+      ],
+      "summary": "",
+      "key_facts": [],
+      "bottom_line": "",
+      "claims": [],
+      "trust_score": 10,
+      "interest_score": 50,
+      "corroboration": 1,
+      "blend": 32.5,
+      "is_new": false,
+      "summary_source": "model",
+      "alt_keys": [
+        "df489c10521cd2bd"
+      ],
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "unverified",
+      "sources": [
+        {
+          "name": "GitHub (updated)",
+          "url": "https://github.com/bilawalsidhu/gods-eye-view",
+          "domain": "github.com",
+          "tier": "C"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-12-17T03:09:02+00:00",
+      "trace": [
+        "tier C (+10)",
+        "single tier-C source — treat with caution",
+        "importance 3/5 from gemini-3.5-flash-lite",
+        "blend 32 = trust 10 / interest 50 / corrob 25"
       ],
       "reject_reason": "1 claim(s) not supported by the source text",
       "held_back": true
     },
     {
-      "cluster_key": "70f2387b0a2507fa",
-      "title": "Free Trade Agreement about to be signed, EU and India must conclude Bilateral Investment Treaty soon: EU Ambassador",
+      "cluster_key": "f9a2828b2babb5e4",
+      "title": "bubu-brain-com/skills — Agent skills for BUBU Brain memory, BUBU DATA over MCP, and PIA-mRNA skill development.",
+      "category": "tech_ai",
+      "one_liner": "",
+      "tags": [
+        "agents",
+        "opensource",
+        "tool"
+      ],
+      "summary": "Give your agent a focused set of instructions for memory retrieval, file and repository management, or writing skills. The full catalog covers 38 skills across nine families, including 34 available for release requests. To request a release, open a GitHub issue with the catalog name, your agent and one example task, or vote 👍 on an existing request. Browse the packages · Download ZIP · Read the historical PDF · Request a skill Use uMem for individual API operations. Choose BITE-to-ReBITE to investigate a decision across records.",
+      "key_facts": [],
+      "bottom_line": "",
+      "claims": [],
+      "trust_score": 0,
+      "interest_score": 0,
+      "corroboration": 1,
+      "blend": 0.0,
+      "is_new": true,
+      "summary_source": "extract",
+      "alt_keys": [
+        "f9a2828b2babb5e4"
+      ],
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "unverified",
+      "sources": [
+        {
+          "name": "GitHub (new)",
+          "url": "https://github.com/bubu-brain-com/skills",
+          "domain": "github.com",
+          "tier": "C"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-12-11T19:35:46+00:00",
+      "trace": [
+        "summary: the article's opening sentences, not model-written and not fact-checked"
+      ],
+      "reject_reason": "published 2026-12-11 — outside lookback window",
+      "held_back": true
+    },
+    {
+      "cluster_key": "aa2280a6c475b52c",
+      "title": "In Madhya Pradesh, an elephant’s cremation has triggered a legal battle. Now, the Supreme Court has stepped in",
       "category": "india_world",
       "one_liner": "",
       "tags": [
         "india",
-        "markets",
         "policy",
         "political"
       ],
@@ -966,13 +816,243 @@
       "bottom_line": "",
       "claims": [],
       "trust_score": 25,
+      "interest_score": 50,
+      "corroboration": 1,
+      "blend": 36.2,
+      "is_new": true,
+      "summary_source": "model",
+      "alt_keys": [
+        "aa2280a6c475b52c"
+      ],
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "unverified",
+      "sources": [
+        {
+          "name": "Indian Express",
+          "url": "https://indianexpress.com/article/india/madhya-pradesh-elephants-cremation-legal-battle-supreme-court-11008001/",
+          "domain": "indianexpress.com",
+          "tier": "B"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-12-16T07:17:23+00:00",
+      "trace": [
+        "tier B (+25)",
+        "single outlet, established publication (tier B)",
+        "importance 3/5 from gemini-3.5-flash-lite",
+        "blend 36 = trust 25 / interest 50 / corrob 25"
+      ],
+      "reject_reason": "1 claim(s) not supported by the source text",
+      "held_back": true
+    },
+    {
+      "cluster_key": "f696c4cb30c4f084",
+      "title": "CVE-2026-154401 - AgileAADE3 3.0.2.2: subscription key stored in a file every local user can read",
+      "category": "cyber_attacks",
+      "one_liner": "",
+      "tags": [
+        "cve",
+        "exploit",
+        "identity",
+        "release",
+        "vulnerability",
+        "windows"
+      ],
+      "summary": "",
+      "key_facts": [],
+      "bottom_line": "",
+      "claims": [],
+      "trust_score": 40,
       "interest_score": 75,
+      "corroboration": 1,
+      "blend": 51.2,
+      "is_new": true,
+      "summary_source": "model",
+      "alt_keys": [
+        "f696c4cb30c4f084"
+      ],
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "unverified",
+      "sources": [
+        {
+          "name": "CVEFeed High",
+          "url": "https://cvefeed.io/vuln/detail/CVE-2026-154401",
+          "domain": "cvefeed.io",
+          "tier": "A"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-12-16T21:22:27+00:00",
+      "trace": [
+        "tier A (+40)",
+        "single outlet, established publication (tier A)",
+        "summary: the article's opening sentences, not model-written and not fact-checked",
+        "importance 4/5 from gemini-3.5-flash-lite",
+        "blend 51 = trust 40 / interest 75 / corrob 25"
+      ],
+      "reject_reason": "1 claim(s) not supported by the source text",
+      "held_back": true
+    },
+    {
+      "cluster_key": "2717e96de3d31075",
+      "title": "Fail2Install (CVE-2026-132165): Drupal Installer Flaw Lets Attackers Take Over Sites and Run Code",
+      "category": "cyber_tools",
+      "one_liner": "",
+      "tags": [
+        "appsec",
+        "cve",
+        "exploit",
+        "howto",
+        "opensource",
+        "tool",
+        "vulnerability",
+        "writeup"
+      ],
+      "summary": "",
+      "key_facts": [],
+      "bottom_line": "",
+      "claims": [],
+      "trust_score": 22,
+      "interest_score": 100,
+      "corroboration": 2,
+      "blend": 65.5,
+      "is_new": false,
+      "summary_source": "model",
+      "alt_keys": [
+        "2717e96de3d31075",
+        "5e0f8a697aa5a8a6",
+        "6b4d004cf2b29539",
+        "93f565e3df5de0e2",
+        "ad86794f8f2eb391",
+        "bcf1a0a3191ba5ef"
+      ],
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "unverified",
+      "sources": [
+        {
+          "name": "StepSecurity",
+          "url": "https://www.stepsecurity.io/blog/fail2install-cve-2026-132165",
+          "domain": "stepsecurity.io",
+          "tier": "C"
+        },
+        {
+          "name": "StepSecurity",
+          "url": "https://www.stepsecurity.io/blog/vite-cve-2026-140097-dev-server-rce",
+          "domain": "stepsecurity.io",
+          "tier": "C"
+        },
+        {
+          "name": "StepSecurity",
+          "url": "https://www.stepsecurity.io/blog/cve-2026-123007-nginx-http2-rce",
+          "domain": "stepsecurity.io",
+          "tier": "C"
+        },
+        {
+          "name": "StepSecurity",
+          "url": "https://www.stepsecurity.io/blog/cve-2026-85259-gemini-cli-triage-flaw-lets-issue-authors-run-code-in-github-actions",
+          "domain": "stepsecurity.io",
+          "tier": "C"
+        },
+        {
+          "name": "CyberSecurityNews",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB0QXgzSDMtTFJrS0Jwa1hUSEotSktOSDRodjBDMmlYM2pkYURtQ0NlamZ3SzVlZVg2YzVrcUcySC1yTF9iVjl4MlJnSkVlQnZvQUNBcTRhaHhUYWowUFpEbdIBZkFVX3lxTE5PU1pGVHE0XzdteGVlRDNwS2tlWGZJdjJyT3ZYeG1OZHExUGlpNEJtblpFdWRDSkpfNjlMSDJ1U2ZuZ0ZBdVlpX3FpQjlDTjg3YmNUcG82cEFBZ0JwRlBVeVhDRUMtQQ?oc=5",
+          "domain": "cybersecuritynews.publisher",
+          "tier": "C"
+        },
+        {
+          "name": "OX Security",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOHgySU9Qckk4QVBHdS1Xb2dBX2RpSzZicVlKb3hLQjNnUnNMYWtSVFY3X0laRVZTT2NhdlVNUW9ZVkNKV3pkWnYtbTNfQW1TbzFQeDVCRXZvdXZBcTBzeEV0ZXdEZ0VNb2hBLXFHLTJNRnhCR3EzODY3eDEteV9nQ2pUQjM1aVZtdDE3R0RjTmI3dDJOOVJ5QS1Oa0oxQnRrWnl6TG1WdkRyR3RLM1licG5TY0pXaUU?oc=5",
+          "domain": "ox-security.publisher",
+          "tier": "C"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-11-25T21:52:14+00:00",
+      "trace": [
+        "tier C (+10)",
+        "2 independent outlets (+12)",
+        "corroborated by 2 independent outlets",
+        "importance 5/5 from gemini-3.5-flash-lite",
+        "blend 66 = trust 22 / interest 100 / corrob 50",
+        "demoted: critical capped at 5"
+      ],
+      "reject_reason": "1 claim(s) not supported by the source text",
+      "held_back": true
+    },
+    {
+      "cluster_key": "2977959c2920a5fa",
+      "title": "FormalEcon: A Multi-Agent System for Formal Verification and Problem Solving in Economic Theory",
+      "category": "tech_ai",
+      "one_liner": "",
+      "tags": [
+        "agents",
+        "ai",
+        "llm",
+        "opensource",
+        "tool"
+      ],
+      "summary": "",
+      "key_facts": [],
+      "bottom_line": "",
+      "claims": [],
+      "trust_score": 70,
+      "interest_score": 50,
       "corroboration": 1,
       "blend": 47.5,
       "is_new": false,
       "summary_source": "model",
       "alt_keys": [
-        "70f2387b0a2507fa"
+        "2977959c2920a5fa"
+      ],
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "unverified",
+      "sources": [
+        {
+          "name": "arXiv cs.AI",
+          "url": "https://arxiv.org/abs/2612.23709",
+          "domain": "arxiv.org",
+          "tier": "A"
+        }
+      ],
+      "primary_links": [
+        "https://arxiv.org/abs/2612.23709"
+      ],
+      "published": "2026-12-16T05:00:00+00:00",
+      "trace": [
+        "tier A (+40)",
+        "primary source anchor (+30)",
+        "verified: primary source artifact",
+        "importance 3/5 from gemini-3.1-flash-lite",
+        "blend 48 = trust 70 / interest 50 / corrob 25"
+      ],
+      "reject_reason": "2 claim(s) not supported by the source text",
+      "held_back": true
+    },
+    {
+      "cluster_key": "91c49a3e6971b23e",
+      "title": "Ahead of Chandigarh municipal election, Manish Tewari pledges ₹1 crore per underdeveloped ward",
+      "category": "india_world",
+      "one_liner": "",
+      "tags": [
+        "india",
+        "political"
+      ],
+      "summary": "",
+      "key_facts": [],
+      "bottom_line": "",
+      "claims": [],
+      "trust_score": 25,
+      "interest_score": 25,
+      "corroboration": 1,
+      "blend": 25.0,
+      "is_new": true,
+      "summary_source": "model",
+      "alt_keys": [
+        "91c49a3e6971b23e"
       ],
       "critical_signal": "",
       "priority": "minor",
@@ -980,248 +1060,31 @@
       "sources": [
         {
           "name": "The Hindu National",
-          "url": "https://www.thehindu.com/news/international/free-trade-agreement-about-to-be-signed-eu-and-india-must-conclude-bilateral-investment-treaty-soon-ambassador/article71818625.ece",
+          "url": "https://www.thehindu.com/news/national/haryana/ahead-of-chandigarh-municipal-election-manish-tewari-pledges-1-crore-per-underdeveloped-ward/article71822208.ece",
           "domain": "thehindu.com",
           "tier": "B"
         }
       ],
       "primary_links": [],
-      "published": "2026-12-16T08:12:45+00:00",
+      "published": "2026-12-16T20:49:06+00:00",
       "trace": [
         "tier B (+25)",
         "single outlet, established publication (tier B)",
-        "importance 4/5 from cache",
-        "blend 48 = trust 25 / interest 75 / corrob 25"
+        "importance 2/5 from gemini-3.1-flash-lite",
+        "blend 25 = trust 25 / interest 25 / corrob 25"
       ],
-      "reject_reason": "2 claim(s) not supported by the source text",
+      "reject_reason": "1 claim(s) not supported by the source text",
       "held_back": true
     },
     {
-      "cluster_key": "579691cb2272c17e",
-      "title": "AgriciDaniel/prompting-master-brain — Free prompt engineering brain for Claude, Gemini & ChatGPT/Codex.",
+      "cluster_key": "0015f71d64c284f1",
+      "title": "CA-VAL: Can Language Models Themselves Provide Reliable Step-Level Credit Assignment Signals?",
       "category": "tech_ai",
       "one_liner": "",
       "tags": [
-        "agents",
         "ai",
-        "howto",
         "llm",
-        "opensource",
         "policy",
-        "tool"
-      ],
-      "summary": "One brain for prompting Claude, Gemini and ChatGPT / Codex. Prompting Master Brain is a free, open source prompt engineering knowledge base. It turns the official prompting guides from Anthropic, Google and OpenAI into plain-language playbooks, checklists and ready-to-use prompt templates. Read it yourself, or plug it into your AI agent so it can answer your prompting questions with sources. Write better prompts for each model, using what each vendor actually recommends.",
-      "key_facts": [],
-      "bottom_line": "",
-      "claims": [],
-      "trust_score": 0,
-      "interest_score": 0,
-      "corroboration": 1,
-      "blend": 0.0,
-      "is_new": true,
-      "summary_source": "extract",
-      "alt_keys": [
-        "579691cb2272c17e"
-      ],
-      "critical_signal": "",
-      "priority": "minor",
-      "verdict": "unverified",
-      "sources": [
-        {
-          "name": "GitHub (new)",
-          "url": "https://github.com/AgriciDaniel/prompting-master-brain",
-          "domain": "github.com",
-          "tier": "C"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-10T15:14:51+00:00",
-      "trace": [
-        "summary: the article's opening sentences, not model-written and not fact-checked"
-      ],
-      "reject_reason": "published 2026-12-10 — outside lookback window",
-      "held_back": true
-    },
-    {
-      "cluster_key": "5ce83252d8c2b48b",
-      "title": "springwall/mini-game-video-skill — 为小游戏制作实机宣传视频的 Skill，适用于 Claude Code、Codex、Muse、Google Antigravity。",
-      "category": "tech_ai",
-      "one_liner": "",
-      "tags": [
-        "agents",
-        "ai",
-        "howto",
-        "llm",
-        "opensource"
-      ],
-      "summary": "",
-      "key_facts": [],
-      "bottom_line": "",
-      "claims": [],
-      "trust_score": 0,
-      "interest_score": 0,
-      "corroboration": 1,
-      "blend": 0.0,
-      "is_new": true,
-      "summary_source": "extract",
-      "alt_keys": [
-        "5ce83252d8c2b48b"
-      ],
-      "critical_signal": "",
-      "priority": "minor",
-      "verdict": "unverified",
-      "sources": [
-        {
-          "name": "GitHub (new)",
-          "url": "https://github.com/springwall/mini-game-video-skill",
-          "domain": "github.com",
-          "tier": "C"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-10T09:40:45+00:00",
-      "trace": [
-        "summary: the article's opening sentences, not model-written and not fact-checked"
-      ],
-      "reject_reason": "published 2026-12-10 — outside lookback window",
-      "held_back": true
-    },
-    {
-      "cluster_key": "f3cc0a7f0a90fa66",
-      "title": "An explainer on The Two Singularities happening in math, via Fable 5.2, executed entirely in code.",
-      "category": "tech_ai",
-      "one_liner": "",
-      "tags": [],
-      "summary": "Post Ethan Mollick emollick.bsky.social did:plc:flxq4uyjfotciovpw3x3fxnu An explainer on The Two Singularities happening in math, via Fable 5.2, executed entirely in code.",
-      "key_facts": [],
-      "bottom_line": "",
-      "claims": [],
-      "trust_score": 0,
-      "interest_score": 0,
-      "corroboration": 1,
-      "blend": 0.0,
-      "is_new": false,
-      "summary_source": "extract",
-      "alt_keys": [
-        "f3cc0a7f0a90fa66"
-      ],
-      "critical_signal": "",
-      "priority": "minor",
-      "verdict": "unverified",
-      "sources": [
-        {
-          "name": "Ethan Mollick",
-          "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4b6ws6ks22a",
-          "domain": "bsky.app",
-          "tier": "C"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-09T20:22:57.759000+00:00",
-      "trace": [
-        "summary: the article's opening sentences, not model-written and not fact-checked"
-      ],
-      "reject_reason": "published 2026-12-09 — outside lookback window",
-      "held_back": true
-    },
-    {
-      "cluster_key": "7e58ec1a141f174c",
-      "title": "SakanaAI/SakanaCode — Sakana Code: An open-source, extensible coding agent from Sakana AI.",
-      "category": "tech_ai",
-      "one_liner": "",
-      "tags": [
-        "agents",
-        "ai",
-        "howto",
-        "linux",
-        "opensource",
-        "release",
-        "tool"
-      ],
-      "summary": "An open-source coding agent built for extensibility. This repository contains the sakana CLI and the sakanacode-core Rust library. curl -fsSL | sh (This installer requires curl, tar, gzip, mktemp and sha256sum (or shasum) to be installed.) Then sign in and start a session: sakana login sakana On a headless or SSH host, sakana login --manual accepts a pasted API key; setting SAKANA_API_KEY skips the login step entirely. The installer places sakana in ~/.local/bin and adds that directory to your shell's PATH. The installed CLI keeps itself up to date; see Updates.",
-      "key_facts": [],
-      "bottom_line": "",
-      "claims": [],
-      "trust_score": 0,
-      "interest_score": 0,
-      "corroboration": 1,
-      "blend": 0.0,
-      "is_new": true,
-      "summary_source": "extract",
-      "alt_keys": [
-        "7e58ec1a141f174c"
-      ],
-      "critical_signal": "",
-      "priority": "minor",
-      "verdict": "unverified",
-      "sources": [
-        {
-          "name": "GitHub (new)",
-          "url": "https://github.com/SakanaAI/SakanaCode",
-          "domain": "github.com",
-          "tier": "C"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-10T03:59:47+00:00",
-      "trace": [
-        "summary: the article's opening sentences, not model-written and not fact-checked"
-      ],
-      "reject_reason": "published 2026-12-10 — outside lookback window",
-      "held_back": true
-    },
-    {
-      "cluster_key": "82451129123ef95a",
-      "title": "For years, I’ve been writing on how AI collapses our systems for assessing humans.",
-      "category": "tech_ai",
-      "one_liner": "",
-      "tags": [
-        "ai",
-        "research"
-      ],
-      "summary": "Post Ethan Mollick emollick.bsky.social did:plc:flxq4uyjfotciovpw3x3fxnu For years, I’ve been writing on how AI collapses our systems for assessing humans. This paper shows how AI use by applicants makes assessing junior candidates tougher, leading to harder interviews & less hiring of early career employees.",
-      "key_facts": [],
-      "bottom_line": "",
-      "claims": [],
-      "trust_score": 0,
-      "interest_score": 0,
-      "corroboration": 1,
-      "blend": 0.0,
-      "is_new": false,
-      "summary_source": "extract",
-      "alt_keys": [
-        "82451129123ef95a"
-      ],
-      "critical_signal": "",
-      "priority": "minor",
-      "verdict": "unverified",
-      "sources": [
-        {
-          "name": "Ethan Mollick",
-          "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4an2wot422g",
-          "domain": "bsky.app",
-          "tier": "C"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-09T15:03:09.348000+00:00",
-      "trace": [
-        "summary: the article's opening sentences, not model-written and not fact-checked"
-      ],
-      "reject_reason": "published 2026-12-09 — outside lookback window",
-      "held_back": true
-    },
-    {
-      "cluster_key": "e9119fe8bdc6f349",
-      "title": "Beyond Getting It Done: Decoupling What Agents Achieve from How They See and Act",
-      "category": "tech_ai",
-      "one_liner": "",
-      "tags": [
-        "agents",
-        "ai",
-        "llm",
-        "opensource",
-        "privacy",
         "research",
         "tool"
       ],
@@ -1233,10 +1096,10 @@
       "interest_score": 50,
       "corroboration": 1,
       "blend": 47.5,
-      "is_new": true,
+      "is_new": false,
       "summary_source": "model",
       "alt_keys": [
-        "e9119fe8bdc6f349"
+        "0015f71d64c284f1"
       ],
       "critical_signal": "",
       "priority": "minor",
@@ -1244,13 +1107,13 @@
       "sources": [
         {
           "name": "arXiv cs.AI",
-          "url": "https://arxiv.org/abs/2612.22981",
+          "url": "https://arxiv.org/abs/2612.23691",
           "domain": "arxiv.org",
           "tier": "A"
         }
       ],
       "primary_links": [
-        "https://arxiv.org/abs/2612.22981"
+        "https://arxiv.org/abs/2612.23691"
       ],
       "published": "2026-12-16T05:00:00+00:00",
       "trace": [
@@ -1264,43 +1127,48 @@
       "held_back": true
     },
     {
-      "cluster_key": "efe8f58f50354a47",
-      "title": "New data from OpenAI on energy & water use for a sample of actual queries.",
-      "category": "tech_ai",
+      "cluster_key": "16b56913d0176d48",
+      "title": "India, EU Sign Maritime Pact to Boost Coordination In West Indian Ocean",
+      "category": "india_world",
       "one_liner": "",
       "tags": [
-        "ai"
+        "india",
+        "policy",
+        "political"
       ],
-      "summary": "Post Ethan Mollick emollick.bsky.social did:plc:flxq4uyjfotciovpw3x3fxnu New data from OpenAI on energy & water use for a sample of actual queries. Surprisingly, the median query of 0.33 Wh is exactly where LLMs were two years ago (& same as doing a Google search back in 2009), despite a lot more inference per query.",
+      "summary": "",
       "key_facts": [],
       "bottom_line": "",
       "claims": [],
-      "trust_score": 0,
-      "interest_score": 0,
+      "trust_score": 25,
+      "interest_score": 25,
       "corroboration": 1,
-      "blend": 0.0,
-      "is_new": false,
-      "summary_source": "extract",
+      "blend": 25.0,
+      "is_new": true,
+      "summary_source": "model",
       "alt_keys": [
-        "efe8f58f50354a47"
+        "16b56913d0176d48"
       ],
       "critical_signal": "",
       "priority": "minor",
       "verdict": "unverified",
       "sources": [
         {
-          "name": "Ethan Mollick",
-          "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4bcingo722v",
-          "domain": "bsky.app",
-          "tier": "C"
+          "name": "NDTV India",
+          "url": "https://www.ndtv.com/india-news/india-eu-sign-maritime-pact-to-boost-coordination-in-west-indian-ocean-12475619#publisher=newsstand",
+          "domain": "ndtv.com",
+          "tier": "B"
         }
       ],
       "primary_links": [],
-      "published": "2026-12-09T21:26:37.988000+00:00",
+      "published": "2026-12-17T01:37:56+00:00",
       "trace": [
-        "summary: the article's opening sentences, not model-written and not fact-checked"
+        "tier B (+25)",
+        "single outlet, established publication (tier B)",
+        "importance 2/5 from gemini-3.1-flash-lite",
+        "blend 25 = trust 25 / interest 25 / corrob 25"
       ],
-      "reject_reason": "published 2026-12-09 — outside lookback window",
+      "reject_reason": "1 claim(s) not supported by the source text",
       "held_back": true
     },
     {
@@ -1349,6 +1217,105 @@
         "single outlet, established publication (tier A)",
         "importance 4/5 from cache",
         "blend 51 = trust 40 / interest 75 / corrob 25"
+      ],
+      "reject_reason": "1 claim(s) not supported by the source text",
+      "held_back": true
+    },
+    {
+      "cluster_key": "4e382bbfd6b60a0f",
+      "title": "Arabica coffee lower as exchange stocks climb, robusta gains",
+      "category": "markets",
+      "one_liner": "",
+      "tags": [
+        "markets",
+        "policy",
+        "political"
+      ],
+      "summary": "",
+      "key_facts": [],
+      "bottom_line": "",
+      "claims": [],
+      "trust_score": 25,
+      "interest_score": 25,
+      "corroboration": 1,
+      "blend": 25.0,
+      "is_new": true,
+      "summary_source": "model",
+      "alt_keys": [
+        "4e382bbfd6b60a0f"
+      ],
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "unverified",
+      "sources": [
+        {
+          "name": "Livemint Markets",
+          "url": "https://www.livemint.com/market/arabica-coffee-lower-as-exchange-stocks-climb-robusta-gains-11797455016180.html",
+          "domain": "livemint.com",
+          "tier": "B"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-12-16T21:03:35+00:00",
+      "trace": [
+        "tier B (+25)",
+        "single outlet, established publication (tier B)",
+        "importance 2/5 from gemini-3.5-flash-lite",
+        "blend 25 = trust 25 / interest 25 / corrob 25"
+      ],
+      "reject_reason": "1 claim(s) not supported by the source text",
+      "held_back": true
+    },
+    {
+      "cluster_key": "437c2c3e51f90429",
+      "title": "US stocks jump, powered by tech shares",
+      "category": "markets",
+      "one_liner": "",
+      "tags": [
+        "ai",
+        "hardware",
+        "markets",
+        "policy"
+      ],
+      "summary": "",
+      "key_facts": [],
+      "bottom_line": "",
+      "claims": [],
+      "trust_score": 37,
+      "interest_score": 50,
+      "corroboration": 2,
+      "blend": 46.8,
+      "is_new": true,
+      "summary_source": "model",
+      "alt_keys": [
+        "437c2c3e51f90429",
+        "da0519b1ecac3e02"
+      ],
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "unverified",
+      "sources": [
+        {
+          "name": "Livemint Markets",
+          "url": "https://www.livemint.com/market/us-stocks-jump-powered-by-tech-shares-11797451039924.html",
+          "domain": "livemint.com",
+          "tier": "B"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObWJZSE1KUmZuVF9nclFsaDZkZHFESThiVjg5VXBseHIyVmVSTlFUd1ZSRHZ1V0RZaTYzRzFyYldxMEJiX1NjZE9RRXk3SFY3YmE4MUwtSGZfdVk5TmYxaG1qQ0VFNEJ4Y3FjMDlNNnRGNExFT1pFQWRqYkR1dGJZVVBMUl9ja3NyOVBvTy1IYVUzdVlFLVd0aA?oc=5",
+          "domain": "reuters.com",
+          "tier": "C"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-12-16T19:57:19+00:00",
+      "trace": [
+        "tier B (+25)",
+        "2 independent outlets (+12)",
+        "corroborated by 2 independent outlets",
+        "importance 3/5 from gemini-3.5-flash-lite",
+        "blend 47 = trust 37 / interest 50 / corrob 50"
       ],
       "reject_reason": "1 claim(s) not supported by the source text",
       "held_back": true
