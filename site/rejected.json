@@ -1,6 +1,474 @@
 {
-  "generated_at": "2026-12-18T02:30:12.280886+00:00",
+  "generated_at": "2026-12-19T02:18:35.289839+00:00",
   "items": [
+    {
+      "cluster_key": "0138e56aed533ca0",
+      "title": "CVE-2026-146859: Mitel Mitel MiCollab OS Command Injection Vulnerability",
+      "category": "cyber_attacks",
+      "one_liner": "",
+      "tags": [
+        "cve",
+        "dfir",
+        "exploit",
+        "network",
+        "opensource",
+        "policy",
+        "ransomware",
+        "vulnerability"
+      ],
+      "summary": "",
+      "key_facts": [],
+      "bottom_line": "",
+      "claims": [],
+      "trust_score": 100,
+      "interest_score": 100,
+      "corroboration": 16,
+      "blend": 100.0,
+      "is_new": false,
+      "summary_source": "model",
+      "alt_keys": [
+        "0138e56aed533ca0",
+        "01e81823e6fbde0b",
+        "021a9cdb7d012d9e",
+        "0240564d2c0d512e",
+        "0f731787a29b1fff",
+        "123950f78910c877",
+        "133412dfb8fb5258",
+        "1632111baded74d6",
+        "28876b574f073410",
+        "2a02a15b304f28e2",
+        "46f380004e06fe04",
+        "4b399dbff893a883",
+        "4bb2335572bc4e4f",
+        "4bb3d2627012bb26",
+        "4f5e6ab2f8b614cc",
+        "52f3f43fcbf1de4d",
+        "544201c8fa3fffe5",
+        "54f4c34892cac39c",
+        "5c233158c9b60c50",
+        "6015e112c490eeaf",
+        "66bce8b4d94f0823",
+        "6c0a47d2f107b0ce",
+        "7602557eb48c1165",
+        "79661c01de9464c0",
+        "7ce2d07b660152ed",
+        "7ed75e0f7303c9bd",
+        "819f29965339d3a2",
+        "846f3acb0d104629",
+        "85e7263061ac3e81",
+        "89e02b3d7736a0c7",
+        "8e6cdc9e8bfce46c",
+        "9f350eb487b83b29",
+        "a228ddf7f38658b5",
+        "a2d913e0fde492ca",
+        "a91efd14ee976faa",
+        "b31336a0b80f216b",
+        "b81b1504d363b119",
+        "bb4f55c437f45f8e",
+        "bedf8f5c7103c6bf",
+        "c1d85ff2ffecdf3a",
+        "cd6ee4f63cb4a145",
+        "d4855f4b064e6090",
+        "dec7570421040eb3",
+        "e4a5c0eae0b3d2d7",
+        "e65d58cac3638594",
+        "e854dfcae4ae65fa",
+        "ea337d3c3620844b",
+        "f0e24dcd61db6ca4",
+        "fa94d3f75ba7d2e5",
+        "fc7753aa092edfd6",
+        "fe4c31161c9ce4cd"
+      ],
+      "critical_signal": "actively exploited",
+      "priority": "minor",
+      "verdict": "unverified",
+      "sources": [
+        {
+          "name": "CISA KEV",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131524",
+          "domain": "cisa.gov",
+          "tier": "A"
+        },
+        {
+          "name": "CISA KEV",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-32793",
+          "domain": "cisa.gov",
+          "tier": "A"
+        },
+        {
+          "name": "CISA KEV",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-26771",
+          "domain": "cisa.gov",
+          "tier": "A"
+        },
+        {
+          "name": "CISA KEV",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145705",
+          "domain": "cisa.gov",
+          "tier": "A"
+        },
+        {
+          "name": "CISA KEV",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152070",
+          "domain": "cisa.gov",
+          "tier": "A"
+        },
+        {
+          "name": "CISA KEV",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152079",
+          "domain": "cisa.gov",
+          "tier": "A"
+        },
+        {
+          "name": "CISA KEV",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-29927",
+          "domain": "cisa.gov",
+          "tier": "A"
+        },
+        {
+          "name": "CISA KEV",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146888",
+          "domain": "cisa.gov",
+          "tier": "A"
+        },
+        {
+          "name": "CISA KEV",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146859",
+          "domain": "cisa.gov",
+          "tier": "A"
+        },
+        {
+          "name": "CISA KEV",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155112",
+          "domain": "cisa.gov",
+          "tier": "A"
+        },
+        {
+          "name": "CISA KEV",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154269",
+          "domain": "cisa.gov",
+          "tier": "A"
+        },
+        {
+          "name": "CISA KEV",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-3157",
+          "domain": "cisa.gov",
+          "tier": "A"
+        },
+        {
+          "name": "CVEFeed High",
+          "url": "https://cvefeed.io/vuln/detail/CVE-2026-155382",
+          "domain": "cvefeed.io",
+          "tier": "A"
+        },
+        {
+          "name": "CVEFeed High",
+          "url": "https://cvefeed.io/vuln/detail/CVE-2026-155718",
+          "domain": "cvefeed.io",
+          "tier": "A"
+        },
+        {
+          "name": "CVEFeed High",
+          "url": "https://cvefeed.io/vuln/detail/CVE-2026-155716",
+          "domain": "cvefeed.io",
+          "tier": "A"
+        },
+        {
+          "name": "Fortinet PSIRT",
+          "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-286",
+          "domain": "fortiguard.fortinet.com",
+          "tier": "A"
+        },
+        {
+          "name": "Jenkins Advisories",
+          "url": "https://www.jenkins.io/security/advisory/2026-12-09/",
+          "domain": "jenkins.io",
+          "tier": "A"
+        },
+        {
+          "name": "Jenkins Advisories",
+          "url": "https://www.jenkins.io/security/advisory/2026-11-25/",
+          "domain": "jenkins.io",
+          "tier": "A"
+        },
+        {
+          "name": "Cisco PSIRT",
+          "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-vpn-rce-r4rHZ4QV?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Secure%20Firewall%20Adaptive%20Security%20Appliance%20and%20Secure%20Firewall%20Threat%20Defense%20Software%20VPN%20Web%20Server%20Remote%20Code%20Execution%20Vulnerability%26vs_k=1",
+          "domain": "sec.cloudapps.cisco.com",
+          "tier": "A"
+        },
+        {
+          "name": "Cisco PSIRT",
+          "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-authbypass-h79qD82x?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Secure%20Firewall%20Adaptive%20Security%20Appliance%20and%20Secure%20Firewall%20Threat%20Defense%20Software%20SSL%20VPN%20Vulnerabilities%26vs_k=1",
+          "domain": "sec.cloudapps.cisco.com",
+          "tier": "A"
+        },
+        {
+          "name": "Cisco PSIRT",
+          "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nov2026-java-rce-eCa6ss9z?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerability%20in%20Oracle%20OpenJDK%20(Java4Shell)%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1",
+          "domain": "sec.cloudapps.cisco.com",
+          "tier": "A"
+        },
+        {
+          "name": "Palo Alto PSIRT",
+          "url": "https://security.paloaltonetworks.com/CVE-2026-0340",
+          "domain": "security.paloaltonetworks.com",
+          "tier": "A"
+        },
+        {
+          "name": "Palo Alto PSIRT",
+          "url": "https://security.paloaltonetworks.com/CVE-2026-0343",
+          "domain": "security.paloaltonetworks.com",
+          "tier": "A"
+        },
+        {
+          "name": "ZDI Advisories",
+          "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1268/",
+          "domain": "zerodayinitiative.com",
+          "tier": "A"
+        },
+        {
+          "name": "ZDI Advisories",
+          "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1277/",
+          "domain": "zerodayinitiative.com",
+          "tier": "A"
+        },
+        {
+          "name": "ZDI Advisories",
+          "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1278/",
+          "domain": "zerodayinitiative.com",
+          "tier": "A"
+        },
+        {
+          "name": "ZDI Advisories",
+          "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1279/",
+          "domain": "zerodayinitiative.com",
+          "tier": "A"
+        },
+        {
+          "name": "ZDI Advisories",
+          "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1280/",
+          "domain": "zerodayinitiative.com",
+          "tier": "A"
+        },
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
+          "domain": "bleepingcomputer.com",
+          "tier": "B"
+        },
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
+          "domain": "bleepingcomputer.com",
+          "tier": "B"
+        },
+        {
+          "name": "Datadog Security Labs",
+          "url": "https://securitylabs.datadoghq.com/articles/oracle24shell-pre-authentication-rce-oracle-database/",
+          "domain": "securitylabs.datadoghq.com",
+          "tier": "B"
+        },
+        {
+          "name": "Datadog Security Labs",
+          "url": "https://securitylabs.datadoghq.com/articles/nemesiis-exploitation-and-detection/",
+          "domain": "securitylabs.datadoghq.com",
+          "tier": "B"
+        },
+        {
+          "name": "SecurityWeek",
+          "url": "https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/",
+          "domain": "securityweek.com",
+          "tier": "B"
+        },
+        {
+          "name": "Sonar Research",
+          "url": "https://www.sonarsource.com/blog/oauth-comes-to-the-sonarqube-cloud-mcp-server/",
+          "domain": "sonarsource.com",
+          "tier": "B"
+        },
+        {
+          "name": "Sonar Research",
+          "url": "https://www.sonarsource.com/blog/sonarqube-cloud-now-supports-gitlab-managed-server/",
+          "domain": "sonarsource.com",
+          "tier": "B"
+        },
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+          "domain": "thehackernews.com",
+          "tier": "B"
+        },
+        {
+          "name": "CTI Now",
+          "url": "https://www.cisecurity.org/advisory/multiple-vulnerabilities-in-php-could-allow-for-remote-code-execution_2026-161",
+          "domain": "cisecurity.org",
+          "tier": "C"
+        },
+        {
+          "name": "GitHub (new)",
+          "url": "https://github.com/AutonomOps/OpenDevv",
+          "domain": "github.com",
+          "tier": "C"
+        },
+        {
+          "name": "GitHub (new)",
+          "url": "https://github.com/agentrail-co/agentrail",
+          "domain": "github.com",
+          "tier": "C"
+        },
+        {
+          "name": "censys.com",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5QQnRHS0ptMFBTRVk2UVlKak15Qkc4bGxNQ0QzM2ZsclJhRnhMdHUwdFprYnZtYjVOTjJwVGt4UnNsNVkyZzFXQlJYUDY4dzRhQ0RvTUduOA?oc=5",
+          "domain": "censys-com.publisher",
+          "tier": "C"
+        },
+        {
+          "name": "Cybersecurity Dive",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTEJra180RjA4Q2ctcWZtZ3MzWVVrNjFPNzZ0YjJZVUcxT0lWcG5PdUFXYnVLbmR4UUJQTlJISWs4ZDNWcjNkOWVqRDVUZVV0TmxPVldERU1qRUsyeVlrOFAwWmVPUkJCXzg5QkxpZmg0Zy1EVlFFeVhOWVQ2WG81ZVhzc1RWX0o2dzk0cFpGd3ROMHJqQ01aQUp2cHRPd09D?oc=5",
+          "domain": "cybersecurity-dive.publisher",
+          "tier": "C"
+        },
+        {
+          "name": "FinancialContent",
+          "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQNUtobnNfdm9RTjBNdHhzX1JmNExHX2g4QjVvRGY5d09BSkNDS0FYTzVhSXRzdUJMdjB4ZE9VRGp1YlA2VkpWQnNHSU1YYWJLWWRaSktId1lZTGZQTzBlaEdmdHpTd1lZR1ExbWpsbjFheUpwSGNBTUFzSkQ1aEh2NU5Hblc1b2NQTWk4MmJWb3pZNmRZUk5qay10bldqbVJJc2tmMzlKYzVGeGZBVHhObENTYmU1TFF6RDhIMmx5V1RfOHAwZFJCVVQyLUk2UjZnWlhscUV2aEZHYmtORVN1cEFpWWltNUhhYmg1MFBpUzZNMEVDUF8zOWNobzJsVDltSzVjSUFkUDdfeDBLbFVoZQ?oc=5",
+          "domain": "financialcontent.publisher",
+          "tier": "C"
+        },
+        {
+          "name": "Help Net Security",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQRDd2Mi1zY0RsNkVLVWUwOGNha3A0VEVfQTBrUjNGYnk1aXFzempydUtBbTFVWkswSm40S01Vc0pRRkFVc2pVVnpSNHdWSGJJQTNkdktCN3B0bEpuelczNnpNNVNWUWI5UTdUQjNLQjFYdmtmbkdMOWlJOXBJZ0JINS1vdGRvZw?oc=5",
+          "domain": "helpnetsecurity.com",
+          "tier": "C"
+        },
+        {
+          "name": "OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPN3FEUFpsNW1NNU5GdDlvNVMya0p1cmRkNGlUa3AzaEp1Z29TLXE0RDJ5TXhoVjVmNDZXZ2VrRTZhcHlUMEJQV2RwUWUwdFJaaWhnd0hDeE52NmF5UjFMeE9UeWM3QWloTndEb3k4ZmRQZ1FPT2ZuS250em92TnRubVZFTnNncTJzUXFEMHl4SDROMEJY?oc=5",
+          "domain": "orcarouter.publisher",
+          "tier": "C"
+        },
+        {
+          "name": "SecNews.gr",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNNm5xcVRGZDhNeWxvNERGbk5SNG1PUzlnV3lwVDYxY2d5bkM2TkN2UXBDQW9ZZ3FJS29PZWo0OFN4QWVKTGdxSmdVbTVmVEd6eXlIdERZSWxVc01BZGJDcFVSTzU2Yk5oVHd4RXo2V0swbnBHNzlqWHBJQVIzVi1WXzRtZw?oc=5",
+          "domain": "secnews-gr.publisher",
+          "tier": "C"
+        },
+        {
+          "name": "Security Boulevard",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNMmJUWmpuU25YQTdUR2JvR0owM2ktZXhtbDJPMGhlRThuRC0zS3pSbU1fbnpXaE9hcGc4UFQ2QzVxeWRKNlRwSy1ELVFCQ2FtNnVqYkdmakFRUGh2RmEwMEwycWp6bTYxeDItemtBcGh3bHY5RUtYUlp5dWw4QVVMUXdGUVJCLVFvQk9YTVUzVXFZLXFYRk16U2p0a1dDVXN4Wm0xRVJUQWV3T1ZpT2IySnF5aU9OWHVpSG9GeHFPNTNwS3hvSGFTQUtLMFpVZ2pWNXhMbTE4bXNjbHo0S0RNTGhCYkpWNEZWUk5mTQ?oc=5",
+          "domain": "security-boulevard.publisher",
+          "tier": "C"
+        },
+        {
+          "name": "ShiftDelete.Net",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORjFSWWQyT015eXNvRUtqc0VNNF9YYzZsbkt6dFBxVU5qSkZjcFJhN1VldEJvWmJTTTgtMzVBMFBhU0VzVm8tWC1JbTNENndlY21RYnpKc0xsZS10dTZ6OHhTTkZBdTZRWk9fN2phOTFudWVyajZtQ1BNQWRaM1dTRVhlNl9pOEhybjdMN0w3cklkdjZWOElJRUEtOFZObVBhOXZr?oc=5",
+          "domain": "shiftdelete-net.publisher",
+          "tier": "C"
+        },
+        {
+          "name": "The Defiant",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQUJ0UUlFNm1vZDN1ZC05YnhIUk1HSEljWV83YkFqb1ZCcURQaGFELXNKaFpCWWNLYVI3QUZnMWxlNTZlTVFpYVRZWVdvX0JwRXg3a2tyeUg4TmZkNkJTbEs4RS1rWXJpbFUzdFM5Z20wZjRFd01VRTR5RmJOTGNGaG0zcG9PSjY0MUZB?oc=5",
+          "domain": "the-defiant.publisher",
+          "tier": "C"
+        },
+        {
+          "name": "The Paypers",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVnBKbG5RZ3NqMTFZd2w4Q2huNFdPbHBNLVRjZkEwVU16NDNpbjBjd05YMVlTc1lqQ1lFUE5IaDVwSHJpSm5kc1JteFVLR3o1blZXZFdUbHExdDZPLWNXUmtqQmI3ajZ3Vk1NMEpFNkF6TGMyV0M5YXd3bVZta0ZINHJQV0ZRVlpZcnhRdDdIN1pkTkhOSHNuQl96ZDZGY1BQZlVZSnNPcWNDMm5H?oc=5",
+          "domain": "the-paypers.publisher",
+          "tier": "C"
+        },
+        {
+          "name": "The Hacker News",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTmxLOTRITDRKQzFNUHlPWlBKR2p0S3Y3cnFtNDdmZkJyc3pza01XZlNRQzA1cVl3cF9KZDVzdmFLOS1ORGc1cWVjeG1FMUFINTByNmZyLUhrVS15ZXE0bEVzTWdtTi0tNTVwYUVwYjJ5VGgzaEY5WHNpNkhkR19hQTBYbmY?oc=5",
+          "domain": "thehackernews.com",
+          "tier": "C"
+        },
+        {
+          "name": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPb1E3RFhib1VGNlRkdzMtOGF2SjZpdEd4VUxCWGxMcG5RaC00REQ1UHdsMTE4SkJ5VjFjY1ZoMXRNMDEzemVNZEM0QU9ZVENMSjlaTEdoV3FNYjBiblgzOFdiblpvTXpQSFE2VkdLdW41eGktVHpmVnFsMkJYU1RRbGdEazFLbXdwWjg3NzFxYzhIT3VWb2VjM1dwU1ZCN1JIekE0Yml3SURwdTFyYTlhbEVTTQ?oc=5",
+          "domain": "yahoo-finance.publisher",
+          "tier": "C"
+        }
+      ],
+      "primary_links": [
+        "http://www.zerodayinitiative.com/advisories/ZDI-26-1268/",
+        "http://www.zerodayinitiative.com/advisories/ZDI-26-1277/",
+        "http://www.zerodayinitiative.com/advisories/ZDI-26-1278/",
+        "http://www.zerodayinitiative.com/advisories/ZDI-26-1279/",
+        "http://www.zerodayinitiative.com/advisories/ZDI-26-1280/",
+        "https://fortiguard.fortinet.com/psirt/FG-IR-26-286",
+        "https://nvd.nist.gov/vuln/detail/CVE-2022-26771",
+        "https://nvd.nist.gov/vuln/detail/CVE-2022-32793",
+        "https://nvd.nist.gov/vuln/detail/CVE-2024-3157",
+        "https://nvd.nist.gov/vuln/detail/CVE-2025-29927",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-131524",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-145705",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-146859",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-146888",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-152070",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-152079",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-154269",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-155112",
+        "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-authbypass-h79qD82x?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Secure%20Firewall%20Adaptive%20Security%20Appliance%20and%20Secure%20Firewall%20Threat%20Defense%20Software%20SSL%20VPN%20Vulnerabilities%26vs_k=1",
+        "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-vpn-rce-r4rHZ4QV?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Secure%20Firewall%20Adaptive%20Security%20Appliance%20and%20Secure%20Firewall%20Threat%20Defense%20Software%20VPN%20Web%20Server%20Remote%20Code%20Execution%20Vulnerability%26vs_k=1",
+        "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nov2026-java-rce-eCa6ss9z?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerability%20in%20Oracle%20OpenJDK%20(Java4Shell)%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1",
+        "https://security.paloaltonetworks.com/CVE-2026-0340",
+        "https://security.paloaltonetworks.com/CVE-2026-0343",
+        "https://www.jenkins.io/security/advisory/2026-11-25/",
+        "https://www.jenkins.io/security/advisory/2026-12-09/"
+      ],
+      "published": "2026-11-19T14:00:00+00:00",
+      "trace": [
+        "tier A (+40)",
+        "16 independent outlets (+36)",
+        "primary source anchor (+30)",
+        "verified: primary source artifact",
+        "importance 5/5 from gemini-3.5-flash-lite",
+        "blend 100 = trust 100 / interest 100 / corrob 100"
+      ],
+      "reject_reason": "1 claim(s) not supported by the source text",
+      "held_back": true
+    },
+    {
+      "cluster_key": "de4f8dcfb6f0c076",
+      "title": "Made a video about a new plugin for Datasette, datasette-auth-atproto, which adds the ability to sign in with Bluesky I'm also now publishing these…",
+      "category": "tech_ai",
+      "one_liner": "",
+      "tags": [
+        "windows"
+      ],
+      "summary": "Post Simon Willison simonwillison.net did:plc:kft6lu4trxowqmter2b6vg6z Made a video about a new plugin for Datasette, datasette-auth-atproto, which adds the ability to sign in with Bluesky I'm also now publishing these videos with an illustrated transcript combining the text from the video (thanks, MacWhisper) with frames from the video 2026-12-13T17:03:22.542Z",
+      "key_facts": [],
+      "bottom_line": "",
+      "claims": [],
+      "trust_score": 0,
+      "interest_score": 0,
+      "corroboration": 1,
+      "blend": 0.0,
+      "is_new": false,
+      "summary_source": "extract",
+      "alt_keys": [
+        "de4f8dcfb6f0c076"
+      ],
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "unverified",
+      "sources": [
+        {
+          "name": "Simon Willison",
+          "url": "https://bsky.app/profile/simonwillison.net/post/3n4kvnjxv5k2d",
+          "domain": "bsky.app",
+          "tier": "C"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-12-13T17:03:20.869000+00:00",
+      "trace": [
+        "summary: the article's opening sentences, not model-written and not fact-checked"
+      ],
+      "reject_reason": "published 2026-12-13 — outside lookback window",
+      "held_back": true
+    },
     {
       "cluster_key": "59c9987527c9e023",
       "title": "I used the prompt \"Make the most AI-slop video you possibly can\" against Astra 6.3 Ultra in a fresh session in ChatGPT iOS \"Work\" mode and got this…",
@@ -242,6 +710,47 @@
       "held_back": true
     },
     {
+      "cluster_key": "4f6e0bfe3098997f",
+      "title": "Today's video covers \"shot-scraper video\" - my CLI tool for creating video demos of web applications based on a storyboard.yml file, a format…",
+      "category": "tech_ai",
+      "one_liner": "",
+      "tags": [
+        "tool",
+        "windows"
+      ],
+      "summary": "Post Simon Willison simonwillison.net did:plc:kft6lu4trxowqmter2b6vg6z Today's video covers \"shot-scraper video\" - my CLI tool for creating video demos of web applications based on a storyboard.yml file, a format designed to be easy for agents to write so they can create demos of their work 2026-12-14T00:51:06.947Z",
+      "key_facts": [],
+      "bottom_line": "",
+      "claims": [],
+      "trust_score": 0,
+      "interest_score": 0,
+      "corroboration": 1,
+      "blend": 0.0,
+      "is_new": false,
+      "summary_source": "extract",
+      "alt_keys": [
+        "4f6e0bfe3098997f"
+      ],
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "unverified",
+      "sources": [
+        {
+          "name": "Simon Willison",
+          "url": "https://bsky.app/profile/simonwillison.net/post/3n4lprwibis2c",
+          "domain": "bsky.app",
+          "tier": "C"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-12-14T00:51:05.495000+00:00",
+      "trace": [
+        "summary: the article's opening sentences, not model-written and not fact-checked"
+      ],
+      "reject_reason": "published 2026-12-14 — outside lookback window",
+      "held_back": true
+    },
+    {
       "cluster_key": "8873a386352407b9",
       "title": "Six Payloads, No Outside Server: How CI Secrets, Likely Including a Release-Signing Key, Left Fivetran's Terraform Provider Through GitHub",
       "category": "cyber_tools",
@@ -290,97 +799,6 @@
       "held_back": true
     },
     {
-      "cluster_key": "151b4374c1e6ff2d",
-      "title": "hejingzhouai/geminidock — GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor…",
-      "category": "tech_ai",
-      "one_liner": "",
-      "tags": [
-        "agents",
-        "hardware",
-        "linux",
-        "llm",
-        "opensource",
-        "release",
-        "tool",
-        "windows"
-      ],
-      "summary": "编译原生 Swift 助手（零警告） swiftc -O -framework Cocoa -framework ApplicationServices ax_helper.swift -o gemini-ax-helper 2. 在系统自带 Python 3.9+ 运行全量 104 项单元测试 /usr/bin/python3 -m unittest test_colab_mcp_bridge.py test_mcp_server.py test_gemini_app_run.py 3. 检查 Shell 语法与安装脚本 dry-run for s in install.sh setup-mcp.sh setup-colab.sh uninstall.sh scripts/setup-agent.sh scripts/doctor.sh; do bash -n \"$s\"; done bash install.sh --dry-run && bash setup-colab.sh --dry-run 4.",
-      "key_facts": [],
-      "bottom_line": "",
-      "claims": [],
-      "trust_score": 0,
-      "interest_score": 0,
-      "corroboration": 1,
-      "blend": 0.0,
-      "is_new": false,
-      "summary_source": "extract",
-      "alt_keys": [
-        "151b4374c1e6ff2d"
-      ],
-      "critical_signal": "",
-      "priority": "minor",
-      "verdict": "unverified",
-      "sources": [
-        {
-          "name": "GitHub (new)",
-          "url": "https://github.com/hejingzhouai/geminidock",
-          "domain": "github.com",
-          "tier": "C"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-12T03:51:51+00:00",
-      "trace": [
-        "summary: the article's opening sentences, not model-written and not fact-checked"
-      ],
-      "reject_reason": "published 2026-12-12 — outside lookback window",
-      "held_back": true
-    },
-    {
-      "cluster_key": "bb8725e5e0744004",
-      "title": "Joker-x-dev/DeftHand — An all-purpose phone agent: describe what you want and it operates your phone, or automate repeat work with…",
-      "category": "tech_ai",
-      "one_liner": "",
-      "tags": [
-        "agents",
-        "ai",
-        "android",
-        "llm",
-        "opensource"
-      ],
-      "summary": "Your all-purpose phone agent: understands goals, operates your phone, and turns repeated work into rules and macros. English · 简体中文 - A capable phone agent: describe a goal and it breaks it into steps, calls tools, and reads the screen to confirm the result. The app being operated appears in a small window, the dynamic island shows progress, and the task can be paused and resumed. Rule automation: build conditions and actions yourself; matching rules run, non-matching ones stay idle, and rules can run in the background. Rules are grouped by app and can be edited visually or installed from the market.",
-      "key_facts": [],
-      "bottom_line": "",
-      "claims": [],
-      "trust_score": 0,
-      "interest_score": 0,
-      "corroboration": 1,
-      "blend": 0.0,
-      "is_new": false,
-      "summary_source": "extract",
-      "alt_keys": [
-        "bb8725e5e0744004"
-      ],
-      "critical_signal": "",
-      "priority": "minor",
-      "verdict": "unverified",
-      "sources": [
-        {
-          "name": "GitHub (new)",
-          "url": "https://github.com/Joker-x-dev/DeftHand",
-          "domain": "github.com",
-          "tier": "C"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-12T03:41:07+00:00",
-      "trace": [
-        "summary: the article's opening sentences, not model-written and not fact-checked"
-      ],
-      "reject_reason": "published 2026-12-12 — outside lookback window",
-      "held_back": true
-    },
-    {
       "cluster_key": "13744f20df40827c",
       "title": "ZDI-26-1273: Dassault Systèmes eDrawings EPRT File Parsing Improper Validation of Array Index Remote Code Execution Vulnerability",
       "category": "cyber_attacks",
@@ -396,16 +814,19 @@
       "key_facts": [],
       "bottom_line": "",
       "claims": [],
-      "trust_score": 70,
+      "trust_score": 94,
       "interest_score": 100,
-      "corroboration": 1,
-      "blend": 70.0,
-      "is_new": true,
+      "corroboration": 3,
+      "blend": 91.0,
+      "is_new": false,
       "summary_source": "model",
       "alt_keys": [
         "13744f20df40827c",
         "24cf5d4771cba0c7",
         "3170339764fc76dc",
+        "6b4d004cf2b29539",
+        "88636682a1e6bd7a",
+        "abc6c2fe5d52cfc4",
         "ebe6e119ce71f0d6"
       ],
       "critical_signal": "",
@@ -435,6 +856,24 @@
           "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1272/",
           "domain": "zerodayinitiative.com",
           "tier": "A"
+        },
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
+          "domain": "thehackernews.com",
+          "tier": "B"
+        },
+        {
+          "name": "CyberSecurityNews",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9WVFlCQl9NTXRnaWFtVjZZR0I0SXp1THhRdDFmUnFNODB1SmZRSHM1cUN3YUYxdW5rM2I2Y0pVZDdoMUszX0oybDlBcTRmSVBlMTdSSkxiRmRJNzlRemFiQXpadzdBb3ZtM0cwb2hMTTBkRE9BLUNXN0V30gF_QVVfeXFMT00zVDdaYVozdXo5dEs3aXF4TUpkV1plSkZJSUNMVU5OQ2ZNYXBYOVVsQ2ZoRENwN0stUGNtMEtaQ3lKUjlNNnlENDBiSzNGUHI3djdOd3lnSjgwelNiZ0tLM1VrZ2tnY0dqX09ENUhGUnRZM1VmbmZyazVhMVZoNA?oc=5",
+          "domain": "cybersecuritynews.publisher",
+          "tier": "C"
+        },
+        {
+          "name": "CyberSecurityNews",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB0QXgzSDMtTFJrS0Jwa1hUSEotSktOSDRodjBDMmlYM2pkYURtQ0NlamZ3SzVlZVg2YzVrcUcySC1yTF9iVjl4MlJnSkVlQnZvQUNBcTRhaHhUYWowUFpEbdIBZkFVX3lxTE5PU1pGVHE0XzdteGVlRDNwS2tlWGZJdjJyT3ZYeG1OZHExUGlpNEJtblpFdWRDSkpfNjlMSDJ1U2ZuZ0ZBdVlpX3FpQjlDTjg3YmNUcG82cEFBZ0JwRlBVeVhDRUMtQQ?oc=5",
+          "domain": "cybersecuritynews.publisher",
+          "tier": "C"
         }
       ],
       "primary_links": [
@@ -446,53 +885,13 @@
       "published": "2026-12-17T06:00:00+00:00",
       "trace": [
         "tier A (+40)",
+        "3 independent outlets (+24)",
         "primary source anchor (+30)",
         "verified: primary source artifact",
-        "importance 5/5 from gemini-3.5-flash-lite",
-        "blend 70 = trust 70 / interest 100 / corrob 25",
-        "demoted: critical capped at 5"
+        "importance 5/5 from cache",
+        "blend 91 = trust 94 / interest 100 / corrob 75"
       ],
       "reject_reason": "1 claim(s) not supported by the source text",
-      "held_back": true
-    },
-    {
-      "cluster_key": "5a2875a6e06f0431",
-      "title": "I did some early testing and GPT-6.3 Astra is a big improvement in steerability over GPT-6.2 & is far more pleasant to work with.",
-      "category": "tech_ai",
-      "one_liner": "",
-      "tags": [
-        "llm"
-      ],
-      "summary": "Post Ethan Mollick emollick.bsky.social did:plc:flxq4uyjfotciovpw3x3fxnu I did some early testing and GPT-6.3 Astra is a big improvement in steerability over GPT-6.2 & is far more pleasant to work with. For a fun example, here it made a procedurally generated evolving fantasy city with an economy, individuals, quests, relationships & more. mossmere.netlify.app 2026-12-11T19:36:37.346Z",
-      "key_facts": [],
-      "bottom_line": "",
-      "claims": [],
-      "trust_score": 0,
-      "interest_score": 0,
-      "corroboration": 1,
-      "blend": 0.0,
-      "is_new": false,
-      "summary_source": "extract",
-      "alt_keys": [
-        "5a2875a6e06f0431"
-      ],
-      "critical_signal": "",
-      "priority": "minor",
-      "verdict": "unverified",
-      "sources": [
-        {
-          "name": "Ethan Mollick",
-          "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4g5bqqvvs2n",
-          "domain": "bsky.app",
-          "tier": "C"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-11T19:36:36.571000+00:00",
-      "trace": [
-        "summary: the article's opening sentences, not model-written and not fact-checked"
-      ],
-      "reject_reason": "published 2026-12-11 — outside lookback window",
       "held_back": true
     },
     {
@@ -539,10 +938,57 @@
       "trace": [
         "tier C (+10)",
         "single tier-C source — treat with caution",
-        "importance 3/5 from gemini-3.1-flash-lite",
+        "importance 3/5 from cache",
         "blend 32 = trust 10 / interest 50 / corrob 25"
       ],
       "reject_reason": "1 claim(s) not supported by the source text",
+      "held_back": true
+    },
+    {
+      "cluster_key": "989871892266db67",
+      "title": "zeeekh35k/ai-trading-agent — AI trading agent for US stocks: a stock scanner, stock picker and prediction engine in one CLI.",
+      "category": "tech_ai",
+      "one_liner": "",
+      "tags": [
+        "agents",
+        "ai",
+        "dfir",
+        "llm",
+        "markets",
+        "opensource",
+        "release",
+        "tool"
+      ],
+      "summary": "English | Website | Quick start | Commands | MCP | Screenshot AI trading agent for US stocks. One CLI that screens, scans, picks and backtests — a stock scanner and a stock picker on top of a risk-aware trading engine, with an MCP server so Claude Code, Cursor and Codex can drive it. pip install ai-trading-agent ait screen --universe megacap --preset momentum -n 10 Real output, 2026-12-13, yfinance data. Every row carries its factor score and the filters that let it through are printed above the table. Five factor presets, all cross-sectional z-scores clipped at ±3: Filters are explicit, not hidden: minimum 30-day dollar volume (default $5M), minimum price ($3), maximum annualised volatilit…",
+      "key_facts": [],
+      "bottom_line": "",
+      "claims": [],
+      "trust_score": 0,
+      "interest_score": 0,
+      "corroboration": 1,
+      "blend": 0.0,
+      "is_new": false,
+      "summary_source": "extract",
+      "alt_keys": [
+        "989871892266db67"
+      ],
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "unverified",
+      "sources": [
+        {
+          "name": "GitHub (new)",
+          "url": "https://github.com/zeeekh35k/ai-trading-agent",
+          "domain": "github.com",
+          "tier": "C"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-12-13T11:11:21+00:00",
+      "trace": [
+        "summary: the article's opening sentences, not model-written and not fact-checked"
+      ],
+      "reject_reason": "published 2026-12-13 — outside lookback window",
       "held_back": true
     },
     {
@@ -599,12 +1045,12 @@
       "held_back": true
     },
     {
-      "cluster_key": "16160e10e1fc94ad",
-      "title": "Accenture Q1 results impact on shares: 7% jump in pre-market as IT giant delivers better-than-expected Q1FY27 results",
+      "cluster_key": "c544df3a5bae9cce",
+      "title": "NSE vs BSE: Which exchange stock to buy after sharp rally, brokerage upgrades and fee changes? Experts decode, target",
       "category": "markets",
       "one_liner": "",
       "tags": [
-        "ai",
+        "india",
         "markets"
       ],
       "summary": "",
@@ -618,7 +1064,7 @@
       "is_new": true,
       "summary_source": "model",
       "alt_keys": [
-        "16160e10e1fc94ad"
+        "c544df3a5bae9cce"
       ],
       "critical_signal": "",
       "priority": "minor",
@@ -626,17 +1072,17 @@
       "sources": [
         {
           "name": "Livemint Markets",
-          "url": "https://www.livemint.com/market/stock-market-news/accenture-q1-results-impact-on-shares-7-jump-in-pre-market-as-it-giant-delivers-better-than-expected-q1fy27-results-11797510218997.html",
+          "url": "https://www.livemint.com/market/stock-market-news/nse-vs-bse-which-exchange-stock-to-buy-after-sharp-rally-brokerage-upgrades-and-fee-changes-experts-decode-target-11797580673602.html",
           "domain": "livemint.com",
           "tier": "B"
         }
       ],
       "primary_links": [],
-      "published": "2026-12-17T12:28:32+00:00",
+      "published": "2026-12-18T08:52:28+00:00",
       "trace": [
         "tier B (+25)",
         "single outlet, established publication (tier B)",
-        "importance 4/5 from gemini-3.1-flash-lite",
+        "importance 4/5 from gemini-3.5-flash-lite",
         "blend 48 = trust 25 / interest 75 / corrob 25"
       ],
       "reject_reason": "1 claim(s) not supported by the source text",
@@ -663,7 +1109,7 @@
       "interest_score": 50,
       "corroboration": 1,
       "blend": 32.5,
-      "is_new": false,
+      "is_new": true,
       "summary_source": "model",
       "alt_keys": [
         "df489c10521cd2bd"
@@ -680,7 +1126,7 @@
         }
       ],
       "primary_links": [],
-      "published": "2026-12-18T02:10:25+00:00",
+      "published": "2026-12-19T01:32:47+00:00",
       "trace": [
         "tier C (+10)",
         "single tier-C source — treat with caution",
@@ -688,6 +1134,47 @@
         "blend 32 = trust 10 / interest 50 / corrob 25"
       ],
       "reject_reason": "1 claim(s) not supported by the source text",
+      "held_back": true
+    },
+    {
+      "cluster_key": "28e5a38e86b9aaa2",
+      "title": "There are many founders selling AI products to industry but fewer using AI to transform industries themselves.",
+      "category": "tech_ai",
+      "one_liner": "",
+      "tags": [
+        "ai",
+        "llm"
+      ],
+      "summary": "Post Ethan Mollick emollick.bsky.social did:plc:flxq4uyjfotciovpw3x3fxnu There are many founders selling AI products to industry but fewer using AI to transform industries themselves. I had GPT-6.3 Astra go through 1,012 NAICS industries & imagine ways they could be transformed with AI. Not all the ideas are great, but they can inspire yours industrial-atlas.netlify.app 2026-12-13T21:07:12.743Z",
+      "key_facts": [],
+      "bottom_line": "",
+      "claims": [],
+      "trust_score": 0,
+      "interest_score": 0,
+      "corroboration": 1,
+      "blend": 0.0,
+      "is_new": false,
+      "summary_source": "extract",
+      "alt_keys": [
+        "28e5a38e86b9aaa2"
+      ],
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "unverified",
+      "sources": [
+        {
+          "name": "Ethan Mollick",
+          "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4ldbktsec2f",
+          "domain": "bsky.app",
+          "tier": "C"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-12-13T21:07:11.516000+00:00",
+      "trace": [
+        "summary: the article's opening sentences, not model-written and not fact-checked"
+      ],
+      "reject_reason": "published 2026-12-13 — outside lookback window",
       "held_back": true
     },
     {
@@ -759,7 +1246,6 @@
       "alt_keys": [
         "2717e96de3d31075",
         "5e0f8a697aa5a8a6",
-        "6b4d004cf2b29539",
         "93f565e3df5de0e2",
         "ad86794f8f2eb391",
         "bcf1a0a3191ba5ef"
@@ -793,12 +1279,6 @@
           "tier": "C"
         },
         {
-          "name": "CyberSecurityNews",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB0QXgzSDMtTFJrS0Jwa1hUSEotSktOSDRodjBDMmlYM2pkYURtQ0NlamZ3SzVlZVg2YzVrcUcySC1yTF9iVjl4MlJnSkVlQnZvQUNBcTRhaHhUYWowUFpEbdIBZkFVX3lxTE5PU1pGVHE0XzdteGVlRDNwS2tlWGZJdjJyT3ZYeG1OZHExUGlpNEJtblpFdWRDSkpfNjlMSDJ1U2ZuZ0ZBdVlpX3FpQjlDTjg3YmNUcG82cEFBZ0JwRlBVeVhDRUMtQQ?oc=5",
-          "domain": "cybersecuritynews.publisher",
-          "tier": "C"
-        },
-        {
           "name": "OX Security",
           "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOHgySU9Qckk4QVBHdS1Xb2dBX2RpSzZicVlKb3hLQjNnUnNMYWtSVFY3X0laRVZTT2NhdlVNUW9ZVkNKV3pkWnYtbTNfQW1TbzFQeDVCRXZvdXZBcTBzeEV0ZXdEZ0VNb2hBLXFHLTJNRnhCR3EzODY3eDEteV9nQ2pUQjM1aVZtdDE3R0RjTmI3dDJOOVJ5QS1Oa0oxQnRrWnl6TG1WdkRyR3RLM1licG5TY0pXaUU?oc=5",
           "domain": "ox-security.publisher",
@@ -819,16 +1299,16 @@
       "held_back": true
     },
     {
-      "cluster_key": "670946a1723bbb6b",
-      "title": "The Resource That Is Not on the List: Human Attention in an Operating System Layer for Agentic AI",
+      "cluster_key": "bfd838c0090fc62e",
+      "title": "Are the Judges Really Listening? Causal Acoustic Grounding for Reliable Long-Audio Evaluation",
       "category": "tech_ai",
       "one_liner": "",
       "tags": [
-        "agents",
         "ai",
         "llm",
-        "opensource",
-        "research"
+        "research",
+        "tool",
+        "vulnerability"
       ],
       "summary": "",
       "key_facts": [],
@@ -841,7 +1321,7 @@
       "is_new": true,
       "summary_source": "model",
       "alt_keys": [
-        "670946a1723bbb6b"
+        "bfd838c0090fc62e"
       ],
       "critical_signal": "",
       "priority": "minor",
@@ -849,15 +1329,15 @@
       "sources": [
         {
           "name": "arXiv cs.AI",
-          "url": "https://arxiv.org/abs/2612.26007",
+          "url": "https://arxiv.org/abs/2612.28509",
           "domain": "arxiv.org",
           "tier": "A"
         }
       ],
       "primary_links": [
-        "https://arxiv.org/abs/2612.26007"
+        "https://arxiv.org/abs/2612.28509"
       ],
-      "published": "2026-12-17T05:00:00+00:00",
+      "published": "2026-12-18T05:00:00+00:00",
       "trace": [
         "tier A (+40)",
         "primary source anchor (+30)",
@@ -869,107 +1349,176 @@
       "held_back": true
     },
     {
-      "cluster_key": "115aa9628b8de00d",
-      "title": "'His death is still in my mind' - survivors recount horror of Nigeria communal attacks",
-      "category": "india_world",
+      "cluster_key": "fd148a2597df5364",
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling: simonwillison.net/2026/Dec/13/...",
+      "category": "tech_ai",
       "one_liner": "",
       "tags": [
-        "political"
+        "llm",
+        "windows"
       ],
-      "summary": "",
+      "summary": "Post Simon Willison simonwillison.net did:plc:kft6lu4trxowqmter2b6vg6z GPT-6.3 Astra is a beast at video creation and 3D modeling: 2026-12-13T22:18:19.153Z",
       "key_facts": [],
       "bottom_line": "",
       "claims": [],
-      "trust_score": 40,
-      "interest_score": 75,
+      "trust_score": 0,
+      "interest_score": 0,
       "corroboration": 1,
-      "blend": 51.2,
-      "is_new": true,
-      "summary_source": "model",
+      "blend": 0.0,
+      "is_new": false,
+      "summary_source": "extract",
       "alt_keys": [
-        "115aa9628b8de00d"
+        "fd148a2597df5364"
       ],
       "critical_signal": "",
       "priority": "minor",
       "verdict": "unverified",
       "sources": [
         {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c65y1nn50jdgo?at_medium=RSS&at_campaign=rss",
-          "domain": "bbc.co.uk",
-          "tier": "A"
+          "name": "Simon Willison",
+          "url": "https://bsky.app/profile/simonwillison.net/post/3n4lhao6ikk2z",
+          "domain": "bsky.app",
+          "tier": "C"
         }
       ],
       "primary_links": [],
-      "published": "2026-12-18T00:17:57+00:00",
+      "published": "2026-12-13T22:18:16.426000+00:00",
+      "trace": [
+        "summary: the article's opening sentences, not model-written and not fact-checked"
+      ],
+      "reject_reason": "published 2026-12-13 — outside lookback window",
+      "held_back": true
+    },
+    {
+      "cluster_key": "ff7ab5c0062001e1",
+      "title": "Losing Track of Sources: Measuring and Preventing Revocation Errors in Agent Memory Systems",
+      "category": "tech_ai",
+      "one_liner": "",
+      "tags": [
+        "agents",
+        "ai",
+        "llm",
+        "opensource",
+        "privacy",
+        "research",
+        "tool"
+      ],
+      "summary": "",
+      "key_facts": [],
+      "bottom_line": "",
+      "claims": [],
+      "trust_score": 70,
+      "interest_score": 50,
+      "corroboration": 1,
+      "blend": 47.5,
+      "is_new": true,
+      "summary_source": "model",
+      "alt_keys": [
+        "ff7ab5c0062001e1"
+      ],
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "unverified",
+      "sources": [
+        {
+          "name": "arXiv cs.AI",
+          "url": "https://arxiv.org/abs/2612.28144",
+          "domain": "arxiv.org",
+          "tier": "A"
+        }
+      ],
+      "primary_links": [
+        "https://arxiv.org/abs/2612.28144"
+      ],
+      "published": "2026-12-18T05:00:00+00:00",
       "trace": [
         "tier A (+40)",
-        "single outlet, established publication (tier A)",
-        "importance 4/5 from gemini-3.5-flash-lite",
-        "blend 51 = trust 40 / interest 75 / corrob 25"
+        "primary source anchor (+30)",
+        "verified: primary source artifact",
+        "importance 3/5 from gemini-3.5-flash-lite",
+        "blend 48 = trust 70 / interest 50 / corrob 25"
       ],
       "reject_reason": "1 claim(s) not supported by the source text",
       "held_back": true
     },
     {
-      "cluster_key": "6d181fbae6884077",
-      "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
+      "cluster_key": "0ababcd0dd4774eb",
+      "title": "Polish energy giants report cyberattacks, warn of service disruptions, possible data theft",
       "category": "cyber_attacks",
       "one_liner": "",
       "tags": [
         "cloud",
-        "identity",
         "incident",
-        "opensource",
-        "research",
-        "supply-chain",
-        "vulnerability"
+        "malware",
+        "network",
+        "political",
+        "ransomware"
       ],
       "summary": "",
       "key_facts": [],
       "bottom_line": "",
       "claims": [],
-      "trust_score": 25,
+      "trust_score": 61,
       "interest_score": 100,
-      "corroboration": 1,
-      "blend": 58.8,
-      "is_new": false,
+      "corroboration": 4,
+      "blend": 90.2,
+      "is_new": true,
       "summary_source": "model",
       "alt_keys": [
-        "6d181fbae6884077"
+        "0ababcd0dd4774eb",
+        "7fd24f8855e83126",
+        "cd999295a3b50938",
+        "eed3608aa9eab1c6"
       ],
       "critical_signal": "",
       "priority": "minor",
       "verdict": "unverified",
       "sources": [
         {
-          "name": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
-          "domain": "thehackernews.com",
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
+          "domain": "bleepingcomputer.com",
           "tier": "B"
+        },
+        {
+          "name": "DarkReading",
+          "url": "https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption",
+          "domain": "darkreading.com",
+          "tier": "B"
+        },
+        {
+          "name": "The Record",
+          "url": "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions",
+          "domain": "therecord.media",
+          "tier": "B"
+        },
+        {
+          "name": "The Record from Recorded Future News",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1jOEp5Tkk3ZWNOeHNRZ29GSkhVamRwUUlWdWpmbWh2TGRVNC1oNElfMDhNclR2NUJJRW1tbkcxY2pWMl9samdBazA0eUR5UHNlTmZQVkFvOHJFRlhoYTFocVVSbUFkVmVPR01zSVNKOWt5N09YVWJlUF8zZw?oc=5",
+          "domain": "the-record-from-recorded-future-news.publisher",
+          "tier": "C"
         }
       ],
       "primary_links": [],
-      "published": "2026-12-16T16:56:17+00:00",
+      "published": "2026-12-18T15:21:00+00:00",
       "trace": [
         "tier B (+25)",
-        "single outlet, established publication (tier B)",
-        "summary: the article's opening sentences, not model-written and not fact-checked",
+        "4 independent outlets (+36)",
+        "verified: 4 independent outlets",
         "importance 5/5 from gemini-3.5-flash-lite",
-        "blend 59 = trust 25 / interest 100 / corrob 25",
+        "blend 90 = trust 61 / interest 100 / corrob 100",
         "demoted: critical capped at 5"
       ],
       "reject_reason": "1 claim(s) not supported by the source text",
       "held_back": true
     },
     {
-      "cluster_key": "0f6b0f3939436dcd",
-      "title": "Not possible to complete GBA polls by February 15, Karnataka SEC tells Supreme Court",
+      "cluster_key": "1456acc5b3f956c3",
+      "title": "‘You talk, I listen’: Jobs, land and drugs on agenda for Rahul Gandhi’s Goa youth outreach",
       "category": "india_world",
       "one_liner": "",
       "tags": [
         "india",
-        "policy",
         "political"
       ],
       "summary": "",
@@ -983,26 +1532,75 @@
       "is_new": true,
       "summary_source": "model",
       "alt_keys": [
-        "0f6b0f3939436dcd"
+        "1456acc5b3f956c3"
       ],
       "critical_signal": "",
       "priority": "minor",
       "verdict": "unverified",
       "sources": [
         {
-          "name": "The Hindu National",
-          "url": "https://www.thehindu.com/news/national/not-possible-to-complete-gba-polls-by-february-15-karnataka-sec-tells-supreme-court/article71827627.ece",
-          "domain": "thehindu.com",
+          "name": "Indian Express",
+          "url": "https://indianexpress.com/article/india/rahul-gandhi-goa-liberation-day-chhatron-ki-goonj-mapusa-2027-assembly-polls-11011953/",
+          "domain": "indianexpress.com",
           "tier": "B"
         }
       ],
       "primary_links": [],
-      "published": "2026-12-17T17:28:58+00:00",
+      "published": "2026-12-18T16:16:49+00:00",
       "trace": [
         "tier B (+25)",
         "single outlet, established publication (tier B)",
-        "importance 2/5 from gemini-3.5-flash-lite",
+        "importance 2/5 from gemini-3.1-flash-lite",
         "blend 25 = trust 25 / interest 25 / corrob 25"
+      ],
+      "reject_reason": "1 claim(s) not supported by the source text",
+      "held_back": true
+    },
+    {
+      "cluster_key": "4d7193e5f164172f",
+      "title": "Chemically Grounded Agentic Molecular Structure Elucidation from Experimental NMR Data",
+      "category": "tech_ai",
+      "one_liner": "",
+      "tags": [
+        "agents",
+        "ai",
+        "llm",
+        "research"
+      ],
+      "summary": "",
+      "key_facts": [],
+      "bottom_line": "",
+      "claims": [],
+      "trust_score": 70,
+      "interest_score": 50,
+      "corroboration": 1,
+      "blend": 47.5,
+      "is_new": true,
+      "summary_source": "model",
+      "alt_keys": [
+        "4d7193e5f164172f"
+      ],
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "unverified",
+      "sources": [
+        {
+          "name": "arXiv cs.AI",
+          "url": "https://arxiv.org/abs/2612.28288",
+          "domain": "arxiv.org",
+          "tier": "A"
+        }
+      ],
+      "primary_links": [
+        "https://arxiv.org/abs/2612.28288"
+      ],
+      "published": "2026-12-18T05:00:00+00:00",
+      "trace": [
+        "tier A (+40)",
+        "primary source anchor (+30)",
+        "verified: primary source artifact",
+        "importance 3/5 from gemini-3.5-flash-lite",
+        "blend 48 = trust 70 / interest 50 / corrob 25"
       ],
       "reject_reason": "1 claim(s) not supported by the source text",
       "held_back": true
@@ -1049,17 +1647,14 @@
       "held_back": true
     },
     {
-      "cluster_key": "1f88cf63a0810cd5",
-      "title": "BlinkAgent: Rethinking On-Device VLM Inference for Low-Latency Mobile GUI Agents",
+      "cluster_key": "4b57191f8004b846",
+      "title": "SmartInvest: Multi-view Enterprise Ranking and LLM-Assisted Investment Analysis",
       "category": "tech_ai",
       "one_liner": "",
       "tags": [
         "agents",
         "ai",
-        "android",
-        "hardware",
         "llm",
-        "privacy",
         "research",
         "tool"
       ],
@@ -1068,13 +1663,13 @@
       "bottom_line": "",
       "claims": [],
       "trust_score": 70,
-      "interest_score": 75,
+      "interest_score": 50,
       "corroboration": 1,
-      "blend": 58.8,
+      "blend": 47.5,
       "is_new": true,
       "summary_source": "model",
       "alt_keys": [
-        "1f88cf63a0810cd5"
+        "4b57191f8004b846"
       ],
       "critical_signal": "",
       "priority": "minor",
@@ -1082,22 +1677,66 @@
       "sources": [
         {
           "name": "arXiv cs.AI",
-          "url": "https://arxiv.org/abs/2612.26032",
+          "url": "https://arxiv.org/abs/2612.28321",
           "domain": "arxiv.org",
           "tier": "A"
         }
       ],
       "primary_links": [
-        "https://arxiv.org/abs/2612.26032"
+        "https://arxiv.org/abs/2612.28321"
       ],
-      "published": "2026-12-17T05:00:00+00:00",
+      "published": "2026-12-18T05:00:00+00:00",
       "trace": [
         "tier A (+40)",
         "primary source anchor (+30)",
         "verified: primary source artifact",
+        "importance 3/5 from gemini-3.5-flash-lite",
+        "blend 48 = trust 70 / interest 50 / corrob 25"
+      ],
+      "reject_reason": "1 claim(s) not supported by the source text",
+      "held_back": true
+    },
+    {
+      "cluster_key": "dc67b1fdf6cc87ad",
+      "title": "Kotak Mahindra Bank gets RBI nod to acquire up to 9.99% stake in IndusInd Bank",
+      "category": "markets",
+      "one_liner": "",
+      "tags": [
+        "india",
+        "markets",
+        "policy"
+      ],
+      "summary": "",
+      "key_facts": [],
+      "bottom_line": "",
+      "claims": [],
+      "trust_score": 25,
+      "interest_score": 75,
+      "corroboration": 1,
+      "blend": 47.5,
+      "is_new": true,
+      "summary_source": "model",
+      "alt_keys": [
+        "dc67b1fdf6cc87ad"
+      ],
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "unverified",
+      "sources": [
+        {
+          "name": "Livemint Markets",
+          "url": "https://www.livemint.com/market/stock-market-news/kotak-mahindra-bank-gets-rbi-nod-to-acquire-up-to-9-99-stake-in-indusind-bank-11797615635298.html",
+          "domain": "livemint.com",
+          "tier": "B"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-12-18T17:47:33+00:00",
+      "trace": [
+        "tier B (+25)",
+        "single outlet, established publication (tier B)",
         "importance 4/5 from gemini-3.5-flash-lite",
-        "blend 59 = trust 70 / interest 75 / corrob 25",
-        "demoted: critical capped at 5"
+        "blend 48 = trust 25 / interest 75 / corrob 25"
       ],
       "reject_reason": "1 claim(s) not supported by the source text",
       "held_back": true
@@ -1143,172 +1782,236 @@
       "held_back": true
     },
     {
-      "cluster_key": "066db025fc003be3",
-      "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
-      "category": "india_world",
+      "cluster_key": "6bce76f2428a65a8",
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "category": "tech_ai",
       "one_liner": "",
       "tags": [
-        "policy",
-        "political",
-        "privacy",
-        "release"
+        "agents",
+        "ai",
+        "blueteam",
+        "hardware",
+        "llm",
+        "release",
+        "tool",
+        "vulnerability"
       ],
       "summary": "",
       "key_facts": [],
       "bottom_line": "",
       "claims": [],
-      "trust_score": 52,
+      "trust_score": 70,
       "interest_score": 75,
-      "corroboration": 2,
-      "blend": 61.8,
+      "corroboration": 1,
+      "blend": 58.8,
       "is_new": true,
       "summary_source": "model",
       "alt_keys": [
-        "066db025fc003be3",
-        "3326bdc8cbe0f064",
-        "3cf5e55eacb16302",
-        "c5178f25bad23b08"
+        "6bce76f2428a65a8"
       ],
       "critical_signal": "",
       "priority": "minor",
       "verdict": "unverified",
       "sources": [
         {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
-          "domain": "bbc.co.uk",
+          "name": "Google AI Blog",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+          "domain": "blog.google",
           "tier": "A"
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/republicans-defy-trump-and-override-veto-to-release-epstein-files?traffic_source=rss",
-          "domain": "aljazeera.com",
-          "tier": "B"
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/17/congress-overrides-trumps-epstein-files-veto-what-happens-next?traffic_source=rss",
-          "domain": "aljazeera.com",
-          "tier": "B"
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-clip-trump-reacts-congress-overrides-epstein-files-veto?traffic_source=rss",
-          "domain": "aljazeera.com",
-          "tier": "B"
         }
       ],
-      "primary_links": [],
-      "published": "2026-12-17T20:26:51+00:00",
+      "primary_links": [
+        "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/"
+      ],
+      "published": "2026-12-18T16:00:00+00:00",
       "trace": [
         "tier A (+40)",
-        "2 independent outlets (+12)",
-        "corroborated by 2 independent outlets",
-        "importance 4/5 from gemini-3.1-flash-lite",
-        "blend 62 = trust 52 / interest 75 / corrob 50",
+        "primary source anchor (+30)",
+        "verified: primary source artifact",
+        "importance 4/5 from gemini-3.5-flash-lite",
+        "blend 59 = trust 70 / interest 75 / corrob 25",
         "demoted: critical capped at 5"
       ],
       "reject_reason": "1 claim(s) not supported by the source text",
       "held_back": true
     },
     {
-      "cluster_key": "4de4ae20eff91cdc",
-      "title": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
-      "category": "india_world",
+      "cluster_key": "243840b6aa2c695d",
+      "title": "Adding custom CodeQL queries to Code Scanning",
+      "category": "cyber_tools",
       "one_liner": "",
       "tags": [
-        "political"
+        "appsec",
+        "howto",
+        "opensource",
+        "release",
+        "research",
+        "supply-chain",
+        "tool",
+        "vulnerability"
       ],
       "summary": "",
       "key_facts": [],
       "bottom_line": "",
       "claims": [],
-      "trust_score": 40,
+      "trust_score": 52,
+      "interest_score": 25,
+      "corroboration": 2,
+      "blend": 39.2,
+      "is_new": true,
+      "summary_source": "model",
+      "alt_keys": [
+        "243840b6aa2c695d",
+        "34833fee7d578521",
+        "73873f474fc528a2"
+      ],
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "unverified",
+      "sources": [
+        {
+          "name": "GitHub Security Lab",
+          "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
+          "domain": "blog.github.com",
+          "tier": "A"
+        },
+        {
+          "name": "news.lavx.hu",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdDEtd05tdkVlbTN1MVl5TkhvdGFKOFFjY1RDNGZYS2xzcVJMbU13S0ljODJUQjk5SnZHZHN4SWNuRUJkWnBmbko5eHdMai02ZUlyWUVzQ3hpczdOaXpIUmZiYjROak1admxia2VkRV9SMHphbkh1b1BWc1lfS25RNENPdmphSjY0ckhhbFZCRnBEdjlrb25RRDY3MmNxXzhrekE?oc=5",
+          "domain": "news-lavx-hu.publisher",
+          "tier": "C"
+        },
+        {
+          "name": "The GitHub Blog",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOTzhNZmVOMjE2NU56ZkhZQ3RXVHhqU3VyNzFaUUlIUWhHTHhlX01GQ204LWZreEE1U1UtYVlvUjczLW9rLTJaZElqVXFkV0hsYVoxQnlISDExUENHZXBfQmxtTWtrWmt4OTdqdVhxdkRMa05FaHp3U1FuMHVmR2NKaldkY0l1UQ?oc=5",
+          "domain": "the-github-blog.publisher",
+          "tier": "C"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-12-18T16:00:00+00:00",
+      "trace": [
+        "tier A (+40)",
+        "2 independent outlets (+12)",
+        "corroborated by 2 independent outlets",
+        "importance 2/5 from gemini-3.5-flash-lite",
+        "blend 39 = trust 52 / interest 25 / corrob 50"
+      ],
+      "reject_reason": "1 claim(s) not supported by the source text",
+      "held_back": true
+    },
+    {
+      "cluster_key": "ddcacb1a92e9f5f9",
+      "title": "Wall St rises as megacaps, financials offset Micron warning impact",
+      "category": "markets",
+      "one_liner": "",
+      "tags": [
+        "ai",
+        "hardware",
+        "markets",
+        "political",
+        "privacy"
+      ],
+      "summary": "",
+      "key_facts": [],
+      "bottom_line": "",
+      "claims": [],
+      "trust_score": 25,
       "interest_score": 75,
       "corroboration": 1,
-      "blend": 51.2,
+      "blend": 47.5,
       "is_new": true,
       "summary_source": "model",
       "alt_keys": [
-        "4de4ae20eff91cdc"
+        "ddcacb1a92e9f5f9"
       ],
       "critical_signal": "",
       "priority": "minor",
       "verdict": "unverified",
       "sources": [
         {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
-          "domain": "bbc.co.uk",
-          "tier": "A"
+          "name": "Livemint Markets",
+          "url": "https://www.livemint.com/market/wall-st-rises-as-megacaps-financials-offset-micron-warning-impact-11797622250549.html",
+          "domain": "livemint.com",
+          "tier": "B"
         }
       ],
       "primary_links": [],
-      "published": "2026-12-17T14:55:05+00:00",
+      "published": "2026-12-18T19:30:50+00:00",
       "trace": [
-        "tier A (+40)",
-        "single outlet, established publication (tier A)",
+        "tier B (+25)",
+        "single outlet, established publication (tier B)",
         "importance 4/5 from gemini-3.5-flash-lite",
-        "blend 51 = trust 40 / interest 75 / corrob 25"
+        "blend 48 = trust 25 / interest 75 / corrob 25"
       ],
       "reject_reason": "1 claim(s) not supported by the source text",
       "held_back": true
     },
     {
-      "cluster_key": "d06499aa51db6dfc",
-      "title": "Teacher fined for taping children's mouths in Swedish preschool class",
-      "category": "india_world",
-      "one_liner": "",
-      "tags": [
-        "policy"
-      ],
-      "summary": "",
-      "key_facts": [],
-      "bottom_line": "",
-      "claims": [],
-      "trust_score": 40,
-      "interest_score": 25,
-      "corroboration": 1,
-      "blend": 28.8,
-      "is_new": true,
-      "summary_source": "model",
-      "alt_keys": [
-        "d06499aa51db6dfc"
-      ],
-      "critical_signal": "",
-      "priority": "minor",
-      "verdict": "unverified",
-      "sources": [
-        {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c6vg229zdqk1o?at_medium=RSS&at_campaign=rss",
-          "domain": "bbc.co.uk",
-          "tier": "A"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-17T12:55:51+00:00",
-      "trace": [
-        "tier A (+40)",
-        "single outlet, established publication (tier A)",
-        "importance 2/5 from gemini-3.5-flash-lite",
-        "blend 29 = trust 40 / interest 25 / corrob 25"
-      ],
-      "reject_reason": "1 claim(s) not supported by the source text",
-      "held_back": true
-    },
-    {
-      "cluster_key": "e617365201db4fb8",
-      "title": "Does Performance on Educational Tasks Depend on LLMs' Math Ability?",
+      "cluster_key": "82e2ef08ecd121b5",
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
       "category": "tech_ai",
       "one_liner": "",
       "tags": [
         "ai",
         "llm",
         "policy",
-        "privacy",
-        "research",
+        "threat-intel",
         "tool"
+      ],
+      "summary": "",
+      "key_facts": [],
+      "bottom_line": "",
+      "claims": [],
+      "trust_score": 70,
+      "interest_score": 75,
+      "corroboration": 1,
+      "blend": 58.8,
+      "is_new": true,
+      "summary_source": "model",
+      "alt_keys": [
+        "82e2ef08ecd121b5"
+      ],
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "unverified",
+      "sources": [
+        {
+          "name": "OpenAI Blog",
+          "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+          "domain": "openai.com",
+          "tier": "A"
+        }
+      ],
+      "primary_links": [
+        "https://openai.com/business/customer-stories/abundance-wealth-counselors"
+      ],
+      "published": "2026-12-18T00:00:00+00:00",
+      "trace": [
+        "tier A (+40)",
+        "primary source anchor (+30)",
+        "verified: primary source artifact",
+        "importance 4/5 from gemini-3.5-flash-lite",
+        "blend 59 = trust 70 / interest 75 / corrob 25",
+        "demoted: critical capped at 5"
+      ],
+      "reject_reason": "1 claim(s) not supported by the source text",
+      "held_back": true
+    },
+    {
+      "cluster_key": "50c03fd35f954909",
+      "title": "RootReasoner: Root Cause Analysis with Self-Rectified LLMs",
+      "category": "tech_ai",
+      "one_liner": "",
+      "tags": [
+        "ai",
+        "dfir",
+        "llm",
+        "policy",
+        "research",
+        "soc",
+        "tool",
+        "writeup"
       ],
       "summary": "",
       "key_facts": [],
@@ -1321,7 +2024,7 @@
       "is_new": true,
       "summary_source": "model",
       "alt_keys": [
-        "e617365201db4fb8"
+        "50c03fd35f954909"
       ],
       "critical_signal": "",
       "priority": "minor",
@@ -1329,15 +2032,15 @@
       "sources": [
         {
           "name": "arXiv cs.AI",
-          "url": "https://arxiv.org/abs/2612.25177",
+          "url": "https://arxiv.org/abs/2612.28117",
           "domain": "arxiv.org",
           "tier": "A"
         }
       ],
       "primary_links": [
-        "https://arxiv.org/abs/2612.25177"
+        "https://arxiv.org/abs/2612.28117"
       ],
-      "published": "2026-12-17T05:00:00+00:00",
+      "published": "2026-12-18T05:00:00+00:00",
       "trace": [
         "tier A (+40)",
         "primary source anchor (+30)",
@@ -1345,17 +2048,17 @@
         "importance 3/5 from gemini-3.5-flash-lite",
         "blend 48 = trust 70 / interest 50 / corrob 25"
       ],
-      "reject_reason": "1 claim(s) not supported by the source text",
+      "reject_reason": "2 claim(s) not supported by the source text",
       "held_back": true
     },
     {
-      "cluster_key": "59796f52948c0a4b",
-      "title": "Optimal Boolean Rule Sets via Cover-Based Branch-and-Price",
+      "cluster_key": "cfe02e8bd3c1aaff",
+      "title": "LEAP: Zone-Aware MCTS for LLM Self-Speculative Decoding",
       "category": "tech_ai",
       "one_liner": "",
       "tags": [
         "ai",
-        "exploit",
+        "llm",
         "privacy",
         "research",
         "tool"
@@ -1371,7 +2074,7 @@
       "is_new": true,
       "summary_source": "model",
       "alt_keys": [
-        "59796f52948c0a4b"
+        "cfe02e8bd3c1aaff"
       ],
       "critical_signal": "",
       "priority": "minor",
@@ -1379,15 +2082,15 @@
       "sources": [
         {
           "name": "arXiv cs.AI",
-          "url": "https://arxiv.org/abs/2612.26409",
+          "url": "https://arxiv.org/abs/2612.28261",
           "domain": "arxiv.org",
           "tier": "A"
         }
       ],
       "primary_links": [
-        "https://arxiv.org/abs/2612.26409"
+        "https://arxiv.org/abs/2612.28261"
       ],
-      "published": "2026-12-17T05:00:00+00:00",
+      "published": "2026-12-18T05:00:00+00:00",
       "trace": [
         "tier A (+40)",
         "primary source anchor (+30)",

@@ -1,6 +1,487 @@
 {
-  "generated_at": "2026-12-18T02:30:12.280886+00:00",
+  "generated_at": "2026-12-19T02:18:35.289839+00:00",
   "items": [
+    {
+      "cluster_key": "0138e56aed533ca0",
+      "title": "CVE-2026-146859: Mitel Mitel MiCollab OS Command Injection Vulnerability",
+      "category": "cyber_attacks",
+      "one_liner": "Mitel MiCollab's command injection vulnerability joins CISA's KEV catalog, requiring urgent administrative remediation.",
+      "tags": [
+        "cve",
+        "dfir",
+        "exploit",
+        "network",
+        "opensource",
+        "policy",
+        "ransomware",
+        "vulnerability"
+      ],
+      "summary": "CISA has added CVE-2026-146859, an OS command injection vulnerability affecting Mitel MiCollab's Audio, Web and Video Conferencing component, to its Known Exploited Vulnerabilities catalog. The flaw allows authenticated remote attackers with administrative privileges to execute arbitrary system commands due to improper input handling, potentially compromising confidentiality, integrity, and availability. Federal agencies are mandated to apply vendor-supplied mitigations or discontinue use by December 21, 2026, in compliance with BOD 26-04.",
+      "key_facts": [
+        "CVE-2026-146859: Mitel MiCollab OS Command Injection",
+        "Component: Audio, Web and Video Conferencing (AWV)",
+        "Federal remediation deadline: 2026-12-21"
+      ],
+      "bottom_line": "Mitel MiCollab administrators must urgently patch CVE-2026-146859 following its addition to CISA's KEV catalog.",
+      "claims": [
+        {
+          "text": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing component.",
+          "support_span": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing component that could allow an authenticated remote attacker with administrative privileges to execute arbitrary commands within the context of the system due to improper handling of user-controlled input.",
+          "status": "contradicted"
+        },
+        {
+          "text": "Federal remediation for CVE-2026-146859 is due by December 21, 2026.",
+          "support_span": "Federal remediation due: 2026-12-21",
+          "status": "entailed"
+        }
+      ],
+      "trust_score": 100,
+      "interest_score": 100,
+      "corroboration": 16,
+      "blend": 100.0,
+      "is_new": false,
+      "summary_source": "model",
+      "alt_keys": [
+        "0138e56aed533ca0",
+        "01e81823e6fbde0b",
+        "021a9cdb7d012d9e",
+        "0240564d2c0d512e",
+        "0f731787a29b1fff",
+        "123950f78910c877",
+        "133412dfb8fb5258",
+        "1632111baded74d6",
+        "28876b574f073410",
+        "2a02a15b304f28e2",
+        "46f380004e06fe04",
+        "4b399dbff893a883",
+        "4bb2335572bc4e4f",
+        "4bb3d2627012bb26",
+        "4f5e6ab2f8b614cc",
+        "52f3f43fcbf1de4d",
+        "544201c8fa3fffe5",
+        "54f4c34892cac39c",
+        "5c233158c9b60c50",
+        "6015e112c490eeaf",
+        "66bce8b4d94f0823",
+        "6c0a47d2f107b0ce",
+        "7602557eb48c1165",
+        "79661c01de9464c0",
+        "7ce2d07b660152ed",
+        "7ed75e0f7303c9bd",
+        "819f29965339d3a2",
+        "846f3acb0d104629",
+        "85e7263061ac3e81",
+        "89e02b3d7736a0c7",
+        "8e6cdc9e8bfce46c",
+        "9f350eb487b83b29",
+        "a228ddf7f38658b5",
+        "a2d913e0fde492ca",
+        "a91efd14ee976faa",
+        "b31336a0b80f216b",
+        "b81b1504d363b119",
+        "bb4f55c437f45f8e",
+        "bedf8f5c7103c6bf",
+        "c1d85ff2ffecdf3a",
+        "cd6ee4f63cb4a145",
+        "d4855f4b064e6090",
+        "dec7570421040eb3",
+        "e4a5c0eae0b3d2d7",
+        "e65d58cac3638594",
+        "e854dfcae4ae65fa",
+        "ea337d3c3620844b",
+        "f0e24dcd61db6ca4",
+        "fa94d3f75ba7d2e5",
+        "fc7753aa092edfd6",
+        "fe4c31161c9ce4cd"
+      ],
+      "critical_signal": "actively exploited",
+      "priority": "critical",
+      "verdict": "rejected",
+      "sources": [
+        {
+          "name": "CISA KEV",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131524",
+          "domain": "cisa.gov",
+          "tier": "A"
+        },
+        {
+          "name": "CISA KEV",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-32793",
+          "domain": "cisa.gov",
+          "tier": "A"
+        },
+        {
+          "name": "CISA KEV",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-26771",
+          "domain": "cisa.gov",
+          "tier": "A"
+        },
+        {
+          "name": "CISA KEV",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145705",
+          "domain": "cisa.gov",
+          "tier": "A"
+        },
+        {
+          "name": "CISA KEV",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152070",
+          "domain": "cisa.gov",
+          "tier": "A"
+        },
+        {
+          "name": "CISA KEV",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152079",
+          "domain": "cisa.gov",
+          "tier": "A"
+        },
+        {
+          "name": "CISA KEV",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-29927",
+          "domain": "cisa.gov",
+          "tier": "A"
+        },
+        {
+          "name": "CISA KEV",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146888",
+          "domain": "cisa.gov",
+          "tier": "A"
+        },
+        {
+          "name": "CISA KEV",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146859",
+          "domain": "cisa.gov",
+          "tier": "A"
+        },
+        {
+          "name": "CISA KEV",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155112",
+          "domain": "cisa.gov",
+          "tier": "A"
+        },
+        {
+          "name": "CISA KEV",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154269",
+          "domain": "cisa.gov",
+          "tier": "A"
+        },
+        {
+          "name": "CISA KEV",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-3157",
+          "domain": "cisa.gov",
+          "tier": "A"
+        },
+        {
+          "name": "CVEFeed High",
+          "url": "https://cvefeed.io/vuln/detail/CVE-2026-155382",
+          "domain": "cvefeed.io",
+          "tier": "A"
+        },
+        {
+          "name": "CVEFeed High",
+          "url": "https://cvefeed.io/vuln/detail/CVE-2026-155718",
+          "domain": "cvefeed.io",
+          "tier": "A"
+        },
+        {
+          "name": "CVEFeed High",
+          "url": "https://cvefeed.io/vuln/detail/CVE-2026-155716",
+          "domain": "cvefeed.io",
+          "tier": "A"
+        },
+        {
+          "name": "Fortinet PSIRT",
+          "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-286",
+          "domain": "fortiguard.fortinet.com",
+          "tier": "A"
+        },
+        {
+          "name": "Jenkins Advisories",
+          "url": "https://www.jenkins.io/security/advisory/2026-12-09/",
+          "domain": "jenkins.io",
+          "tier": "A"
+        },
+        {
+          "name": "Jenkins Advisories",
+          "url": "https://www.jenkins.io/security/advisory/2026-11-25/",
+          "domain": "jenkins.io",
+          "tier": "A"
+        },
+        {
+          "name": "Cisco PSIRT",
+          "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-vpn-rce-r4rHZ4QV?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Secure%20Firewall%20Adaptive%20Security%20Appliance%20and%20Secure%20Firewall%20Threat%20Defense%20Software%20VPN%20Web%20Server%20Remote%20Code%20Execution%20Vulnerability%26vs_k=1",
+          "domain": "sec.cloudapps.cisco.com",
+          "tier": "A"
+        },
+        {
+          "name": "Cisco PSIRT",
+          "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-authbypass-h79qD82x?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Secure%20Firewall%20Adaptive%20Security%20Appliance%20and%20Secure%20Firewall%20Threat%20Defense%20Software%20SSL%20VPN%20Vulnerabilities%26vs_k=1",
+          "domain": "sec.cloudapps.cisco.com",
+          "tier": "A"
+        },
+        {
+          "name": "Cisco PSIRT",
+          "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nov2026-java-rce-eCa6ss9z?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerability%20in%20Oracle%20OpenJDK%20(Java4Shell)%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1",
+          "domain": "sec.cloudapps.cisco.com",
+          "tier": "A"
+        },
+        {
+          "name": "Palo Alto PSIRT",
+          "url": "https://security.paloaltonetworks.com/CVE-2026-0340",
+          "domain": "security.paloaltonetworks.com",
+          "tier": "A"
+        },
+        {
+          "name": "Palo Alto PSIRT",
+          "url": "https://security.paloaltonetworks.com/CVE-2026-0343",
+          "domain": "security.paloaltonetworks.com",
+          "tier": "A"
+        },
+        {
+          "name": "ZDI Advisories",
+          "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1268/",
+          "domain": "zerodayinitiative.com",
+          "tier": "A"
+        },
+        {
+          "name": "ZDI Advisories",
+          "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1277/",
+          "domain": "zerodayinitiative.com",
+          "tier": "A"
+        },
+        {
+          "name": "ZDI Advisories",
+          "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1278/",
+          "domain": "zerodayinitiative.com",
+          "tier": "A"
+        },
+        {
+          "name": "ZDI Advisories",
+          "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1279/",
+          "domain": "zerodayinitiative.com",
+          "tier": "A"
+        },
+        {
+          "name": "ZDI Advisories",
+          "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1280/",
+          "domain": "zerodayinitiative.com",
+          "tier": "A"
+        },
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
+          "domain": "bleepingcomputer.com",
+          "tier": "B"
+        },
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
+          "domain": "bleepingcomputer.com",
+          "tier": "B"
+        },
+        {
+          "name": "Datadog Security Labs",
+          "url": "https://securitylabs.datadoghq.com/articles/oracle24shell-pre-authentication-rce-oracle-database/",
+          "domain": "securitylabs.datadoghq.com",
+          "tier": "B"
+        },
+        {
+          "name": "Datadog Security Labs",
+          "url": "https://securitylabs.datadoghq.com/articles/nemesiis-exploitation-and-detection/",
+          "domain": "securitylabs.datadoghq.com",
+          "tier": "B"
+        },
+        {
+          "name": "SecurityWeek",
+          "url": "https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/",
+          "domain": "securityweek.com",
+          "tier": "B"
+        },
+        {
+          "name": "Sonar Research",
+          "url": "https://www.sonarsource.com/blog/oauth-comes-to-the-sonarqube-cloud-mcp-server/",
+          "domain": "sonarsource.com",
+          "tier": "B"
+        },
+        {
+          "name": "Sonar Research",
+          "url": "https://www.sonarsource.com/blog/sonarqube-cloud-now-supports-gitlab-managed-server/",
+          "domain": "sonarsource.com",
+          "tier": "B"
+        },
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+          "domain": "thehackernews.com",
+          "tier": "B"
+        },
+        {
+          "name": "CTI Now",
+          "url": "https://www.cisecurity.org/advisory/multiple-vulnerabilities-in-php-could-allow-for-remote-code-execution_2026-161",
+          "domain": "cisecurity.org",
+          "tier": "C"
+        },
+        {
+          "name": "GitHub (new)",
+          "url": "https://github.com/AutonomOps/OpenDevv",
+          "domain": "github.com",
+          "tier": "C"
+        },
+        {
+          "name": "GitHub (new)",
+          "url": "https://github.com/agentrail-co/agentrail",
+          "domain": "github.com",
+          "tier": "C"
+        },
+        {
+          "name": "censys.com",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5QQnRHS0ptMFBTRVk2UVlKak15Qkc4bGxNQ0QzM2ZsclJhRnhMdHUwdFprYnZtYjVOTjJwVGt4UnNsNVkyZzFXQlJYUDY4dzRhQ0RvTUduOA?oc=5",
+          "domain": "censys-com.publisher",
+          "tier": "C"
+        },
+        {
+          "name": "Cybersecurity Dive",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTEJra180RjA4Q2ctcWZtZ3MzWVVrNjFPNzZ0YjJZVUcxT0lWcG5PdUFXYnVLbmR4UUJQTlJISWs4ZDNWcjNkOWVqRDVUZVV0TmxPVldERU1qRUsyeVlrOFAwWmVPUkJCXzg5QkxpZmg0Zy1EVlFFeVhOWVQ2WG81ZVhzc1RWX0o2dzk0cFpGd3ROMHJqQ01aQUp2cHRPd09D?oc=5",
+          "domain": "cybersecurity-dive.publisher",
+          "tier": "C"
+        },
+        {
+          "name": "FinancialContent",
+          "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQNUtobnNfdm9RTjBNdHhzX1JmNExHX2g4QjVvRGY5d09BSkNDS0FYTzVhSXRzdUJMdjB4ZE9VRGp1YlA2VkpWQnNHSU1YYWJLWWRaSktId1lZTGZQTzBlaEdmdHpTd1lZR1ExbWpsbjFheUpwSGNBTUFzSkQ1aEh2NU5Hblc1b2NQTWk4MmJWb3pZNmRZUk5qay10bldqbVJJc2tmMzlKYzVGeGZBVHhObENTYmU1TFF6RDhIMmx5V1RfOHAwZFJCVVQyLUk2UjZnWlhscUV2aEZHYmtORVN1cEFpWWltNUhhYmg1MFBpUzZNMEVDUF8zOWNobzJsVDltSzVjSUFkUDdfeDBLbFVoZQ?oc=5",
+          "domain": "financialcontent.publisher",
+          "tier": "C"
+        },
+        {
+          "name": "Help Net Security",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQRDd2Mi1zY0RsNkVLVWUwOGNha3A0VEVfQTBrUjNGYnk1aXFzempydUtBbTFVWkswSm40S01Vc0pRRkFVc2pVVnpSNHdWSGJJQTNkdktCN3B0bEpuelczNnpNNVNWUWI5UTdUQjNLQjFYdmtmbkdMOWlJOXBJZ0JINS1vdGRvZw?oc=5",
+          "domain": "helpnetsecurity.com",
+          "tier": "C"
+        },
+        {
+          "name": "OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPN3FEUFpsNW1NNU5GdDlvNVMya0p1cmRkNGlUa3AzaEp1Z29TLXE0RDJ5TXhoVjVmNDZXZ2VrRTZhcHlUMEJQV2RwUWUwdFJaaWhnd0hDeE52NmF5UjFMeE9UeWM3QWloTndEb3k4ZmRQZ1FPT2ZuS250em92TnRubVZFTnNncTJzUXFEMHl4SDROMEJY?oc=5",
+          "domain": "orcarouter.publisher",
+          "tier": "C"
+        },
+        {
+          "name": "SecNews.gr",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNNm5xcVRGZDhNeWxvNERGbk5SNG1PUzlnV3lwVDYxY2d5bkM2TkN2UXBDQW9ZZ3FJS29PZWo0OFN4QWVKTGdxSmdVbTVmVEd6eXlIdERZSWxVc01BZGJDcFVSTzU2Yk5oVHd4RXo2V0swbnBHNzlqWHBJQVIzVi1WXzRtZw?oc=5",
+          "domain": "secnews-gr.publisher",
+          "tier": "C"
+        },
+        {
+          "name": "Security Boulevard",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNMmJUWmpuU25YQTdUR2JvR0owM2ktZXhtbDJPMGhlRThuRC0zS3pSbU1fbnpXaE9hcGc4UFQ2QzVxeWRKNlRwSy1ELVFCQ2FtNnVqYkdmakFRUGh2RmEwMEwycWp6bTYxeDItemtBcGh3bHY5RUtYUlp5dWw4QVVMUXdGUVJCLVFvQk9YTVUzVXFZLXFYRk16U2p0a1dDVXN4Wm0xRVJUQWV3T1ZpT2IySnF5aU9OWHVpSG9GeHFPNTNwS3hvSGFTQUtLMFpVZ2pWNXhMbTE4bXNjbHo0S0RNTGhCYkpWNEZWUk5mTQ?oc=5",
+          "domain": "security-boulevard.publisher",
+          "tier": "C"
+        },
+        {
+          "name": "ShiftDelete.Net",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORjFSWWQyT015eXNvRUtqc0VNNF9YYzZsbkt6dFBxVU5qSkZjcFJhN1VldEJvWmJTTTgtMzVBMFBhU0VzVm8tWC1JbTNENndlY21RYnpKc0xsZS10dTZ6OHhTTkZBdTZRWk9fN2phOTFudWVyajZtQ1BNQWRaM1dTRVhlNl9pOEhybjdMN0w3cklkdjZWOElJRUEtOFZObVBhOXZr?oc=5",
+          "domain": "shiftdelete-net.publisher",
+          "tier": "C"
+        },
+        {
+          "name": "The Defiant",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQUJ0UUlFNm1vZDN1ZC05YnhIUk1HSEljWV83YkFqb1ZCcURQaGFELXNKaFpCWWNLYVI3QUZnMWxlNTZlTVFpYVRZWVdvX0JwRXg3a2tyeUg4TmZkNkJTbEs4RS1rWXJpbFUzdFM5Z20wZjRFd01VRTR5RmJOTGNGaG0zcG9PSjY0MUZB?oc=5",
+          "domain": "the-defiant.publisher",
+          "tier": "C"
+        },
+        {
+          "name": "The Paypers",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVnBKbG5RZ3NqMTFZd2w4Q2huNFdPbHBNLVRjZkEwVU16NDNpbjBjd05YMVlTc1lqQ1lFUE5IaDVwSHJpSm5kc1JteFVLR3o1blZXZFdUbHExdDZPLWNXUmtqQmI3ajZ3Vk1NMEpFNkF6TGMyV0M5YXd3bVZta0ZINHJQV0ZRVlpZcnhRdDdIN1pkTkhOSHNuQl96ZDZGY1BQZlVZSnNPcWNDMm5H?oc=5",
+          "domain": "the-paypers.publisher",
+          "tier": "C"
+        },
+        {
+          "name": "The Hacker News",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTmxLOTRITDRKQzFNUHlPWlBKR2p0S3Y3cnFtNDdmZkJyc3pza01XZlNRQzA1cVl3cF9KZDVzdmFLOS1ORGc1cWVjeG1FMUFINTByNmZyLUhrVS15ZXE0bEVzTWdtTi0tNTVwYUVwYjJ5VGgzaEY5WHNpNkhkR19hQTBYbmY?oc=5",
+          "domain": "thehackernews.com",
+          "tier": "C"
+        },
+        {
+          "name": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPb1E3RFhib1VGNlRkdzMtOGF2SjZpdEd4VUxCWGxMcG5RaC00REQ1UHdsMTE4SkJ5VjFjY1ZoMXRNMDEzemVNZEM0QU9ZVENMSjlaTEdoV3FNYjBiblgzOFdiblpvTXpQSFE2VkdLdW41eGktVHpmVnFsMkJYU1RRbGdEazFLbXdwWjg3NzFxYzhIT3VWb2VjM1dwU1ZCN1JIekE0Yml3SURwdTFyYTlhbEVTTQ?oc=5",
+          "domain": "yahoo-finance.publisher",
+          "tier": "C"
+        }
+      ],
+      "primary_links": [
+        "http://www.zerodayinitiative.com/advisories/ZDI-26-1268/",
+        "http://www.zerodayinitiative.com/advisories/ZDI-26-1277/",
+        "http://www.zerodayinitiative.com/advisories/ZDI-26-1278/",
+        "http://www.zerodayinitiative.com/advisories/ZDI-26-1279/",
+        "http://www.zerodayinitiative.com/advisories/ZDI-26-1280/",
+        "https://fortiguard.fortinet.com/psirt/FG-IR-26-286",
+        "https://nvd.nist.gov/vuln/detail/CVE-2022-26771",
+        "https://nvd.nist.gov/vuln/detail/CVE-2022-32793",
+        "https://nvd.nist.gov/vuln/detail/CVE-2024-3157",
+        "https://nvd.nist.gov/vuln/detail/CVE-2025-29927",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-131524",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-145705",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-146859",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-146888",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-152070",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-152079",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-154269",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-155112",
+        "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-authbypass-h79qD82x?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Secure%20Firewall%20Adaptive%20Security%20Appliance%20and%20Secure%20Firewall%20Threat%20Defense%20Software%20SSL%20VPN%20Vulnerabilities%26vs_k=1",
+        "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-vpn-rce-r4rHZ4QV?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Secure%20Firewall%20Adaptive%20Security%20Appliance%20and%20Secure%20Firewall%20Threat%20Defense%20Software%20VPN%20Web%20Server%20Remote%20Code%20Execution%20Vulnerability%26vs_k=1",
+        "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nov2026-java-rce-eCa6ss9z?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerability%20in%20Oracle%20OpenJDK%20(Java4Shell)%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1",
+        "https://security.paloaltonetworks.com/CVE-2026-0340",
+        "https://security.paloaltonetworks.com/CVE-2026-0343",
+        "https://www.jenkins.io/security/advisory/2026-11-25/",
+        "https://www.jenkins.io/security/advisory/2026-12-09/"
+      ],
+      "published": "2026-11-19T14:00:00+00:00",
+      "trace": [
+        "tier A (+40)",
+        "16 independent outlets (+36)",
+        "primary source anchor (+30)",
+        "verified: primary source artifact",
+        "importance 5/5 from gemini-3.5-flash-lite",
+        "blend 100 = trust 100 / interest 100 / corrob 100"
+      ],
+      "reject_reason": "1 claim(s) not supported by the source text"
+    },
+    {
+      "cluster_key": "de4f8dcfb6f0c076",
+      "title": "Made a video about a new plugin for Datasette, datasette-auth-atproto, which adds the ability to sign in with Bluesky I'm also now publishing these…",
+      "category": "tech_ai",
+      "one_liner": "",
+      "tags": [
+        "windows"
+      ],
+      "summary": "Post Simon Willison simonwillison.net did:plc:kft6lu4trxowqmter2b6vg6z Made a video about a new plugin for Datasette, datasette-auth-atproto, which adds the ability to sign in with Bluesky I'm also now publishing these videos with an illustrated transcript combining the text from the video (thanks, MacWhisper) with frames from the video 2026-12-13T17:03:22.542Z",
+      "key_facts": [],
+      "bottom_line": "",
+      "claims": [],
+      "trust_score": 0,
+      "interest_score": 0,
+      "corroboration": 1,
+      "blend": 0.0,
+      "is_new": false,
+      "summary_source": "extract",
+      "alt_keys": [
+        "de4f8dcfb6f0c076"
+      ],
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "rejected",
+      "sources": [
+        {
+          "name": "Simon Willison",
+          "url": "https://bsky.app/profile/simonwillison.net/post/3n4kvnjxv5k2d",
+          "domain": "bsky.app",
+          "tier": "C"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-12-13T17:03:20.869000+00:00",
+      "trace": [
+        "summary: the article's opening sentences, not model-written and not fact-checked"
+      ],
+      "reject_reason": "published 2026-12-13 — outside lookback window"
+    },
     {
       "cluster_key": "59c9987527c9e023",
       "title": "I used the prompt \"Make the most AI-slop video you possibly can\" against Astra 6.3 Ultra in a fresh session in ChatGPT iOS \"Work\" mode and got this…",
@@ -236,6 +717,46 @@
       "reject_reason": "published 2026-12-12 — outside lookback window"
     },
     {
+      "cluster_key": "4f6e0bfe3098997f",
+      "title": "Today's video covers \"shot-scraper video\" - my CLI tool for creating video demos of web applications based on a storyboard.yml file, a format…",
+      "category": "tech_ai",
+      "one_liner": "",
+      "tags": [
+        "tool",
+        "windows"
+      ],
+      "summary": "Post Simon Willison simonwillison.net did:plc:kft6lu4trxowqmter2b6vg6z Today's video covers \"shot-scraper video\" - my CLI tool for creating video demos of web applications based on a storyboard.yml file, a format designed to be easy for agents to write so they can create demos of their work 2026-12-14T00:51:06.947Z",
+      "key_facts": [],
+      "bottom_line": "",
+      "claims": [],
+      "trust_score": 0,
+      "interest_score": 0,
+      "corroboration": 1,
+      "blend": 0.0,
+      "is_new": false,
+      "summary_source": "extract",
+      "alt_keys": [
+        "4f6e0bfe3098997f"
+      ],
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "rejected",
+      "sources": [
+        {
+          "name": "Simon Willison",
+          "url": "https://bsky.app/profile/simonwillison.net/post/3n4lprwibis2c",
+          "domain": "bsky.app",
+          "tier": "C"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-12-14T00:51:05.495000+00:00",
+      "trace": [
+        "summary: the article's opening sentences, not model-written and not fact-checked"
+      ],
+      "reject_reason": "published 2026-12-14 — outside lookback window"
+    },
+    {
       "cluster_key": "8873a386352407b9",
       "title": "Six Payloads, No Outside Server: How CI Secrets, Likely Including a Release-Signing Key, Left Fivetran's Terraform Provider Through GitHub",
       "category": "cyber_tools",
@@ -309,95 +830,6 @@
       "reject_reason": "1 claim(s) not supported by the source text"
     },
     {
-      "cluster_key": "151b4374c1e6ff2d",
-      "title": "hejingzhouai/geminidock — GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor…",
-      "category": "tech_ai",
-      "one_liner": "",
-      "tags": [
-        "agents",
-        "hardware",
-        "linux",
-        "llm",
-        "opensource",
-        "release",
-        "tool",
-        "windows"
-      ],
-      "summary": "编译原生 Swift 助手（零警告） swiftc -O -framework Cocoa -framework ApplicationServices ax_helper.swift -o gemini-ax-helper 2. 在系统自带 Python 3.9+ 运行全量 104 项单元测试 /usr/bin/python3 -m unittest test_colab_mcp_bridge.py test_mcp_server.py test_gemini_app_run.py 3. 检查 Shell 语法与安装脚本 dry-run for s in install.sh setup-mcp.sh setup-colab.sh uninstall.sh scripts/setup-agent.sh scripts/doctor.sh; do bash -n \"$s\"; done bash install.sh --dry-run && bash setup-colab.sh --dry-run 4.",
-      "key_facts": [],
-      "bottom_line": "",
-      "claims": [],
-      "trust_score": 0,
-      "interest_score": 0,
-      "corroboration": 1,
-      "blend": 0.0,
-      "is_new": false,
-      "summary_source": "extract",
-      "alt_keys": [
-        "151b4374c1e6ff2d"
-      ],
-      "critical_signal": "",
-      "priority": "minor",
-      "verdict": "rejected",
-      "sources": [
-        {
-          "name": "GitHub (new)",
-          "url": "https://github.com/hejingzhouai/geminidock",
-          "domain": "github.com",
-          "tier": "C"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-12T03:51:51+00:00",
-      "trace": [
-        "summary: the article's opening sentences, not model-written and not fact-checked"
-      ],
-      "reject_reason": "published 2026-12-12 — outside lookback window"
-    },
-    {
-      "cluster_key": "bb8725e5e0744004",
-      "title": "Joker-x-dev/DeftHand — An all-purpose phone agent: describe what you want and it operates your phone, or automate repeat work with…",
-      "category": "tech_ai",
-      "one_liner": "",
-      "tags": [
-        "agents",
-        "ai",
-        "android",
-        "llm",
-        "opensource"
-      ],
-      "summary": "Your all-purpose phone agent: understands goals, operates your phone, and turns repeated work into rules and macros. English · 简体中文 - A capable phone agent: describe a goal and it breaks it into steps, calls tools, and reads the screen to confirm the result. The app being operated appears in a small window, the dynamic island shows progress, and the task can be paused and resumed. Rule automation: build conditions and actions yourself; matching rules run, non-matching ones stay idle, and rules can run in the background. Rules are grouped by app and can be edited visually or installed from the market.",
-      "key_facts": [],
-      "bottom_line": "",
-      "claims": [],
-      "trust_score": 0,
-      "interest_score": 0,
-      "corroboration": 1,
-      "blend": 0.0,
-      "is_new": false,
-      "summary_source": "extract",
-      "alt_keys": [
-        "bb8725e5e0744004"
-      ],
-      "critical_signal": "",
-      "priority": "minor",
-      "verdict": "rejected",
-      "sources": [
-        {
-          "name": "GitHub (new)",
-          "url": "https://github.com/Joker-x-dev/DeftHand",
-          "domain": "github.com",
-          "tier": "C"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-12T03:41:07+00:00",
-      "trace": [
-        "summary: the article's opening sentences, not model-written and not fact-checked"
-      ],
-      "reject_reason": "published 2026-12-12 — outside lookback window"
-    },
-    {
       "cluster_key": "13744f20df40827c",
       "title": "ZDI-26-1273: Dassault Systèmes eDrawings EPRT File Parsing Improper Validation of Array Index Remote Code Execution Vulnerability",
       "category": "cyber_attacks",
@@ -429,20 +861,23 @@
           "status": "entailed"
         }
       ],
-      "trust_score": 70,
+      "trust_score": 94,
       "interest_score": 100,
-      "corroboration": 1,
-      "blend": 70.0,
-      "is_new": true,
+      "corroboration": 3,
+      "blend": 91.0,
+      "is_new": false,
       "summary_source": "model",
       "alt_keys": [
         "13744f20df40827c",
         "24cf5d4771cba0c7",
         "3170339764fc76dc",
+        "6b4d004cf2b29539",
+        "88636682a1e6bd7a",
+        "abc6c2fe5d52cfc4",
         "ebe6e119ce71f0d6"
       ],
       "critical_signal": "",
-      "priority": "important",
+      "priority": "critical",
       "verdict": "rejected",
       "sources": [
         {
@@ -468,6 +903,24 @@
           "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1272/",
           "domain": "zerodayinitiative.com",
           "tier": "A"
+        },
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
+          "domain": "thehackernews.com",
+          "tier": "B"
+        },
+        {
+          "name": "CyberSecurityNews",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9WVFlCQl9NTXRnaWFtVjZZR0I0SXp1THhRdDFmUnFNODB1SmZRSHM1cUN3YUYxdW5rM2I2Y0pVZDdoMUszX0oybDlBcTRmSVBlMTdSSkxiRmRJNzlRemFiQXpadzdBb3ZtM0cwb2hMTTBkRE9BLUNXN0V30gF_QVVfeXFMT00zVDdaYVozdXo5dEs3aXF4TUpkV1plSkZJSUNMVU5OQ2ZNYXBYOVVsQ2ZoRENwN0stUGNtMEtaQ3lKUjlNNnlENDBiSzNGUHI3djdOd3lnSjgwelNiZ0tLM1VrZ2tnY0dqX09ENUhGUnRZM1VmbmZyazVhMVZoNA?oc=5",
+          "domain": "cybersecuritynews.publisher",
+          "tier": "C"
+        },
+        {
+          "name": "CyberSecurityNews",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB0QXgzSDMtTFJrS0Jwa1hUSEotSktOSDRodjBDMmlYM2pkYURtQ0NlamZ3SzVlZVg2YzVrcUcySC1yTF9iVjl4MlJnSkVlQnZvQUNBcTRhaHhUYWowUFpEbdIBZkFVX3lxTE5PU1pGVHE0XzdteGVlRDNwS2tlWGZJdjJyT3ZYeG1OZHExUGlpNEJtblpFdWRDSkpfNjlMSDJ1U2ZuZ0ZBdVlpX3FpQjlDTjg3YmNUcG82cEFBZ0JwRlBVeVhDRUMtQQ?oc=5",
+          "domain": "cybersecuritynews.publisher",
+          "tier": "C"
         }
       ],
       "primary_links": [
@@ -479,52 +932,13 @@
       "published": "2026-12-17T06:00:00+00:00",
       "trace": [
         "tier A (+40)",
+        "3 independent outlets (+24)",
         "primary source anchor (+30)",
         "verified: primary source artifact",
-        "importance 5/5 from gemini-3.5-flash-lite",
-        "blend 70 = trust 70 / interest 100 / corrob 25",
-        "demoted: critical capped at 5"
+        "importance 5/5 from cache",
+        "blend 91 = trust 94 / interest 100 / corrob 75"
       ],
       "reject_reason": "1 claim(s) not supported by the source text"
-    },
-    {
-      "cluster_key": "5a2875a6e06f0431",
-      "title": "I did some early testing and GPT-6.3 Astra is a big improvement in steerability over GPT-6.2 & is far more pleasant to work with.",
-      "category": "tech_ai",
-      "one_liner": "",
-      "tags": [
-        "llm"
-      ],
-      "summary": "Post Ethan Mollick emollick.bsky.social did:plc:flxq4uyjfotciovpw3x3fxnu I did some early testing and GPT-6.3 Astra is a big improvement in steerability over GPT-6.2 & is far more pleasant to work with. For a fun example, here it made a procedurally generated evolving fantasy city with an economy, individuals, quests, relationships & more. mossmere.netlify.app 2026-12-11T19:36:37.346Z",
-      "key_facts": [],
-      "bottom_line": "",
-      "claims": [],
-      "trust_score": 0,
-      "interest_score": 0,
-      "corroboration": 1,
-      "blend": 0.0,
-      "is_new": false,
-      "summary_source": "extract",
-      "alt_keys": [
-        "5a2875a6e06f0431"
-      ],
-      "critical_signal": "",
-      "priority": "minor",
-      "verdict": "rejected",
-      "sources": [
-        {
-          "name": "Ethan Mollick",
-          "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4g5bqqvvs2n",
-          "domain": "bsky.app",
-          "tier": "C"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-11T19:36:36.571000+00:00",
-      "trace": [
-        "summary: the article's opening sentences, not model-written and not fact-checked"
-      ],
-      "reject_reason": "published 2026-12-11 — outside lookback window"
     },
     {
       "cluster_key": "512c5cec10222811",
@@ -585,10 +999,56 @@
       "trace": [
         "tier C (+10)",
         "single tier-C source — treat with caution",
-        "importance 3/5 from gemini-3.1-flash-lite",
+        "importance 3/5 from cache",
         "blend 32 = trust 10 / interest 50 / corrob 25"
       ],
       "reject_reason": "1 claim(s) not supported by the source text"
+    },
+    {
+      "cluster_key": "989871892266db67",
+      "title": "zeeekh35k/ai-trading-agent — AI trading agent for US stocks: a stock scanner, stock picker and prediction engine in one CLI.",
+      "category": "tech_ai",
+      "one_liner": "",
+      "tags": [
+        "agents",
+        "ai",
+        "dfir",
+        "llm",
+        "markets",
+        "opensource",
+        "release",
+        "tool"
+      ],
+      "summary": "English | Website | Quick start | Commands | MCP | Screenshot AI trading agent for US stocks. One CLI that screens, scans, picks and backtests — a stock scanner and a stock picker on top of a risk-aware trading engine, with an MCP server so Claude Code, Cursor and Codex can drive it. pip install ai-trading-agent ait screen --universe megacap --preset momentum -n 10 Real output, 2026-12-13, yfinance data. Every row carries its factor score and the filters that let it through are printed above the table. Five factor presets, all cross-sectional z-scores clipped at ±3: Filters are explicit, not hidden: minimum 30-day dollar volume (default $5M), minimum price ($3), maximum annualised volatilit…",
+      "key_facts": [],
+      "bottom_line": "",
+      "claims": [],
+      "trust_score": 0,
+      "interest_score": 0,
+      "corroboration": 1,
+      "blend": 0.0,
+      "is_new": false,
+      "summary_source": "extract",
+      "alt_keys": [
+        "989871892266db67"
+      ],
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "rejected",
+      "sources": [
+        {
+          "name": "GitHub (new)",
+          "url": "https://github.com/zeeekh35k/ai-trading-agent",
+          "domain": "github.com",
+          "tier": "C"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-12-13T11:11:21+00:00",
+      "trace": [
+        "summary: the article's opening sentences, not model-written and not fact-checked"
+      ],
+      "reject_reason": "published 2026-12-13 — outside lookback window"
     },
     {
       "cluster_key": "520c88bbbf9d2089",
@@ -658,26 +1118,33 @@
       "reject_reason": "1 claim(s) not supported by the source text"
     },
     {
-      "cluster_key": "16160e10e1fc94ad",
-      "title": "Accenture Q1 results impact on shares: 7% jump in pre-market as IT giant delivers better-than-expected Q1FY27 results",
+      "cluster_key": "c544df3a5bae9cce",
+      "title": "NSE vs BSE: Which exchange stock to buy after sharp rally, brokerage upgrades and fee changes? Experts decode, target",
       "category": "markets",
-      "one_liner": "Accenture's strong Q1 performance highlights sustained corporate demand for AI integration and IT modernization.",
+      "one_liner": "Major fee adjustments and surging trading volumes are propelling NSE and BSE valuations to record heights, shifting the competitive dynamics of Indian exchanges.",
       "tags": [
-        "ai",
+        "india",
         "markets"
       ],
-      "summary": "Accenture shares jumped over 7% in pre-market trading following better-than-expected Q1 FY27 results. The company reported $19.44 billion in revenue, driven by strong demand for AI deployment and legacy system overhauls. Despite the revenue growth, the firm lowered its EPS guidance for the full fiscal year.",
+      "summary": "Shares of the National Stock Exchange and BSE rallied sharply on Friday, driven by strong market sentiment and exchange-specific developments. NSE shares rose up to 5% to reach a record high of ₹2,749, extending a nine-session winning streak on the back of faster-than-expected trading activity recovery and a Morgan Stanley target price upgrade to ₹2,785. Meanwhile, BSE shares jumped 8% after announcing transaction charge revisions effective January 1, 2027, which include a 9.2% increase in index options fees and a 20% reduction in equity cash segment fees to better compete with NSE.",
       "key_facts": [
-        "Revenue: $19.44 billion",
-        "Consulting revenue growth: 5%",
-        "Bookings: $21.5 billion"
+        "NSE record price: ₹2,749",
+        "NSE market capitalization: ₹6.68 lakh crore",
+        "BSE index options fee change: +9.2% (to ₹3,550 per crore)",
+        "BSE cash market fee change: -20% (to ₹300 per crore)",
+        "Effective date for BSE fee revisions: January 1, 2027"
       ],
-      "bottom_line": "Accenture's revenue growth confirms the ongoing enterprise push for AI, though investors should note the reduced EPS guidance.",
+      "bottom_line": "Both NSE and BSE stocks have hit new records as NSE benefits from surging options activity and BSE restructures its fee model to challenge its rival.",
       "claims": [
         {
-          "text": "Accenture shares staged a sharp recovery in the premarket trading hours and surged more than 7% on an upbeat first quarter result for financial year 2026-27.",
-          "support_span": "Accenture shares staged a sharp recovery in the premarket trading hours and surged more than 7% on an upbeat first quarter result for financial year 2026-27.",
+          "text": "NSE shares rose as much as 5% to hit a fresh record high of ₹2,749, extending their winning streak to nine consecutive sessions...",
+          "support_span": "NSE shares rose as much as 5% to hit a fresh record high of ₹2,749, extending their winning streak to nine consecutive sessions, and taking their gains during this period to over 18%.",
           "status": "contradicted"
+        },
+        {
+          "text": "Meanwhile, BSE shares jumped 8% to emerge as the top Nifty gainer after the exchange announced a revision in transaction charges...",
+          "support_span": "Meanwhile, BSE shares jumped 8% to emerge as the top Nifty gainer after the exchange announced a revision in transaction charges, including a hike in index options fees and a reduction in cash market charges, effective 1 January 2027.",
+          "status": "entailed"
         }
       ],
       "trust_score": 25,
@@ -687,7 +1154,7 @@
       "is_new": true,
       "summary_source": "model",
       "alt_keys": [
-        "16160e10e1fc94ad"
+        "c544df3a5bae9cce"
       ],
       "critical_signal": "",
       "priority": "important",
@@ -695,17 +1162,17 @@
       "sources": [
         {
           "name": "Livemint Markets",
-          "url": "https://www.livemint.com/market/stock-market-news/accenture-q1-results-impact-on-shares-7-jump-in-pre-market-as-it-giant-delivers-better-than-expected-q1fy27-results-11797510218997.html",
+          "url": "https://www.livemint.com/market/stock-market-news/nse-vs-bse-which-exchange-stock-to-buy-after-sharp-rally-brokerage-upgrades-and-fee-changes-experts-decode-target-11797580673602.html",
           "domain": "livemint.com",
           "tier": "B"
         }
       ],
       "primary_links": [],
-      "published": "2026-12-17T12:28:32+00:00",
+      "published": "2026-12-18T08:52:28+00:00",
       "trace": [
         "tier B (+25)",
         "single outlet, established publication (tier B)",
-        "importance 4/5 from gemini-3.1-flash-lite",
+        "importance 4/5 from gemini-3.5-flash-lite",
         "blend 48 = trust 25 / interest 75 / corrob 25"
       ],
       "reject_reason": "1 claim(s) not supported by the source text"
@@ -742,7 +1209,7 @@
       "interest_score": 50,
       "corroboration": 1,
       "blend": 32.5,
-      "is_new": false,
+      "is_new": true,
       "summary_source": "model",
       "alt_keys": [
         "df489c10521cd2bd"
@@ -759,7 +1226,7 @@
         }
       ],
       "primary_links": [],
-      "published": "2026-12-18T02:10:25+00:00",
+      "published": "2026-12-19T01:32:47+00:00",
       "trace": [
         "tier C (+10)",
         "single tier-C source — treat with caution",
@@ -767,6 +1234,46 @@
         "blend 32 = trust 10 / interest 50 / corrob 25"
       ],
       "reject_reason": "1 claim(s) not supported by the source text"
+    },
+    {
+      "cluster_key": "28e5a38e86b9aaa2",
+      "title": "There are many founders selling AI products to industry but fewer using AI to transform industries themselves.",
+      "category": "tech_ai",
+      "one_liner": "",
+      "tags": [
+        "ai",
+        "llm"
+      ],
+      "summary": "Post Ethan Mollick emollick.bsky.social did:plc:flxq4uyjfotciovpw3x3fxnu There are many founders selling AI products to industry but fewer using AI to transform industries themselves. I had GPT-6.3 Astra go through 1,012 NAICS industries & imagine ways they could be transformed with AI. Not all the ideas are great, but they can inspire yours industrial-atlas.netlify.app 2026-12-13T21:07:12.743Z",
+      "key_facts": [],
+      "bottom_line": "",
+      "claims": [],
+      "trust_score": 0,
+      "interest_score": 0,
+      "corroboration": 1,
+      "blend": 0.0,
+      "is_new": false,
+      "summary_source": "extract",
+      "alt_keys": [
+        "28e5a38e86b9aaa2"
+      ],
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "rejected",
+      "sources": [
+        {
+          "name": "Ethan Mollick",
+          "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4ldbktsec2f",
+          "domain": "bsky.app",
+          "tier": "C"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-12-13T21:07:11.516000+00:00",
+      "trace": [
+        "summary: the article's opening sentences, not model-written and not fact-checked"
+      ],
+      "reject_reason": "published 2026-12-13 — outside lookback window"
     },
     {
       "cluster_key": "4144dd22e671b906",
@@ -851,7 +1358,6 @@
       "alt_keys": [
         "2717e96de3d31075",
         "5e0f8a697aa5a8a6",
-        "6b4d004cf2b29539",
         "93f565e3df5de0e2",
         "ad86794f8f2eb391",
         "bcf1a0a3191ba5ef"
@@ -885,12 +1391,6 @@
           "tier": "C"
         },
         {
-          "name": "CyberSecurityNews",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB0QXgzSDMtTFJrS0Jwa1hUSEotSktOSDRodjBDMmlYM2pkYURtQ0NlamZ3SzVlZVg2YzVrcUcySC1yTF9iVjl4MlJnSkVlQnZvQUNBcTRhaHhUYWowUFpEbdIBZkFVX3lxTE5PU1pGVHE0XzdteGVlRDNwS2tlWGZJdjJyT3ZYeG1OZHExUGlpNEJtblpFdWRDSkpfNjlMSDJ1U2ZuZ0ZBdVlpX3FpQjlDTjg3YmNUcG82cEFBZ0JwRlBVeVhDRUMtQQ?oc=5",
-          "domain": "cybersecuritynews.publisher",
-          "tier": "C"
-        },
-        {
           "name": "OX Security",
           "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOHgySU9Qckk4QVBHdS1Xb2dBX2RpSzZicVlKb3hLQjNnUnNMYWtSVFY3X0laRVZTT2NhdlVNUW9ZVkNKV3pkWnYtbTNfQW1TbzFQeDVCRXZvdXZBcTBzeEV0ZXdEZ0VNb2hBLXFHLTJNRnhCR3EzODY3eDEteV9nQ2pUQjM1aVZtdDE3R0RjTmI3dDJOOVJ5QS1Oa0oxQnRrWnl6TG1WdkRyR3RLM1licG5TY0pXaUU?oc=5",
           "domain": "ox-security.publisher",
@@ -910,27 +1410,29 @@
       "reject_reason": "1 claim(s) not supported by the source text"
     },
     {
-      "cluster_key": "670946a1723bbb6b",
-      "title": "The Resource That Is Not on the List: Human Attention in an Operating System Layer for Agentic AI",
+      "cluster_key": "bfd838c0090fc62e",
+      "title": "Are the Judges Really Listening? Causal Acoustic Grounding for Reliable Long-Audio Evaluation",
       "category": "tech_ai",
-      "one_liner": "Evaluating AI agent workflows requires treating human review attention as a quantifiable, managed operational resource.",
+      "one_liner": "The Causal Acoustic Grounding Loop solves long-audio evaluation failures by forcing models and judges to remain anchored in actual acoustic signals.",
       "tags": [
-        "agents",
         "ai",
         "llm",
-        "opensource",
-        "research"
+        "research",
+        "tool",
+        "vulnerability"
       ],
-      "summary": "Agentic scientific systems generate numerous research hypotheses, but human review remains the critical bottleneck for validating and accepting results. An analysis of 46 papers reveals that current agent operating systems lack explicit mechanisms to measure and manage human review load, treating human attention as an unmanaged resource. To address this gap, the authors propose a five-requirement interface design and introduce Nexus Open Science, a workflow application that records human work allocations. The study underscores that treating human attention as a measurable resource is essential for scaling agentic scientific workflows safely.",
-      "key_facts": [
-        "Papers analyzed: 46",
-        "Papers reporting fixed success criteria: 5"
-      ],
-      "bottom_line": "Agentic AI operating systems must explicitly track and manage human review workloads to maintain scientific reliability.",
+      "summary": "Researchers identify a vulnerability in long-audio language models and LLM-based evaluation pipelines where models increasingly rely on language priors rather than audio content as generated text lengthens. To counter this, they introduce the Causal Acoustic Grounding (CAG) Loop, a closed-loop framework that enforces acoustic grounding during both generation and evaluation phases. During generation, CAG uses a dual-stream suppression decoding strategy to reduce text prior dominance when acoustic signals weaken. During evaluation, it introduces a confidence metric based on semantic perturbations in the audio signal to down-weight unreliable judge models on leaderboards. Experiments show the CAG loop mitigates prior reliance, identifies ungrounded judges, and improves long-audio benchmark reliability.",
+      "key_facts": [],
+      "bottom_line": "Enforcing causal acoustic grounding prevents audio language models and LLM judges from hallucinating based on text priors during long-form audio processing.",
       "claims": [
         {
-          "text": "To assess how far current research records let these demands be observed, we conducted an exploratory annotation of 46 papers in which an AI system generated hypotheses or candidates...",
-          "support_span": "To assess how far current research records let these demands be observed, we conducted an exploratory annotation of 46 papers in which an AI system generated hypotheses or candidates, on four items...",
+          "text": "To address this issue, we propose the Causal Acoustic Grounding (CAG) Loop, a closed-loop framework that enforces acoustic grounding on both the generation and evaluation sides.",
+          "support_span": "To address this issue, we propose the Causal Acoustic Grounding (CAG) Loop, a closed-loop framework that enforces acoustic grounding on both the generation and evaluation sides.",
+          "status": "entailed"
+        },
+        {
+          "text": "During generation, CAG employs a dual-stream suppression decoding strategy to adaptively attenuate the dominance of text priors when acoustic influence weakens.",
+          "support_span": "During generation, CAG employs a dual-stream suppression decoding strategy to adaptively attenuate the dominance of text priors when acoustic influence weakens.",
           "status": "contradicted"
         }
       ],
@@ -941,7 +1443,7 @@
       "is_new": true,
       "summary_source": "model",
       "alt_keys": [
-        "670946a1723bbb6b"
+        "bfd838c0090fc62e"
       ],
       "critical_signal": "",
       "priority": "important",
@@ -949,15 +1451,15 @@
       "sources": [
         {
           "name": "arXiv cs.AI",
-          "url": "https://arxiv.org/abs/2612.26007",
+          "url": "https://arxiv.org/abs/2612.28509",
           "domain": "arxiv.org",
           "tier": "A"
         }
       ],
       "primary_links": [
-        "https://arxiv.org/abs/2612.26007"
+        "https://arxiv.org/abs/2612.28509"
       ],
-      "published": "2026-12-17T05:00:00+00:00",
+      "published": "2026-12-18T05:00:00+00:00",
       "trace": [
         "tier A (+40)",
         "primary source anchor (+30)",
@@ -968,142 +1470,225 @@
       "reject_reason": "1 claim(s) not supported by the source text"
     },
     {
-      "cluster_key": "115aa9628b8de00d",
-      "title": "'His death is still in my mind' - survivors recount horror of Nigeria communal attacks",
-      "category": "india_world",
-      "one_liner": "Escalating communal clashes between farmers and herders in Nigeria's Plateau State kill dozens and displace thousands.",
+      "cluster_key": "fd148a2597df5364",
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling: simonwillison.net/2026/Dec/13/...",
+      "category": "tech_ai",
+      "one_liner": "",
       "tags": [
-        "political"
+        "llm",
+        "windows"
       ],
-      "summary": "Communal violence across at least ten villages in Barkin Ladi, Nigeria's Plateau State, between December 3 and 5 has left dozens dead, homes destroyed, and thousands displaced. Survivors recounted fleeing under gunfire and hiding near rivers with infants amid escalating hostility between Christian farming communities and Muslim Fulani herders. Long-standing disputes over grazing land, crop destruction, and historical political tensions continue to fuel the cyclical violence, leaving displaced families struggling for basic survival and humanitarian assistance.",
+      "summary": "Post Simon Willison simonwillison.net did:plc:kft6lu4trxowqmter2b6vg6z GPT-6.3 Astra is a beast at video creation and 3D modeling: 2026-12-13T22:18:19.153Z",
+      "key_facts": [],
+      "bottom_line": "",
+      "claims": [],
+      "trust_score": 0,
+      "interest_score": 0,
+      "corroboration": 1,
+      "blend": 0.0,
+      "is_new": false,
+      "summary_source": "extract",
+      "alt_keys": [
+        "fd148a2597df5364"
+      ],
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "rejected",
+      "sources": [
+        {
+          "name": "Simon Willison",
+          "url": "https://bsky.app/profile/simonwillison.net/post/3n4lhao6ikk2z",
+          "domain": "bsky.app",
+          "tier": "C"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-12-13T22:18:16.426000+00:00",
+      "trace": [
+        "summary: the article's opening sentences, not model-written and not fact-checked"
+      ],
+      "reject_reason": "published 2026-12-13 — outside lookback window"
+    },
+    {
+      "cluster_key": "ff7ab5c0062001e1",
+      "title": "Losing Track of Sources: Measuring and Preventing Revocation Errors in Agent Memory Systems",
+      "category": "tech_ai",
+      "one_liner": "An analysis of AI agent memory systems reveals that source revocation often causes data leaks or unintended claim deletions due to poor source tracking.",
+      "tags": [
+        "agents",
+        "ai",
+        "llm",
+        "opensource",
+        "privacy",
+        "research",
+        "tool"
+      ],
+      "summary": "Agent memory systems consolidate information from multiple sources into a persistent store, making content revocation difficult because deletion functions often cause over-retention or over-redaction. Testing three open-source memory systems—Graphiti, Mem0, and Cognee—across ten realistic scenarios revealed that Graphiti leaks revoked claims through shared summaries, Mem0 loses valid claims supported by surviving sources, and Cognee exhibits neither error at the retrieval level tested. The failure occurs because these systems track which source wrote an item rather than which sources support each specific claim. Researchers found that explicitly supplying support sets at write time and pruning them during revocation successfully prevents claim loss in systems like Mem0.",
       "key_facts": [
-        "Location: Barkin Ladi, Plateau State, Nigeria",
-        "Attack dates: December 3 to 5"
+        "Memory systems evaluated: Graphiti, Mem0, Cognee",
+        "Scenarios tested: 10 realistic scenarios across 40 cases"
       ],
-      "bottom_line": "Deep-seated agrarian conflicts in Plateau State have erupted into deadly multi-village attacks, displacing thousands and worsening inter-communal polarization.",
+      "bottom_line": "AI agent memory architectures must track fine-grained claim-level support to prevent data leakage and accidental deletion during source revocations.",
       "claims": [
         {
-          "text": "Your account is among several testimonies gathered by the BBC in Barkin Ladi, where at least 10 villages were attacked between 3 and 5 December, killing dozens, destroying homes and forcing thousands to flee.",
-          "support_span": "Your account is among several testimonies gathered by the BBC in Barkin Ladi, where at least 10 villages were attacked between 3 and 5 December, killing dozens, destroying homes and forcing thousands to flee.",
+          "text": "In this paper, we measure both errors on three open-source memory systems, Graphiti, Mem0, and Cognee, under ten realistic scenarios.",
+          "support_span": "In this paper, we measure both errors on three open-source memory systems, Graphiti, Mem0, and Cognee, under ten realistic scenarios.",
+          "status": "entailed"
+        },
+        {
+          "text": "Graphiti leaks a revoked claim through shared summaries, Mem0 loses claims that other sources still state, and Cognee exhibits neither error at the retrieval level reaches.",
+          "support_span": "Graphiti leaks a revoked claim through shared summaries, Mem0 loses claims that other sources still state, and Cognee exhibits neither error at the retrieval level our retrieval reaches.",
           "status": "contradicted"
         }
       ],
-      "trust_score": 40,
-      "interest_score": 75,
+      "trust_score": 70,
+      "interest_score": 50,
       "corroboration": 1,
-      "blend": 51.2,
+      "blend": 47.5,
       "is_new": true,
       "summary_source": "model",
       "alt_keys": [
-        "115aa9628b8de00d"
+        "ff7ab5c0062001e1"
       ],
       "critical_signal": "",
       "priority": "important",
       "verdict": "rejected",
       "sources": [
         {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c65y1nn50jdgo?at_medium=RSS&at_campaign=rss",
-          "domain": "bbc.co.uk",
+          "name": "arXiv cs.AI",
+          "url": "https://arxiv.org/abs/2612.28144",
+          "domain": "arxiv.org",
           "tier": "A"
         }
       ],
-      "primary_links": [],
-      "published": "2026-12-18T00:17:57+00:00",
+      "primary_links": [
+        "https://arxiv.org/abs/2612.28144"
+      ],
+      "published": "2026-12-18T05:00:00+00:00",
       "trace": [
         "tier A (+40)",
-        "single outlet, established publication (tier A)",
-        "importance 4/5 from gemini-3.5-flash-lite",
-        "blend 51 = trust 40 / interest 75 / corrob 25"
+        "primary source anchor (+30)",
+        "verified: primary source artifact",
+        "importance 3/5 from gemini-3.5-flash-lite",
+        "blend 48 = trust 70 / interest 50 / corrob 25"
       ],
       "reject_reason": "1 claim(s) not supported by the source text"
     },
     {
-      "cluster_key": "6d181fbae6884077",
-      "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
+      "cluster_key": "0ababcd0dd4774eb",
+      "title": "Polish energy giants report cyberattacks, warn of service disruptions, possible data theft",
       "category": "cyber_attacks",
-      "one_liner": "Reused CI sealing keys led to the theft of AWS and PyPI publishing credentials for the Julia programming language build infrastructure.",
+      "one_liner": "Major ransomware attacks hit Polish energy giants Orlen and Tauron, disrupting cross-border fuel retail operations and threatening customer data.",
       "tags": [
         "cloud",
-        "identity",
         "incident",
-        "opensource",
-        "research",
-        "supply-chain",
-        "vulnerability"
+        "malware",
+        "network",
+        "political",
+        "ransomware"
       ],
-      "summary": "Maintainers of the Julia programming language disclosed that attackers breached their continuous integration systems, stealing four AWS IAM access keys, two PyPI publishing tokens, an SSH deploy key, and a Cloudflare R2 access key. The breach occurred because a sealing key exposed in an earlier incident was inadvertently reused for ecosystem-wide secrets and leaked in a benchmark repository output. Although logs indicate limited or failed unauthorized API calls and no tampered releases have been detected, the incident highlights risks associated with credential reuse in CI/CD pipelines.",
+      "summary": "Two of Poland's largest energy companies, Orlen and Tauron, suffered major cyberattacks that disrupted fuel retail operations across multiple European countries and potentially leaked customer data. The ransomware attack on Orlen disrupted card payments at gas stations, halted wholesale fuel orders, and shut down gas trading operations across Poland, Lithuania, Slovakia, and the Czech Republic, while its refineries and power plants remained functional. Simultaneously, Tauron reported a suspected data breach in two of its energy retail subsidiaries that may have compromised significant customer information. Polish government agencies intervened to assist with recovery, while officials described the incident as the largest cyberattack on Orlen in years.",
       "key_facts": [
-        "Stolen Assets: 4 AWS IAM access keys, 2 PyPI publishing tokens, 1 SSH deploy key, 1 Cloudflare R2 key",
-        "Project Downloads: Over 100 million"
+        "Affected companies: Orlen, Tauron",
+        "Countries affected: Poland, Lithuania, Slovakia, Czech Republic",
+        "Gas stations operated by Orlen: ~3,500"
       ],
-      "bottom_line": "Reusing secrets across continuous integration pipelines exposes critical software ecosystems to complete supply chain compromise.",
+      "bottom_line": "A coordinated or simultaneous cyber assault on Poland's core energy retailers demonstrates vulnerabilities in critical fuel distribution and retail infrastructure.",
       "claims": [
         {
-          "text": "Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language, including 4 AWS access keys and 2 PyPI publishing tokens, the project's maintainers disclosed this year.",
-          "support_span": "Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language, including 4 AWS access keys and 2 PyPI publishing tokens, the project's maintainers disclosed this year.",
+          "text": "Two of Poland’s largest energy companies, Orlen and Tauron, disclosed cybersecurity incidents that disrupted fuel retail operations across several European countries and potentially exposed customers’ personal data.",
+          "support_span": "Two of Poland’s largest energy companies, Orlen and Tauron, disclosed cybersecurity incidents that disrupted fuel retail operations across several European countries and potentially exposed customers’ personal data.",
+          "status": "entailed"
+        },
+        {
+          "text": "Polish Digital Affairs Minister Krzysztof Gawkowski confirmed to local media on Friday that hackers had used ransomware in the attack on Orlen.",
+          "support_span": "Polish Digital Affairs Minister Krzysztof Gawkowski confirmed to local media on Friday that hackers had used ransomware in the attack on Orlen.",
           "status": "contradicted"
         }
       ],
-      "trust_score": 25,
+      "trust_score": 61,
       "interest_score": 100,
-      "corroboration": 1,
-      "blend": 58.8,
-      "is_new": false,
+      "corroboration": 4,
+      "blend": 90.2,
+      "is_new": true,
       "summary_source": "model",
       "alt_keys": [
-        "6d181fbae6884077"
+        "0ababcd0dd4774eb",
+        "7fd24f8855e83126",
+        "cd999295a3b50938",
+        "eed3608aa9eab1c6"
       ],
       "critical_signal": "",
       "priority": "important",
       "verdict": "rejected",
       "sources": [
         {
-          "name": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
-          "domain": "thehackernews.com",
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
+          "domain": "bleepingcomputer.com",
           "tier": "B"
+        },
+        {
+          "name": "DarkReading",
+          "url": "https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption",
+          "domain": "darkreading.com",
+          "tier": "B"
+        },
+        {
+          "name": "The Record",
+          "url": "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions",
+          "domain": "therecord.media",
+          "tier": "B"
+        },
+        {
+          "name": "The Record from Recorded Future News",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1jOEp5Tkk3ZWNOeHNRZ29GSkhVamRwUUlWdWpmbWh2TGRVNC1oNElfMDhNclR2NUJJRW1tbkcxY2pWMl9samdBazA0eUR5UHNlTmZQVkFvOHJFRlhoYTFocVVSbUFkVmVPR01zSVNKOWt5N09YVWJlUF8zZw?oc=5",
+          "domain": "the-record-from-recorded-future-news.publisher",
+          "tier": "C"
         }
       ],
       "primary_links": [],
-      "published": "2026-12-16T16:56:17+00:00",
+      "published": "2026-12-18T15:21:00+00:00",
       "trace": [
         "tier B (+25)",
-        "single outlet, established publication (tier B)",
-        "summary: the article's opening sentences, not model-written and not fact-checked",
+        "4 independent outlets (+36)",
+        "verified: 4 independent outlets",
         "importance 5/5 from gemini-3.5-flash-lite",
-        "blend 59 = trust 25 / interest 100 / corrob 25",
+        "blend 90 = trust 61 / interest 100 / corrob 100",
         "demoted: critical capped at 5"
       ],
       "reject_reason": "1 claim(s) not supported by the source text"
     },
     {
-      "cluster_key": "0f6b0f3939436dcd",
-      "title": "Not possible to complete GBA polls by February 15, Karnataka SEC tells Supreme Court",
+      "cluster_key": "1456acc5b3f956c3",
+      "title": "‘You talk, I listen’: Jobs, land and drugs on agenda for Rahul Gandhi’s Goa youth outreach",
       "category": "india_world",
-      "one_liner": "Karnataka's SEC informed the Supreme Court that GBA civic polls cannot finish by February 15 due to voter segregation work.",
+      "one_liner": "Rahul Gandhi is leveraging youth-focused outreach in Goa to challenge the BJP's narrative ahead of the 2027 state elections.",
       "tags": [
         "india",
-        "policy",
         "political"
       ],
-      "summary": "The Karnataka State Election Commission told the Supreme Court that completing elections for the five city corporations of the Greater Bengaluru Authority by February 15, 2027, is impossible due to the intensive fieldwork required to segregate 7.20 lakh rural voters from urban voters across 28 Assembly constituencies. The SEC submitted two alternative schedules, proposing a final electoral roll publication on February 9, 2027, and completion of the election process by March 16, 2027. This timeline aligns with the Greater Bengaluru Governance Act of 2024 and prevents voter discrepancies. The Supreme Court listed the case for January 18, 2027.",
+      "summary": "Congress leader Rahul Gandhi is hosting a youth outreach event titled 'Chhatron Ki Goonj' in Mapusa, Goa, to address concerns regarding unemployment, land sales, and narcotics. The event serves as a platform for the party to engage with Gen Z voters ahead of the 2027 Assembly elections. Gandhi has previously criticized the state government for alleged corruption and land mismanagement. The Congress is currently working to rebuild its organizational presence in the state following significant defections in 2022.",
       "key_facts": [
-        "Total voters across 28 assembly seats: 58.08 lakh",
-        "Rural voters to segregate: 7.20 lakh",
-        "Proposed completion date: March 16, 2027",
-        "Court hearing date: January 18, 2027"
+        "Event date: December 19, 2026",
+        "BJP 2022 seats: 20",
+        "Congress 2022 seats: 11"
       ],
-      "bottom_line": "Statutory electoral roll bifurcation requirements make a mid-February deadline for Greater Bengaluru Authority elections unfeasible.",
+      "bottom_line": "The Congress party is attempting to regain political relevance in Goa by positioning itself as the primary opposition to the BJP on issues of youth unemployment and land rights.",
       "claims": [
         {
-          "text": "The Karnataka State Election Commission (SEC) has categorically said it cannot complete the election process for the five city corporations of the Greater Bengaluru Authority (GBA) on or before February 15, 2027.",
-          "support_span": "The Karnataka State Election Commission (SEC) has categorically said it cannot complete the election process for the five city corporations of the Greater Bengaluru Authority (GBA) on or before February 15, 2027.",
+          "text": "Congress leader Rahul Gandhi will interact with the youth at ‘Chhatron Ki Goonj’ — his student outreach event — in Goa on the occasion of the state’s Liberation Day on Saturday.",
+          "support_span": "Congress leader Rahul Gandhi will interact with the youth at ‘Chhatron Ki Goonj’ — his student outreach event — in Goa on the occasion of the state’s Liberation Day on Saturday.",
           "status": "entailed"
         },
         {
-          "text": "The SEC said that out of 58.08 lakh voters across these 28 Assembly seats, 7.20 lakh were rural voters.",
-          "support_span": "The SEC said that out of 58.08 lakh voters across these 28 Assembly seats, 7.20 lakh were rural voters.",
+          "text": "Senior Goa Congress leaders said students, especially those from Gen Z, are expected to raise issues such as youth unemployment in the state, “cash-for-jobs” scams, the rampant sale of land to real estate lobbies, rising crime and the consumption and trafficking of narcotics along Goa’s coastal belt.",
+          "support_span": "Senior Goa Congress leaders said students, especially those from Gen Z, are expected to raise issues such as youth unemployment in the state, “cash-for-jobs” scams, the rampant sale of land to real estate lobbies, rising crime and the consumption and trafficking of narcotics along Goa’s coastal belt.",
+          "status": "entailed"
+        },
+        {
+          "text": "The Congress is stepping up its preparations for the 2027 Goa Assembly elections, focusing on rebuilding its organisation, forging alliance…",
+          "support_span": "The Congress is stepping up its preparations for the 2027 Goa Assembly elections, focusing on rebuilding its organisation, forging alliance…",
           "status": "contradicted"
         }
       ],
@@ -1114,26 +1699,89 @@
       "is_new": true,
       "summary_source": "model",
       "alt_keys": [
-        "0f6b0f3939436dcd"
+        "1456acc5b3f956c3"
       ],
       "critical_signal": "",
       "priority": "minor",
       "verdict": "rejected",
       "sources": [
         {
-          "name": "The Hindu National",
-          "url": "https://www.thehindu.com/news/national/not-possible-to-complete-gba-polls-by-february-15-karnataka-sec-tells-supreme-court/article71827627.ece",
-          "domain": "thehindu.com",
+          "name": "Indian Express",
+          "url": "https://indianexpress.com/article/india/rahul-gandhi-goa-liberation-day-chhatron-ki-goonj-mapusa-2027-assembly-polls-11011953/",
+          "domain": "indianexpress.com",
           "tier": "B"
         }
       ],
       "primary_links": [],
-      "published": "2026-12-17T17:28:58+00:00",
+      "published": "2026-12-18T16:16:49+00:00",
       "trace": [
         "tier B (+25)",
         "single outlet, established publication (tier B)",
-        "importance 2/5 from gemini-3.5-flash-lite",
+        "importance 2/5 from gemini-3.1-flash-lite",
         "blend 25 = trust 25 / interest 25 / corrob 25"
+      ],
+      "reject_reason": "1 claim(s) not supported by the source text"
+    },
+    {
+      "cluster_key": "4d7193e5f164172f",
+      "title": "Chemically Grounded Agentic Molecular Structure Elucidation from Experimental NMR Data",
+      "category": "tech_ai",
+      "one_liner": "A Gemini-powered multi-agent NMR elucidation pipeline achieves near-saturation accuracy on molecular structure benchmarks.",
+      "tags": [
+        "agents",
+        "ai",
+        "llm",
+        "research"
+      ],
+      "summary": "Researchers have introduced a chemically grounded agentic nuclear magnetic resonance (NMR) structure elucidation pipeline that assigns molecular connectivity from chemical formulas and experimental 1D data. By pairing physics-guided simulation with a modular Gemini agent and simulated 2D correlations (COSY, HSQC, HMBC, NOESY), the pipeline verifies candidates via forward simulation to reduce errors. Operating without web or database access on Gemini 4 Argon, the agentic team achieved a 95.0% Top-1 exact match on a challenging 20-compound experimental benchmark.",
+      "key_facts": [
+        "Benchmark performance: 95.0% Top-1 exact match (19/20)",
+        "Model used: Gemini 4 Argon",
+        "Forward simulation MAE: 0.101-0.168 ppm for non-labile 1H"
+      ],
+      "bottom_line": "A chemically grounded LLM agent pipeline using forward simulation dramatically improves automated molecular structure elucidation from NMR data.",
+      "claims": [
+        {
+          "text": "The agentic NMR elucidation pipeline assigns molecular connectivity from a formula and experimental 1D data while reducing errors via forward simulation.",
+          "support_span": "We present a chemically grounded agentic nuclear magnetic resonance (NMR) elucidation pipeline that assigns molecular connectivity from a formula and experimental 1D data ($^{1}\text{H}$, $^{13}\text{C}$), reducing errors by verifying each candidate via forward simulation, which single-pass solvers lack and spectral libraries cannot offer for novel compounds.",
+          "status": "contradicted"
+        },
+        {
+          "text": "Without web or database access, the agentic pipeline reaches 95.0% Top-1 and 100.0% Top-3 exact match on a 20-compound benchmark.",
+          "support_span": "Without web or database access, the agentic pipeline (operated by an Agents Team with Gemini 4 Argon) reaches 95.0% (19/20) Top-1 and 100.0% (20/20) Top-3 exact match (mean Morgan Tanimoto 0.98), nearly saturating the benchmark and demonstrating capabilities for frontier structure elucidation.",
+          "status": "entailed"
+        }
+      ],
+      "trust_score": 70,
+      "interest_score": 50,
+      "corroboration": 1,
+      "blend": 47.5,
+      "is_new": true,
+      "summary_source": "model",
+      "alt_keys": [
+        "4d7193e5f164172f"
+      ],
+      "critical_signal": "",
+      "priority": "important",
+      "verdict": "rejected",
+      "sources": [
+        {
+          "name": "arXiv cs.AI",
+          "url": "https://arxiv.org/abs/2612.28288",
+          "domain": "arxiv.org",
+          "tier": "A"
+        }
+      ],
+      "primary_links": [
+        "https://arxiv.org/abs/2612.28288"
+      ],
+      "published": "2026-12-18T05:00:00+00:00",
+      "trace": [
+        "tier A (+40)",
+        "primary source anchor (+30)",
+        "verified: primary source artifact",
+        "importance 3/5 from gemini-3.5-flash-lite",
+        "blend 48 = trust 70 / interest 50 / corrob 25"
       ],
       "reject_reason": "1 claim(s) not supported by the source text"
     },
@@ -1178,48 +1826,44 @@
       "reject_reason": "published 2026-12-12 — outside lookback window"
     },
     {
-      "cluster_key": "1f88cf63a0810cd5",
-      "title": "BlinkAgent: Rethinking On-Device VLM Inference for Low-Latency Mobile GUI Agents",
+      "cluster_key": "4b57191f8004b846",
+      "title": "SmartInvest: Multi-view Enterprise Ranking and LLM-Assisted Investment Analysis",
       "category": "tech_ai",
-      "one_liner": "BlinkAgent restructures on-device VLM inference pipelines to slash mobile GUI agent latency on smartphones.",
+      "one_liner": "SmartInvest offers developers a blueprint for combining tabular tree rankers and LLM database agents to automate enterprise-scale investment discovery.",
       "tags": [
         "agents",
         "ai",
-        "android",
-        "hardware",
         "llm",
-        "privacy",
         "research",
         "tool"
       ],
-      "summary": "Researchers introduced BlinkAgent, a fully on-device vision-language model (VLM) inference pipeline designed to accelerate mobile GUI agents on smartphones without sacrificing accuracy. Traditional mobile agents suffer from severe latency bottlenecks, spending up to 95.2 seconds on inference due to heavy visual token prefill and repeated decoding passes. BlinkAgent overcomes this by using UI-aware token reduction via accessibility trees, predicting actions from a single prefill pass, and carrying past steps as compact learned tokens. Tested on a Galaxy S26 Ultra, BlinkAgent achieves an average inference time of 2.05 seconds per step—2.2 times faster than existing baselines—while improving task success rates by 10.7 percentage points.",
+      "summary": "Researchers have introduced SmartInvest, an enterprise investment discovery and analysis system designed to rank regional companies and assist with automated due diligence. SmartInvest constructs profiles from multi-source enterprise signals—including registration, recruitment, innovation, and risk—and incorporates an LLM consultation agent that handles SQL generation and data synthesis. Evaluated on a hidden-positive ranking task featuring 150,000 Ningbo enterprises, its supervised Multi-View Enterprise Ranker achieved a 92.3% Recall@100, outperforming traditional baselines. This demonstrates the feasibility of combining structured tabular tree rankers with language models for scalable financial screening.",
       "key_facts": [
-        "Hardware Testbed: Galaxy S26 Ultra",
-        "Inference Speed: 2.05 seconds per step",
-        "Speedup Factor: 2.2x faster than fastest baseline",
-        "Success Rate Improvement: +10.7 percentage points"
+        "System name: SmartInvest",
+        "Dataset scope: 150,000+ recent enterprises in Ningbo",
+        "Recall@100 achieved by MVER: 92.3%"
       ],
-      "bottom_line": "UI-aware token reduction and single-pass prefill make on-device mobile GUI agents practical by slashing inference latency without hurting accuracy.",
+      "bottom_line": "Fusing tabular models with LLM agents significantly improves the automated discovery and ranking of high-potential enterprises from complex regional databases.",
       "claims": [
         {
-          "text": "BlinkAgent applies UI-aware token reduction: it groups visual tokens by UI element using the accessibility tree and keeps only a few representatives per group.",
-          "support_span": "BlinkAgent first applies UI-aware token reduction: it groups visual tokens by UI element using the accessibility tree and keeps only a few representatives per group.",
+          "text": "SmartInvest has scored more than 150,000 recent-five-year Ningbo enterprises for professional investment review.",
+          "support_span": "SmartInvest has scored more than 150,000 recent-five-year Ningbo enterprises for professional investment review.",
           "status": "entailed"
         },
         {
-          "text": "On a Galaxy S26 Ultra, averaged across three benchmarks, BlinkAgent takes 2.05 seconds of inference per step, 2.2 times faster than the fastest baseline.",
-          "support_span": "On a Galaxy S26 Ultra, averaged across three benchmarks, BlinkAgent takes 2.05 seconds of inference per step, 2.2$\times$ faster than the fastest baseline, and improves the task success rate by 10.7 percentage points over the most accurate baseline",
+          "text": "Our supervised Multi-View Enterprise Ranker (MVER), which fuses a tabular tree ranker and a language-model ranker, achieves 92.3% Recall@100...",
+          "support_span": "Our supervised Multi-View Enterprise Ranker (MVER), which fuses a tabular tree ranker and a language-model ranker, achieves 92.3% Recall@100, outperforming LambdaMART by 7.7 percentage points...",
           "status": "contradicted"
         }
       ],
       "trust_score": 70,
-      "interest_score": 75,
+      "interest_score": 50,
       "corroboration": 1,
-      "blend": 58.8,
+      "blend": 47.5,
       "is_new": true,
       "summary_source": "model",
       "alt_keys": [
-        "1f88cf63a0810cd5"
+        "4b57191f8004b846"
       ],
       "critical_signal": "",
       "priority": "important",
@@ -1227,22 +1871,81 @@
       "sources": [
         {
           "name": "arXiv cs.AI",
-          "url": "https://arxiv.org/abs/2612.26032",
+          "url": "https://arxiv.org/abs/2612.28321",
           "domain": "arxiv.org",
           "tier": "A"
         }
       ],
       "primary_links": [
-        "https://arxiv.org/abs/2612.26032"
+        "https://arxiv.org/abs/2612.28321"
       ],
-      "published": "2026-12-17T05:00:00+00:00",
+      "published": "2026-12-18T05:00:00+00:00",
       "trace": [
         "tier A (+40)",
         "primary source anchor (+30)",
         "verified: primary source artifact",
+        "importance 3/5 from gemini-3.5-flash-lite",
+        "blend 48 = trust 70 / interest 50 / corrob 25"
+      ],
+      "reject_reason": "1 claim(s) not supported by the source text"
+    },
+    {
+      "cluster_key": "dc67b1fdf6cc87ad",
+      "title": "Kotak Mahindra Bank gets RBI nod to acquire up to 9.99% stake in IndusInd Bank",
+      "category": "markets",
+      "one_liner": "RBI clears Kotak Mahindra Bank to build up to a 9.99% minority stake in IndusInd Bank.",
+      "tags": [
+        "india",
+        "markets",
+        "policy"
+      ],
+      "summary": "The Reserve Bank of India has granted approval to Kotak Mahindra Bank to acquire an aggregate holding of up to 9.99% of the paid-up share capital or voting rights in IndusInd Bank. The approval, communicated via a letter dated December 18, 2026, requires Kotak Mahindra Bank to complete the acquisition within one year and maintain its holding below the 9.99% ceiling, while obtaining prior approval if holdings drop below 5% and rise again. The regulatory nod arrives as IndusInd Bank experiences a strong market rally, pushing its returns up by 17.50% for the year.",
+      "key_facts": [
+        "Approved stakeholder: Kotak Mahindra Bank",
+        "Target institution: IndusInd Bank",
+        "Maximum stake limit: 9.99%",
+        "Approval date: December 18, 2026"
+      ],
+      "bottom_line": "Kotak Mahindra Bank has received RBI clearance to acquire up to 9.99% of IndusInd Bank within a one-year window.",
+      "claims": [
+        {
+          "text": "The RBI approved Kotak Mahindra Bank to acquire up to 9.99% of IndusInd Bank's share capital or voting rights.",
+          "support_span": "“We would like to inform you that the Reserve Bank of India, vide its letter dated December 18, 2026, has accorded its approval to Kotak Mahindra Bank Limited to acquire an ‘aggregate holding’ of up to 9.99% of the paid-up share capital or voting rights in IndusInd Bank.",
+          "status": "contradicted"
+        },
+        {
+          "text": "Kotak Mahindra Bank must execute the major shareholding acquisition within one year of the RBI letter.",
+          "support_span": "Kotak Mahindra Bank must acquire the major shareholding within one year from the date of the RBI's letter, failing which the approval will stand cancelled.",
+          "status": "entailed"
+        }
+      ],
+      "trust_score": 25,
+      "interest_score": 75,
+      "corroboration": 1,
+      "blend": 47.5,
+      "is_new": true,
+      "summary_source": "model",
+      "alt_keys": [
+        "dc67b1fdf6cc87ad"
+      ],
+      "critical_signal": "",
+      "priority": "important",
+      "verdict": "rejected",
+      "sources": [
+        {
+          "name": "Livemint Markets",
+          "url": "https://www.livemint.com/market/stock-market-news/kotak-mahindra-bank-gets-rbi-nod-to-acquire-up-to-9-99-stake-in-indusind-bank-11797615635298.html",
+          "domain": "livemint.com",
+          "tier": "B"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-12-18T17:47:33+00:00",
+      "trace": [
+        "tier B (+25)",
+        "single outlet, established publication (tier B)",
         "importance 4/5 from gemini-3.5-flash-lite",
-        "blend 59 = trust 70 / interest 75 / corrob 25",
-        "demoted: critical capped at 5"
+        "blend 48 = trust 25 / interest 75 / corrob 25"
       ],
       "reject_reason": "1 claim(s) not supported by the source text"
     },
@@ -1286,221 +1989,310 @@
       "reject_reason": "published 2026-12-12 — outside lookback window"
     },
     {
-      "cluster_key": "066db025fc003be3",
-      "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
-      "category": "india_world",
-      "one_liner": "Congress overrode a presidential veto to enact the Epstein Files Transparency Act II, forcing potential disclosure of withheld documents.",
+      "cluster_key": "6bce76f2428a65a8",
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "category": "tech_ai",
+      "one_liner": "Google's 2026 model rollouts, featuring specialized agent and cybersecurity architectures like Gemini Titanium and Helium, expand the tooling available for developers.",
       "tags": [
-        "policy",
-        "political",
-        "privacy",
-        "release"
+        "agents",
+        "ai",
+        "blueteam",
+        "hardware",
+        "llm",
+        "release",
+        "tool",
+        "vulnerability"
       ],
-      "summary": "The US Congress has overridden President Trump's veto of the Epstein Files Transparency Act II, making it law. The legislation allows victims and government entities to sue the Department of Justice for the release of previously withheld Epstein-related documents. Despite Trump's claims that the bill is unconstitutional and threatens victim privacy, the override passed with near-unanimous bipartisan support. Legal challenges from the administration are expected to follow.",
+      "summary": "Google outlined its 2026 AI research achievements, highlighting advancements across its foundation models geared toward the agentic era. The company expanded its Gemini lineup with the high-volume Gemini Helium, the frontier cybersecurity model Gemini Titanium designed for automated vulnerability discovery, and Gemini Robotics 2.5 for improved physical reasoning. Additionally, Google introduced multimodal world models like Genie 4 to enable real-time interactive simulations. These releases emphasize balancing high-performance execution with strict security and risk mitigation safeguards.",
       "key_facts": [
-        "House vote: 415-5",
-        "Senate vote: 98-1"
+        "Gemini Helium: Designed for high-volume workloads and parallel subagents",
+        "Gemini Titanium: Frontier cybersecurity model for finding and fixing vulnerabilities",
+        "Genie 4: Multimodal world model for real-time interactive simulation"
       ],
-      "bottom_line": "The enactment of this law significantly increases the legal pressure on the Department of Justice to release remaining Epstein-related files.",
+      "bottom_line": "Google's release of specialized agentic models, including Gemini Titanium for cybersecurity and Helium for high-volume workflows, marks a major step into operational AI agents.",
       "claims": [
         {
-          "text": "The US Congress has overridden Donald Trump's veto of a bill forcing the release of more files related to the late sex offender Jeffrey Epstein",
-          "support_span": "The US Congress has overridden Donald Trump's veto of a bill forcing the release of more files related to the late sex offender Jeffrey Epstein",
-          "status": "entailed"
+          "text": "Our new Gemini Helium model brings best-in-class intelligence with speed and efficiency for high-volume workloads, parallel subagents, and complex everyday tasks...",
+          "support_span": "Our new Gemini Helium model brings best-in-class intelligence with speed and efficiency for high-volume workloads, parallel subagents, and complex everyday tasks, adding to the array of Gemini Argon, Carbon, and Neon models...",
+          "status": "contradicted"
         },
         {
-          "text": "The House voted 415 to 5 to override the veto.",
-          "support_span": "The House voted 415 to 5 to override the veto.",
-          "status": "contradicted"
+          "text": "Our frontier cybersecurity model, Gemini Titanium, is built to help defenders find, validate, and fix vulnerabilities faster...",
+          "support_span": "Our frontier cybersecurity model, Gemini Titanium, is built to help defenders find, validate, and fix vulnerabilities faster and is rolling out to select partners through Fairwind Beacon.",
+          "status": "entailed"
         }
       ],
-      "trust_score": 52,
+      "trust_score": 70,
       "interest_score": 75,
-      "corroboration": 2,
-      "blend": 61.8,
+      "corroboration": 1,
+      "blend": 58.8,
       "is_new": true,
       "summary_source": "model",
       "alt_keys": [
-        "066db025fc003be3",
-        "3326bdc8cbe0f064",
-        "3cf5e55eacb16302",
-        "c5178f25bad23b08"
+        "6bce76f2428a65a8"
       ],
       "critical_signal": "",
       "priority": "important",
       "verdict": "rejected",
       "sources": [
         {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
-          "domain": "bbc.co.uk",
+          "name": "Google AI Blog",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+          "domain": "blog.google",
           "tier": "A"
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/republicans-defy-trump-and-override-veto-to-release-epstein-files?traffic_source=rss",
-          "domain": "aljazeera.com",
-          "tier": "B"
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/17/congress-overrides-trumps-epstein-files-veto-what-happens-next?traffic_source=rss",
-          "domain": "aljazeera.com",
-          "tier": "B"
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-clip-trump-reacts-congress-overrides-epstein-files-veto?traffic_source=rss",
-          "domain": "aljazeera.com",
-          "tier": "B"
         }
       ],
-      "primary_links": [],
-      "published": "2026-12-17T20:26:51+00:00",
+      "primary_links": [
+        "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/"
+      ],
+      "published": "2026-12-18T16:00:00+00:00",
       "trace": [
         "tier A (+40)",
-        "2 independent outlets (+12)",
-        "corroborated by 2 independent outlets",
-        "importance 4/5 from gemini-3.1-flash-lite",
-        "blend 62 = trust 52 / interest 75 / corrob 50",
+        "primary source anchor (+30)",
+        "verified: primary source artifact",
+        "importance 4/5 from gemini-3.5-flash-lite",
+        "blend 59 = trust 70 / interest 75 / corrob 25",
         "demoted: critical capped at 5"
       ],
       "reject_reason": "1 claim(s) not supported by the source text"
     },
     {
-      "cluster_key": "4de4ae20eff91cdc",
-      "title": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
-      "category": "india_world",
-      "one_liner": "Zelensky decries Trump's claim that Ukraine opposes peace as nonsense, while European allies reaffirm ongoing support.",
+      "cluster_key": "243840b6aa2c695d",
+      "title": "Adding custom CodeQL queries to Code Scanning",
+      "category": "cyber_tools",
+      "one_liner": "Configure advanced GitHub Code Scanning workflows and custom CodeQL queries to target codebase-specific vulnerabilities.",
       "tags": [
-        "political"
+        "appsec",
+        "howto",
+        "opensource",
+        "release",
+        "research",
+        "supply-chain",
+        "tool",
+        "vulnerability"
       ],
-      "summary": "Ukrainian President Volodymyr Zelensky rejected Donald Trump's assertion that Ukraine does not want an end to the war with Russia while Moscow does, condemning the remarks as nonsense and accusing the US president of taking Russia's side. The diplomatic friction arose after Trump praised his relationship with Vladimir Putin during a G20 summit appearance where Putin addressed leaders via video link. Meanwhile, European leaders meeting in Brussels reaffirmed their commitment to supporting Ukraine and extending economic sanctions against Moscow, as ongoing conflict resulted in casualties in Zaporizhzhia and a massive prisoner-of-war exchange.",
+      "summary": "GitHub's Code Scanning supports custom CodeQL queries to help developers detect codebase-specific bug classes beyond default query suites. CodeQL parses source code into a factual database and runs specialized queries via GitHub Actions workflows, which can be configured using default setup, advanced setup, or an external CI system. The advanced setup generates an actions workflow utilizing checkout, initialization, optional building, and analysis steps that can be fully customized for specific triggers and dependencies.",
       "key_facts": [
-        "Prisoner exchange: >2,000 prisoners-of-war"
+        "Setup options: Default setup, Advanced setup, External CI system"
       ],
-      "bottom_line": "Deepening diplomatic rifts between Kyiv and Washington highlight growing concerns over future international security guarantees for Ukraine.",
+      "bottom_line": "Setting up advanced GitHub Code Scanning workflows enables developers to execute custom CodeQL queries tailored to detect specific bug classes.",
       "claims": [
         {
-          "text": "The Ukrainian president also said his US counterpart was 'taking Russia's side'.",
-          "support_span": "The Ukrainian president also said his US counterpart was 'taking Russia's side'.",
+          "text": "CodeQL is a static code analysis tool that finds vulnerabilities in code and is built into GitHub’s Code Scanning.",
+          "support_span": "CodeQL is a static code analysis tool that finds vulnerabilities in code and is built into GitHub’s Code Scanning .",
+          "status": "entailed"
+        },
+        {
+          "text": "You can configure Code Scanning with CodeQL using default setup, advanced setup, or an external CI system.",
+          "support_span": "You can configure Code Scanning with CodeQL in one of the three ways: Default setup , which automatically chooses the languages to analyze, query suite to run, and events that trigger scans. Advanced setup , which adds the CodeQL workflow to your repository. In an external CI system , which runs the CodeQL CLI directly and uploads the results to GitHub.",
           "status": "contradicted"
         }
       ],
-      "trust_score": 40,
-      "interest_score": 75,
-      "corroboration": 1,
-      "blend": 51.2,
+      "trust_score": 52,
+      "interest_score": 25,
+      "corroboration": 2,
+      "blend": 39.2,
       "is_new": true,
       "summary_source": "model",
       "alt_keys": [
-        "4de4ae20eff91cdc"
+        "243840b6aa2c695d",
+        "34833fee7d578521",
+        "73873f474fc528a2"
       ],
       "critical_signal": "",
       "priority": "important",
       "verdict": "rejected",
       "sources": [
         {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
-          "domain": "bbc.co.uk",
+          "name": "GitHub Security Lab",
+          "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
+          "domain": "blog.github.com",
           "tier": "A"
+        },
+        {
+          "name": "news.lavx.hu",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdDEtd05tdkVlbTN1MVl5TkhvdGFKOFFjY1RDNGZYS2xzcVJMbU13S0ljODJUQjk5SnZHZHN4SWNuRUJkWnBmbko5eHdMai02ZUlyWUVzQ3hpczdOaXpIUmZiYjROak1admxia2VkRV9SMHphbkh1b1BWc1lfS25RNENPdmphSjY0ckhhbFZCRnBEdjlrb25RRDY3MmNxXzhrekE?oc=5",
+          "domain": "news-lavx-hu.publisher",
+          "tier": "C"
+        },
+        {
+          "name": "The GitHub Blog",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOTzhNZmVOMjE2NU56ZkhZQ3RXVHhqU3VyNzFaUUlIUWhHTHhlX01GQ204LWZreEE1U1UtYVlvUjczLW9rLTJaZElqVXFkV0hsYVoxQnlISDExUENHZXBfQmxtTWtrWmt4OTdqdVhxdkRMa05FaHp3U1FuMHVmR2NKaldkY0l1UQ?oc=5",
+          "domain": "the-github-blog.publisher",
+          "tier": "C"
         }
       ],
       "primary_links": [],
-      "published": "2026-12-17T14:55:05+00:00",
+      "published": "2026-12-18T16:00:00+00:00",
       "trace": [
         "tier A (+40)",
-        "single outlet, established publication (tier A)",
-        "importance 4/5 from gemini-3.5-flash-lite",
-        "blend 51 = trust 40 / interest 75 / corrob 25"
+        "2 independent outlets (+12)",
+        "corroborated by 2 independent outlets",
+        "importance 2/5 from gemini-3.5-flash-lite",
+        "blend 39 = trust 52 / interest 25 / corrob 50"
       ],
       "reject_reason": "1 claim(s) not supported by the source text"
     },
     {
-      "cluster_key": "d06499aa51db6dfc",
-      "title": "Teacher fined for taping children's mouths in Swedish preschool class",
-      "category": "india_world",
-      "one_liner": "A Swedish appeals court convicts a preschool teacher of harassment for taping young children's mouths to enforce classroom control.",
+      "cluster_key": "ddcacb1a92e9f5f9",
+      "title": "Wall St rises as megacaps, financials offset Micron warning impact",
+      "category": "markets",
+      "one_liner": "Wall Street edged higher as gains in financials and megacaps offset a sharp semiconductor sell-off triggered by Micron's warning.",
       "tags": [
-        "policy"
+        "ai",
+        "hardware",
+        "markets",
+        "political",
+        "privacy"
       ],
-      "summary": "A Swedish appeal court has convicted a pre-school teacher of seven counts of harassment for taping the mouths of five- and six-year-old children to maintain classroom discipline. The Gothenburg court of appeal overturned an earlier acquittal, rejecting minor assault charges while ordering the teacher to pay a fine and 63,000 Swedish kronor in damages to six children. The incidents occurred between December 2024 and February 2025, and also involved placing post-it notes on children's foreheads as punishment. The teacher was subsequently dismissed from the school following the initial suspension.",
+      "summary": "Wall Street indexes rose on Friday, driven by gains in consumer discretionary and financial sectors, while semiconductor stocks retreated following a demand warning from Micron Technology. Micron posted strong first-quarter results but warned of revenue headwinds caused by US export controls, sluggish Chinese demand, and strict data center regulations, causing its shares to slide 10.6%. Meanwhile, megacap tech stocks like Tesla and Amazon advanced, while energy stocks gained on rising oil prices. Investors also digested testimony by Commerce Secretary Howard Lutnick before the Senate Banking Committee regarding export controls, alongside comments from New York Fed President John Williams signaling the potential need for tighter monetary policy due to shifting inflation drivers.",
       "key_facts": [
-        "Damages awarded: 63,000 Swedish kronor (£4,650)",
-        "Children affected: 6 children",
-        "Child ages: 5 and 6 years old"
+        "Micron stock drop: 10.6%",
+        "Dow Jones gain: 0.78%",
+        "S&P 500 gain: 0.41%",
+        "Nasdaq gain: 0.27%",
+        "Nike stock drop: 4.7%"
       ],
-      "bottom_line": "A Swedish appeals court overturned an acquittal, convicting a preschool teacher of harassment and ordering damages for taping children's mouths.",
+      "bottom_line": "Micron's demand warning stalled semiconductor momentum, but resilient megacap and financial stocks pushed Wall Street indexes higher.",
       "claims": [
         {
-          "text": "A teacher in Sweden has been convicted of harassment for taping the mouths of several five- and six-year-old pupils in an attempt to keep control of her pre-school class.",
-          "support_span": "A teacher in Sweden has been convicted of harassment for taping the mouths of several five-and six-year-old pupils in an attempt to keep control of her pre-school class.",
-          "status": "contradicted"
+          "text": "Wall Street's main indexes rose on Friday, propped up by gains in consumer discretionary and financial stocks, while Micron Technology's warning about demand headwinds stalled the previous session's rally in semiconductors.",
+          "support_span": "Wall Street's main indexes rose on Friday, propped up by gains in consumer discretionary and financial stocks, while Micron Technology's warning about demand headwinds stalled the previous session's rally in semiconductors.",
+          "status": "entailed"
         },
         {
-          "text": "The unnamed teacher was ordered to pay a fine and 63,000 Swedish kronor (£4,650) in damages to six children.",
-          "support_span": "The unnamed teacher was ordered to pay a fine and 63,000 Swedish kronor (£4,650) in damages to six children.",
+          "text": "The chipmaker lost 10.6%.",
+          "support_span": "The chipmaker lost 10.6%.",
           "status": "entailed"
+        },
+        {
+          "text": "Nike slipped 4.7% after the sportswear retailer missed estimates for second-quarter revenue and posted its steepest China sales slump since it began brea…",
+          "support_span": "Nike slipped 4.7% after the sportswear retailer missed estimates for second-quarter revenue and posted its steepest China sales slump since it began brea…",
+          "status": "contradicted"
         }
       ],
-      "trust_score": 40,
-      "interest_score": 25,
+      "trust_score": 25,
+      "interest_score": 75,
       "corroboration": 1,
-      "blend": 28.8,
+      "blend": 47.5,
       "is_new": true,
       "summary_source": "model",
       "alt_keys": [
-        "d06499aa51db6dfc"
+        "ddcacb1a92e9f5f9"
       ],
       "critical_signal": "",
-      "priority": "minor",
+      "priority": "important",
       "verdict": "rejected",
       "sources": [
         {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c6vg229zdqk1o?at_medium=RSS&at_campaign=rss",
-          "domain": "bbc.co.uk",
-          "tier": "A"
+          "name": "Livemint Markets",
+          "url": "https://www.livemint.com/market/wall-st-rises-as-megacaps-financials-offset-micron-warning-impact-11797622250549.html",
+          "domain": "livemint.com",
+          "tier": "B"
         }
       ],
       "primary_links": [],
-      "published": "2026-12-17T12:55:51+00:00",
+      "published": "2026-12-18T19:30:50+00:00",
       "trace": [
-        "tier A (+40)",
-        "single outlet, established publication (tier A)",
-        "importance 2/5 from gemini-3.5-flash-lite",
-        "blend 29 = trust 40 / interest 25 / corrob 25"
+        "tier B (+25)",
+        "single outlet, established publication (tier B)",
+        "importance 4/5 from gemini-3.5-flash-lite",
+        "blend 48 = trust 25 / interest 75 / corrob 25"
       ],
       "reject_reason": "1 claim(s) not supported by the source text"
     },
     {
-      "cluster_key": "e617365201db4fb8",
-      "title": "Does Performance on Educational Tasks Depend on LLMs' Math Ability?",
+      "cluster_key": "82e2ef08ecd121b5",
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
       "category": "tech_ai",
-      "one_liner": "GradeDescent study shows LLM math ability only impacts downstream educational tasks when training data is scarce.",
+      "one_liner": "A wealth management firm automates administrative tasks, client video prep, and workflow management using ChatGPT, Codex, and AI dots.",
       "tags": [
         "ai",
         "llm",
         "policy",
-        "privacy",
-        "research",
+        "threat-intel",
         "tool"
       ],
-      "summary": "Researchers introduced GradeDescent to examine whether downstream educational task performance in large language models depends on their core mathematical ability. By progressively removing grade-level math capability from pre-trained models while preserving shared architecture, the study evaluated models across knowledge tracing, answer scoring, and student simulation tasks. The findings reveal that math ability correlates with zero-shot performance but primarily matters when training data is scarce, requiring lower-math models 2.5 times more data to match higher-math models. With sufficient fine-tuning, all models converge without recovering their removed math skills, demonstrating that educational tasks require different competencies than mathematical problem-solving.",
-      "key_facts": [
-        "Data Multiplier for Lower-Math Models: 2.5x"
-      ],
-      "bottom_line": "Educational AI tasks rely on distinct skill sets rather than raw math capability, meaning lower-math models catch up with sufficient fine-tuning data.",
+      "summary": "Abundance Wealth Counselors, a small wealth management firm, leverages OpenAI tools like ChatGPT, Codex, and custom AI 'dots' to automate administrative workflows and software tooling. Chief Operating Officer Ryan Ohlson utilized ChatGPT to parse K-1 tax forms, transfer retirement plan data, and automate Mailchimp campaign recordkeeping into Box storage using Python scripts. The firm also built customized AI skills to prepare comprehensive interview packets and talking points for client market update videos, reducing hours of preparation to minutes. Additionally, an AI dot named Cayde operates in the background to monitor incoming messages, preserve context across conversations, and proactively flag important tasks.",
+      "key_facts": [],
+      "bottom_line": "Small financial firms can drastically reduce administrative overhead and streamline client communications by deploying tailored LLM workflows and AI assistants.",
       "claims": [
         {
-          "text": "We introduce GradeDescent, which directly studies this relationship by progressively removing grade-level math ability from a pre-trained model, producing a series of grade-level models that have shared architecture and pretraining.",
-          "support_span": "We introduce GradeDescent, which directly studies this relationship by progressively removing grade-level math ability from a pre-trained model, producing a series of grade-level models that have shared architecture and pretraining.",
-          "status": "entailed"
+          "text": "Today, her team also builds tools with Codex, while his dot, Cayde, helps him stay on top of it all.",
+          "support_span": "Today, her team also builds tools with Codex, while his dot, Cayde, helps him stay on top of it all.",
+          "status": "contradicted"
         },
         {
-          "text": "Lower math ability models require 2.5 times more data to match higher math ability models.",
-          "support_span": "Across three downstream student-facing tasks, knowledge tracing, answer scoring and student simulation, math ability generally correlates with zero-shot performance but matters primarily when task data is scarce: lower math ability models require 2.5\times more data to match higher math ability models.",
+          "text": "With ChatGPT, I’ve taken what was hours of work down to minutes of work.",
+          "support_span": "With ChatGPT, I’ve taken what was hours of work down to minutes of work.",
+          "status": "entailed"
+        }
+      ],
+      "trust_score": 70,
+      "interest_score": 75,
+      "corroboration": 1,
+      "blend": 58.8,
+      "is_new": true,
+      "summary_source": "model",
+      "alt_keys": [
+        "82e2ef08ecd121b5"
+      ],
+      "critical_signal": "",
+      "priority": "important",
+      "verdict": "rejected",
+      "sources": [
+        {
+          "name": "OpenAI Blog",
+          "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+          "domain": "openai.com",
+          "tier": "A"
+        }
+      ],
+      "primary_links": [
+        "https://openai.com/business/customer-stories/abundance-wealth-counselors"
+      ],
+      "published": "2026-12-18T00:00:00+00:00",
+      "trace": [
+        "tier A (+40)",
+        "primary source anchor (+30)",
+        "verified: primary source artifact",
+        "importance 4/5 from gemini-3.5-flash-lite",
+        "blend 59 = trust 70 / interest 75 / corrob 25",
+        "demoted: critical capped at 5"
+      ],
+      "reject_reason": "1 claim(s) not supported by the source text"
+    },
+    {
+      "cluster_key": "50c03fd35f954909",
+      "title": "RootReasoner: Root Cause Analysis with Self-Rectified LLMs",
+      "category": "tech_ai",
+      "one_liner": "RootReasoner improves LLM-based root cause analysis across complex telemetry streams via self-rectified chain-of-thought reasoning.",
+      "tags": [
+        "ai",
+        "dfir",
+        "llm",
+        "policy",
+        "research",
+        "soc",
+        "tool",
+        "writeup"
+      ],
+      "summary": "RootReasoner is an LLM reasoning framework designed for root cause analysis (RCA) across heterogeneous multi-source telemetry streams without relying on expensive human-annotated supervision data. It utilizes an RCA-specific rationale chain-of-thought schema to decompose telemetry long-horizon reasoning into progressive stages, paired with a token-level distribution optimization self-rectification mechanism. Evaluations across four datasets demonstrate substantial performance improvements over conventional and existing LLM methods, yielding average gains of 16.96% in location accuracy, 27.05% in type accuracy, and 23.98% in macro-F1.",
+      "key_facts": [
+        "Location Accuracy Gain: 16.96%",
+        "Type Accuracy Gain: 27.05%",
+        "Macro-F1 Gain: 23.98%"
+      ],
+      "bottom_line": "RootReasoner enables accurate LLM-driven root cause diagnosis without human annotations by combining structured reasoning schemata with fine-grained token-level self-rectification.",
+      "claims": [
+        {
+          "text": "RootReasoner synthesizes RCA-structured reasoning rationale with fine-grained distribution optimization-based self-rectification.",
+          "support_span": "RootReasoner, a novel LLM reasoning framework for RCA, which synthesizes RCA-structured reasoning rationale with fine-grained distribution optimization-based self-rectification to address these challenges.",
+          "status": "contradicted"
+        },
+        {
+          "text": "RootReasoner delivers average gains of 16.96%, 27.05%, and 23.98% in location accuracy, type accuracy, and macro-F1.",
+          "support_span": "delivering average gains of 16.965, 27.055, and 23.985 in location accuracy, type accuracy, and macro-F1, respectively.",
           "status": "contradicted"
         }
       ],
@@ -1511,7 +2303,7 @@
       "is_new": true,
       "summary_source": "model",
       "alt_keys": [
-        "e617365201db4fb8"
+        "50c03fd35f954909"
       ],
       "critical_signal": "",
       "priority": "important",
@@ -1519,15 +2311,15 @@
       "sources": [
         {
           "name": "arXiv cs.AI",
-          "url": "https://arxiv.org/abs/2612.25177",
+          "url": "https://arxiv.org/abs/2612.28117",
           "domain": "arxiv.org",
           "tier": "A"
         }
       ],
       "primary_links": [
-        "https://arxiv.org/abs/2612.25177"
+        "https://arxiv.org/abs/2612.28117"
       ],
-      "published": "2026-12-17T05:00:00+00:00",
+      "published": "2026-12-18T05:00:00+00:00",
       "trace": [
         "tier A (+40)",
         "primary source anchor (+30)",
@@ -1535,35 +2327,34 @@
         "importance 3/5 from gemini-3.5-flash-lite",
         "blend 48 = trust 70 / interest 50 / corrob 25"
       ],
-      "reject_reason": "1 claim(s) not supported by the source text"
+      "reject_reason": "2 claim(s) not supported by the source text"
     },
     {
-      "cluster_key": "59796f52948c0a4b",
-      "title": "Optimal Boolean Rule Sets via Cover-Based Branch-and-Price",
+      "cluster_key": "cfe02e8bd3c1aaff",
+      "title": "LEAP: Zone-Aware MCTS for LLM Self-Speculative Decoding",
       "category": "tech_ai",
-      "one_liner": "BRBP uses cover-based branch-and-price and constraint programming to learn optimal interpretable Boolean rule sets.",
+      "one_liner": "LEAP uses zone-aware MCTS to optimize draft-to-target layer configurations for faster LLM self-speculative decoding.",
       "tags": [
         "ai",
-        "exploit",
+        "llm",
         "privacy",
         "research",
         "tool"
       ],
-      "summary": "Researchers introduce Boolean Rules via Branch-and-Price (BRBP), an exact method for learning optimal Boolean rule set classifiers over an exponential rule space using cover-based column generation. The approach exploits weighted-cover structures through generator search with reduced-cost bounds and a constraint programming model named DNFCover. Tested across CP4IM and numerical benchmarks, BRBP achieves significant speedups over standard integer programming and certifies numerous optima while outperforming conventional decision trees in compactness. Across 21 datasets, BRBP secures top average accuracy ranks among interpretable rule learners.",
+      "summary": "LEAP is a plug-and-play zone-aware Monte Carlo Tree Search (MCTS) approach designed to optimize layer configuration strategies for LLM self-speculative decoding. By leveraging empirical observations that prefilling-derived redundancy and layer redundancies exhibit zone-wise characteristics, LEAP structures the search space through zone partitioning and layer grouping. Experiments indicate that LEAP accelerates LLM inference by 1.7x to 2.0x.",
       "key_facts": [
-        "Benchmark count: 16 CP4IM benchmarks",
-        "Speedup: 173x median speedup over integer programming"
+        "Inference Speedup: 1.7x to 2.0x"
       ],
-      "bottom_line": "Cover-based branch-and-price algorithms enable exact and scalable learning of optimal Boolean rule sets.",
+      "bottom_line": "LEAP accelerates LLM inference speeds by up to 2.0x by framing draft model layer configuration as a zone-partitioned MCTS decision-making process.",
       "claims": [
         {
-          "text": "Both approaches are embedded in Boolean Rules via Branch-and-Price (BRBP), with two structure-preserving branching rules to certify optimal rule sets without full enumeration.",
-          "support_span": "Both approaches are embedded in Boolean Rules via Branch-and-Price (BRBP), with two structure-preserving branching rules to certify optimal rule sets without full enumeration.",
+          "text": "LEAP formulates and optimizes the draft model construction problem as a sequential decision-making process by Monte Carlo Tree Search.",
+          "support_span": "To address this challenge, we propose LEAP, a plug-and-play approach that formulates and optimizes the draft model construction problem as a sequential decision-making process by Monte Carlo Tree Search (MCTS).",
           "status": "entailed"
         },
         {
-          "text": "On 16 CP4IM benchmarks, generator pricing achieves a median $173\times$ speedup over integer programming, and BRBP certifies 14 optima versus 7 for enumeration.",
-          "support_span": "On 16 CP4IM benchmarks, generator pricing achieves a median $173\times$ speedup over integer programming, and BRBP certifies 14 optima versus 7 for enumeration.",
+          "text": "LEAP achieves a speedup of 1.7x to 2.0x for LLM inference.",
+          "support_span": "Experimental results show that LEAP achieves a speedup of $1.7\times\to2.0\times$ for LLM inference.",
           "status": "contradicted"
         }
       ],
@@ -1574,7 +2365,7 @@
       "is_new": true,
       "summary_source": "model",
       "alt_keys": [
-        "59796f52948c0a4b"
+        "cfe02e8bd3c1aaff"
       ],
       "critical_signal": "",
       "priority": "important",
@@ -1582,15 +2373,15 @@
       "sources": [
         {
           "name": "arXiv cs.AI",
-          "url": "https://arxiv.org/abs/2612.26409",
+          "url": "https://arxiv.org/abs/2612.28261",
           "domain": "arxiv.org",
           "tier": "A"
         }
       ],
       "primary_links": [
-        "https://arxiv.org/abs/2612.26409"
+        "https://arxiv.org/abs/2612.28261"
       ],
-      "published": "2026-12-17T05:00:00+00:00",
+      "published": "2026-12-18T05:00:00+00:00",
       "trace": [
         "tier A (+40)",
         "primary source anchor (+30)",
