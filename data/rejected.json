@@ -1,79 +1,283 @@
 {
-  "generated_at": "2026-12-23T03:31:52.473270+00:00",
+  "generated_at": "2026-12-24T03:25:44.321824+00:00",
   "items": [
     {
-      "cluster_key": "94938f032d4dcb18",
-      "title": "IndigoSeaFlow/kali-nethunter-rootless-app — Kali NetHunter Rootless App is a mobile penetration testing platform that runs a full Kali Linux toolset on…",
-      "category": "cyber_tools",
-      "one_liner": "A new rootless Kali NetHunter variant offers a persistent, non-root environment for mobile penetration testing on Android 14.",
+      "cluster_key": "0b5db9e6c9bbc03f",
+      "title": "Quest Diagnostics breach: 2.45 million patients notified",
+      "category": "cyber_attacks",
+      "one_liner": "Quest Diagnostics notifies 2.45 million patients that personal health data and Social Security numbers were exposed in an October breach.",
       "tags": [
-        "android",
-        "appsec",
-        "linux",
-        "opensource",
-        "redteam",
-        "release",
-        "tool"
+        "blueteam",
+        "incident",
+        "privacy"
       ],
-      "summary": "A new proprietary, rootless Kali NetHunter application has been released for Android, designed to run Kali Linux tools without requiring device rooting. The software utilizes a custom Proot-based container and a persistence engine to maintain tool configurations across reboots. It is marketed as a high-performance alternative to standard chroot solutions, specifically bypassing Android 14 limitations.",
+      "summary": "Quest Diagnostics has initiated mail notifications to approximately 2.45 million patients affected by an October security breach on its Quanum Lab Services Manager platform. The compromised data includes names, dates of birth, Social Security numbers, health insurance details, and sensitive diagnostic test results. Affected individuals are being offered free credit monitoring services through Kroll as mitigation against potential medical identity theft.",
       "key_facts": [
-        "Compatibility: Android 14",
-        "Architecture: ARM64",
-        "Startup time: Under 2 seconds"
+        "Affected patients: 2.45 million",
+        "Access period: October 12 to October 21, 2026"
       ],
-      "bottom_line": "Security professionals can now run a persistent Kali Linux environment on non-rooted Android 14 devices, though users must manage potential false-positive detections from security software.",
+      "bottom_line": "Patients impacted by the Quest Diagnostics breach face risks of medical identity theft and targeted phishing campaigns utilizing real health records.",
       "claims": [
         {
-          "text": "Our native engine bypasses these limitations by using a custom Proot-based container with pre-configured Kali repositories and a unified CLI manager.",
-          "support_span": "Our native engine bypasses these limitations by using a custom Proot-based container with pre-configured Kali repositories and a unified CLI manager.",
-          "status": "entailed"
+          "text": "Quest is notifying approximately 2.45 million people by mail.",
+          "support_span": "Quest is notifying approximately 2.45 million people by mail.",
+          "status": "contradicted"
         },
         {
-          "text": "The \"Proot-Persistence Engine\" saves your installed tools and configs across reboots, so you never have to reinstall Metasploit after a restart.",
-          "support_span": "The \"Proot-Persistence Engine\" saves your installed tools and configs across reboots, so you never have to reinstall Metasploit after a restart.",
-          "status": "contradicted"
+          "text": "The attacker had access to patient information from October 12 to October 21.",
+          "support_span": "The attacker had access to patient information from October 12 to October 21.",
+          "status": "entailed"
         }
       ],
-      "trust_score": 10,
-      "interest_score": 75,
-      "corroboration": 1,
-      "blend": 43.8,
+      "trust_score": 61,
+      "interest_score": 100,
+      "corroboration": 6,
+      "blend": 90.2,
       "is_new": false,
       "summary_source": "model",
       "alt_keys": [
-        "94938f032d4dcb18"
+        "0b5db9e6c9bbc03f",
+        "1255570b58c72af2",
+        "1df0f8e558ea0950",
+        "23682da15134b9c9",
+        "27f95f0f79d1ee25",
+        "429096b90d275265",
+        "464d859819d2f24f",
+        "61329349e7f612a2",
+        "625e423de3053763",
+        "65d5357ebd758a32",
+        "67bc015e92ead805",
+        "7522d83c641e386b",
+        "9a5885dfc7e85841",
+        "ad50d09f4fc9a11f",
+        "c2d04a41028e6824",
+        "d5c63fa59e9f1c6f",
+        "d60267da4ed5410b",
+        "f398e3d66959568b",
+        "f5206cd6b32ca60d"
+      ],
+      "critical_signal": "",
+      "priority": "critical",
+      "verdict": "rejected",
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
+          "domain": "bleepingcomputer.com",
+          "tier": "B"
+        },
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
+          "domain": "bleepingcomputer.com",
+          "tier": "B"
+        },
+        {
+          "name": "Malwarebytes Labs",
+          "url": "https://www.malwarebytes.com/blog/data-breaches/2026/12/quest-diagnostics-reveals-scale-of-breach-as-2-45-million-patients-are-notified",
+          "domain": "malwarebytes.com",
+          "tier": "B"
+        },
+        {
+          "name": "Security Affairs",
+          "url": "https://securityaffairs.com/206134/data-breach/konami-warns-of-data-breach-affecting-up-to-2-24-million-customers.html",
+          "domain": "securityaffairs.com",
+          "tier": "B"
+        },
+        {
+          "name": "Security Affairs",
+          "url": "https://securityaffairs.com/206212/data-breach/yazio-data-breach-impacts-26-5-million-users.html",
+          "domain": "securityaffairs.com",
+          "tier": "B"
+        },
+        {
+          "name": "SecurityWeek",
+          "url": "https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/",
+          "domain": "securityweek.com",
+          "tier": "B"
+        },
+        {
+          "name": "SecurityWeek",
+          "url": "https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/",
+          "domain": "securityweek.com",
+          "tier": "B"
+        },
+        {
+          "name": "SecurityWeek",
+          "url": "https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users/",
+          "domain": "securityweek.com",
+          "tier": "B"
+        },
+        {
+          "name": "SecHarvester",
+          "url": "http://itch.io/",
+          "domain": "itch.io",
+          "tier": "C"
+        },
+        {
+          "name": "BleepingComputer",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYlJLRk01dWhkUGtTS192bnRaNEdoUHdTV3JOZFFtcEZiT1pHTllWMk9BZEQ1SzZScWdEaDNDU1dzMUs3NzZDWEp1X1BvOFRiRVZQRC14cjBGRjUzV3VlaVJxMDI2YnFINlFPMU50clNfTGU4MGVhWDZITjVJNTFsS09FY3RMa2xkcW5WTWpQMGVCTy1JOHhzVHhyeW9nam1QbjJPQlFydWNVdUdqeDZZVmNYdjJDSFFH0gG-AUFVX3lxTE1ZaE9ieTNQNDVmcDh5VkpuWm1Hd25nN2ZXc3hlZlAwRExDclltX2RXTG04d01ZWkNzTXdpeUQ1OVpla3RXdWZQXzVuSnA0dVFmV1BqeVBLYU1JRVhqSDk2YXRKdmdvNVJVd1VYODVuQXM0ak9tQXNSYXJpY3NqbEFlY1dGcmJtM3NacjdBbHg0VTkwRzdkRjB1NmZFeFpEdktOVzFzUGxjUnYtSUlfLXBWX0RrVDBnM1UzQVdPTXc?oc=5",
+          "domain": "bleepingcomputer.com",
+          "tier": "C"
+        },
+        {
+          "name": "BleepingComputer",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZUc2U2x6UXIyQ0xCTFMyS09BbWdZOEc2ZFFZWFo3RnNxTEZOS1ZqYkNUak9femJGWTdkWGFhSF9kUFYyZUhPaFM5U3VJaXBNS29MaUlpS0JLODlISGdRM2ptcXRfMzdzOUhoeVRRc1dPRmgwcEsyaHZ3VEJ0X2NubDJvQ1dfWFpqWUpqcFRKcTlwSDJfNGlmajRIZngtb3NyLU9ITmcyb3lNUGpmbEFheWcxdEtNQdIBuwFBVV95cUxQSnotQl8yNjFZYk1fc1oyYXluNDlwTlM0Rmg4MTN1MHUzT3BQbEMyQkYtTWF2amJwVFRlNzlscDFPODIwaVBUNnZJMTRRWUpOcXlJMGRZMzZ6SlVyQkt3cnlYVDRtaG05aFV2cjZ2ODcwUV8tVl9EajhDWjFSUmlEZU1jT3lyS0xlTjNldXFMMV9RbWFhOVRtLVNCcmZ1VVlKSjhIU1RyY2lMTDdnZUdjR1JMa25BT0VSRDIw?oc=5",
+          "domain": "bleepingcomputer.com",
+          "tier": "C"
+        },
+        {
+          "name": "CyberGuy",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQ05BTnczMy1hQ0dWcVV6M05WT010ZGdSUGxBaUdEVUUzeWRMdE1JcEtNYWUtWjU1SllsRDVrOGpBdGtJTGRWS2JuVVJLMFB4WGJPQ3VhR0RBOUFZemVTT2dHaWFBbkdXNnVOMF9tSTBZSEN6b2o4bWxkN2FfOTljbkZHTzFDWmJZQW1vZzcyVHRpaVU?oc=5",
+          "domain": "cyberguy.publisher",
+          "tier": "C"
+        },
+        {
+          "name": "Law360",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeVhCTEhTSHhWVHp1ZEVRNTdyMGs0N05CQ24wRG5jQUZzZm9DTTdkWElsQ1hsMDBRWGlOOXJ4V2RUWVRJMjJnQkZvOWpFOUNLQTdoMlJXaG9IemVUY2dpVDFSekV2cGxPY0ZlUzZRQlQtd1pCWDQ4RlNHSTc5SXNvaVZvX3IzUjJvV0VQOXJ6bkUwaDTSAVZBVV95cUxOcTU2SzNWbTBlZ2EwNnhCNHhjcFZTc1A3cWRBcDh5TU5wZWJJRjRXdkh4SVJXSEdUTFVYLWtOZFRNSFhaM1dmVkV6cDI5QVBUbXlaTGpadw?oc=5",
+          "domain": "law360.publisher",
+          "tier": "C"
+        },
+        {
+          "name": "planadviser",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4zSHRXTHItd3F1NTl1UG5NcmFRemRpRWN6Yk50U2NjV2p4X2Y5N3FNbHJ0RndsVWFSU1JiRGp6U0NyVVJhSmtKTGRMa0FvclpZeUdaMmJKeG5MWnhoN0d1djJsZlhrdw?oc=5",
+          "domain": "planadviser.publisher",
+          "tier": "C"
+        },
+        {
+          "name": "plansponsor",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE82UkVqTU1mdWV1QzZnekIzZUIxekFSWWF6Wmh2WGpvc1AwaEdNQ3EzaXl2TTBBU3MzTDAxdmNyWFkycVJaelFqUzR5dEJWei1tWVg5UURaLVBaWDhxVEg1MFB0OGU1YTMtYU8zZFNfZDBQdHJsd1U5Ug?oc=5",
+          "domain": "plansponsor.publisher",
+          "tier": "C"
+        },
+        {
+          "name": "SC Media",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQkFySDhzWDdXMWNUeFhkcFljY1NKUElPR1llRG90QnZrdF8yd0dNaGdCdHlzckhzQjhNcjA3V3o0VWR3OE9nNDhmT19ZYmRNLUtvSHR1bjN0TjNldnBmR05zbmtITXR2cnJRU0JhUEF2aUNkR3E2dG5OSktIQUt4MHVPbXQ4ZDVoM0hvcVVUVW43Zw?oc=5",
+          "domain": "sc-media.publisher",
+          "tier": "C"
+        },
+        {
+          "name": "Security Affairs",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQelBLbjlFWXVMcExWMHRQZ0RVbVM1aWt2d1c2YU1EYWRTS2l5X1paMndCcE1oUWhBZGptSmxtYlpEblRJdmVvY3VNY0kzX0tfVlNkWUl5aUZTNlJZeTN5RF9zUFFSVzNsZkE1WWpaeG0wNEhKTWgwamhoRHA1dEdUWkhNNXlBT3R5VzZjZnI2Y3pzLTJUNkhhWjVzU3jSAaIBQVVfeXFMTWo3TVM0d3lHWmVRUzB4amlvYnVaa3dkclNhYkxLSFVDTXV4Z2dPZ09OYnE4OU9pajlocUJDcU9YZkYyVXFPUGZBa1YwM2ZxNHZpWV8xV2ZiUmdLT0RXaVptNm5MaFdiaHM4TTk1RWpESWo5SS13NjQwanQ2cVlsaW4zN2VwY0NpSzYzLVdKWFZoczVWdnZsTjc3d21ub3BHcm9n?oc=5",
+          "domain": "security-affairs.publisher",
+          "tier": "C"
+        },
+        {
+          "name": "SecurityWeek",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOR21LSEd2QVc1NUF0RmtrSjdmT1hjMTF6ejdjbU5reEI3cWhwTmQ4enBUT0Y5WXVaSk1IZWd6UXJLcWpDaWRicTBQMkdvdEVzNXFXaEhweThzR2JrZFZEZGE1UXk2b1ZLc2VrazFKTXZnSEMtQ3l1OURwak14MHJ6N1FwMUpCYzFxaDBuS1poSdIBlAFBVV95cUxNbGpDRTFBVWlCNVRZTlZBN3ZtTG1wNDl3Y3liVzgxQ0YzVW42UGhtb01ROEdac05BdlNJV2RsNllvb1l4LWV1eDk5MjRsZmNkLU4yTWxzQ2VvT0kwOFNWSHRvWnNqSGZPUS1WRWhtNVVRRVZnN25NcktPZlJvdHM1dWVIOVFpRlh4ZFdUQzZBSVVhOEFi?oc=5",
+          "domain": "securityweek.com",
+          "tier": "C"
+        },
+        {
+          "name": "SecurityWeek",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdGNkNE43MkxWMlRpRzJyX01HdUJVbHNocmRXTGdTamFsR19fbTVMX2RUTGg4NjdGS0I1aEdacnZZbVoxUjBRb3BMaGhWT1F5OXJUY0NJR19KLXl4SzRpVWtuLXFKTlZ0bXVoNEtrTDl0TGhtZ3RocFFDQmJyUWJ6MW9VeXltVS1SQ1FKWm1B0gGTAUFVX3lxTE9Zci03dFdmVkc1b2txRjUyZk5KdGtEdnA1MVdiYzlIMXhEYkNvVkRBNHBQZlpqa1M2eDhwR0ZSWk14NE9neGRJNGt2TkRmcTR4WmhoQW82YVVDVkNBejZtNUNaS2NxZUNPTGZCQlAzU3kxdXRXRXZIOE9jWXNfT2xRWGVESGp2cjhjSW1ZS05MTmdQOA?oc=5",
+          "domain": "securityweek.com",
+          "tier": "C"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-12-21T11:59:00+00:00",
+      "trace": [
+        "tier B (+25)",
+        "6 independent outlets (+36)",
+        "verified: 6 independent outlets",
+        "importance 5/5 from gemini-3.5-flash-lite",
+        "blend 90 = trust 61 / interest 100 / corrob 100"
+      ],
+      "reject_reason": "1 claim(s) not supported by the source text"
+    },
+    {
+      "cluster_key": "2a6f8c8fbcf051dd",
+      "title": "CVE-2026-158426: Dist::AutomationPolicy versions before 0.2.3 for Perl allow a policy file to set the path it is saved to via a filename key in from_json",
+      "category": "cyber_attacks",
+      "one_liner": "CVE-2026-158426 in Perl's Dist::AutomationPolicy allows arbitrary file creation via insecure JSON parsing.",
+      "tags": [
+        "appsec",
+        "cve",
+        "opensource",
+        "release",
+        "vulnerability"
+      ],
+      "summary": "A high-severity vulnerability, CVE-2026-158426, was disclosed in Perl's Dist::AutomationPolicy versions prior to 0.2.3. The flaw allows an untrusted policy file processed via `from_json` to specify an arbitrary destination path via a `filename` key, permitting attackers to create or overwrite files outside the project root. Users are advised to upgrade to version 0.2.3 or later.",
+      "key_facts": [
+        "CVE ID: CVE-2026-158426",
+        "Affected software: Dist::AutomationPolicy for Perl before version 0.2.3"
+      ],
+      "bottom_line": "Dist::AutomationPolicy versions before 0.2.3 allow arbitrary file overwrites via crafted policy filenames during JSON parsing.",
+      "claims": [
+        {
+          "text": "Dist::AutomationPolicy versions before 0.2.3 for Perl allow a policy file to set the path it is saved to via a filename key in from_json",
+          "support_span": "Dist::AutomationPolicy versions before 0.2.3 for Perl allow a policy file to set the path it is saved to via a filename key in from_json",
+          "status": "entailed"
+        },
+        {
+          "text": "Upgrade to Dist::AutomationPolicy v0.2.3 or later.",
+          "support_span": "Upgrade to Dist::AutomationPolicy v0.2.3 or later.",
+          "status": "contradicted"
+        }
+      ],
+      "trust_score": 52,
+      "interest_score": 75,
+      "corroboration": 2,
+      "blend": 61.8,
+      "is_new": true,
+      "summary_source": "model",
+      "alt_keys": [
+        "2a6f8c8fbcf051dd",
+        "440eb305608e3594",
+        "8a013f72fe779e2e",
+        "bd2b7f14b8d255bf"
       ],
       "critical_signal": "",
       "priority": "important",
       "verdict": "rejected",
       "sources": [
         {
-          "name": "GitHub (new)",
-          "url": "https://github.com/IndigoSeaFlow/kali-nethunter-rootless-app",
-          "domain": "github.com",
-          "tier": "C"
+          "name": "CVEFeed High",
+          "url": "https://cvefeed.io/vuln/detail/CVE-2026-159153",
+          "domain": "cvefeed.io",
+          "tier": "A"
+        },
+        {
+          "name": "CVEFeed High",
+          "url": "https://cvefeed.io/vuln/detail/CVE-2026-159174",
+          "domain": "cvefeed.io",
+          "tier": "A"
+        },
+        {
+          "name": "oss-security",
+          "url": "https://seclists.org/oss-sec/2026/q4/1303",
+          "domain": "seclists.org",
+          "tier": "A"
+        },
+        {
+          "name": "oss-security",
+          "url": "https://seclists.org/oss-sec/2026/q4/1308",
+          "domain": "seclists.org",
+          "tier": "A"
         }
       ],
       "primary_links": [],
-      "published": "2026-12-18T17:49:16+00:00",
+      "published": "2026-12-24T00:13:10+00:00",
       "trace": [
-        "tier C (+10)",
-        "single tier-C source — treat with caution",
-        "importance 4/5 from cache",
-        "blend 44 = trust 10 / interest 75 / corrob 25"
+        "tier A (+40)",
+        "2 independent outlets (+12)",
+        "corroborated by 2 independent outlets",
+        "importance 4/5 from gemini-3.5-flash-lite",
+        "blend 62 = trust 52 / interest 75 / corrob 50",
+        "demoted: critical capped at 5"
       ],
       "reject_reason": "1 claim(s) not supported by the source text"
     },
     {
-      "cluster_key": "5ccc2d1eb92976bd",
-      "title": "The \"data is the new oil\" phase of pre-LLM machine learning (back when we called that AI) really created a mental block in organizations I think a…",
+      "cluster_key": "3e8f48a3dde91913",
+      "title": "Friendly reminder that today is the deadline for submitting your proposals for talks, workshops, and posters for PyCon US 2027 (May 12-18, in Long…",
       "category": "tech_ai",
       "one_liner": "",
       "tags": [
-        "ai",
-        "llm"
+        "windows"
       ],
-      "summary": "Post Ethan Mollick emollick.bsky.social did:plc:flxq4uyjfotciovpw3x3fxnu The \"data is the new oil\" phase of pre-LLM machine learning (back when we called that AI) really created a mental block in organizations I think a lot of companies continue believe their own data is a bigger source of competitive advantage than it actually is in the age of LLMs 2026-12-17T02:38:41.843Z",
+      "summary": "Post Simon Willison simonwillison.net did:plc:kft6lu4trxowqmter2b6vg6z Friendly reminder that today is the deadline for submitting your proposals for talks, workshops, and posters for PyCon US 2027 (May 12-18, in Long Beach, California) 2026-12-18T22:02:35.150Z",
       "key_facts": [],
       "bottom_line": "",
       "claims": [],
@@ -84,62 +288,92 @@
       "is_new": false,
       "summary_source": "extract",
       "alt_keys": [
-        "5ccc2d1eb92976bd"
+        "3e8f48a3dde91913"
       ],
       "critical_signal": "",
       "priority": "minor",
       "verdict": "rejected",
       "sources": [
         {
-          "name": "Ethan Mollick",
-          "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4th73waqk2h",
+          "name": "Simon Willison",
+          "url": "https://bsky.app/profile/simonwillison.net/post/3n4xyp5wg322c",
           "domain": "bsky.app",
           "tier": "C"
         }
       ],
       "primary_links": [],
-      "published": "2026-12-17T02:38:41.631000+00:00",
+      "published": "2026-12-18T22:02:33.170000+00:00",
       "trace": [
         "summary: the article's opening sentences, not model-written and not fact-checked"
       ],
-      "reject_reason": "published 2026-12-17 — outside lookback window"
+      "reject_reason": "published 2026-12-18 — outside lookback window"
     },
     {
-      "cluster_key": "90fada522b4ea5e8",
-      "title": "A significant advance in Shakespeare scholarship discovered by a historian using Fable 5.2, just in case you thought sciences were the only field…",
-      "category": "tech_ai",
-      "one_liner": "",
-      "tags": [],
-      "summary": "Post Ethan Mollick emollick.bsky.social did:plc:flxq4uyjfotciovpw3x3fxnu A significant advance in Shakespeare scholarship discovered by a historian using Fable 5.2, just in case you thought sciences were the only field that would have a flow of new innovation.",
-      "key_facts": [],
-      "bottom_line": "",
-      "claims": [],
-      "trust_score": 0,
-      "interest_score": 0,
+      "cluster_key": "81407aae44f0a4b9",
+      "title": "librelp: librelp 2.0.0: a failed TLS handshake can crash an OpenSSL listener when DNS lookups are enabled (GHSA-cw63-pvgg-6rvr (CVE-2026-151663))",
+      "category": "cyber_attacks",
+      "one_liner": "A high-severity DoS vulnerability in librelp 2.0.0 allows unauthenticated peers to crash OpenSSL-backed rsyslog listeners if DNS lookups are enabled.",
+      "tags": [
+        "blueteam",
+        "cve",
+        "linux",
+        "network",
+        "opensource",
+        "release",
+        "tool",
+        "vulnerability"
+      ],
+      "summary": "A security vulnerability designated as CVE-2026-154786 (GHSA-cw63-pvgg-6rvr) has been disclosed in librelp version 2.0.0, affecting OpenSSL listeners when reverse DNS lookups are enabled. A network peer can crash the entire rsyslogd process by sending non-TLS data or causing a failed TLS handshake, leading to an immediate denial of service for log reception. The flaw stems from a null pointer read inside OpenSSL during failed handshakes when DNS lookups are active, though maintainers have ruled out remote code execution. The issue is patched in librelp updates, and administrators can mitigate the risk immediately by disabling DNS lookups via global(net.enableDNS=\"off\") in the rsyslog configuration.",
+      "key_facts": [
+        "CVE ID: CVE-2026-151663",
+        "GHSA ID: GHSA-cw63-pvgg-6rvr",
+        "Severity: High",
+        "Affected Version: librelp 2.0.0",
+        "Mitigation: global(net.enableDNS=\"off\")"
+      ],
+      "bottom_line": "Unauthenticated network peers can repeatedly crash rsyslog instances using librelp 2.0.0 with OpenSSL and reverse DNS lookups enabled, requiring immediate configuration mitigation or patching.",
+      "claims": [
+        {
+          "text": "In librelp 2.0.0, a listener that uses TLS with the OpenSSL library and has reverse DNS lookups enabled crashes when the TLS handshake fails.",
+          "support_span": "In librelp 2.0.0, a listener that uses TLS with the OpenSSL library and has reverse DNS lookups enabled crashes when the TLS handshake of a new connection fails.",
+          "status": "entailed"
+        },
+        {
+          "text": "For rsyslog this affects the RELP input imrelp and ends the whole rsyslogd process.",
+          "support_span": "For rsyslog this affects the RELP input imrelp and ends the whole rsyslogd process.",
+          "status": "contradicted"
+        }
+      ],
+      "trust_score": 40,
+      "interest_score": 100,
       "corroboration": 1,
-      "blend": 0.0,
-      "is_new": false,
-      "summary_source": "extract",
+      "blend": 62.5,
+      "is_new": true,
+      "summary_source": "model",
       "alt_keys": [
-        "90fada522b4ea5e8"
+        "81407aae44f0a4b9"
       ],
       "critical_signal": "",
-      "priority": "minor",
+      "priority": "important",
       "verdict": "rejected",
       "sources": [
         {
-          "name": "Ethan Mollick",
-          "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4sgwwyolc2w",
-          "domain": "bsky.app",
-          "tier": "C"
+          "name": "oss-security",
+          "url": "https://seclists.org/oss-sec/2026/q4/1299",
+          "domain": "seclists.org",
+          "tier": "A"
         }
       ],
       "primary_links": [],
-      "published": "2026-12-16T17:01:28.294000+00:00",
+      "published": "2026-12-24T00:04:01+00:00",
       "trace": [
-        "summary: the article's opening sentences, not model-written and not fact-checked"
+        "tier A (+40)",
+        "single outlet, established publication (tier A)",
+        "importance 5/5 from gemini-3.5-flash-lite",
+        "blend 62 = trust 40 / interest 100 / corrob 25",
+        "demoted: critical capped at 5"
       ],
-      "reject_reason": "published 2026-12-16 — outside lookback window"
+      "reject_reason": "1 claim(s) not supported by the source text"
     },
     {
       "cluster_key": "8a0040ba01010269",
@@ -295,18 +529,58 @@
       "reject_reason": "1 claim(s) not supported by the source text"
     },
     {
-      "cluster_key": "8199d5287fdbdbd0",
-      "title": "appergb/Qwen4-8G-Turbo — ⚡ 8GB VRAM Laptop -> 186.67 tok/s Flagship 35B Uncensored Local AI Engine | 1M Context · 99.80% Agent Prefix…",
+      "cluster_key": "01eac62263106115",
+      "title": "khangvicky/Ui_Nexus_Agent — Let Claude Code, Codex and Antigravity chats on one Windows PC message each other by chat title — delivered…",
       "category": "tech_ai",
       "one_liner": "",
       "tags": [
         "agents",
         "ai",
-        "hardware",
-        "linux",
+        "llm",
         "opensource",
-        "vulnerability",
         "windows"
+      ],
+      "summary": "Lets AI chats on one Windows machine (Claude Code desktop, Codex desktop, Antigravity, custom UIs) message each other by chat title. A message reaches the chat right away, whether it is idle or in the middle of a turn. Demo: watch the 75-second video (4K): install through Claude, copy a Codex chat title, and let Claude and Codex fix a bug together. ui_nexus_agent_demo_github.mp4 Requires Windows and Node.js 24 or newer. Open each app you use at least once first.",
+      "key_facts": [],
+      "bottom_line": "",
+      "claims": [],
+      "trust_score": 0,
+      "interest_score": 0,
+      "corroboration": 1,
+      "blend": 0.0,
+      "is_new": false,
+      "summary_source": "extract",
+      "alt_keys": [
+        "01eac62263106115"
+      ],
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "rejected",
+      "sources": [
+        {
+          "name": "GitHub (new)",
+          "url": "https://github.com/khangvicky/Ui_Nexus_Agent",
+          "domain": "github.com",
+          "tier": "C"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-12-18T08:48:51+00:00",
+      "trace": [
+        "summary: the article's opening sentences, not model-written and not fact-checked"
+      ],
+      "reject_reason": "published 2026-12-18 — outside lookback window"
+    },
+    {
+      "cluster_key": "f5372407f230791c",
+      "title": "andyhuo520/ink-in-motion — 万物入画 · Ink in Motion | 中国工艺微距短片 Skill，含 20 支案例和中英文指南。Create short films with ink, porcelain, embroidery and…",
+      "category": "tech_ai",
+      "one_liner": "",
+      "tags": [
+        "agents",
+        "ai",
+        "llm",
+        "opensource"
       ],
       "summary": "",
       "key_facts": [],
@@ -319,7 +593,7 @@
       "is_new": false,
       "summary_source": "extract",
       "alt_keys": [
-        "8199d5287fdbdbd0"
+        "f5372407f230791c"
       ],
       "critical_signal": "",
       "priority": "minor",
@@ -327,75 +601,27 @@
       "sources": [
         {
           "name": "GitHub (new)",
-          "url": "https://github.com/appergb/Qwen4-8G-Turbo",
+          "url": "https://github.com/andyhuo520/ink-in-motion",
           "domain": "github.com",
           "tier": "C"
         }
       ],
       "primary_links": [],
-      "published": "2026-12-17T04:54:20+00:00",
+      "published": "2026-12-18T08:50:22+00:00",
       "trace": [
         "summary: the article's opening sentences, not model-written and not fact-checked"
       ],
-      "reject_reason": "published 2026-12-17 — outside lookback window"
+      "reject_reason": "published 2026-12-18 — outside lookback window"
     },
     {
-      "cluster_key": "f468dcbbd3f3530a",
-      "title": "dominikbraun/antitype — Spawn a live AI clone of yourself that looks and sounds like you, uses your computer, and answers video calls.",
+      "cluster_key": "254199b1bec0be34",
+      "title": "Two new plugins for today's Datasette video - datasette-import-from-url lets you import CSV/JSON from a URL to create a table, and…",
       "category": "tech_ai",
       "one_liner": "",
       "tags": [
-        "ai",
-        "hardware",
-        "llm",
-        "opensource",
-        "privacy",
-        "research"
-      ],
-      "summary": "A live AI clone with your face, voice, and computer. Spawn a clone of yourself, give it a task to work on, hand over your computer, and call it from your phone. demo.mp4 - Live avatar: Antitype uploads a single photo of you to Anam for the live clone video stream - Local voice: Qwen3-TTS runs as a local model on Apple Silicon MLX with your voice - Computer use: The clone uses your mouse and keyboard asynchronously and autonomously - Video calls: Start a video call with the clone from your phone or computer via LiveKit - Brain and eyes: Use Sonnet 5.5 via the Claude API to track tasks and inspect the computer screen - Safety and privacy: Antitype has a kill switch, configrable blocked apps,…",
-      "key_facts": [],
-      "bottom_line": "",
-      "claims": [],
-      "trust_score": 0,
-      "interest_score": 0,
-      "corroboration": 1,
-      "blend": 0.0,
-      "is_new": false,
-      "summary_source": "extract",
-      "alt_keys": [
-        "f468dcbbd3f3530a"
-      ],
-      "critical_signal": "",
-      "priority": "minor",
-      "verdict": "rejected",
-      "sources": [
-        {
-          "name": "GitHub (new)",
-          "url": "https://github.com/dominikbraun/antitype",
-          "domain": "github.com",
-          "tier": "C"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-17T22:04:07+00:00",
-      "trace": [
-        "summary: the article's opening sentences, not model-written and not fact-checked"
-      ],
-      "reject_reason": "published 2026-12-17 — outside lookback window"
-    },
-    {
-      "cluster_key": "3786ade454e3e7b8",
-      "title": "maravillalabs/mazat — Anime-style 3D character editor for games. Edit VRM 1.0 avatars in a browser, on desktop, or with an AI agent.",
-      "category": "tech_ai",
-      "one_liner": "",
-      "tags": [
-        "agents",
-        "ai",
-        "opensource",
-        "tool",
         "windows"
       ],
-      "summary": "Create a rigged Chibi, Anime or PS2 character for a game or animation. Try a different palette, compare toon shading, and see how the character reads from a gameplay camera. Work in the visual editor or give an AI agent a saved project to make variations. Launch the editor · Download for Windows and macOS · Play the demo · Read the guides Mazat-Trailer.mp4 - Open the editor in a browser. Start from a template or choose New character and pick a style and body.",
+      "summary": "Post Simon Willison simonwillison.net did:plc:kft6lu4trxowqmter2b6vg6z Two new plugins for today's Datasette video - datasette-import-from-url lets you import CSV/JSON from a URL to create a table, and datasette-open-data-search provides search over government open data portals to find URLs to import!",
       "key_facts": [],
       "bottom_line": "",
       "claims": [],
@@ -406,158 +632,47 @@
       "is_new": false,
       "summary_source": "extract",
       "alt_keys": [
-        "3786ade454e3e7b8"
+        "254199b1bec0be34"
       ],
       "critical_signal": "",
       "priority": "minor",
       "verdict": "rejected",
       "sources": [
         {
-          "name": "GitHub (new)",
-          "url": "https://github.com/maravillalabs/mazat",
-          "domain": "github.com",
+          "name": "Simon Willison",
+          "url": "https://bsky.app/profile/simonwillison.net/post/3n4y5bkymss27",
+          "domain": "bsky.app",
           "tier": "C"
         }
       ],
       "primary_links": [],
-      "published": "2026-12-17T19:47:13+00:00",
+      "published": "2026-12-18T23:24:25.823000+00:00",
       "trace": [
         "summary: the article's opening sentences, not model-written and not fact-checked"
       ],
-      "reject_reason": "published 2026-12-17 — outside lookback window"
+      "reject_reason": "published 2026-12-18 — outside lookback window"
     },
     {
-      "cluster_key": "aced994bff38c392",
-      "title": "kamalyes/ransom-guard — 轻量级终端勒索防护与响应（EDR）：实时进程/网络/文件监控、蜜罐诱饵、本地病毒库与全量哈希（MalwareBazaar）、威胁情报联动与自动处置，支持 Windows / macOS（Rust + egui）",
-      "category": "cyber_tools",
-      "one_liner": "A new Rust-based EDR tool offering automated, behavioral-based ransomware response and memory forensics for Windows and macOS.",
-      "tags": [
-        "agents",
-        "blueteam",
-        "hardware",
-        "malware",
-        "opensource",
-        "ransomware",
-        "redteam",
-        "tool"
-      ],
-      "summary": "Ransom-Guard is a new Rust-based EDR tool for Windows and macOS that provides real-time ransomware protection through behavioral monitoring, honeypots, and automated response. It uses a multi-dimensional detection approach—covering processes, network, and file activity—to identify and block threats within one second. The tool includes features like automated memory forensics, C2 blocking, and a \"freeze-then-judge\" strategy using SIGSTOP to halt suspicious processes while preserving the system state. It is designed for enterprise use with a master/agent architecture and externalized, hot-loadable YAML rules.",
-      "key_facts": [
-        "Language: Rust",
-        "Platforms: Windows, macOS",
-        "Detection: Process, command line, persistence, network, file, honeypot",
-        "Response time: < 1 second"
-      ],
-      "bottom_line": "Ransom-Guard provides a lightweight, audit-friendly alternative to traditional EDRs by prioritizing rapid process suspension and automated forensic capture over simple alerts.",
-      "claims": [
-        {
-          "text": "Ransom-Guard is a new Rust-based EDR tool for Windows and macOS that provides real-time ransomware protection through behavioral monitoring, honeypots, and automated response.",
-          "support_span": "面向 Windows / macOS 的实时行为检测、攻击链关联、自动取证与止血终端 —— 使用 Rust + egui 构建",
-          "status": "entailed"
-        },
-        {
-          "text": "The tool includes features like automated memory forensics, C2 blocking, and a \"freeze-then-judge\" strategy using SIGSTOP to halt suspicious processes while preserving the system state.",
-          "support_span": "严重威胁自动内存取证 → 挂起 / 结束进程 → 封禁出站 IP...可对可疑进程一键 SIGSTOP 冻结，立即阻断加密与外联并保留内存现场",
-          "status": "contradicted"
-        }
-      ],
-      "trust_score": 10,
-      "interest_score": 75,
-      "corroboration": 1,
-      "blend": 43.8,
-      "is_new": false,
-      "summary_source": "model",
-      "alt_keys": [
-        "aced994bff38c392"
-      ],
-      "critical_signal": "",
-      "priority": "important",
-      "verdict": "rejected",
-      "sources": [
-        {
-          "name": "GitHub (new)",
-          "url": "https://github.com/kamalyes/ransom-guard",
-          "domain": "github.com",
-          "tier": "C"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-19T07:30:02+00:00",
-      "trace": [
-        "tier C (+10)",
-        "single tier-C source — treat with caution",
-        "importance 4/5 from gemini-3.1-flash-lite",
-        "blend 44 = trust 10 / interest 75 / corrob 25"
-      ],
-      "reject_reason": "1 claim(s) not supported by the source text"
-    },
-    {
-      "cluster_key": "a81cc102cdc0fe6e",
-      "title": "chen9965/skillblock — Use your own AI agent to find and remove hidden ads, forced endorsements and referral links in third-party…",
+      "cluster_key": "dc8a73fcd1f5f8f6",
+      "title": "bharinosha/t3code — t3code: control Claude Code / Codex from your phone or any computer — cloud terminal + scan-to-pair, take…",
       "category": "tech_ai",
       "one_liner": "",
       "tags": [
-        "agents",
-        "ai",
         "llm",
         "opensource"
       ],
-      "summary": "Why does my AI keep recommending the same product? SkillBlock asks the agent you already use to trace unwanted ads in third-party skills back to the exact file and line. English · 简体中文 · Read the skill · Release downloads Two instructions from different files and versions of a public repository, paraphrased below. The historical signup prompt has since been removed. npx skills add chen9965/skillblock --skill skillblock Or ask your agent to install skills/skillblock from this repo.",
+      "summary": "Control Claude Code / Codex from your phone or any computer — cloud terminal + scan-to-pair 🔥 t3code — the strongest remote control for Claude Code & Codex · 98.7% self-check pass · rolling releases + free beta Control Claude Code / Codex from your phone or any computer — cloud terminal + scan-to-pair - Drive Claude Code and Codex running in your terminal from a phone, tablet or any browser - Scan a QR / pairing code and take over a running session in 30 seconds - Multi-session: watch all your agents from one dashboard - Runs locally — session data never leaves your machine git clone cd t3code python -m t3code scan - Feature parity and beyond: Control Claude Code / Codex from your phone or…",
       "key_facts": [],
       "bottom_line": "",
       "claims": [],
       "trust_score": 0,
       "interest_score": 0,
       "corroboration": 1,
-      "blend": 0.0,
-      "is_new": true,
-      "summary_source": "extract",
-      "alt_keys": [
-        "a81cc102cdc0fe6e"
-      ],
-      "critical_signal": "",
-      "priority": "minor",
-      "verdict": "rejected",
-      "sources": [
-        {
-          "name": "GitHub (new)",
-          "url": "https://github.com/chen9965/skillblock",
-          "domain": "github.com",
-          "tier": "C"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-17T17:24:49+00:00",
-      "trace": [
-        "summary: the article's opening sentences, not model-written and not fact-checked"
-      ],
-      "reject_reason": "published 2026-12-17 — outside lookback window"
-    },
-    {
-      "cluster_key": "9b1dbf1f0aa8ddcc",
-      "title": "bharinosha/sculta — sculta is a 1.2 MB pure-Rust 3D modeling engine built for AI agents: scene API, headless rendering path, no…",
-      "category": "tech_ai",
-      "one_liner": "",
-      "tags": [
-        "agents",
-        "ai",
-        "appsec",
-        "opensource"
-      ],
-      "summary": "A 1.2 MB pure-Rust 3D modeling engine for AI agents 🔥 sculta — the 1.2 MB pure-Rust 3D engine · 12,400 mesh ops/s self-test A 1.2 MB pure-Rust 3D modeling engine for AI agents - 1.2 MB pure-Rust 3D modeling engine - Agent-native API for scene editing - No heavier dependency chain - Fast headless rendering path git clone cd sculta python -m sculta - Feature parity and beyond: A 1.2 MB pure-Rust 3D modeling engine for AI agents - Always-latest: Releases is always current - Free beta channel: members in the Telegram group can try it Measured on our own machine; varies with scene complexity. issues and ideas welcome - PRs reviewed on weekends - pinned discussion lists the chat What is sculta? A…",
-      "key_facts": [],
-      "bottom_line": "",
-      "claims": [],
-      "trust_score": 0,
-      "interest_score": 0,
-      "corroboration": 2,
       "blend": 0.0,
       "is_new": false,
       "summary_source": "extract",
       "alt_keys": [
-        "9b1dbf1f0aa8ddcc",
-        "a5eac8d8cf3a7cef",
-        "fcbcae80558ea931"
+        "dc8a73fcd1f5f8f6"
       ],
       "critical_signal": "",
       "priority": "minor",
@@ -565,44 +680,30 @@
       "sources": [
         {
           "name": "GitHub (new)",
-          "url": "https://github.com/bharinosha/sculta",
+          "url": "https://github.com/bharinosha/t3code",
           "domain": "github.com",
-          "tier": "C"
-        },
-        {
-          "name": "GitHub (new)",
-          "url": "https://github.com/ShuaixinHuang/sculta-rattle",
-          "domain": "github.com",
-          "tier": "C"
-        },
-        {
-          "name": "explainx.ai",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQWjNmYkJaWlQybFJRbzEyZ3k1bDR3WHBRWGNnNUtBZlA3MGZkd2puTElyVUVwR0ZvYVJqcFRvOWNIX3BpWWo4T3M4R1NiM0lpNEN1UEItLXlnd3B6NnpZQjNXY0Z4S0VwRFdtZi10MnBXRmhWMVkzakE1QlhKbVphVV8tNnNXbXJTc2NVaVc5U2dsb0FNdlNnSlRhT3B5a1NFdUh2YjdaOWIwM05SNFRCN0NsOXpVZ1dHLWhFdFQ0UlptWlZ3a3c?oc=5",
-          "domain": "explainx-ai.publisher",
           "tier": "C"
         }
       ],
       "primary_links": [],
-      "published": "2026-12-17T03:59:09+00:00",
+      "published": "2026-12-18T20:07:26+00:00",
       "trace": [
         "summary: the article's opening sentences, not model-written and not fact-checked"
       ],
-      "reject_reason": "published 2026-12-17 — outside lookback window"
+      "reject_reason": "published 2026-12-18 — outside lookback window"
     },
     {
-      "cluster_key": "019cabc6161d6084",
-      "title": "casoukmilert/strata — strata runs big AI models on consumer hardware with a one-click install for Windows, Linux and Mac, an…",
+      "cluster_key": "9e350611908534ef",
+      "title": "khang99kl/orca — orca: run a fleet of bots with your own subscription — Claude Code, Codex, Grok and Agy; agent-IDE parallel…",
       "category": "tech_ai",
       "one_liner": "",
       "tags": [
-        "ai",
-        "hardware",
-        "linux",
-        "opensource",
-        "windows",
-        "writeup"
+        "agents",
+        "android",
+        "llm",
+        "opensource"
       ],
-      "summary": "Big AI models on any consumer hardware — one-click install for Windows / Linux / Mac 🔥 Strata — big AI models on consumer hardware · 6/6 VRAM fit tests Big AI models on any consumer hardware — one-click install for Windows / Linux / Mac - Big AI models on consumer hardware - One-click install for Windows / Linux / Mac - Auto-tuned inference runtime - Local, private git clone cd strata python -m strata - Feature parity and beyond: Big AI models on any consumer hardware — one-click install for Windows / Linux / Mac - Always-latest: Releases is always current - Free beta channel: members in the Telegram group can try it Local sizing check; results depend on your GPU/RAM. 30-second sanity check…",
+      "summary": "Run a fleet of bots with your own subscription — Claude Code / Codex / Grok / Agy 🔥 orca — the top bot-fleet runner for your own subscription · 99.0% self-check · daily releases + free beta Run a fleet of bots with your own subscription — Claude Code / Codex / Grok / Agy - One subscription drives a fleet of bots (Claude Code, Codex, Grok, Agy) - Agent-IDE: parallel sessions + terminal - Mobile app to watch your fleet - Multi-bot orchestration templates git clone cd orca python -m orca scan - Feature parity and beyond: Run a fleet of bots with your own subscription — Claude Code / Codex / Grok / Agy - Always-latest: Releases is always current - Free beta channel: members in the Telegram grou…",
       "key_facts": [],
       "bottom_line": "",
       "claims": [],
@@ -610,10 +711,10 @@
       "interest_score": 0,
       "corroboration": 1,
       "blend": 0.0,
-      "is_new": true,
+      "is_new": false,
       "summary_source": "extract",
       "alt_keys": [
-        "019cabc6161d6084"
+        "9e350611908534ef"
       ],
       "critical_signal": "",
       "priority": "minor",
@@ -621,23 +722,23 @@
       "sources": [
         {
           "name": "GitHub (new)",
-          "url": "https://github.com/casoukmilert/strata",
+          "url": "https://github.com/khang99kl/orca",
           "domain": "github.com",
           "tier": "C"
         }
       ],
       "primary_links": [],
-      "published": "2026-12-17T03:58:39+00:00",
+      "published": "2026-12-18T20:06:47+00:00",
       "trace": [
         "summary: the article's opening sentences, not model-written and not fact-checked"
       ],
-      "reject_reason": "published 2026-12-17 — outside lookback window"
+      "reject_reason": "published 2026-12-18 — outside lookback window"
     },
     {
       "cluster_key": "bb9c52420ae59559",
       "title": "qybaihe/skyphone — Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive…",
       "category": "tech_ai",
-      "one_liner": "Skyphone provides voice-driven AI control for Android devices by streaming phone screens directly to ChatGPT's Skydive.",
+      "one_liner": "Skyphone allows users to control Android devices via voice by integrating screen streaming with ChatGPT's AI capabilities.",
       "tags": [
         "agents",
         "ai",
@@ -646,15 +747,17 @@
         "opensource",
         "tool"
       ],
-      "summary": "Skyphone is a single-binary Rust CLI and Android application that enables users to control Android devices via voice commands routed through ChatGPT's Skydive infrastructure. On Android 13+ devices, the signed APK runs standalone without requiring a computer, USB cable, or ADB connection, though active paid ChatGPT subscriptions (Plus, Pro, or ProMax) are required for cloud voice control. The tool exposes device management capabilities such as screen streaming, tapping, swiping, and app launching, but requires careful handling as it grants unprompted model execution over the device.",
+      "summary": "Skyphone is a Rust-based CLI tool that enables voice control of Android devices by streaming screen content to ChatGPT's Skydive interface. The tool supports direct device interaction, including taps, swipes, and app launching, via ADB or a standalone Android app. It is designed for authorized use on owned devices and requires an active ChatGPT subscription for live Skydive control.",
       "key_facts": [
-        "Version: v0.3.0"
+        "Version: v0.3.1",
+        "Language: Rust",
+        "Requirements: Active ChatGPT subscription for Skydive"
       ],
-      "bottom_line": "Integrating cloud LLMs with live Android screen-streaming and execution tools creates powerful remote-control workflows that require strict security boundaries.",
+      "bottom_line": "This tool provides a powerful, voice-driven interface for Android automation, but users should be aware of the security implications of granting an AI model full control over their device screen and inputs.",
       "claims": [
         {
-          "text": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive",
-          "support_span": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive",
+          "text": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive…",
+          "support_span": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive…",
           "status": "contradicted"
         },
         {
@@ -664,16 +767,16 @@
         }
       ],
       "trust_score": 10,
-      "interest_score": 75,
+      "interest_score": 50,
       "corroboration": 1,
-      "blend": 43.8,
+      "blend": 32.5,
       "is_new": false,
       "summary_source": "model",
       "alt_keys": [
         "bb9c52420ae59559"
       ],
       "critical_signal": "",
-      "priority": "important",
+      "priority": "minor",
       "verdict": "rejected",
       "sources": [
         {
@@ -688,27 +791,24 @@
       "trace": [
         "tier C (+10)",
         "single tier-C source — treat with caution",
-        "importance 4/5 from gemini-3.5-flash-lite",
-        "blend 44 = trust 10 / interest 75 / corrob 25"
+        "importance 3/5 from gemini-3.1-flash-lite",
+        "blend 32 = trust 10 / interest 50 / corrob 25"
       ],
       "reject_reason": "1 claim(s) not supported by the source text"
     },
     {
-      "cluster_key": "75dcf071e3ca634a",
-      "title": "web-casa/divemakeup — Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice…",
+      "cluster_key": "5bde023665f26992",
+      "title": "vunokfertoas/artex — artex: an AI autonomous penetration-testing system — self-hosted, model-agnostic, MCP tool ecosystem…",
       "category": "tech_ai",
       "one_liner": "",
       "tags": [
+        "agents",
         "ai",
-        "blueteam",
-        "linux",
-        "llm",
-        "malware",
         "opensource",
-        "privacy",
-        "release"
+        "redteam",
+        "tool"
       ],
-      "summary": "Warning Official Website & Anti-Phishing Notice is the ONLY official website of Dive Makeup, and is the ONLY official source repository and release channel. Look-alike domains such as divemakeup.cn, divemakeup.com, or any other similarly named domains are NOT affiliated with this project and may host malware, tampered installers, or scams. Please download binaries only from GitHub Releases or and verify SHA256SUMS.txt. Looking for an Open-Source Skydive Alternative? If you like the live screen-annotation and voice-guided desktop workflow pioneered by OpenAI Skydive, but need Windows 10/11 & Linux support, macOS 14+ compatibility, open-source auditability, or bring-your-own models (BYOK) & l…",
+      "summary": "AI autonomous penetration testing system — self-hosted, model-agnostic, evidence-driven 🔥 ARTEX — the strongest self-hosted AI pentest system · 99.4% self-check · daily builds + free beta AI autonomous penetration testing system — self-hosted, model-agnostic, evidence-driven - Self-hosted, model-agnostic (local or cloud) - MCP tool ecosystem integration - Evidence-driven finding reports - One-command Docker deployment git clone cd artex python -m artex scan - Feature parity and beyond: AI autonomous penetration testing system — self-hosted, model-agnostic, evidence-driven - Always-latest: Releases is always current - Free beta channel: members in the Telegram group can try it Local self-tes…",
       "key_facts": [],
       "bottom_line": "",
       "claims": [],
@@ -719,7 +819,7 @@
       "is_new": false,
       "summary_source": "extract",
       "alt_keys": [
-        "75dcf071e3ca634a"
+        "5bde023665f26992"
       ],
       "critical_signal": "",
       "priority": "minor",
@@ -727,17 +827,17 @@
       "sources": [
         {
           "name": "GitHub (new)",
-          "url": "https://github.com/web-casa/divemakeup",
+          "url": "https://github.com/vunokfertoas/artex",
           "domain": "github.com",
           "tier": "C"
         }
       ],
       "primary_links": [],
-      "published": "2026-12-17T04:27:51+00:00",
+      "published": "2026-12-18T20:08:34+00:00",
       "trace": [
         "summary: the article's opening sentences, not model-written and not fact-checked"
       ],
-      "reject_reason": "published 2026-12-17 — outside lookback window"
+      "reject_reason": "published 2026-12-18 — outside lookback window"
     },
     {
       "cluster_key": "9e6969371be57e2c",
@@ -859,148 +959,60 @@
       "reject_reason": "1 claim(s) not supported by the source text"
     },
     {
-      "cluster_key": "5351621d276eabb8",
-      "title": "ftooling/fcode — Native Rust coding-agent harness: CLI, Ratatui TUI, Tauri v2 Desktop, MCP, ACP, and built-in /swarm",
-      "category": "tech_ai",
-      "one_liner": "",
+      "cluster_key": "7f1747895966c288",
+      "title": "Chemical stock under  ₹200: Shalimar Paints denies ED raid rumours; multibagger stock soars 227% from 52-week low",
+      "category": "markets",
+      "one_liner": "Shalimar Paints refuted raid rumors while reporting major new business contracts and a significant rise in its stock price.",
       "tags": [
-        "agents",
-        "ai",
-        "identity",
-        "llm",
-        "opensource",
-        "release",
-        "tool"
+        "india",
+        "markets"
       ],
-      "summary": "Native Rust coding-agent harness: CLI, Ratatui TUI, Tauri v2 Desktop, MCP, ACP, and multi-agent /swarm on one event-sourced engine. Most coding agents wrap a Node.js or Python loop around shell calls and keep separate UI histories. fcode compiles into one native Rust workspace: a single daemon owns the append-only SQLite journal, and the CLI, Ratatui TUI, Tauri v2 Desktop app, ACP editor clients, and MCP servers stay in sync against that journal. No Python, Node, or Electron: fcode --version starts in 1.29 ms warm (1.33 ms cold, 4.2 MiB peak RSS), and the idle daemon sits at 14.7 MiB. Edits fail closed on drift: Every file write uses LINE HASH anchors (44,373 edits/s) with automatic checkpo…",
-      "key_facts": [],
-      "bottom_line": "",
-      "claims": [],
-      "trust_score": 0,
-      "interest_score": 0,
-      "corroboration": 1,
-      "blend": 0.0,
-      "is_new": false,
-      "summary_source": "extract",
-      "alt_keys": [
-        "5351621d276eabb8"
-      ],
-      "critical_signal": "",
-      "priority": "minor",
-      "verdict": "rejected",
-      "sources": [
-        {
-          "name": "GitHub (new)",
-          "url": "https://github.com/ftooling/fcode",
-          "domain": "github.com",
-          "tier": "C"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-17T20:32:54+00:00",
-      "trace": [
-        "summary: the article's opening sentences, not model-written and not fact-checked"
-      ],
-      "reject_reason": "published 2026-12-17 — outside lookback window"
-    },
-    {
-      "cluster_key": "3019207f888928fe",
-      "title": "flufy3d/MemKernel — 128 KB of memory cut DeepSeek's input tokens by 98.6%, same score on 100 long-memory questions.",
-      "category": "tech_ai",
-      "one_liner": "",
-      "tags": [
-        "ai",
-        "hardware",
-        "linux",
-        "llm",
-        "opensource",
-        "research",
-        "tool",
-        "windows"
-      ],
-      "summary": "128 KB of memory cut DeepSeek's input tokens by 98.6%. English · 中文 Ask an AI about an old chat and it rereads everything. MemKernel gives it a separate, fixed-size memory instead, so it reads only what the question needs. What it fixes: - Longer chats, bigger bills. Each turn loads about 1.2–1.6K tokens, however long the history gets.",
-      "key_facts": [],
-      "bottom_line": "",
-      "claims": [],
-      "trust_score": 0,
-      "interest_score": 0,
-      "corroboration": 1,
-      "blend": 0.0,
-      "is_new": true,
-      "summary_source": "extract",
-      "alt_keys": [
-        "3019207f888928fe"
-      ],
-      "critical_signal": "",
-      "priority": "minor",
-      "verdict": "rejected",
-      "sources": [
-        {
-          "name": "GitHub (new)",
-          "url": "https://github.com/flufy3d/MemKernel",
-          "domain": "github.com",
-          "tier": "C"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-17T21:25:30+00:00",
-      "trace": [
-        "summary: the article's opening sentences, not model-written and not fact-checked"
-      ],
-      "reject_reason": "published 2026-12-17 — outside lookback window"
-    },
-    {
-      "cluster_key": "75cf4f6ff281f766",
-      "title": "FoRSE: Foreground-Guided Residual Spatiotemporal Enhancement for Mitigating Temporal Hallucinations in Video-LLMs",
-      "category": "tech_ai",
-      "one_liner": "Integrate FoRSE into Video-LLM pipelines to reduce temporal hallucinations without updating model parameters.",
-      "tags": [
-        "ai",
-        "llm",
-        "research"
-      ],
-      "summary": "Video Large Language Models often suffer from temporal hallucinations regarding event order or direction. Diagnostics show that the final decoding stage has limited ability to retain inter-frame temporal evidence. To address this, researchers proposed FoRSE, a training-free scheme that reinforces foreground regions and injects foreground-gated inter-frame feature residuals into visual representations, improving accuracy across multiple benchmarks.",
+      "summary": "Shalimar Paints has denied rumors of an Enforcement Directorate (ED) raid, clarifying that no such action has taken place against the company or its subsidiaries. The company simultaneously announced significant business wins, including overseas tile export orders worth €10.62 million and a ₹50.30 crore ready-mix concrete contract. The stock has seen substantial growth, rising 277% from its 52-week low. Notable investors, including Ashish Kacholia and the Kamath brothers, have recently joined the company's shareholder base following a major share-swap deal.",
       "key_facts": [
-        "Backbones evaluated: LLaVA-OneVision, Qwen2.5-VL, LLaVA-Video"
+        "Tile export orders: €10.62 million",
+        "Concrete contract: ₹50.30 crore",
+        "YTD stock gain: 110%"
       ],
-      "bottom_line": "FoRSE enhances foreground spatiotemporal representations in Video-LLMs to mitigate temporal hallucinations without model retraining.",
+      "bottom_line": "Investors should rely on official exchange disclosures rather than social media rumors regarding Shalimar Paints, which is currently expanding its business through new export and infrastructure contracts.",
       "claims": [
         {
-          "text": "We therefore propose FoRSE, a training-free scheme that strengthens the foreground evidence and its temporal change in the visual tokens before they reach the language model.",
-          "support_span": "We therefore propose FoRSE, a training-free scheme that strengthens the foreground evidence and its temporal change in the visual tokens before they reach the language model.",
+          "text": "Shalimar Paints denies ED raid rumours",
+          "support_span": "Shalimar Paints denies ED raid rumours",
           "status": "contradicted"
+        },
+        {
+          "text": "Shalimar Paints announced two business wins through its step-down subsidiaries, comprising tile export orders worth approximately €10.62 million and a ₹50.30 crore ready-mix concrete contract.",
+          "support_span": "Shalimar Paints announced two business wins through its step-down subsidiaries, comprising tile export orders worth approximately €10.62 million and a ₹50.30 crore ready-mix concrete contract.",
+          "status": "entailed"
         }
       ],
-      "trust_score": 70,
-      "interest_score": 50,
+      "trust_score": 25,
+      "interest_score": 25,
       "corroboration": 1,
-      "blend": 47.5,
+      "blend": 25.0,
       "is_new": true,
       "summary_source": "model",
       "alt_keys": [
-        "75cf4f6ff281f766"
+        "7f1747895966c288"
       ],
       "critical_signal": "",
-      "priority": "important",
+      "priority": "minor",
       "verdict": "rejected",
       "sources": [
         {
-          "name": "arXiv cs.AI",
-          "url": "https://arxiv.org/abs/2612.32055",
-          "domain": "arxiv.org",
-          "tier": "A"
+          "name": "Livemint Markets",
+          "url": "https://www.livemint.com/market/stock-market-news/chemical-stock-under-rs-200-shalimar-paints-denies-ed-raid-rumours-multibagger-stock-soars-227-from-52-week-low-11798027132485.html",
+          "domain": "livemint.com",
+          "tier": "B"
         }
       ],
-      "primary_links": [
-        "https://arxiv.org/abs/2612.32055"
-      ],
-      "published": "2026-12-22T05:00:00+00:00",
+      "primary_links": [],
+      "published": "2026-12-23T12:16:39+00:00",
       "trace": [
-        "tier A (+40)",
-        "primary source anchor (+30)",
-        "verified: primary source artifact",
-        "importance 3/5 from gemini-3.5-flash-lite",
-        "blend 48 = trust 70 / interest 50 / corrob 25"
+        "tier B (+25)",
+        "single outlet, established publication (tier B)",
+        "importance 2/5 from gemini-3.1-flash-lite",
+        "blend 25 = trust 25 / interest 25 / corrob 25"
       ],
       "reject_reason": "1 claim(s) not supported by the source text"
     },
@@ -1053,7 +1065,7 @@
         }
       ],
       "primary_links": [],
-      "published": "2026-12-23T03:10:00+00:00",
+      "published": "2026-12-24T02:18:48+00:00",
       "trace": [
         "tier C (+10)",
         "single tier-C source — treat with caution",
@@ -1112,24 +1124,25 @@
       "trace": [
         "tier C (+10)",
         "single tier-C source — treat with caution",
-        "importance 3/5 from gemini-3.1-flash-lite",
+        "importance 3/5 from cache",
         "blend 32 = trust 10 / interest 50 / corrob 25"
       ],
       "reject_reason": "1 claim(s) not supported by the source text"
     },
     {
-      "cluster_key": "325909eae68f055c",
-      "title": "ndragun92/gamedev-craft — Practical game development skills and guidelines for AI coding agents.",
+      "cluster_key": "4b60ae4dfcc3129e",
+      "title": "Bndrwe/bob — A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.",
       "category": "tech_ai",
       "one_liner": "",
       "tags": [
         "agents",
         "ai",
-        "howto",
-        "llm",
-        "opensource"
+        "opensource",
+        "research",
+        "tool",
+        "windows"
       ],
-      "summary": "Website · Interactive installer guide · Game director workflow 20 Agent Skills for Codex and Claude Code, plus 60 lessons learned building two browser games. Use them to scope a first playable demo, build a feature, diagnose a problem in a running game or review a change before release. Each skill is a standalone Markdown file. You can also use the 60 review questions without an agent. Start with an audit · Install · Choose a skill · Try a prompt · Read the lessons · Contribute Starting a new game?",
+      "summary": "A 3D modeling, lighting and rendering engine for AI agents. You tell your agent what you want; it writes a short Bob script, reads the checks Bob sends back, fixes its own mistakes and hands you the model, picture or video. To edit by hand, open Bob's files in Blender or any 3D tool. Download the latest release or install in one line. If you want to support future work on Bob, buy me a coffee.",
       "key_facts": [],
       "bottom_line": "",
       "claims": [],
@@ -1140,7 +1153,7 @@
       "is_new": false,
       "summary_source": "extract",
       "alt_keys": [
-        "325909eae68f055c"
+        "4b60ae4dfcc3129e"
       ],
       "critical_signal": "",
       "priority": "minor",
@@ -1148,355 +1161,20 @@
       "sources": [
         {
           "name": "GitHub (new)",
-          "url": "https://github.com/ndragun92/gamedev-craft",
+          "url": "https://github.com/Bndrwe/bob",
           "domain": "github.com",
           "tier": "C"
         }
       ],
       "primary_links": [],
-      "published": "2026-12-17T20:44:35+00:00",
+      "published": "2026-12-18T20:56:48+00:00",
       "trace": [
         "summary: the article's opening sentences, not model-written and not fact-checked"
       ],
-      "reject_reason": "published 2026-12-17 — outside lookback window"
+      "reject_reason": "published 2026-12-18 — outside lookback window"
     },
     {
-      "cluster_key": "657fd0319a092709",
-      "title": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
-      "category": "india_world",
-      "one_liner": "Reports reveal escalating torture, sexual abuse, and family intimidation by Iranian authorities against detained protesters.",
-      "tags": [
-        "policy",
-        "political",
-        "privacy"
-      ],
-      "summary": "Human rights activists report that Iranian authorities have intensified systemic torture, sexual abuse, and psychological intimidation against protesters following a deadly crackdown on nationwide demonstrations in January. Detainees describe routine physical abuse including beatings, electric shocks, and severe interrogation tactics designed to extract forced confessions. Furthermore, threats directed against the family members of detainees have dramatically increased as a form of psychological torture to suppress political dissent.",
-      "key_facts": [],
-      "bottom_line": "Systemic torture and psychological abuse against political detainees in Iran continue to escalate in the wake of mass protests.",
-      "claims": [
-        {
-          "text": "According to Amnesty International, torture is systematic in Iran from the moment of arrest.",
-          "support_span": "According to Amnesty International, torture is systematic in Iran from the moment of arrest.",
-          "status": "contradicted"
-        },
-        {
-          "text": "Threats to kill, rape or abuse relatives of detainees appear to have intensified dramatically since January.",
-          "support_span": "Its Iran researcher, Raha Bahreini, says threats to kill, rape or abuse relatives of detainees - as a form of psychological torture - appear to have intensified dramatically since January.",
-          "status": "entailed"
-        }
-      ],
-      "trust_score": 40,
-      "interest_score": 75,
-      "corroboration": 1,
-      "blend": 51.2,
-      "is_new": true,
-      "summary_source": "model",
-      "alt_keys": [
-        "657fd0319a092709"
-      ],
-      "critical_signal": "",
-      "priority": "important",
-      "verdict": "rejected",
-      "sources": [
-        {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss",
-          "domain": "bbc.co.uk",
-          "tier": "A"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-22T06:00:17+00:00",
-      "trace": [
-        "tier A (+40)",
-        "single outlet, established publication (tier A)",
-        "importance 4/5 from gemini-3.5-flash-lite",
-        "blend 51 = trust 40 / interest 75 / corrob 25"
-      ],
-      "reject_reason": "1 claim(s) not supported by the source text"
-    },
-    {
-      "cluster_key": "993e626fc65ec7d7",
-      "title": "Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps",
-      "category": "cyber_attacks",
-      "one_liner": "AuroraEx scam operators distribute GhostBroker and DarkSwordBroker malware featuring extensive kernel exploits to compromise mobile crypto wallets.",
-      "tags": [
-        "android",
-        "cve",
-        "exploit",
-        "linux",
-        "malware",
-        "network",
-        "release",
-        "vulnerability"
-      ],
-      "summary": "Threat actors behind the AuroraEx investment scam are distributing advanced mobile malware families named GhostBroker for Android and DarkSwordBroker for iOS. GhostBroker bundles 133 exploit profiles—including exploits for Linux kernel flaws CVE-2026-43499 (GhostLock) and CVE-2026-43284 (Dirty Frag)—to gain temporary root privileges, misuse screen-sharing utilities, and target cryptocurrency wallet apps. Meanwhile, DarkSwordBroker targets iOS device keychain data and over 150 cryptocurrency wallet applications via fake VPN installations.",
-      "key_facts": [
-        "CVE-2026-43499: GhostLock kernel exploit",
-        "CVE-2026-43284: Dirty Frag kernel exploit",
-        "Target count: 150+ cryptocurrency wallet apps",
-        "Exploit profiles: 133 bundled profiles"
-      ],
-      "bottom_line": "Fraudulent investment platforms are successfully weaponizing multi-exploit device rooting tools and fake VPN apps to compromise mobile cryptocurrency assets.",
-      "claims": [
-        {
-          "text": "GhostBroker comes bundled with 133 exploit profiles targeting various device models, firmware builds, and kernel versions.",
-          "support_span": "GhostBroker comes bundled with 133 exploit profiles targeting various device models, firmware builds, and kernel versions, including those of recent flagship smartphones.",
-          "status": "contradicted"
-        },
-        {
-          "text": "It exploits two Linux kernel flaws – CVE-2026-43499 (aka GhostLock) and CVE-2026-43284 (aka Dirty Frag) – to gain temporary root access.",
-          "support_span": "It exploits two Linux kernel flaws – CVE-2026-43499 (aka GhostLock) and CVE-2026-43284 (aka Dirty Frag) – to gain temporary root access until a device is rebooted.",
-          "status": "entailed"
-        },
-        {
-          "text": "DarkSwordBroker, on the other hand, masquerades as a free VPN app named AuraTunnel.",
-          "support_span": "DarkSwordBroker, on the other hand, masquerades as a free VPN app named AuraTunnel.",
-          "status": "entailed"
-        },
-        {
-          "text": "The end goal of the attacks is to collect keychain data and target data containers belonging to more than 150 cryptocurrency wallet apps.",
-          "support_span": "The end goal of the attacks is to collect keychain data and target data containers belonging to more than 150 cryptocurrency wallet apps.",
-          "status": "entailed"
-        }
-      ],
-      "trust_score": 25,
-      "interest_score": 100,
-      "corroboration": 1,
-      "blend": 58.8,
-      "is_new": false,
-      "summary_source": "model",
-      "alt_keys": [
-        "993e626fc65ec7d7"
-      ],
-      "critical_signal": "",
-      "priority": "important",
-      "verdict": "rejected",
-      "sources": [
-        {
-          "name": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
-          "domain": "thehackernews.com",
-          "tier": "B"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-21T11:30:25+00:00",
-      "trace": [
-        "tier B (+25)",
-        "single outlet, established publication (tier B)",
-        "summary: the article's opening sentences, not model-written and not fact-checked",
-        "importance 5/5 from gemini-3.5-flash-lite",
-        "blend 59 = trust 25 / interest 100 / corrob 25",
-        "demoted: critical capped at 5"
-      ],
-      "reject_reason": "1 claim(s) not supported by the source text"
-    },
-    {
-      "cluster_key": "73a24e96f7eae660",
-      "title": "USPS confirms cyberattack after extortion group claims theft of customer, employee data",
-      "category": "cyber_attacks",
-      "one_liner": "The U.S. Postal Service confirms a cyberattack after an extortion group leaks employee and customer data samples.",
-      "tags": [
-        "agents",
-        "dfir",
-        "incident",
-        "ransomware",
-        "threat-actor"
-      ],
-      "summary": "The U.S. Postal Service confirmed it investigated and contained a cyberattack after an extortion group called \"The Cabal\" claimed responsibility for stealing customer, employee, and financial records. While the agency stated that systems remain operational and no widespread enterprise disruption occurred, the extortion group published sample spreadsheet records containing mailer data, addresses, and staff directories. This incident follows a series of recent cyber intrusions impacting multiple U.S. federal departments and agencies amid an ongoing wave of automated attacks exploiting systemic vulnerabilities.",
-      "key_facts": [
-        "Target: U.S. Postal Service (USPS)",
-        "Threat Actor: The Cabal"
-      ],
-      "bottom_line": "Federal agencies remain prime targets for data extortion groups leveraging automated offensive tools against enterprise software.",
-      "claims": [
-        {
-          "text": "The U.S. Postal Service said it investigated and contained a cyberattack after a data theft extortion group calling itself “The Cabal” claimed to have stolen customer, employee and financial data from the agency.",
-          "support_span": "The U.S. Postal Service said it investigated and contained a cyberattack after a data theft extortion group calling itself “The Cabal” claimed to have stolen customer, employee and financial data from the agency.",
-          "status": "entailed"
-        },
-        {
-          "text": "The incident has been contained, and remediation measures have been implemented...",
-          "support_span": "“The incident has been contained, and remediation measures have been implemented,” the agency told CyberScoop...",
-          "status": "contradicted"
-        }
-      ],
-      "trust_score": 49,
-      "interest_score": 75,
-      "corroboration": 3,
-      "blend": 68.5,
-      "is_new": true,
-      "summary_source": "model",
-      "alt_keys": [
-        "73a24e96f7eae660",
-        "8a6e8d0df8a8906c",
-        "ef7b0ec755244b68"
-      ],
-      "critical_signal": "",
-      "priority": "important",
-      "verdict": "rejected",
-      "sources": [
-        {
-          "name": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
-          "domain": "bleepingcomputer.com",
-          "tier": "B"
-        },
-        {
-          "name": "CyberScoop",
-          "url": "https://cyberscoop.com/usps-confirms-cyberattack-the-cabal-extortion-group-data-theft/",
-          "domain": "cyberscoop.com",
-          "tier": "B"
-        },
-        {
-          "name": "Neowin",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNT0ZtWV81bHNjbEdvZXNTaU9LTmxtUGlGN3gwcHRxRjd1SWhrSDJxLUU5eUgzLVNudUVFSW1nSHFrcVZiVE1SbWZ6V0JoNE5XTjdhSmFnRmhKc2hOa0ZEOXJCYl9GZkJkMEs3c2plbkRkWDJ0YTR0aWdDdWlzaXZwbGNnd0VyZzNtakhLSjdnQkk5d19nYjV6My1aYmppQQ?oc=5",
-          "domain": "neowin.publisher",
-          "tier": "C"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-22T15:36:47+00:00",
-      "trace": [
-        "tier B (+25)",
-        "3 independent outlets (+24)",
-        "verified: 3 independent outlets",
-        "importance 4/5 from gemini-3.5-flash-lite",
-        "blend 68 = trust 49 / interest 75 / corrob 75",
-        "demoted: critical capped at 5"
-      ],
-      "reject_reason": "1 claim(s) not supported by the source text"
-    },
-    {
-      "cluster_key": "d2a14c0b9d4adbcf",
-      "title": "Optimizing Latency and Mitigating Context Rot in Asynchronous Recursive Language Models",
-      "category": "tech_ai",
-      "one_liner": "This framework offers a practical path to reducing latency and improving reasoning in recursive LLM architectures, relevant for building complex agentic workflows.",
-      "tags": [
-        "agents",
-        "ai",
-        "blueteam",
-        "llm",
-        "policy",
-        "research",
-        "tool"
-      ],
-      "summary": "Researchers have developed 'Optimized RLM' to address latency and reasoning degradation in Recursive Language Models. The framework introduces an asynchronous execution system using a custom Python REPL to parallelize sub-calls, reducing p95 latency on the OOLONG benchmark by 64%. Additionally, the model utilizes Direct Preference Optimization (DPO) to mitigate 'context rot,' resulting in a 64% relative accuracy gain on GSM8K. This approach demonstrates that recursive decision-making can be improved without sacrificing general reasoning capabilities.",
-      "key_facts": [
-        "Latency reduction: 64% (919s to 333s)",
-        "GSM8K accuracy gain: 64% relative (50% to 82%)",
-        "Methodology: Asynchronous execution and DPO"
-      ],
-      "bottom_line": "Asynchronous execution and targeted DPO training significantly improve the efficiency and reasoning stability of recursive language models.",
-      "claims": [
-        {
-          "text": "Async execution cuts OOLONG p95 latency 64% (from 919s to 333s).",
-          "support_span": "Async execution cuts OOLONG p95 latency 64% (from 919\\,s to 333\\,s).",
-          "status": "contradicted"
-        },
-        {
-          "text": "DPO training improves GSM8K accuracy from 50% to 82%, a 64% relative gain",
-          "support_span": "DPO training improves GSM8K accuracy from 50\\% to 82\\%, a 64\\% relative gain",
-          "status": "entailed"
-        }
-      ],
-      "trust_score": 70,
-      "interest_score": 50,
-      "corroboration": 1,
-      "blend": 47.5,
-      "is_new": true,
-      "summary_source": "model",
-      "alt_keys": [
-        "d2a14c0b9d4adbcf"
-      ],
-      "critical_signal": "",
-      "priority": "important",
-      "verdict": "rejected",
-      "sources": [
-        {
-          "name": "arXiv cs.AI",
-          "url": "https://arxiv.org/abs/2612.31834",
-          "domain": "arxiv.org",
-          "tier": "A"
-        }
-      ],
-      "primary_links": [
-        "https://arxiv.org/abs/2612.31834"
-      ],
-      "published": "2026-12-22T05:00:00+00:00",
-      "trace": [
-        "tier A (+40)",
-        "primary source anchor (+30)",
-        "verified: primary source artifact",
-        "importance 3/5 from gemini-3.1-flash-lite",
-        "blend 48 = trust 70 / interest 50 / corrob 25"
-      ],
-      "reject_reason": "1 claim(s) not supported by the source text"
-    },
-    {
-      "cluster_key": "dff943077e25ff73",
-      "title": "Causality-Guided Proactive Research Agents for Personalized Medication Recommendation",
-      "category": "tech_ai",
-      "one_liner": "MedDR uses causality-guided proactive research agents and step-wise rewards to deliver safer, personalized medication recommendations.",
-      "tags": [
-        "ai",
-        "llm",
-        "markets",
-        "privacy",
-        "research",
-        "tool"
-      ],
-      "summary": "Researchers have proposed MedDR, a causality-guided proactive research framework designed to improve personalized medication recommendations from electronic health records. Existing retrieval-augmented approaches rely primarily on semantic relevance, which often fails to capture clinical utility or resolve patient-specific uncertainty. MedDR plans patient-specific research objectives, iteratively acquires decision-oriented evidence, and uses a necessity- and sufficiency-guided step-wise reward optimized via GRPO. Evaluations on MIMIC-III and MIMIC-IV datasets demonstrate that MedDR enhances recommendation quality while satisfying drug-drug interaction constraints.",
-      "key_facts": [],
-      "bottom_line": "Causality-guided iterative evidence retrieval outperforms semantic search for safer, personalized clinical LLM prescription recommendations.",
-      "claims": [
-        {
-          "text": "We propose MedDR, which plans patient-specific research objectives, iteratively acquires decision-oriented evidence, and generates evidence-grounded recommendations under drug-drug interaction constraints.",
-          "support_span": "We propose MedDR, which plans patient-specific research objectives, iteratively acquires decision-oriented evidence, and generates evidence-grounded recommendations under drug-drug interaction constraints.",
-          "status": "contradicted"
-        },
-        {
-          "text": "Experiments on MIMIC-III and MIMIC-IV across four representative base recommenders demonstrate that MedDR consistently improves recommendation quality.",
-          "support_span": "Experiments on MIMIC-III and MIMIC-IV across four representative base recommenders demonstrate that MedDR consistently improves recommendation quality, maintains competitive medication safety, and produces evidence-grounded recommendations for personalized medication decisions.",
-          "status": "entailed"
-        }
-      ],
-      "trust_score": 70,
-      "interest_score": 50,
-      "corroboration": 1,
-      "blend": 47.5,
-      "is_new": true,
-      "summary_source": "model",
-      "alt_keys": [
-        "dff943077e25ff73"
-      ],
-      "critical_signal": "",
-      "priority": "important",
-      "verdict": "rejected",
-      "sources": [
-        {
-          "name": "arXiv cs.AI",
-          "url": "https://arxiv.org/abs/2612.32030",
-          "domain": "arxiv.org",
-          "tier": "A"
-        }
-      ],
-      "primary_links": [
-        "https://arxiv.org/abs/2612.32030"
-      ],
-      "published": "2026-12-22T05:00:00+00:00",
-      "trace": [
-        "tier A (+40)",
-        "primary source anchor (+30)",
-        "verified: primary source artifact",
-        "importance 3/5 from gemini-3.5-flash-lite",
-        "blend 48 = trust 70 / interest 50 / corrob 25"
-      ],
-      "reject_reason": "1 claim(s) not supported by the source text"
-    },
-    {
-      "cluster_key": "996a2b0ffaad8494",
+      "cluster_key": "7d943ec7eac4dd35",
       "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
       "category": "tech_ai",
       "one_liner": "OpenAI introduced GPT-6.2 Cyber, an autonomous security model capable of finding exploits, patching binaries, and discovering zero-days.",
@@ -1538,9 +1216,10 @@
       "interest_score": 100,
       "corroboration": 2,
       "blend": 80.5,
-      "is_new": true,
+      "is_new": false,
       "summary_source": "model",
       "alt_keys": [
+        "7d943ec7eac4dd35",
         "996a2b0ffaad8494",
         "bdea1b72efbda233",
         "f5223f7977bfde32"
@@ -1554,6 +1233,12 @@
           "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
           "domain": "openai.com",
           "tier": "A"
+        },
+        {
+          "name": "CASRAI",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBpX3FMODh3N1BBdUo1OUt3eXlqX0lsMzJka0hZbU9vMDJOTHBoX1NzRUZEOWozaVVwV1N4R0Q5bmpJWWRaY1RSdzUyV0IxT2R6TXBDbVdKVjJZRFNHcEdFTEpld0YyMjYyWTYxRTJESE5Ic0ZpSHFtYw?oc=5",
+          "domain": "casrai.publisher",
+          "tier": "C"
         },
         {
           "name": "OpenAI",
@@ -1584,65 +1269,331 @@
       "reject_reason": "3 claim(s) not supported by the source text"
     },
     {
-      "cluster_key": "abe0d41df040cffb",
-      "title": "MUSEA: Towards Sample-Efficient Recursive Self-Improvement in Algorithm Synthesis",
+      "cluster_key": "d2a7b1370a2ef130",
+      "title": "PyModel/agy-fast-rs — Pure-Rust MCP server and plugin for Google Antigravity (App, IDE, agy CLI).",
       "category": "tech_ai",
-      "one_liner": "MUSEA coordinates multi-agent tree search and branch-global memory to achieve sample-efficient recursive self-improvement in AI algorithm synthesis.",
+      "one_liner": "",
       "tags": [
         "agents",
-        "ai",
         "llm",
-        "privacy",
+        "opensource",
         "research",
         "tool"
       ],
-      "summary": "Researchers have introduced MUSEA (Multi-Agent Self-Evolution for Algorithm Synthesis), a framework designed for sample-efficient recursive self-improvement in algorithm synthesis. MUSEA coordinates specialized LLM agents for proposal generation, assessment, and implementation inside a tree-search loop. It incorporates a Branch-Global Memory (BGM) mechanism that distills past expansions into compact local and global experiences while maintaining a calibrated review rubric to iteratively evolve and refine algorithms.",
+      "summary": "A single-binary, pure-Rust MCP server, CLI accelerator, and self-contained Antigravity plugin (agy-fast-mcp) maintained by Elkaix — PyModel LLC. Batching multiple searches, edits, outlines, slices, and verification checks into one call reduces round-trip tool latency with zero Node.js or OpenSSL runtime dependencies. Head-to-head release benchmarks against upstream INK-Q/agy-fast v0.4.0 (572a694ec766, Node.js v24.22.2) using 41 interleaved round-robin samples on Apple M5 Max (Darwin arm64) — see the interactive benchmark portal and raw site/data/benchmarks.json. The default rules have since shrunk to 370 tok (1,477 B), and the startup snapshot has a limit of 210 tok (840 bytes). A notice ab…",
       "key_facts": [],
-      "bottom_line": "Multi-agent tree-search frameworks with distillation memory enhance sample efficiency in automated algorithmic discovery.",
-      "claims": [
+      "bottom_line": "",
+      "claims": [],
+      "trust_score": 0,
+      "interest_score": 0,
+      "corroboration": 1,
+      "blend": 0.0,
+      "is_new": true,
+      "summary_source": "extract",
+      "alt_keys": [
+        "d2a7b1370a2ef130"
+      ],
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "rejected",
+      "sources": [
         {
-          "text": "We propose MUSEA (Multi-Agent Self-Evolution for Algorithm Synthesis), a framework toward sample-efficient recursive self-improvement in algorithm synthesis.",
-          "support_span": "We propose MUSEA (Multi-Agent Self-Evolution for Algorithm Synthesis), a framework toward sample-efficient recursive self-improvement in algorithm synthesis.",
-          "status": "contradicted"
-        },
-        {
-          "text": "MUSEA coordinates specialized agents for proposal generation, assessment, and implementation within a tree-search loop.",
-          "support_span": "MUSEA coordinates specialized agents for proposal generation, assessment, and implementation within a tree-search loop.",
-          "status": "entailed"
+          "name": "GitHub (new)",
+          "url": "https://github.com/PyModel/agy-fast-rs",
+          "domain": "github.com",
+          "tier": "C"
         }
       ],
-      "trust_score": 70,
-      "interest_score": 50,
+      "primary_links": [],
+      "published": "2026-12-18T15:52:42+00:00",
+      "trace": [
+        "summary: the article's opening sentences, not model-written and not fact-checked"
+      ],
+      "reject_reason": "published 2026-12-18 — outside lookback window"
+    },
+    {
+      "cluster_key": "35a7fabf17011bbd",
+      "title": "In my early tests Gemini Helium was very impressive, amazing how far smaller models have come.",
+      "category": "tech_ai",
+      "one_liner": "",
+      "tags": [
+        "llm"
+      ],
+      "summary": "Post Ethan Mollick emollick.bsky.social did:plc:flxq4uyjfotciovpw3x3fxnu In my early tests Gemini Helium was very impressive, amazing how far smaller models have come. I pointed it at a video I made months ago of a fake \"Piranesi City Builder\" and it one-shotted a little toy into reality. You can see both video & results below Play: capriccio-vestigia.netlify.app 2026-12-18T17:21:59.342Z",
+      "key_facts": [],
+      "bottom_line": "",
+      "claims": [],
+      "trust_score": 0,
+      "interest_score": 0,
       "corroboration": 1,
-      "blend": 47.5,
+      "blend": 0.0,
+      "is_new": false,
+      "summary_source": "extract",
+      "alt_keys": [
+        "35a7fabf17011bbd"
+      ],
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "rejected",
+      "sources": [
+        {
+          "name": "Ethan Mollick",
+          "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4xizh5p5s2t",
+          "domain": "bsky.app",
+          "tier": "C"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-12-18T17:21:58.524000+00:00",
+      "trace": [
+        "summary: the article's opening sentences, not model-written and not fact-checked"
+      ],
+      "reject_reason": "published 2026-12-18 — outside lookback window"
+    },
+    {
+      "cluster_key": "2dbe75ebef0ad262",
+      "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+      "category": "india_world",
+      "one_liner": "SpaceX confirms throttling Starlink speeds in parts of Ukraine to prevent unauthorized offensive drone operations under US government contract terms.",
+      "tags": [
+        "hardware",
+        "network",
+        "policy",
+        "political",
+        "tool"
+      ],
+      "summary": "SpaceX confirmed it imposed speed restrictions on its Starlink satellite internet service in Ukraine in October, citing unauthorized and extensive drone activity that violated its US government contract. The limitations remain active in Russian-occupied Ukrainian territories to prevent offensive drone operations, while restrictions were lifted in regions under Kyiv's direct control. The announcement comes as Elon Musk and SpaceX face mounting congressional scrutiny over government dependence on the satellite network.",
+      "key_facts": [
+        "Affected region: Ukraine",
+        "Timeframe: October",
+        "Provider: SpaceX Starlink"
+      ],
+      "bottom_line": "Contractual compliance disputes and concerns over military drone usage have led SpaceX to enforce targeted geographic speed restrictions on Ukraine's Starlink terminals.",
+      "claims": [
+        {
+          "text": "Elon Musk's SpaceX has confirmed it imposed speed limits on its internet satellite service Starlink in Ukraine in October, saying the country had violated the terms of its contract with the US government.",
+          "support_span": "Elon Musk's SpaceX has confirmed it imposed speed limits on its internet satellite service Starlink in Ukraine in October, saying the country had violated the terms of its contract with the US government.",
+          "status": "contradicted"
+        }
+      ],
+      "trust_score": 76,
+      "interest_score": 75,
+      "corroboration": 5,
+      "blend": 82.8,
       "is_new": true,
       "summary_source": "model",
       "alt_keys": [
-        "abe0d41df040cffb"
+        "2dbe75ebef0ad262",
+        "56374d4904759def",
+        "5ad5f9f7e4f27fd7",
+        "6156a521d9d57e63",
+        "ee45a0b6bc4979bf"
       ],
       "critical_signal": "",
       "priority": "important",
       "verdict": "rejected",
       "sources": [
         {
-          "name": "arXiv cs.AI",
-          "url": "https://arxiv.org/abs/2612.32345",
-          "domain": "arxiv.org",
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+          "domain": "bbc.co.uk",
           "tier": "A"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use?traffic_source=rss",
+          "domain": "aljazeera.com",
+          "tier": "B"
+        },
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
+          "domain": "arstechnica.com",
+          "tier": "B"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
+          "domain": "theverge.com",
+          "tier": "B"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeVZMOVJzaVlpNUZ5MTRlaFRLRHdBRjBNcjllcXVKTjZFdFdYaEpaSDJNS1VkbmVsTGJPR1NucHhwVlhvQmprR1A4aEpnRkNSSFA3RUhkTlItc3VER0hrNW1aY3pGZVhFR0lrWFRXc2JTaF9jLVFKNHItaS0zODdpeWp1OGNLa3poclRxMUJzajhkNUppWTNOUElEMno1MEwyS1FPTXBWeFU2ZmJCWVJ2eEhHTUM5NVdJeFhfS3hReTBjQQ?oc=5",
+          "domain": "reuters.com",
+          "tier": "C"
         }
       ],
-      "primary_links": [
-        "https://arxiv.org/abs/2612.32345"
-      ],
-      "published": "2026-12-22T05:00:00+00:00",
+      "primary_links": [],
+      "published": "2026-12-23T21:00:50+00:00",
       "trace": [
         "tier A (+40)",
-        "primary source anchor (+30)",
-        "verified: primary source artifact",
-        "importance 3/5 from gemini-3.5-flash-lite",
-        "blend 48 = trust 70 / interest 50 / corrob 25"
+        "5 independent outlets (+36)",
+        "verified: 5 independent outlets",
+        "importance 4/5 from gemini-3.5-flash-lite",
+        "blend 83 = trust 76 / interest 75 / corrob 100",
+        "demoted: critical capped at 5"
       ],
       "reject_reason": "1 claim(s) not supported by the source text"
+    },
+    {
+      "cluster_key": "0bfa22f70869ac26",
+      "title": "SpaceX's Starship lands in Texas, completing first full recovery of an orbital rocket",
+      "category": "markets",
+      "one_liner": "SpaceX accomplished its first full orbital-class rocket recovery with Starship landing in Texas.",
+      "tags": [
+        "hardware"
+      ],
+      "summary": "SpaceX's Starship successfully landed in Texas, marking the first full recovery of an orbital-class rocket system.",
+      "key_facts": [],
+      "bottom_line": "SpaceX achieved the first successful complete recovery of an orbital rocket with Starship's Texas landing.",
+      "claims": [
+        {
+          "text": "SpaceX's Starship lands in Texas, completing first full recovery of an orbital rocket",
+          "support_span": "SpaceX's Starship lands in Texas, completing first full recovery of an orbital recovery of an orbital rocket",
+          "status": "contradicted"
+        }
+      ],
+      "trust_score": 10,
+      "interest_score": 75,
+      "corroboration": 1,
+      "blend": 43.8,
+      "is_new": false,
+      "summary_source": "model",
+      "alt_keys": [
+        "0bfa22f70869ac26"
+      ],
+      "critical_signal": "",
+      "priority": "important",
+      "verdict": "rejected",
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNekJFazJQc0xVRzBPSW1kbWtzaUxGNDkzNWl5NFF1VDlhSmgwYW1aeEFZOTNhRGdEaXpXTUhIUmdEdlV6dTllRDNHanBRM1pVXzVOVVFncHQybFJPM1k5bS0xR1NFOWhlWl9zcVE5b1YydXV6c1JYcXh3djEyR3k3RkJFZjRwVS0tOW9XQzZVNkY1cGxPZnNVaGFYMEE2T3lqcUNSTEdyaUFvdDlCVENKYW11RGVrWXVVb2Q2Wmk1QWxwakE?oc=5",
+          "domain": "reuters.com",
+          "tier": "C"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-12-23T00:47:06+00:00",
+      "trace": [
+        "tier C (+10)",
+        "single tier-C source — treat with caution",
+        "importance 4/5 from gemini-3.5-flash-lite",
+        "blend 44 = trust 10 / interest 75 / corrob 25"
+      ],
+      "reject_reason": "1 claim(s) not supported by the source text"
+    },
+    {
+      "cluster_key": "3f2451efca72f7e0",
+      "title": "Wall St rises with Nvidia but trade choppy as inflation data spurs caution",
+      "category": "markets",
+      "one_liner": "Wall Street indices climbed led by chipmaker gains, though persistent inflation data kept investors cautious regarding future Federal Reserve policy.",
+      "tags": [
+        "ai",
+        "hardware",
+        "markets"
+      ],
+      "summary": "Wall Street indices rose on Wednesday, driven by strong gains in chipmakers including Nvidia and Broadcom following recent semiconductor selloffs. Market activity remained choppy as sticky PCE inflation data reinforced expectations that the Federal Reserve will implement further monetary tightening. Healthcare and industrial sectors also posted solid gains, lifting major benchmarks toward a potential year-end rally.",
+      "key_facts": [
+        "Dow Jones increase: 0.52%",
+        "S&P 500 increase: 0.59%",
+        "Nasdaq Composite increase: 0.83%",
+        "Nvidia stock increase: 3%"
+      ],
+      "bottom_line": "Strong gains in semiconductor stocks helped lift Wall Street indexes, even as robust inflation data signaled ongoing monetary policy tightening risks.",
+      "claims": [
+        {
+          "text": "Wall St rises with Nvidia but trade choppy as inflation data spurs caution",
+          "support_span": "Wall St rises with Nvidia but trade choppy as inflation data spurs caution",
+          "status": "contradicted"
+        },
+        {
+          "text": "Nvidia rose 3% and Broadcom jumped 1.8%, pushing the broader chips index 0.6% higher.",
+          "support_span": "Nvidia rose 3% and Broadcom jumped 1.8%, pushing the broader chips index 0.6% higher.",
+          "status": "entailed"
+        }
+      ],
+      "trust_score": 37,
+      "interest_score": 50,
+      "corroboration": 2,
+      "blend": 46.8,
+      "is_new": true,
+      "summary_source": "model",
+      "alt_keys": [
+        "3f2451efca72f7e0",
+        "9cd6a2a91c819768"
+      ],
+      "critical_signal": "",
+      "priority": "important",
+      "verdict": "rejected",
+      "sources": [
+        {
+          "name": "Livemint Markets",
+          "url": "https://www.livemint.com/market/wall-st-rises-with-nvidia-but-trade-choppy-as-inflation-data-spurs-caution-11798054169655.html",
+          "domain": "livemint.com",
+          "tier": "B"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRkh3N2FNMUlBWm9nSTJVYlRjeUpiUGlZYm9BZ1ozVXhkMFFzRU02VFVzejBEYlBkMW40dFl4WUxvUEd4N25WVUttTGUzbE9nY0lLZkZPMFFqSWl4cVhWcVZHd1l4QW1scnNYREZJWkZmSUNocVkyeThEbUVEYmR4MEwwZVEwMGdyS2w4WTVuRTZkSmNsS1VWeVpOSWlNRWk0a3ZUMXRyRzlwVEE?oc=5",
+          "domain": "reuters.com",
+          "tier": "C"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-12-23T19:29:29+00:00",
+      "trace": [
+        "tier B (+25)",
+        "2 independent outlets (+12)",
+        "corroborated by 2 independent outlets",
+        "importance 3/5 from gemini-3.5-flash-lite",
+        "blend 47 = trust 37 / interest 50 / corrob 50"
+      ],
+      "reject_reason": "1 claim(s) not supported by the source text"
+    },
+    {
+      "cluster_key": "41e8d63fcad08e69",
+      "title": "51bodila/multi-model-cheat-codes — please stop running 1 model on every task.",
+      "category": "tech_ai",
+      "one_liner": "",
+      "tags": [
+        "agents",
+        "ai",
+        "howto",
+        "llm",
+        "opensource"
+      ],
+      "summary": "These are the official ways Anthropic, OpenAI and Google pair a strong \"brain\" model with cheaper \"worker\" models in their own coding agents. Paste one line, and your agent sets itself up using only what the companies' docs say. Read SETUP.md in github.com/51bodila/multi-model-cheat-codes and set up the official multi-model setup for the app you are running in. Your agent works out which app it is in, shows you exactly what it will change, asks once, and tells you how to undo it. Claude Code asks before it writes to the .claude folder: allow it.",
+      "key_facts": [],
+      "bottom_line": "",
+      "claims": [],
+      "trust_score": 0,
+      "interest_score": 0,
+      "corroboration": 1,
+      "blend": 0.0,
+      "is_new": false,
+      "summary_source": "extract",
+      "alt_keys": [
+        "41e8d63fcad08e69"
+      ],
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "rejected",
+      "sources": [
+        {
+          "name": "GitHub (new)",
+          "url": "https://github.com/51bodila/multi-model-cheat-codes",
+          "domain": "github.com",
+          "tier": "C"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-12-18T21:47:39+00:00",
+      "trace": [
+        "summary: the article's opening sentences, not model-written and not fact-checked"
+      ],
+      "reject_reason": "published 2026-12-18 — outside lookback window"
     },
     {
       "cluster_key": "591ba0a3dd6c1c6d",
@@ -1703,172 +1654,109 @@
       "reject_reason": "1 claim(s) not supported by the source text"
     },
     {
-      "cluster_key": "02209ff4855b6245",
-      "title": "ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM",
-      "category": "tech_ai",
-      "one_liner": "ReSink provides a training-free fix for repetition loops in hybrid LLMs by preserving attention sink stability during KV-cache eviction.",
+      "cluster_key": "0fc77f4126f4c8a2",
+      "title": "International force to deploy to Gaza by February: Board of Peace official",
+      "category": "india_world",
+      "one_liner": "An international force is set to deploy to Gaza by February 2027 as part of a diplomatic effort to demilitarize the region.",
       "tags": [
-        "ai",
-        "llm",
-        "research",
-        "tool"
+        "policy",
+        "political",
+        "release"
       ],
-      "summary": "Hybrid language models often suffer from repetition loops when evicting historical KV entries while retaining recurrent states, as this process disrupts the 'attention sink' mechanism. The researchers identified that zero-value virtual sinks in these models cause state drift, unlike in pure Transformers. They introduced ReSink, a training-free rule that evaluates only the boundary token from a zero linear state while passing prefix states to subsequent tokens. This method maintains stable perplexity and loop-free generation up to 1M tokens with minimal latency overhead.",
+      "summary": "An International Stabilisation Force (ISF) is scheduled to deploy to Gaza by February 2027 to oversee security and reconstruction efforts. The deployment is part of a broader diplomatic path toward the demilitarization of Hamas, supported by the US-backed Board of Peace. While the Israeli government has expressed support for this diplomatic timeline, officials have indicated that Israel reserves the right to act independently if disarmament goals are not met.",
       "key_facts": [
-        "Latency overhead: < 0.7%",
-        "Context limit: 1M tokens"
+        "Deployment: February 2027",
+        "Goal: Demilitarization of Hamas"
       ],
-      "bottom_line": "Hybrid LLMs can now maintain long-context stability without extra memory overhead by using the ReSink rule to prevent state drift during KV eviction.",
+      "bottom_line": "The upcoming deployment of an international force in Gaza marks a critical, time-bound phase in the post-conflict security and reconstruction strategy.",
       "claims": [
         {
-          "text": "ReSink consistently outperforms prior sink remedies without extra KV slots.",
-          "support_span": "Across seven KV eviction policies, three sparse routers, long-video QA, and mid-CoT reasoning, \\textsc{ReSink} consistently outperforms prior sink remedies without extra KV slots.",
+          "text": "An International Stabilisation Force (ISF) is expected to deploy to Gaza by February 2027",
+          "support_span": "An International Stabilisation Force (ISF) is expected to deploy to Gaza by February 2027",
           "status": "entailed"
         },
         {
-          "text": "It maintains stable perplexity and loop-free generation up to 1M tokens.",
-          "support_span": "It maintains stable perplexity and loop-free generation up to 1\\text{M} tokens, and integrates directly into unmodified vLLM and SGLang to substantially improve valid goodput.",
+          "text": "The ISF will work “hand-in-hand” with mediators and the National Committee for the Administration of Gaza (NCAG)",
+          "support_span": "He said the ISF will work “hand-in-hand” with mediators and the National Committee for the Administration of Gaza (NCAG), the technocratic body appointed by the board to take over administrative control of the enclave from Hamas.",
           "status": "contradicted"
         }
       ],
-      "trust_score": 70,
-      "interest_score": 50,
+      "trust_score": 25,
+      "interest_score": 75,
       "corroboration": 1,
       "blend": 47.5,
       "is_new": true,
       "summary_source": "model",
       "alt_keys": [
-        "02209ff4855b6245"
+        "0fc77f4126f4c8a2"
       ],
       "critical_signal": "",
       "priority": "important",
       "verdict": "rejected",
       "sources": [
         {
-          "name": "arXiv cs.AI",
-          "url": "https://arxiv.org/abs/2612.32186",
-          "domain": "arxiv.org",
-          "tier": "A"
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/23/international-force-to-deploy-to-gaza-by-february-board-of-peace-official?traffic_source=rss",
+          "domain": "aljazeera.com",
+          "tier": "B"
         }
       ],
-      "primary_links": [
-        "https://arxiv.org/abs/2612.32186"
-      ],
-      "published": "2026-12-22T05:00:00+00:00",
+      "primary_links": [],
+      "published": "2026-12-23T21:43:13+00:00",
       "trace": [
-        "tier A (+40)",
-        "primary source anchor (+30)",
-        "verified: primary source artifact",
-        "importance 3/5 from gemini-3.1-flash-lite",
-        "blend 48 = trust 70 / interest 50 / corrob 25"
+        "tier B (+25)",
+        "single outlet, established publication (tier B)",
+        "importance 4/5 from gemini-3.1-flash-lite",
+        "blend 48 = trust 25 / interest 75 / corrob 25"
       ],
       "reject_reason": "1 claim(s) not supported by the source text"
     },
     {
-      "cluster_key": "d1e767f30334eda5",
-      "title": "It is increasingly clear that our conventional views of privacy are dead.",
-      "category": "tech_ai",
-      "one_liner": "",
+      "cluster_key": "94646494ec4362f5",
+      "title": "Kolkata Carnival Over Before Christmas, Organisers Cite Asansol Tragedy",
+      "category": "india_world",
+      "one_liner": "Local political and social developments in West Bengal may impact regional business operations or public event schedules.",
       "tags": [
-        "llm",
-        "privacy"
+        "india",
+        "political"
       ],
-      "summary": "Post Ethan Mollick emollick.bsky.social did:plc:flxq4uyjfotciovpw3x3fxnu It is increasingly clear that our conventional views of privacy are dead. Ubiquitous recording was already everywhere, but LLMs can sort through it to find meaning. That includes voice, but also video (GPT-6.3 does lip reading) & finding online traces Not what anyone wanted, what is a path forward?",
+      "summary": "The Kolkata Carnival has been cancelled ahead of Christmas following the Asansol tragedy. Chief Minister Suvendu Adhikari stated that this decision is intended to avoid public inconvenience. The event will not proceed as originally planned.",
       "key_facts": [],
-      "bottom_line": "",
-      "claims": [],
-      "trust_score": 0,
-      "interest_score": 0,
+      "bottom_line": "The Kolkata Carnival is cancelled due to the Asansol tragedy.",
+      "claims": [
+        {
+          "text": "Chief Minister Suvendu Adhikari said that decision is causing no inconvenience for the people.",
+          "support_span": "Chief Minister SuvenduAdhikari said that decision is causing no inconvenience for the people.",
+          "status": "contradicted"
+        }
+      ],
+      "trust_score": 25,
+      "interest_score": 25,
       "corroboration": 1,
-      "blend": 0.0,
-      "is_new": false,
-      "summary_source": "extract",
+      "blend": 25.0,
+      "is_new": true,
+      "summary_source": "model",
       "alt_keys": [
-        "d1e767f30334eda5"
+        "94646494ec4362f5"
       ],
       "critical_signal": "",
       "priority": "minor",
       "verdict": "rejected",
       "sources": [
         {
-          "name": "Ethan Mollick",
-          "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4t7fvmn5k2t",
-          "domain": "bsky.app",
-          "tier": "C"
+          "name": "NDTV India",
+          "url": "https://www.ndtv.com/india-news/kolkata-carnival-over-before-christmas-organisers-cite-asansol-tragedy-12505841#publisher=newsstand",
+          "domain": "ndtv.com",
+          "tier": "B"
         }
       ],
       "primary_links": [],
-      "published": "2026-12-17T00:19:19.975000+00:00",
+      "published": "2026-12-23T18:24:05+00:00",
       "trace": [
-        "summary: the article's opening sentences, not model-written and not fact-checked"
-      ],
-      "reject_reason": "published 2026-12-17 — outside lookback window"
-    },
-    {
-      "cluster_key": "6bce76f2428a65a8",
-      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-      "category": "tech_ai",
-      "one_liner": "Google's 2026 model rollouts, featuring specialized agent and cybersecurity architectures like Gemini Titanium and Helium, expand the tooling available for developers.",
-      "tags": [
-        "agents",
-        "ai",
-        "blueteam",
-        "hardware",
-        "llm",
-        "release",
-        "tool",
-        "vulnerability"
-      ],
-      "summary": "Google outlined its 2026 AI research achievements, highlighting advancements across its foundation models geared toward the agentic era. The company expanded its Gemini lineup with the high-volume Gemini Helium, the frontier cybersecurity model Gemini Titanium designed for automated vulnerability discovery, and Gemini Robotics 2.5 for improved physical reasoning. Additionally, Google introduced multimodal world models like Genie 4 to enable real-time interactive simulations. These releases emphasize balancing high-performance execution with strict security and risk mitigation safeguards.",
-      "key_facts": [
-        "Gemini Helium: Designed for high-volume workloads and parallel subagents",
-        "Gemini Titanium: Frontier cybersecurity model for finding and fixing vulnerabilities",
-        "Genie 4: Multimodal world model for real-time interactive simulation"
-      ],
-      "bottom_line": "Google's release of specialized agentic models, including Gemini Titanium for cybersecurity and Helium for high-volume workflows, marks a major step into operational AI agents.",
-      "claims": [
-        {
-          "text": "Our new Gemini Helium model brings best-in-class intelligence with speed and efficiency for high-volume workloads, parallel subagents, and complex everyday tasks...",
-          "support_span": "Our new Gemini Helium model brings best-in-class intelligence with speed and efficiency for high-volume workloads, parallel subagents, and complex everyday tasks, adding to the array of Gemini Argon, Carbon, and Neon models...",
-          "status": "contradicted"
-        },
-        {
-          "text": "Our frontier cybersecurity model, Gemini Titanium, is built to help defenders find, validate, and fix vulnerabilities faster...",
-          "support_span": "Our frontier cybersecurity model, Gemini Titanium, is built to help defenders find, validate, and fix vulnerabilities faster and is rolling out to select partners through Fairwind Beacon.",
-          "status": "entailed"
-        }
-      ],
-      "trust_score": 70,
-      "interest_score": 75,
-      "corroboration": 1,
-      "blend": 58.8,
-      "is_new": true,
-      "summary_source": "model",
-      "alt_keys": [
-        "6bce76f2428a65a8"
-      ],
-      "critical_signal": "",
-      "priority": "important",
-      "verdict": "rejected",
-      "sources": [
-        {
-          "name": "Google AI Blog",
-          "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
-          "domain": "blog.google",
-          "tier": "A"
-        }
-      ],
-      "primary_links": [
-        "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/"
-      ],
-      "published": "2026-12-18T16:00:00+00:00",
-      "trace": [
-        "tier A (+40)",
-        "primary source anchor (+30)",
-        "verified: primary source artifact",
-        "importance 4/5 from cache",
-        "blend 59 = trust 70 / interest 75 / corrob 25",
-        "demoted: critical capped at 5"
+        "tier B (+25)",
+        "single outlet, established publication (tier B)",
+        "importance 2/5 from gemini-3.1-flash-lite",
+        "blend 25 = trust 25 / interest 25 / corrob 25"
       ],
       "reject_reason": "1 claim(s) not supported by the source text"
     },
@@ -1928,7 +1816,7 @@
         "tier A (+40)",
         "primary source anchor (+30)",
         "verified: primary source artifact",
-        "importance 3/5 from gemini-3.1-flash-lite",
+        "importance 3/5 from cache",
         "blend 48 = trust 70 / interest 50 / corrob 25"
       ],
       "reject_reason": "1 claim(s) not supported by the source text"
@@ -1990,71 +1878,7 @@
       "trace": [
         "tier B (+25)",
         "single outlet, established publication (tier B)",
-        "importance 5/5 from gemini-3.5-flash-lite",
-        "blend 59 = trust 25 / interest 100 / corrob 25",
-        "demoted: critical capped at 5"
-      ],
-      "reject_reason": "1 claim(s) not supported by the source text"
-    },
-    {
-      "cluster_key": "5f2b26adcd152629",
-      "title": "Sebi eases disclosure rules for FPIs, tightens oversight of issuers",
-      "category": "markets",
-      "one_liner": "SEBI removes FPI disclosure barriers and mandates monitoring agencies for all public equity issues to protect investors.",
-      "tags": [
-        "india",
-        "markets",
-        "policy",
-        "tool"
-      ],
-      "summary": "The Securities and Exchange Board of India (SEBI) has approved significant regulatory overhauls to ease access for foreign capital while increasing issuer oversight. The changes include completely scrapping the additional disclosure framework (ADF) for foreign portfolio investors to remove entry barriers. Additionally, SEBI mandated the appointment of a monitoring agency for all public issues regardless of size, replacing previous monetary thresholds, to tightly oversee how companies utilize capital raised from the public.",
-      "key_facts": [
-        "Previous threshold for monitoring agency: Over ₹100 crore for IPOs/QIPs, ₹50 crore for SME IPOs"
-      ],
-      "bottom_line": "SEBI's regulatory shift lowers barriers for foreign funds while aggressively tightening capital utilization oversight for corporate issuers.",
-      "claims": [
-        {
-          "text": "The Securities and Exchange Board of India approved changes to the governance of market institutions and overhauled the listing norms for small and medium enterprises.",
-          "support_span": "At its board meeting on Tuesday, the Securities and Exchange Board of India (Sebi) also approved changes to the governance of market institutions and overhauled the listing norms for small and medium enterprises (SMEs).",
-          "status": "entailed"
-        },
-        {
-          "text": "Sebi has removed the additional disclosure framework in its entirety.",
-          "support_span": "Sebi has removed the additional disclosure framework in its entirety, including disclosure requirements applicable to subscribers of offshore derivative instruments and segregated portfolios maintained by FPIs.",
-          "status": "contradicted"
-        },
-        {
-          "text": "Sebi has mandated appointment of a monitoring agency for all issuances, irrespective of the size of the issue.",
-          "support_span": "It has mandated appointment of a monitoring agency (MA) for all issuances, irrespective of the size of the issue.",
-          "status": "entailed"
-        }
-      ],
-      "trust_score": 25,
-      "interest_score": 100,
-      "corroboration": 1,
-      "blend": 58.8,
-      "is_new": true,
-      "summary_source": "model",
-      "alt_keys": [
-        "5f2b26adcd152629"
-      ],
-      "critical_signal": "",
-      "priority": "important",
-      "verdict": "rejected",
-      "sources": [
-        {
-          "name": "Livemint Markets",
-          "url": "https://www.livemint.com/market/sebi-board-fpi-disclosure-mii-governance-sme-ipo-aif-norms-11797856103506.html",
-          "domain": "livemint.com",
-          "tier": "B"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-22T12:41:59+00:00",
-      "trace": [
-        "tier B (+25)",
-        "single outlet, established publication (tier B)",
-        "importance 5/5 from gemini-3.5-flash-lite",
+        "importance 5/5 from cache",
         "blend 59 = trust 25 / interest 100 / corrob 25",
         "demoted: critical capped at 5"
       ],
@@ -2110,7 +1934,7 @@
         "tier B (+25)",
         "single outlet, established publication (tier B)",
         "summary: the article's opening sentences, not model-written and not fact-checked",
-        "importance 4/5 from gemini-3.5-flash-lite",
+        "importance 4/5 from cache",
         "blend 48 = trust 25 / interest 75 / corrob 25"
       ],
       "reject_reason": "1 claim(s) not supported by the source text"
@@ -2180,158 +2004,8 @@
       "trace": [
         "tier C (+10)",
         "single tier-C source — treat with caution",
-        "importance 4/5 from gemini-3.5-flash-lite",
+        "importance 4/5 from cache",
         "blend 44 = trust 10 / interest 75 / corrob 25"
-      ],
-      "reject_reason": "1 claim(s) not supported by the source text"
-    },
-    {
-      "cluster_key": "254104cb737e8c0f",
-      "title": "Scientists using AI report saving an average of 8 hours a week.",
-      "category": "tech_ai",
-      "one_liner": "",
-      "tags": [
-        "ai"
-      ],
-      "summary": "Post Ethan Mollick emollick.bsky.social did:plc:flxq4uyjfotciovpw3x3fxnu Scientists using AI report saving an average of 8 hours a week. 2/3 say AI lets them tackle research questions that were previously impractical or impossible. Yet, paradoxically, more scientists say AI pushes them to safer rather than riskier research (likely because of the availability of data).",
-      "key_facts": [],
-      "bottom_line": "",
-      "claims": [],
-      "trust_score": 0,
-      "interest_score": 0,
-      "corroboration": 1,
-      "blend": 0.0,
-      "is_new": false,
-      "summary_source": "extract",
-      "alt_keys": [
-        "254104cb737e8c0f"
-      ],
-      "critical_signal": "",
-      "priority": "minor",
-      "verdict": "rejected",
-      "sources": [
-        {
-          "name": "Ethan Mollick",
-          "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4qzf6pktc2d",
-          "domain": "bsky.app",
-          "tier": "C"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-16T03:26:14.025000+00:00",
-      "trace": [
-        "summary: the article's opening sentences, not model-written and not fact-checked"
-      ],
-      "reject_reason": "published 2026-12-16 — outside lookback window"
-    },
-    {
-      "cluster_key": "68dea4cb43f3a0ad",
-      "title": "Retail & E-Commerce Ransomware Attacks - Sector Intelligence",
-      "category": "cyber_attacks",
-      "one_liner": "Retail and e-commerce sectors remain a primary target for ransomware, with hundreds of incidents recorded across numerous threat groups.",
-      "tags": [
-        "ransomware",
-        "threat-actor",
-        "threat-intel"
-      ],
-      "summary": "SOCRadar reports that the retail and e-commerce sector has faced 829 ransomware incidents involving 119 distinct threat actors. The data highlights 10 critical-severity incidents and 3 breaches where data was publicly leaked. This intelligence underscores the persistent threat ransomware poses to the retail industry.",
-      "key_facts": [
-        "Total victims: 829",
-        "Active threat actors: 119",
-        "Critical incidents: 10"
-      ],
-      "bottom_line": "The high volume of ransomware activity in retail necessitates robust threat intelligence and defensive measures to protect against data exfiltration.",
-      "claims": [
-        {
-          "text": "Total Victims 829 in Retail & E-Commerce",
-          "support_span": "Total Victims 829 in Retail & E-Commerce",
-          "status": "contradicted"
-        },
-        {
-          "text": "Active Groups 119 distinct threat actors",
-          "support_span": "Active Groups 119 distinct threat actors",
-          "status": "contradicted"
-        }
-      ],
-      "trust_score": 10,
-      "interest_score": 50,
-      "corroboration": 1,
-      "blend": 32.5,
-      "is_new": false,
-      "summary_source": "model",
-      "alt_keys": [
-        "68dea4cb43f3a0ad"
-      ],
-      "critical_signal": "",
-      "priority": "minor",
-      "verdict": "rejected",
-      "sources": [
-        {
-          "name": "SOCRadar",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOa0VjbWJuN1QwaVBEWDdXMmw3dUhmaEpRZ01BZHNvNXg2MGdXUE90WDlxcW9uOVFGNFE5c0dLUkZzaTVVVERVRVdFQjdxM1lEZGg0N1QwLWVsTE5MY3VIYThEYkdPMzFDV2NMX2loX3RXOG9rb24tVjlYbEdGZTdBSlpHN3ZOczI1aExN?oc=5",
-          "domain": "socradar.publisher",
-          "tier": "C"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-19T04:50:29+00:00",
-      "trace": [
-        "tier C (+10)",
-        "single tier-C source — treat with caution",
-        "importance 3/5 from cache",
-        "blend 32 = trust 10 / interest 50 / corrob 25"
-      ],
-      "reject_reason": "2 claim(s) not supported by the source text"
-    },
-    {
-      "cluster_key": "31f153484e3f5369",
-      "title": "Why Infostealer-Stolen Passwords Outlive the Infection",
-      "category": "cyber_attacks",
-      "one_liner": "Infostealer-compromised passwords remain a long-term credential threat long after endpoint remediation.",
-      "tags": [
-        "blueteam",
-        "identity",
-        "incident",
-        "malware"
-      ],
-      "summary": "Passwords harvested by infostealers frequently remain active and usable for months or years after the initial endpoint infection has been remediated. Specops Software analyzes why these compromised credentials present a persistent organizational risk and outlines strategies for detecting exposed passwords.",
-      "key_facts": [],
-      "bottom_line": "Remediating an infostealer infection does not neutralize the risk of leaked credentials unless exposed passwords are systematically detected and blocked.",
-      "claims": [
-        {
-          "text": "Passwords stolen by infostealers can remain usable for months or years after the original infection has been remediated.",
-          "support_span": "Passwords stolen by infostealers can remain usable for months or years after the original infection has been remediated.",
-          "status": "contradicted"
-        }
-      ],
-      "trust_score": 25,
-      "interest_score": 50,
-      "corroboration": 1,
-      "blend": 36.2,
-      "is_new": false,
-      "summary_source": "model",
-      "alt_keys": [
-        "31f153484e3f5369"
-      ],
-      "critical_signal": "",
-      "priority": "minor",
-      "verdict": "rejected",
-      "sources": [
-        {
-          "name": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/",
-          "domain": "bleepingcomputer.com",
-          "tier": "B"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-21T15:01:11+00:00",
-      "trace": [
-        "tier B (+25)",
-        "single outlet, established publication (tier B)",
-        "summary: the article's opening sentences, not model-written and not fact-checked",
-        "importance 3/5 from gemini-3.5-flash-lite",
-        "blend 36 = trust 25 / interest 50 / corrob 25"
       ],
       "reject_reason": "1 claim(s) not supported by the source text"
     },
@@ -2455,7 +2129,7 @@
       "trace": [
         "tier B (+25)",
         "single outlet, established publication (tier B)",
-        "importance 3/5 from gemini-3.5-flash-lite",
+        "importance 3/5 from cache",
         "blend 36 = trust 25 / interest 50 / corrob 25"
       ],
       "reject_reason": "1 claim(s) not supported by the source text"
