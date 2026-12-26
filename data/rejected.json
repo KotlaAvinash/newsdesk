@@ -1,298 +1,15 @@
 {
-  "generated_at": "2026-12-25T03:19:19.425438+00:00",
+  "generated_at": "2026-12-26T03:15:48.024504+00:00",
   "items": [
     {
-      "cluster_key": "0b5db9e6c9bbc03f",
-      "title": "Quest Diagnostics breach: 2.45 million patients notified",
-      "category": "cyber_attacks",
-      "one_liner": "Quest Diagnostics notifies 2.45 million patients that personal health data and Social Security numbers were exposed in an October breach.",
-      "tags": [
-        "blueteam",
-        "incident",
-        "privacy"
-      ],
-      "summary": "Quest Diagnostics has initiated mail notifications to approximately 2.45 million patients affected by an October security breach on its Quanum Lab Services Manager platform. The compromised data includes names, dates of birth, Social Security numbers, health insurance details, and sensitive diagnostic test results. Affected individuals are being offered free credit monitoring services through Kroll as mitigation against potential medical identity theft.",
-      "key_facts": [
-        "Affected patients: 2.45 million",
-        "Access period: October 12 to October 21, 2026"
-      ],
-      "bottom_line": "Patients impacted by the Quest Diagnostics breach face risks of medical identity theft and targeted phishing campaigns utilizing real health records.",
-      "claims": [
-        {
-          "text": "Quest is notifying approximately 2.45 million people by mail.",
-          "support_span": "Quest is notifying approximately 2.45 million people by mail.",
-          "status": "contradicted"
-        },
-        {
-          "text": "The attacker had access to patient information from October 12 to October 21.",
-          "support_span": "The attacker had access to patient information from October 12 to October 21.",
-          "status": "entailed"
-        }
-      ],
-      "trust_score": 61,
-      "interest_score": 100,
-      "corroboration": 5,
-      "blend": 90.2,
-      "is_new": false,
-      "summary_source": "model",
-      "alt_keys": [
-        "0b5db9e6c9bbc03f",
-        "0fd6cb8e3f53f6b8",
-        "1255570b58c72af2",
-        "163607e2c682bc15",
-        "1699f4b38789fca0",
-        "1ac12f4e82b0fd68",
-        "23682da15134b9c9",
-        "24a27a3e1c83a7d4",
-        "36eaf4ea37d712c0",
-        "419933a58f979c57",
-        "429096b90d275265",
-        "464d859819d2f24f",
-        "588c001b9638e4b9",
-        "5a65132a26f4ea4a",
-        "5f845ea0e5cf002b",
-        "61329349e7f612a2",
-        "733ccd2339998596",
-        "84f67aea7c3e830e",
-        "89b37ab0865b77e0",
-        "8a0c57ba45e71ca0",
-        "8f7006df071bea1c",
-        "97673c22b377222c",
-        "aa32f3966e37eade",
-        "ad50d09f4fc9a11f",
-        "aed7fa1c96deff1f",
-        "b22dca77fdabc609",
-        "b68c2354f9efb2f8",
-        "bf3a4bf439d22adf",
-        "bfbd11ab34abc71c",
-        "c86ed26079b5b451",
-        "ce871192a65a1705",
-        "f10ed9344a111af8",
-        "f7c2674b02166fb0"
-      ],
-      "critical_signal": "",
-      "priority": "critical",
-      "verdict": "rejected",
-      "sources": [
-        {
-          "name": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
-          "domain": "bleepingcomputer.com",
-          "tier": "B"
-        },
-        {
-          "name": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
-          "domain": "bleepingcomputer.com",
-          "tier": "B"
-        },
-        {
-          "name": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
-          "domain": "bleepingcomputer.com",
-          "tier": "B"
-        },
-        {
-          "name": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
-          "domain": "bleepingcomputer.com",
-          "tier": "B"
-        },
-        {
-          "name": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
-          "domain": "bleepingcomputer.com",
-          "tier": "B"
-        },
-        {
-          "name": "Malwarebytes Labs",
-          "url": "https://www.malwarebytes.com/blog/data-breaches/2026/12/quest-diagnostics-reveals-scale-of-breach-as-2-45-million-patients-are-notified",
-          "domain": "malwarebytes.com",
-          "tier": "B"
-        },
-        {
-          "name": "Security Affairs",
-          "url": "https://securityaffairs.com/206212/data-breach/yazio-data-breach-impacts-26-5-million-users.html",
-          "domain": "securityaffairs.com",
-          "tier": "B"
-        },
-        {
-          "name": "SecurityWeek",
-          "url": "https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/",
-          "domain": "securityweek.com",
-          "tier": "B"
-        },
-        {
-          "name": "SecurityWeek",
-          "url": "https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/",
-          "domain": "securityweek.com",
-          "tier": "B"
-        },
-        {
-          "name": "Arageek",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbTNDNmhDdmRrYTZ5eDA2WUZFbFlYV0M4aG13eFgwMkdnQTBZUG9EdUhsUjNQY0Q4R243UHN4M1Jmdkg2NGJ0X29Xak5VSnllcDRheExPc3dTVHFTdjYtTUctcGhpVzdfbEtxdkd3UFJjVV8yS1VyNzJGa1dIQlo1VVlfb3BfVERzdXdxQlBCTHV5cnJ5bWU3aDBNZEZCLUpQUnhz?oc=5",
-          "domain": "arageek.publisher",
-          "tier": "C"
-        },
-        {
-          "name": "Bangkok Post",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORTFzNV9aZ0pRb3pDWjh3TFhDb2IwNlpNS2ctX1JRY2hJdUFYSEVNNlZoenQyYmhSU0tBamNKbUYxXzdNenZBVE5WcUJWRjFnYktVQnRNay01TFZtNVh0cUZYbGV0eVlSMVdXSFRNc3dXcVBKay16ZXZoQTB1NXlBOUdaVXUwTG9nYkk5XzM0UmJHSDZNcU5xNnMwaG9IbHlFVXg1MWpzWEFhQQ?oc=5",
-          "domain": "bangkok-post.publisher",
-          "tier": "C"
-        },
-        {
-          "name": "Bitdefender",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBJZjhGUXJfNXBXUUFNa0Y3MnFwZzlNQnlrUTdRNG1PS05HLWtUTVdHTzNvV2JhSTRpWm9rdU9jQ09ualBYSy1leE5JUW5fN1ZkSjVoUTRYWTY1TGVyRHBqVldnV2VORnJyZEFSdkNrMnZlXzhJUTZ1eWFqRQ?oc=5",
-          "domain": "bitdefender.publisher",
-          "tier": "C"
-        },
-        {
-          "name": "BleepingComputer",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWlltUTJEdzVMSVRNeUphbzlkWHE4RkZKSmxTUkh4ZWxfSXBmeTJiSmplSjRQcnQ0ZmNQaFdHS2FHOUR3eDQ5b25XLU8tVUJDZnN0N0xKWEJIMXdWRG9yTkJaVEhhSzZlSnFROTZGM1ZTS1VjS0N0TkRWZVBnSmJORkZiT1Y2UlU1ZWZfSW1QUEJyamVuT3c5dkpYU2JZUWhjQUF6RzNoVU1KSTZQZkh5VVJrTG15ZnJq?oc=5",
-          "domain": "bleepingcomputer.com",
-          "tier": "C"
-        },
-        {
-          "name": "BleepingComputer",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWENSSnFJZUNCbENRS0lDRnNIdktvbjd2SDlCb1dyTFNxaTc1Q0hSQWZWZmx1SmZhbzNUaWV6RE5GeFI5TXZEZ0VQSGtSbHdQQ0dULW5BdG9DcC11QjFWQV91YWZaWERCNHRLa1EzbFZFMlBzUnh5M1FzZnVodmFobUVrMDNuSTNfcEpMMm5FanZPTVY0TGxQOVJFZEZucFBOT3k4TWtHNFB4QQ?oc=5",
-          "domain": "bleepingcomputer.com",
-          "tier": "C"
-        },
-        {
-          "name": "Central Florida Public Media",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRWQ5bmZWRDlOWXBEbnY4a282UTFZMXkzVjdON2RONFhvMERSNTBQT1EzOUJnM2ZmaFd2bVNsY0l3cTFYQUZ2Q1hzWWlPVnNPV3VmSXhBdFJJYktNazh5c0JoVU9YSzFmbUlNN1dvNHROME5wbE1jUzdVazM3T1E0NUFYdDMzd0htcjZjSUs1RldpRjVSZzhvS2t2cw?oc=5",
-          "domain": "central-florida-public-media.publisher",
-          "tier": "C"
-        },
-        {
-          "name": "Courthouse News",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOeUg0Y1ppUWgtM0Vubzg4S3Q3UnpUdzFPR0EwWTczUjJHdjRId2FaejczSnZJUWtIQUxic2VndkFtZ0Z1Z180RHVfWFpGdGpOMEQ5VWRTb0FrX3pKbGZ4R25pelVTUldBUUhCdlZLTldIa1UxYUFiVF9DWDdaRkR6Y0s3VTBxZi1COUJ6ZHJDVlBPQlVPdzhr?oc=5",
-          "domain": "courthouse-news.publisher",
-          "tier": "C"
-        },
-        {
-          "name": "Focus Taiwan",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA2clA3bmV1Vl9DRjNYUm8wNWVxeXVsZzlHRFRJY2hYUTQ4amNqSW55UnNYVzczbmI3emdxM2pkMmltOEhtUTRHcWd6clM1N0gxZ1B5TGZGYw?oc=5",
-          "domain": "focus-taiwan.publisher",
-          "tier": "C"
-        },
-        {
-          "name": "FOX 35 Orlando",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1NVnVOT3pLaGpkdFFFRTNoYTVlN1N6cFBabXNLaGhJQWJYdVFLa3d2VkZpbG03YnNSRHQwTF9fZXdsRDhNNy1tQldaeUxzR0FkQlVEblhRclgzQjA3R1g1UEN2cHVkQdIBa0FVX3lxTE9GT0JYcDc4NFFsVno4T0lNTlNQUG9pUFZyRkVuSDY3UnBsUmVnbmZlT1NrSmNHVkdQaTlkWmhfV1ZubVd1SFZKSlhzYWJfWDZCX3U0cGFjZzdSUi1xUmZydWRtQ05YcHJBWjk0?oc=5",
-          "domain": "fox-35-orlando.publisher",
-          "tier": "C"
-        },
-        {
-          "name": "FrenchBreaches",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPU0V5RUs5STNWNkVWS05nMDBWRXJmbWVEd0h1alBYYmxxNzJReGg3VGRkb3BPbnEyN1o3QXJhTXc2enJSY0ptRUZic19zeVBZU3JlRXJZc2d3VzNXdUNYMUJ5TTlYSWl2QlZQTmNCVXl6TkNfTW1mREdvZjl6cGhkeDhoTHF2eXJONGV1MXRNdmJFR2Jyb3hJR2k3cnpnSC14R0o1QQ?oc=5",
-          "domain": "frenchbreaches.publisher",
-          "tier": "C"
-        },
-        {
-          "name": "FrenchBreaches",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUmpSb2xaLXlqVmJMcW1wakEzdXJVUktteXRwWDVWeUxWcnlIQmpyRFFEQWZpSVZTU3JGdHFlVGxST3RBR2FmdlIzRHJZQVQ5MXdEVWE3V0NDa1VrN2JwUXpXcUxzZGdqeDNxTldmX1dhaEx0a3pCS2pFeWZ0TmlZMThhbmYzWGlrQ1IzbmpORnA1ZzdjNlZtNzVyWjJqZkRKQ0QtLXoxamdZWFE?oc=5",
-          "domain": "frenchbreaches.publisher",
-          "tier": "C"
-        },
-        {
-          "name": "FrenchBreaches",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVmQ5TFRRd1R3OW1hWDZZYXF4NEkya2NQVFRaV0lYY0Y3NmFaaldVeGZqSFJ3ZkcwdzBfeXZOb29rd1R0X2NjRGlxM3hQTWl0aUliaFdYZDVqWm1vdHFiT0JETFNXZS1BeWpFUkJMUnVBb0liQTBCcUxqbnZnZllsWk56TWtqSThYSl9GNDJRNFhrYUNWMWZqMnh2Z0xuSE1NTUN3SEF5UDQwMTFRWkE?oc=5",
-          "domain": "frenchbreaches.publisher",
-          "tier": "C"
-        },
-        {
-          "name": "FrenchBreaches",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdE9TX0o3RmZMSzRGU3NGOTUxeFBUa1BrbXV5UGZsQXE0X3VnRXExdEJiN1RCeTR0d0QtSVJwSXRlelQwcG5OTnRHdnNxNE9ESWVLQ2JrMWxpVk1EdF9VYlQyR0pfOHpJcFh2a3NaemV6SHVEdmhOUnR3Uk12eGxGTTN3WnJaRFZZREdQWl91dUs4UldYQ1pkNk1EdEZteXN6Qi1oNmNR?oc=5",
-          "domain": "frenchbreaches.publisher",
-          "tier": "C"
-        },
-        {
-          "name": "plansponsor",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE82UkVqTU1mdWV1QzZnekIzZUIxekFSWWF6Wmh2WGpvc1AwaEdNQ3EzaXl2TTBBU3MzTDAxdmNyWFkycVJaelFqUzR5dEJWei1tWVg5UURaLVBaWDhxVEg1MFB0OGU1YTMtYU8zZFNfZDBQdHJsd1U5Ug?oc=5",
-          "domain": "plansponsor.publisher",
-          "tier": "C"
-        },
-        {
-          "name": "SC Media",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSC14NExNVnVmQXZHV0dnYkZVN2pENkZvZzhKa0VCS2YxX3R0cTFKS2twWDhxcnRfVjFqVUdpUHJUV2VTc1AwODNIN1lhY3JiT1RsNklJQXJoTkJ5ZFA4WVV5QUtBaTRsUENHb1Z2aHpuanQ3QlZ2emtuODFreURqOTB1aDNTNDNnUnU5YV9DT1ZOVFZMLUdZVzk1TjQyR1llYUZTSFROcw?oc=5",
-          "domain": "sc-media.publisher",
-          "tier": "C"
-        },
-        {
-          "name": "SC Media",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQkFySDhzWDdXMWNUeFhkcFljY1NKUElPR1llRG90QnZrdF8yd0dNaGdCdHlzckhzQjhNcjA3V3o0VWR3OE9nNDhmT19ZYmRNLUtvSHR1bjN0TjNldnBmR05zbmtITXR2cnJRU0JhUEF2aUNkR3E2dG5OSktIQUt4MHVPbXQ4ZDVoM0hvcVVUVW43Zw?oc=5",
-          "domain": "sc-media.publisher",
-          "tier": "C"
-        },
-        {
-          "name": "SC Media",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPYlpRZENZeXdyZy1ucjZFSGdpSFAxcHZnZjhqN0JuZ0p2SjU0cWdmUlB1QUxtS3g5Y05vRHpCalYydzlDNTNBS01rNks5ektlZVZLN1ZSZDR6UUNMYnBfTDJ3Zk9naE9pZm5ia0xUeTV3OWo3d2JBMlhTVTU1YWQtYTlOOTh2VEw3LUthWElGOXE?oc=5",
-          "domain": "sc-media.publisher",
-          "tier": "C"
-        },
-        {
-          "name": "Security Affairs",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRFlNU3lCdmFQbE1Jc0tNNlBaWllyZzZZMHNNNm11SWFzZUNfRTRiQURHNFJLNk8zaE8ydlBKcXBZRUw1MXNCYXhUNzdMamxEamtlak9PcDBkRThWTkxpQlRZMmNDeTAwMWpmODI5MDVfd1lTS21IaTZIa1BMd09mYnpwMHpWU0l6Q0NHUjgtQ2xzR2ZNbzd1eGhScVBqXy1wNWtWbE91a2R5M0VUMVBWS0hjejEyX2JNX1V2c2J6R2lTMlnSAcgBQVVfeXFMTjJfTHVUT1p3V09kT094bFlfSF82SW5lcWc5UkFmLTRuLTBlSVFOOGNOWUFiTlNsTlkwb3gyaHJoQS13T2JaZWxXdHpzZi1GX0JJVGVxa0xtdTdPOFctcUhTR1RyQk5JOXhMbUJqMzgzWWRSVXdQdGFzalpRQ1FVRGs1cnNnWEtCRkpZNkpiTW5XU3ZEamN5SEUzX214RmVFdURGWlF1RjBUeGV2ZjJVX08ycTBCeVBFeWZTUUFVakZGU3U2Sjg5TVY?oc=5",
-          "domain": "security-affairs.publisher",
-          "tier": "C"
-        },
-        {
-          "name": "SecurityWeek",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOR21LSEd2QVc1NUF0RmtrSjdmT1hjMTF6ejdjbU5reEI3cWhwTmQ4enBUT0Y5WXVaSk1IZWd6UXJLcWpDaWRicTBQMkdvdEVzNXFXaEhweThzR2JrZFZEZGE1UXk2b1ZLc2VrazFKTXZnSEMtQ3l1OURwak14MHJ6N1FwMUpCYzFxaDBuS1poSdIBlAFBVV95cUxNbGpDRTFBVWlCNVRZTlZBN3ZtTG1wNDl3Y3liVzgxQ0YzVW42UGhtb01ROEdac05BdlNJV2RsNllvb1l4LWV1eDk5MjRsZmNkLU4yTWxzQ2VvT0kwOFNWSHRvWnNqSGZPUS1WRWhtNVVRRVZnN25NcktPZlJvdHM1dWVIOVFpRlh4ZFdUQzZBSVVhOEFi?oc=5",
-          "domain": "securityweek.com",
-          "tier": "C"
-        },
-        {
-          "name": "SecurityWeek",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdGNkNE43MkxWMlRpRzJyX01HdUJVbHNocmRXTGdTamFsR19fbTVMX2RUTGg4NjdGS0I1aEdacnZZbVoxUjBRb3BMaGhWT1F5OXJUY0NJR19KLXl4SzRpVWtuLXFKTlZ0bXVoNEtrTDl0TGhtZ3RocFFDQmJyUWJ6MW9VeXltVS1SQ1FKWm1B0gGTAUFVX3lxTE9Zci03dFdmVkc1b2txRjUyZk5KdGtEdnA1MVdiYzlIMXhEYkNvVkRBNHBQZlpqa1M2eDhwR0ZSWk14NE9neGRJNGt2TkRmcTR4WmhoQW82YVVDVkNBejZtNUNaS2NxZUNPTGZCQlAzU3kxdXRXRXZIOE9jWXNfT2xRWGVESGp2cjhjSW1ZS05MTmdQOA?oc=5",
-          "domain": "securityweek.com",
-          "tier": "C"
-        },
-        {
-          "name": "Seeking Alpha",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNFB5WDRQN2RoT2FUdWp5ZG03bUJVYUV6N0h6c2p6ZGpqYUdmQ2RkUURreXI0TG1OVUk3YmJaZlpqQmN6SUhxeGZGNU5aOEVNQ3ZoQ18wN29FeGpsU1JoX0hzUHd4N0U4eE1yS3ZBZVRGQ1FOTlVfSnk2NU9fb0taRTFQWHN2RVdpZU1zaGV3?oc=5",
-          "domain": "seeking-alpha.publisher",
-          "tier": "C"
-        },
-        {
-          "name": "shattered.io",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTi14NDNNSjBscmxnVHBWM2xPZUVBZThlQzdTZHhjWFRhVnd3NTQ3YVUzNEVQYkNNS1dqNC1UUmFKWklMdUFGSkF0ZGJZX21xMU1WV3lPYldRUHVLWjJpSEpjcWQ3OEF1cGdjajU1dDFYb3dyV2k3eGpJd0Mzc1c0aDByUWV3aUZVMjRlZzJBSVFTV2tqU3hqSnA4LVc2cmlMc1E?oc=5",
-          "domain": "shattered-io.publisher",
-          "tier": "C"
-        },
-        {
-          "name": "Startup Fortune",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNmJJeWdwYTY4WUpPMFp0UDd3YnU5WWQwLVlUQmY5SmZCQkxvbkQ2VTMxWDNGb081UUFORFJrZ1JSTXJfTG5ZSlpxb0o5WkdNY0ZBaXc0MHZuVW5CWk5iaU5SLTJQZVJJVkpjTjNvYmlPdnotMlBidU5pWHFVelo2OXdNOXM5MHVoR21QZHRlTUxidlFLQzRtX2lBVHNFclpV?oc=5",
-          "domain": "startup-fortune.publisher",
-          "tier": "C"
-        },
-        {
-          "name": "내외경제TV",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5iNUU2SlpiSWVlQzdsbWFaaUpRVl82RmN5MUtQaHhKeGhsd1pVdmhzZURBWjZQWlJmVTlwQ0l1VTVhbnU4azdXQzd3cHFMcHg0QlZmVHFYRW92UWY4VUxLa1p1SVpFVlY2NXZjeEhpZw?oc=5",
-          "domain": "tv.publisher",
-          "tier": "C"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-21T11:59:00+00:00",
-      "trace": [
-        "tier B (+25)",
-        "5 independent outlets (+36)",
-        "verified: 5 independent outlets",
-        "importance 5/5 from cache",
-        "blend 90 = trust 61 / interest 100 / corrob 100"
-      ],
-      "reject_reason": "1 claim(s) not supported by the source text"
-    },
-    {
-      "cluster_key": "3e8f48a3dde91913",
-      "title": "Friendly reminder that today is the deadline for submitting your proposals for talks, workshops, and posters for PyCon US 2027 (May 12-18, in Long…",
+      "cluster_key": "5d6372188d9c5965",
+      "title": "I packaged Datasette Lite (my Datasette Python web app running in WebAssembly via Pyodide) as a <datasette-lite> web Component, making it trivial to…",
       "category": "tech_ai",
       "one_liner": "",
       "tags": [
         "windows"
       ],
-      "summary": "Post Simon Willison simonwillison.net did:plc:kft6lu4trxowqmter2b6vg6z Friendly reminder that today is the deadline for submitting your proposals for talks, workshops, and posters for PyCon US 2027 (May 12-18, in Long Beach, California) 2026-12-18T22:02:35.150Z",
+      "summary": "Post Simon Willison simonwillison.net did:plc:kft6lu4trxowqmter2b6vg6z I packaged Datasette Lite (my Datasette Python web app running in WebAssembly via Pyodide) as a <datasette-lite> web Component, making it trivial to drop into any web page with any data - here's a video demo 2026-12-20T23:15:45.352Z",
       "key_facts": [],
       "bottom_line": "",
       "claims": [],
@@ -303,7 +20,7 @@
       "is_new": false,
       "summary_source": "extract",
       "alt_keys": [
-        "3e8f48a3dde91913"
+        "5d6372188d9c5965"
       ],
       "critical_signal": "",
       "priority": "minor",
@@ -311,17 +28,17 @@
       "sources": [
         {
           "name": "Simon Willison",
-          "url": "https://bsky.app/profile/simonwillison.net/post/3n4xyp5wg322c",
+          "url": "https://bsky.app/profile/simonwillison.net/post/3n555pt2hvk2p",
           "domain": "bsky.app",
           "tier": "C"
         }
       ],
       "primary_links": [],
-      "published": "2026-12-18T22:02:33.170000+00:00",
+      "published": "2026-12-20T23:15:42.726000+00:00",
       "trace": [
         "summary: the article's opening sentences, not model-written and not fact-checked"
       ],
-      "reject_reason": "published 2026-12-18 — outside lookback window"
+      "reject_reason": "published 2026-12-20 — outside lookback window"
     },
     {
       "cluster_key": "8873a386352407b9",
@@ -397,145 +114,6 @@
       "reject_reason": "1 claim(s) not supported by the source text"
     },
     {
-      "cluster_key": "25ac055c5faba07f",
-      "title": "CVE-2026-144471 (HIGH 8.8): dcm4che through 5.35.2 contains a path traversal vulnerability in the StoreSCP tool (org.dcm4che3.tool.stores…",
-      "category": "cyber_attacks",
-      "one_liner": "The dcm4che StoreSCP tool is vulnerable to remote arbitrary file creation via path traversal.",
-      "tags": [
-        "cve",
-        "exploit",
-        "tool",
-        "vulnerability"
-      ],
-      "summary": "A path traversal vulnerability (CVE-2026-144471) exists in the dcm4che StoreSCP tool, affecting versions up to 5.35.2. The flaw allows remote unauthenticated attackers to create or overwrite arbitrary files on the server by sending a crafted C-STORE request containing directory traversal sequences. The vulnerability has a CVSS base score of 8.8.",
-      "key_facts": [
-        "CVE-2026-144471: CVSS 8.8",
-        "Affected versions: dcm4che <= 5.35.2"
-      ],
-      "bottom_line": "If you use dcm4che StoreSCP, update immediately or restrict access to the service to prevent remote code execution.",
-      "claims": [
-        {
-          "text": "CVE-2026-144471 (HIGH 8.8): dcm4che through 5.35.2 contains a path traversal vulnerability in the StoreSCP tool",
-          "support_span": "CVE-2026-144471 (HIGH 8.8): dcm4che through 5.35.2 contains a path traversal vulnerability in the StoreSCP tool",
-          "status": "contradicted"
-        }
-      ],
-      "trust_score": 70,
-      "interest_score": 75,
-      "corroboration": 1,
-      "blend": 58.8,
-      "is_new": true,
-      "summary_source": "model",
-      "alt_keys": [
-        "25ac055c5faba07f",
-        "c0a98b11890699a4"
-      ],
-      "critical_signal": "",
-      "priority": "important",
-      "verdict": "rejected",
-      "sources": [
-        {
-          "name": "NVD",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144471",
-          "domain": "nist.gov",
-          "tier": "A"
-        },
-        {
-          "name": "NVD",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156189",
-          "domain": "nist.gov",
-          "tier": "A"
-        }
-      ],
-      "primary_links": [
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-144471",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-156189"
-      ],
-      "published": "2026-12-21T09:37:40.833000+00:00",
-      "trace": [
-        "tier A (+40)",
-        "primary source anchor (+30)",
-        "verified: primary source artifact",
-        "importance 4/5 from gemini-3.1-flash-lite",
-        "blend 59 = trust 70 / interest 75 / corrob 25",
-        "demoted: critical capped at 5"
-      ],
-      "reject_reason": "1 claim(s) not supported by the source text"
-    },
-    {
-      "cluster_key": "299cef14053e22f5",
-      "title": "CVE-2026-155500 (HIGH 8.2): In Eclipse Ditto versions 2.2.0 to 3.8.16 and 3.9.0 to 3.9.11, the CommonJS require() function available to J…",
-      "category": "cyber_attacks",
-      "one_liner": "Eclipse Ditto's JavaScript mapping scripts allow unauthorized file access and internal network requests.",
-      "tags": [
-        "cve",
-        "exploit",
-        "vulnerability"
-      ],
-      "summary": "Eclipse Ditto versions 2.2.0 to 3.8.16 and 3.9.0 to 3.9.11 contain a vulnerability (CVE-2026-155500) where the CommonJS require() function in JavaScript payload mapping scripts fails to properly sandbox module paths. An attacker with DevOps credentials can read arbitrary files or send HTTP requests to internal services. The vulnerability has a CVSS base score of 8.2.",
-      "key_facts": [
-        "CVE-2026-155500: CVSS 8.2",
-        "Affected versions: 2.2.0-3.8.16, 3.9.0-3.9.11"
-      ],
-      "bottom_line": "Update Eclipse Ditto immediately to prevent unauthorized access to system files and internal network resources.",
-      "claims": [
-        {
-          "text": "CVE-2026-155500 (HIGH 8.2): In Eclipse Ditto versions 2.2.0 to 3.8.16 and 3.9.0 to 3.9.11, the CommonJS require() function available to J…",
-          "support_span": "CVE-2026-155500 (HIGH 8.2): In Eclipse Ditto versions 2.2.0 to 3.8.16 and 3.9.0 to 3.9.11, the CommonJS require() function available to J…",
-          "status": "contradicted"
-        }
-      ],
-      "trust_score": 70,
-      "interest_score": 75,
-      "corroboration": 1,
-      "blend": 58.8,
-      "is_new": true,
-      "summary_source": "model",
-      "alt_keys": [
-        "299cef14053e22f5",
-        "9ef3dfa00d2d9a7c",
-        "ce16707234b03196"
-      ],
-      "critical_signal": "",
-      "priority": "important",
-      "verdict": "rejected",
-      "sources": [
-        {
-          "name": "NVD",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151683",
-          "domain": "nist.gov",
-          "tier": "A"
-        },
-        {
-          "name": "NVD",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151685",
-          "domain": "nist.gov",
-          "tier": "A"
-        },
-        {
-          "name": "NVD",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155500",
-          "domain": "nist.gov",
-          "tier": "A"
-        }
-      ],
-      "primary_links": [
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-151683",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-151685",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-155500"
-      ],
-      "published": "2026-12-21T09:47:12.637000+00:00",
-      "trace": [
-        "tier A (+40)",
-        "primary source anchor (+30)",
-        "verified: primary source artifact",
-        "importance 4/5 from gemini-3.1-flash-lite",
-        "blend 59 = trust 70 / interest 75 / corrob 25",
-        "demoted: critical capped at 5"
-      ],
-      "reject_reason": "1 claim(s) not supported by the source text"
-    },
-    {
       "cluster_key": "afa9b6ad482c1fc0",
       "title": "I suspect that many extended families now have a story of a family member whose medical issue of some significance was caught by an LLM.",
       "category": "tech_ai",
@@ -577,21 +155,19 @@
       "reject_reason": "published 2026-12-20 — outside lookback window"
     },
     {
-      "cluster_key": "ad5490fa8dbcbf30",
-      "title": "Sudhendra/pretrain-index — Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets…",
+      "cluster_key": "6d596aab7323fee9",
+      "title": "rogers-kain/cn-frontier — 用不了 Claude / GPT？让纯国产模型组队，也敢放心交差。集各家所长、多家精挑 3 家、QuickJS 隔离实算、跨家族盲审与可复现评测，支持 dsh / WorkBuddy / OpenCode / 任意…",
       "category": "tech_ai",
       "one_liner": "",
       "tags": [
         "agents",
         "ai",
-        "cloud",
-        "hardware",
         "llm",
         "opensource",
-        "privacy",
-        "research"
+        "tool",
+        "windows"
       ],
-      "summary": "Live: · Scalar API Docs: /docs/ · Remote MCP: · HF Dataset: Sudhendra/pretrain-index · Codeberg Mirror: Sudhendra/pretrain-index · Agent Playbook: /AGENTS.md A Markdown-first, agent-optimized index and lite-graph of foundation model pre-training techniques—from classic foundations to bleeding-edge methods and practitioner lore, across all 8 pillars (27 categories), 9 modalities (text, vision, audio, video, native multimodal, world models, robotics/VLA, bio/scientific), and all scale regimes (<500M speedruns to 100B+ frontier runs). 360 primary-source pre-training technique specs (clean-room prose, code-vs-paper gotchas, knobs, 100-step smoke tests, hardware_backends & step_overhead tags, 76…",
+      "summary": "",
       "key_facts": [],
       "bottom_line": "",
       "claims": [],
@@ -602,7 +178,7 @@
       "is_new": false,
       "summary_source": "extract",
       "alt_keys": [
-        "ad5490fa8dbcbf30"
+        "6d596aab7323fee9"
       ],
       "critical_signal": "",
       "priority": "minor",
@@ -610,27 +186,27 @@
       "sources": [
         {
           "name": "GitHub (new)",
-          "url": "https://github.com/Sudhendra/pretrain-index",
+          "url": "https://github.com/rogers-kain/cn-frontier",
           "domain": "github.com",
           "tier": "C"
         }
       ],
       "primary_links": [],
-      "published": "2026-12-19T21:14:14+00:00",
+      "published": "2026-12-20T14:51:30+00:00",
       "trace": [
         "summary: the article's opening sentences, not model-written and not fact-checked"
       ],
-      "reject_reason": "published 2026-12-19 — outside lookback window"
+      "reject_reason": "published 2026-12-20 — outside lookback window"
     },
     {
-      "cluster_key": "254199b1bec0be34",
-      "title": "Two new plugins for today's Datasette video - datasette-import-from-url lets you import CSV/JSON from a URL to create a table, and…",
+      "cluster_key": "14adc611d997d9c1",
+      "title": "Undervalued lesson of 2026 is that the government has considerable power over what the AI Labs can do and what they can release.",
       "category": "tech_ai",
       "one_liner": "",
       "tags": [
-        "windows"
+        "ai"
       ],
-      "summary": "Post Simon Willison simonwillison.net did:plc:kft6lu4trxowqmter2b6vg6z Two new plugins for today's Datasette video - datasette-import-from-url lets you import CSV/JSON from a URL to create a table, and datasette-open-data-search provides search over government open data portals to find URLs to import!",
+      "summary": "Post Ethan Mollick emollick.bsky.social did:plc:flxq4uyjfotciovpw3x3fxnu Undervalued lesson of 2026 is that the government has considerable power over what the AI Labs can do and what they can release. You should expect professions with government influence (doctors, lawyers, teachers) to slow AI use & require humans for doing certain types of work for better & worse.",
       "key_facts": [],
       "bottom_line": "",
       "claims": [],
@@ -641,58 +217,133 @@
       "is_new": false,
       "summary_source": "extract",
       "alt_keys": [
-        "254199b1bec0be34"
+        "14adc611d997d9c1"
       ],
       "critical_signal": "",
       "priority": "minor",
       "verdict": "rejected",
       "sources": [
         {
-          "name": "Simon Willison",
-          "url": "https://bsky.app/profile/simonwillison.net/post/3n4y5bkymss27",
+          "name": "Ethan Mollick",
+          "url": "https://bsky.app/profile/emollick.bsky.social/post/3n54llb4hck2q",
           "domain": "bsky.app",
           "tier": "C"
         }
       ],
       "primary_links": [],
-      "published": "2026-12-18T23:24:25.823000+00:00",
+      "published": "2026-12-20T17:51:02.346000+00:00",
       "trace": [
         "summary: the article's opening sentences, not model-written and not fact-checked"
       ],
-      "reject_reason": "published 2026-12-18 — outside lookback window"
+      "reject_reason": "published 2026-12-20 — outside lookback window"
+    },
+    {
+      "cluster_key": "bb9c52420ae59559",
+      "title": "qybaihe/skyphone — Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive…",
+      "category": "tech_ai",
+      "one_liner": "",
+      "tags": [
+        "agents",
+        "ai",
+        "android",
+        "llm",
+        "opensource",
+        "tool"
+      ],
+      "summary": "English · 简体中文 · 日本語 · 한국어 · Deutsch · Español · Français · Русский Set up on your computer in one sentence — control your Android phone by voice with ChatGPT Skydive 🤖 One-Sentence Setup for Computers · Android download (APK) · v0.3.2 On Android 13+, the standalone app runs with no computer, USB or ADB required. 🌐 Official Website · 💬 Discussions · One-Sentence Setup · Android App · Desktop App · Downloads · CLI · Quick Start · AI Agents · 📖 Command Reference · FAQ Send this line to Codex or Claude Code to install, check the connection, and start skyphone automatically: Set up and start (install the CLI plus its Agent Skill/MCP), check my ADB and phone connection, reuse my local Codex logi…",
+      "key_facts": [],
+      "bottom_line": "",
+      "claims": [],
+      "trust_score": 0,
+      "interest_score": 0,
+      "corroboration": 1,
+      "blend": 0.0,
+      "is_new": false,
+      "summary_source": "extract",
+      "alt_keys": [
+        "bb9c52420ae59559"
+      ],
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "rejected",
+      "sources": [
+        {
+          "name": "GitHub (new)",
+          "url": "https://github.com/qybaihe/skyphone",
+          "domain": "github.com",
+          "tier": "C"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-12-20T16:38:28+00:00",
+      "trace": [
+        "summary: the article's opening sentences, not model-written and not fact-checked"
+      ],
+      "reject_reason": "published 2026-12-20 — outside lookback window"
+    },
+    {
+      "cluster_key": "be7ddb826c4f9217",
+      "title": "RNA4219/NemoSand — Zero-copy cross-tokenizer, cross-architecture Conditional Memory (Engram) grafting onto frozen LLMs…",
+      "category": "tech_ai",
+      "one_liner": "",
+      "tags": [
+        "hardware",
+        "llm",
+        "opensource"
+      ],
+      "summary": "Zero-copy cross-tokenizer, cross-architecture Conditional Memory (Engram) grafting onto frozen LLMs. NemoSand grafts a pretrained 196.6B-parameter Conditional Memory (Engram) lookup table from a donor frontier model (DeepSeek-V4.1-Flash-1214, 208.9 GB Q8_0) directly onto a completely heterogeneous frozen recipient model (NemoChonk-Nano-95B-A7B-Preview, 95B MoE / 7B active, tekken 262,144-vocab tokenizer) — without modifying a single byte of either GGUF file and adding only 153 MiB of GPU VRAM. (The LongCat Scaling Ratio): Guided by the LongCat Engram scaling findings (Scaling Embeddings Outperforms Scaling Experts in Language Models), which show that pairing an MoE backbone with an $\\approx…",
+      "key_facts": [],
+      "bottom_line": "",
+      "claims": [],
+      "trust_score": 0,
+      "interest_score": 0,
+      "corroboration": 1,
+      "blend": 0.0,
+      "is_new": false,
+      "summary_source": "extract",
+      "alt_keys": [
+        "be7ddb826c4f9217"
+      ],
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "rejected",
+      "sources": [
+        {
+          "name": "GitHub (new)",
+          "url": "https://github.com/RNA4219/NemoSand",
+          "domain": "github.com",
+          "tier": "C"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-12-20T22:17:08+00:00",
+      "trace": [
+        "summary: the article's opening sentences, not model-written and not fact-checked"
+      ],
+      "reject_reason": "published 2026-12-20 — outside lookback window"
     },
     {
       "cluster_key": "9e6969371be57e2c",
       "title": "Hajimi0721owo/HachiMic — 哈基麦 HachiMic · 面向 AI Agent 的本地声音工作室：音色复刻、逐句配音与实时语音对话（Mac MLX / Win CUDA）| Give your AI a voice",
       "category": "tech_ai",
-      "one_liner": "HachiMic is a local voice studio providing offline voice cloning and real-time speech capabilities for local AI agents on Mac and Windows.",
+      "one_liner": "",
       "tags": [
         "agents",
         "ai",
-        "android",
         "opensource",
         "tool",
         "windows"
       ],
-      "summary": "HachiMic is a local voice studio designed for AI agents, offering voice cloning, sentence-by-sentence dubbing, and real-time speech dialogue across Mac MLX and Windows CUDA platforms. It enables users and local CLI agents to generate audio locally without requiring external cloud accounts or API keys. The tool integrates text-to-speech engines like Qwen3-TTS and supports optional automatic speech recognition (ASR) pipelines for audio transcription. It provides both a web interface and command-line execution options for automated workflows. Ultimately, HachiMic equips local developers and AI agents with a completely offline, zero-cost voice synthesis and dialogue studio.",
-      "key_facts": [
-        "Supported hardware: Apple M5 (16 GB), Windows Server, NVIDIA RTX 3060 Laptop 6 GiB",
-        "TTS Engine: Qwen3-TTS 1.7B (Mac), 0.6B (Windows)"
-      ],
-      "bottom_line": "Local AI agents can now be easily equipped with offline voice synthesis and transcription capabilities without relying on external cloud APIs.",
-      "claims": [
-        {
-          "text": "HachiMic supports voice cloning, sentence-by-sentence dubbing, and real-time speech dialogue on Mac MLX and Windows CUDA environments.",
-          "support_span": "HachiMic — 哈基麦 HachiMic · 面向 AI Agent 的本地声音工作室：音色复刻、逐句配音与实时语音对话（Mac MLX / Win CUDA）| Give your AI a voice",
-          "status": "contradicted"
-        }
-      ],
-      "trust_score": 10,
-      "interest_score": 50,
+      "summary": "",
+      "key_facts": [],
+      "bottom_line": "",
+      "claims": [],
+      "trust_score": 0,
+      "interest_score": 0,
       "corroboration": 1,
-      "blend": 32.5,
+      "blend": 0.0,
       "is_new": true,
-      "summary_source": "model",
+      "summary_source": "extract",
       "alt_keys": [
         "9e6969371be57e2c"
       ],
@@ -710,13 +361,9 @@
       "primary_links": [],
       "published": "2026-12-20T13:19:50+00:00",
       "trace": [
-        "tier C (+10)",
-        "single tier-C source — treat with caution",
-        "summary: the article's opening sentences, not model-written and not fact-checked",
-        "importance 3/5 from cache",
-        "blend 32 = trust 10 / interest 50 / corrob 25"
+        "summary: the article's opening sentences, not model-written and not fact-checked"
       ],
-      "reject_reason": "1 claim(s) not supported by the source text"
+      "reject_reason": "published 2026-12-20 — outside lookback window"
     },
     {
       "cluster_key": "df489c10521cd2bd",
@@ -767,7 +414,7 @@
         }
       ],
       "primary_links": [],
-      "published": "2026-12-25T01:10:27+00:00",
+      "published": "2026-12-26T01:17:36+00:00",
       "trace": [
         "tier C (+10)",
         "single tier-C source — treat with caution",
@@ -832,106 +479,49 @@
       "reject_reason": "1 claim(s) not supported by the source text"
     },
     {
-      "cluster_key": "20c2a7b4141e6d6b",
-      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "cluster_key": "838dd5a35c07c087",
+      "title": "thom-heinrich/piratecontextprotocol — A link is all you need to connect your LLM to anything you control.",
       "category": "tech_ai",
-      "one_liner": "OpenAI introduced GPT-6.2 Cyber, an autonomous security model capable of finding exploits, patching binaries, and discovering zero-days.",
+      "one_liner": "",
       "tags": [
         "agents",
         "ai",
-        "exploit",
+        "howto",
+        "linux",
         "llm",
-        "release",
-        "research",
-        "tool",
-        "vulnerability"
+        "opensource",
+        "tool"
       ],
-      "summary": "OpenAI has introduced GPT-6.2 Cyber and expanded access to its cyber-critical models within Daybreak, marking a major advancement in autonomous cybersecurity research capabilities. GPT-6.2 Cyber achieves superior performance in finding zero-day vulnerabilities, developing working exploits, and patching software binaries directly without requiring source code, outperforming prior models on benchmarks like ExploitBench Plus with an 82.7% arbitrary code execution success rate. Internal testing demonstrated the model's ability to discover complex exploit chains and generate working patches for operating systems, hardware security devices, routers, mobile phones, and enterprise firewalls with minimal human guidance.",
-      "key_facts": [
-        "ExploitBench Plus success rate for GPT-6.2 Cyber: 82.7%",
-        "ExploitBench Plus success rate for Gemini Titanium: 63.5%",
-        "ExploitBench Plus success rate for Mythos 5.2: 36.5%"
-      ],
-      "bottom_line": "Autonomous cyber models capable of end-to-end exploit generation and binary patching will drastically accelerate both offensive discovery and defensive remediation.",
-      "claims": [
-        {
-          "text": "GPT-6.2 Cyber achieved arbitrary code execution in 82.7% of cases on ExploitBench Plus.",
-          "support_span": "On ExploitBench Plus(opens in a new window), GPT-6.2 Cyber achieved arbitrary code execution in 82.7% of cases, compared with 63.5% for Gemini Titanium and 36.5% for Mythos 5.2, while using more than 5x fewer output tokens than the Gemini model.",
-          "status": "contradicted"
-        },
-        {
-          "text": "GPT-6.2 Cyber can identify vulnerabilities in compiled software and patch binaries directly.",
-          "support_span": "GPT-6.2 Cyber is also particularly strong at analyzing and patching software binaries, making it possible to \"scan what you ship.\" We’ve seen the model identify vulnerabilities in compiled software and firmware, patch binaries directly, and even test its fixes on physical devices or in emulators it built itself.",
-          "status": "contradicted"
-        },
-        {
-          "text": "OpenAI observed GPT-6.2 Cyber discovering exploitable vulnerability chains in popular operating systems and hardware security devices.",
-          "support_span": "- Greg Brockman used GPT-6.2 Cyber to discover exploitable chains of vulnerabilities in a popular operating system and a hardware security device.",
-          "status": "contradicted"
-        }
-      ],
-      "trust_score": 82,
-      "interest_score": 100,
-      "corroboration": 2,
-      "blend": 80.5,
+      "summary": "Pirate Context Protocol (PCP) is an open protocol that lets AI agents use applications through ordinary HTTPS links. You decide what each link lets an agent read or change. The first page shows the available data and actions. The agent needs a browser or web tool that can open the link. Its permissions determine which follow-up requests it can make.",
+      "key_facts": [],
+      "bottom_line": "",
+      "claims": [],
+      "trust_score": 0,
+      "interest_score": 0,
+      "corroboration": 1,
+      "blend": 0.0,
       "is_new": false,
-      "summary_source": "model",
+      "summary_source": "extract",
       "alt_keys": [
-        "20c2a7b4141e6d6b",
-        "2a845d531a955dfd",
-        "7d943ec7eac4dd35",
-        "996a2b0ffaad8494",
-        "f5223f7977bfde32"
+        "838dd5a35c07c087"
       ],
       "critical_signal": "",
-      "priority": "important",
+      "priority": "minor",
       "verdict": "rejected",
       "sources": [
         {
-          "name": "OpenAI Blog",
-          "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
-          "domain": "openai.com",
-          "tier": "A"
-        },
-        {
-          "name": "CASRAI",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBpX3FMODh3N1BBdUo1OUt3eXlqX0lsMzJka0hZbU9vMDJOTHBoX1NzRUZEOWozaVVwV1N4R0Q5bmpJWWRaY1RSdzUyV0IxT2R6TXBDbVdKVjJZRFNHcEdFTEpld0YyMjYyWTYxRTJESE5Ic0ZpSHFtYw?oc=5",
-          "domain": "casrai.publisher",
-          "tier": "C"
-        },
-        {
-          "name": "MarkTechPost",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5tcFJIUDdDZFRqLXhNVmVGd1B1a1JQQUZwSm9FcVdyeXZ2X3dIYVR0RDliTzFmUHJFeUJaTUJqeTZKWDcyeEpsR3hvVG9keDdmX1pyNExicW94MWFVZmV1YTIzUnpPQ3ZTcTVwMzZyYlNNVk1NaUVnetIBeEFVX3lxTE5tcFJIUDdDZFRqLXhNVmVGd1B1a1JQQUZwSm9FcVdyeXZ2X3dIYVR0RDliTzFmUHJFeUJaTUJqeTZKWDcyeEpsR3hvVG9keDdmX1pyNExicW94MWFVZmV1YTIzUnpPQ3ZTcTVwMzZyYlNNVk1NaUVneg?oc=5",
-          "domain": "marktechpost.publisher",
-          "tier": "C"
-        },
-        {
-          "name": "OpenAI",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBHQktmdDhocEszSDlCc0tFUXZ5R3RlOHF6X0dKamVDTjhnbzBmUGZJb1ZFSHI5TGZ2S0pibUZNSEVmclFLSDI0dDBuUEpDSjdkNlVMSHJaUnFUazZHTkk1Ng?oc=5",
-          "domain": "openai.publisher",
-          "tier": "C"
-        },
-        {
-          "name": "Unite.AI",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUXp6MzlPQjVDNHN4OHk4aEpjYjVPNHM3YTRvS0pJTkJzREZaNUtJZy1xMnNIaDBKMFRvbkVRc01EanBGbVZNQm5IZGhhYmd2Szc3cldRTHdzYTlmNGh0XzdwVlAyejd2SWhtSzJmMTlQaFNRM3JuVmR1NGtTSXhYYVJPSQ?oc=5",
-          "domain": "unite-ai.publisher",
+          "name": "GitHub (new)",
+          "url": "https://github.com/thom-heinrich/piratecontextprotocol",
+          "domain": "github.com",
           "tier": "C"
         }
       ],
-      "primary_links": [
-        "https://openai.com/index/introducing-gpt-6-2-cyber"
-      ],
-      "published": "2026-12-21T00:00:00+00:00",
+      "primary_links": [],
+      "published": "2026-12-20T12:23:43+00:00",
       "trace": [
-        "tier A (+40)",
-        "2 independent outlets (+12)",
-        "primary source anchor (+30)",
-        "verified: primary source artifact",
-        "importance 5/5 from cache",
-        "blend 80 = trust 82 / interest 100 / corrob 50",
-        "demoted: critical capped at 5"
+        "summary: the article's opening sentences, not model-written and not fact-checked"
       ],
-      "reject_reason": "3 claim(s) not supported by the source text"
+      "reject_reason": "published 2026-12-20 — outside lookback window"
     },
     {
       "cluster_key": "00e4d5798048bc67",
@@ -974,51 +564,63 @@
       "summary_source": "model",
       "alt_keys": [
         "00e4d5798048bc67",
+        "01c35d3aa9ef9bbd",
         "01f8a1d6d86e6e0a",
         "0417d952bad370de",
         "052de1d3d56e0624",
-        "0645cf39ef909e9c",
-        "0e0a32b4e83e2b8d",
-        "194e85abd036de40",
         "2813ff3528501171",
         "2874cd78abf6b12f",
         "35cba5a3bd2aaa2a",
         "388e70e68b4efd0c",
         "39017f4764101178",
         "3a76d17459d53c8e",
-        "3fa31d98e2adf492",
         "45a2f479da4cff02",
+        "45c345b41d04fdab",
+        "4d080553271d3bb6",
         "4ecb93e24f143d79",
         "5addd520ee6d220f",
         "5ce6fb4a1371e432",
+        "614e20d36d2ad07c",
+        "617e6c71db372086",
+        "62e97dc2efb40663",
         "651ac0202622b56f",
+        "68968fa2c02072fb",
         "72acf5d09072602a",
         "788029f5902848f6",
         "7bdc39edc6ae8a5e",
-        "7d077aa01fa96e30",
+        "824536e1863cf722",
         "86a1c7dec864bd63",
+        "8f497657d6226d55",
         "9ff7e4f98b5c76de",
+        "a1ff0fdbe90e6ad7",
         "a41b29df5886ab74",
         "a71a6cec59f8593a",
-        "a8c12a03a2a300c7",
         "ae7ab29121d4e346",
         "aeed8719fb5a0e44",
         "b64ba11d1184e1ba",
         "ba642a77190eaa41",
+        "bb92ed77400fe912",
         "bbe3360736c38540",
-        "c55957ba23321c56",
         "c877f48a27623530",
         "d136cb18aeeaab8f",
+        "d7c21bb27fa75021",
         "dd670895397e12d0",
+        "dfd1da0a8b112d67",
         "e50167cbae93afef",
-        "eac8c9e0dcb41581",
         "ec5de59b1a9087e1",
-        "f39013bb6286d191"
+        "f39013bb6286d191",
+        "f860b52eaa16c267"
       ],
       "critical_signal": "",
       "priority": "important",
       "verdict": "rejected",
       "sources": [
+        {
+          "name": "96.3 KKOB",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Rdl9EXzZtcngyMFhCaUlPdXlxWjlFcFFFRFgzcmpQdG1Pc0NYc0hLNjkzYTBfZDFZT1Zjekp4d1Jwc0dJTmlJZ0V2T0hjVndIbGZIY3Uwb2dNQVE?oc=5",
+          "domain": "96-3-kkob.publisher",
+          "tier": "C"
+        },
         {
           "name": "Chosunbiz",
           "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0xQk5qRUV4Z2ZkTmIybU5hY0ozTWZkQnJEcW8yT3liZXZYWUJPVFNQYUFucDlldjJNMEJsOUpLa1ozUVFBb0ZIajdfanIzbmxrQ2p2dXlubFJTVjhQWEppY3ZjRWhyVXJubG10dUtjbml2bC1LVVNCZGpQREJBemvSAZMBQVVfeXFMTVRDcDVOOXYzRFRzWTFULUFmczV1VEJNSW5aaFc2MVlfMHZtWkFSdkZFYW1hTTRabkpLa0NoSGdxQnZ6cTdQYUZwNUsyLWxvSG9NMURKUHl4MmpPRElxZlhjcXJtSVBUTV9MNjl4TVY3SlhjQkhwQUtXRThKU1dMZ0xVRklxNE9lWHNPM0JJWURGRWhz?oc=5",
@@ -1035,6 +637,12 @@
           "name": "KMTV 3 News Now",
           "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcTNvWGpNM0ZxYTNMMGp2TVAwV0I4Vk5VaTUwQnEzbFZTLVlNamdRV21qZmt2WWlGYTU2UFMzS1E2a0Q2V0JManZvY0F5Si10RTF6c21LMi1UOU5hZzMtdF9CYkxLdFF3MnF6NUxOaXYxTlVRLU1NV1FkZ213TVN4ZllPNlBaaXg1bFpvaXJHdVE1aUUzVXdhbjRwSFBrWnRnbW1pUU9JZw?oc=5",
           "domain": "kmtv-3-news-now.publisher",
+          "tier": "C"
+        },
+        {
+          "name": "KSNB",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWWh2WlNBNHl2UFVGUE5YaERHVnB1RXNwQjNOWld0c3p0eUhLMDVIU2Y5cy04Mk96YTcxeVhneU9ZMTZVX0E5TVRsT3lYTkxTWFVKQmY3UDJVc2tKSE94dFdDTVREWERwcGM3aVVTSmpmdDAzWWw1TTNuZEJ2aXFvTWhMcURMOFlUbUE2X3hCMnAzQ0duaXpFTmxVTVRia1NLVDZvaHM1bEdmdVE?oc=5",
+          "domain": "ksnb.publisher",
           "tier": "C"
         },
         {
@@ -1063,6 +671,12 @@
         },
         {
           "name": "SOCRadar",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9pVzNHbjJrRVFUTjMwcDQ1eE5GX20xWkRUUXRVZkt2WllwU3piMEZuZ2VfeE9QTHRfMkZMUDc5NmU4UmJBLTdoX2dBbTJmZ2I1U0Z0REFDWkJOQ01KZ25YaFVjZkRyVEhORzNmMW9oNVRZWmdyTm1EMWRHR2haOUE?oc=5",
+          "domain": "socradar.publisher",
+          "tier": "C"
+        },
+        {
+          "name": "SOCRadar",
           "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQR2R6SlVLVi1kNnRCSVExdGlZRnNYaU1yRG5TMGNlV1B0T0FxZy1jdlRYR05RZlQ0SnEzMy0ycEdoYjRsOHdXQjRnYUt4R0tPZ0wxNS1oa29OdzZkU1NtVU1FbWJsaXlnZU9WeUlHc1B2c3BPdTZiWm9QVl9uU2FodQ?oc=5",
           "domain": "socradar.publisher",
           "tier": "C"
@@ -1075,43 +689,13 @@
         },
         {
           "name": "SOCRadar",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxONDBpaG8zYkl6R00zLVdVejV5VVhSOHgwYi05TWpxSENsSDVWNF8wX3ZDb2ZGc0NmaHhXQ3NuRTBnUjVKMHl5QWhMSm5xaldCb1RqNklyVXRoaldaUEVpS0hRRnZ5MmZESTdSWG9FT0h4RjFkYnhPclYwYzBKNlJMbg?oc=5",
-          "domain": "socradar.publisher",
-          "tier": "C"
-        },
-        {
-          "name": "SOCRadar",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNa3NORjZQRVF4VHkxdW15elRzdlg3cTNnaWNFcjBmempkN0t0dXlNaDByZTlleDJDLUNkcFR6bjlrRURyQnFxNlMwT1BUa3lRUDlIVmxmeVJoNGV0WlVVX29SN2V4MzhndzdQeUt4TTI2MDB1eTNCS1lnMnUzUmNVWGxMYzRiUXJsMXhkVnNn?oc=5",
-          "domain": "socradar.publisher",
-          "tier": "C"
-        },
-        {
-          "name": "SOCRadar",
           "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE44bkc3ZkI4UnM2NlkxZDhRMC1aTVRhVnFKRkptRGtxamNXRG9HMW9ZeWc0NGVlZzB6WFNVNFl3NkVwSVlwRG1vVVJ1MkloWFNnaV9RcXA1bDhNd0ctaUxjQjYzWFVfUXlqVDgxS21nVWkyZEdyWkVGS1dhVXloVUE?oc=5",
           "domain": "socradar.publisher",
           "tier": "C"
         },
         {
           "name": "SOCRadar",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1BWDJJX1NhV2g0MUZ2WnJTYzZNWTUwejJhaUo1WTNaVFcyT19GVmU2VDNpSWo1cFMyTHpvQmJjRTU3YnQ3REZFQzlCSHJrdjdLU3hmOU5WR3lYM0ZBOVB3Rzc5c2FjRUVHTGVEMWltMmwydmJaeV9IS2hSeGxpQQ?oc=5",
-          "domain": "socradar.publisher",
-          "tier": "C"
-        },
-        {
-          "name": "SOCRadar",
           "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9NcWxEVy01OWtJR2I2WUlyOXJQenQ1aENxMTVweWNnd0NCVHV3UkFQTi1RYkx3QlpUaTNibDl5Yk9lZ0NJWDBKMElRLWRHRDhURHB1cWJsYTNkSW1MZGRFaDBaY29xOUY3Tzc0LUpzZnpfSjBPREtoNm1QcVk?oc=5",
-          "domain": "socradar.publisher",
-          "tier": "C"
-        },
-        {
-          "name": "SOCRadar",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBwLXJkVmM4U1gxLXR2bG41aElaZmtmczAyUzNUbVBlTF8tcWFKb1NCQjVIRmRlZUduT1NhOGNpOGhsQm1fN2NTb25DUlg1TU13YVB6RDhFQnMtZURoLW5BNlRJUndUN3hqV1B0YkNFcS1OZmJITzJaZFk4M0c?oc=5",
-          "domain": "socradar.publisher",
-          "tier": "C"
-        },
-        {
-          "name": "SOCRadar",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5hU2h1NHhFM0NJUWUwbnVjdk5jMzBOb19zN1RQcS1DNDVNN1Noa2FvaWVkWVZ2T3dYZHdldEZxRGJJQzRHM0tPQWVDSnMwQ0stcFU5WmZQdzc4NGFEOW4yOXZaNzFJeFBpakZ3ZnVycVBDSWl0aWVIRWZPbDQ?oc=5",
           "domain": "socradar.publisher",
           "tier": "C"
         },
@@ -1129,13 +713,19 @@
         },
         {
           "name": "SOCRadar",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE56TWhzemItXzFuajBBbk9GRHBMclpmamN4ZGtFamZCV0x5dm84anBhdzVDWlgyMlFDc2RiYjFKZ2JPQm92a0x1SkNUVjJpemRkbThPTTQzOXhDYXJPRk80LTFaNS1tNGd4LXZ4M2VaeWFNbHZxeXFCNF9n?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1xMGp5UXVCNGFKWXpvRDBGS0wwZVNOYmZvTE1sSkdvQ3hyX2RTVHBqU25PRUFuV1dkZFRqcExGQ0t6aFJxWWw3Z3ZFYmtrVFhpOFZYeVk3cDkzLXNwd0ktWjZpajBTMDVPSXhyc3ZhMzg5V01iODVTZ0pGbw?oc=5",
           "domain": "socradar.publisher",
           "tier": "C"
         },
         {
           "name": "SOCRadar",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4talU4OHlqVER1aDY5aDlOeG8tNmlFVWZod3dITUh3UHhaZE5mQThaelpIVHcxMnEwRWZYYXAwQkdIbHNTd0lUUWJzLU1INHJzX0p6WVZ2TmZOeDhuaEs0eGhGekVUaklJZmRkZXlIT2FKNUVqOGo2U2FR?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9nYk9YaFVzVVhrOXpDMGpoTC1ndDJoaE5EU0lSbzdWakFBYkZNVm1xTUg3RllkVWM2QXI1U3J6Y2ZQNi1EaUw1djdjQjkyUTk1Rmk1ZFY1amdDc1dJa3ZRVEl6cWVzUkpnbDlrd0lBazd6YmpGZXhSb1JLSQ?oc=5",
+          "domain": "socradar.publisher",
+          "tier": "C"
+        },
+        {
+          "name": "SOCRadar",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE56TWhzemItXzFuajBBbk9GRHBMclpmamN4ZGtFamZCV0x5dm84anBhdzVDWlgyMlFDc2RiYjFKZ2JPQm92a0x1SkNUVjJpemRkbThPTTQzOXhDYXJPRk80LTFaNS1tNGd4LXZ4M2VaeWFNbHZxeXFCNF9n?oc=5",
           "domain": "socradar.publisher",
           "tier": "C"
         },
@@ -1153,7 +743,19 @@
         },
         {
           "name": "SOCRadar",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9VZHRBRjYydUd5djFCN1VCRHVzWExYYXpUSnZ5TVg3cVRia1VSWi1UOUhCOEZVRXVkYU1YeU50SWw0djMzX0xPSkNpcVpxZ0p6YWgxSkVwRFpBbEZCd2Z6UmZzTVpiODVUN1hUb2F2MTl3NGs2aFlvYg?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4talU4OHlqVER1aDY5aDlOeG8tNmlFVWZod3dITUh3UHhaZE5mQThaelpIVHcxMnEwRWZYYXAwQkdIbHNTd0lUUWJzLU1INHJzX0p6WVZ2TmZOeDhuaEs0eGhGekVUaklJZmRkZXlIT2FKNUVqOGo2U2FR?oc=5",
+          "domain": "socradar.publisher",
+          "tier": "C"
+        },
+        {
+          "name": "SOCRadar",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA1Z3lnNjFPcDhMSDh3d3IyTzFvcTBITGMydmVBdVU2cDJLWS05bXZ5YzJ0U2NiTklTUThINE9RQTkyQ0llTWRlUGpSSjkta3k0UU5wa2QtdU5Yd2tFQnRHX01ZTE9vWWd4MS1wOHhNVHdnMXNHbU56MQ?oc=5",
+          "domain": "socradar.publisher",
+          "tier": "C"
+        },
+        {
+          "name": "SOCRadar",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE04ckI2c0lPUVZPTTNjdTRPVVZGeU1EbXh4TEJrUGU3cjRaRUVRcmo5eWNlY1JSMzg5UnN1ZFBrZGVDRWtKenVuU0FHS01NNG9GUjhNUHJINTl0Y0lrSnd0S1RXNW1CbnpITm9Da3cxVm43T0hvazBUXw?oc=5",
           "domain": "socradar.publisher",
           "tier": "C"
         },
@@ -1171,7 +773,7 @@
         },
         {
           "name": "SOCRadar",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE04ckI2c0lPUVZPTTNjdTRPVVZGeU1EbXh4TEJrUGU3cjRaRUVRcmo5eWNlY1JSMzg5UnN1ZFBrZGVDRWtKenVuU0FHS01NNG9GUjhNUHJINTl0Y0lrSnd0S1RXNW1CbnpITm9Da3cxVm43T0hvazBUXw?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9VZHRBRjYydUd5djFCN1VCRHVzWExYYXpUSnZ5TVg3cVRia1VSWi1UOUhCOEZVRXVkYU1YeU50SWw0djMzX0xPSkNpcVpxZ0p6YWgxSkVwRFpBbEZCd2Z6UmZzTVpiODVUN1hUb2F2MTl3NGs2aFlvYg?oc=5",
           "domain": "socradar.publisher",
           "tier": "C"
         },
@@ -1195,7 +797,13 @@
         },
         {
           "name": "SOCRadar",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4wVVlVdFRESUx2WUJlMWhqdFVhVGhRRHlFeVp4V0Nka3hOR3NHS3lOUzQ1UUlpLV8tMkhuLWVOX0d2dHZFMGRaNkxENFRqSFBPNWZwUjRFMGVmalQtLU5COFc0LVNDQUczZ3MtMHZLbjNUT2NnNnhJ?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4wa2IwSU0wRnRiYnI5Z3k0aXY2aHh6c3lIVmE0eHdmQkNQWnRsTlNCb0hvSl9DR0dvSXJodjV5Q2NmdVF1dmtGOVdjU3AtUFV2cUlUZlRubzJIczNpMW5LZ19GZXpNVnJaa2FwZkY2djJ1RGc1aEdR?oc=5",
+          "domain": "socradar.publisher",
+          "tier": "C"
+        },
+        {
+          "name": "SOCRadar",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE52N19XcVJ0VzZsVDB4a3lDVXVZdzJ2bWhaclNyZkFXSVBvRUVTV2pXN3BHaTE1U1VzN1dMTlJreUpZSXVuWl9IOXVuMnYzT0EtVnJNcU01cldITEZIQnFqR2FCdXVDelpMUGV2ek5xd0w5cTRMSXJF?oc=5",
           "domain": "socradar.publisher",
           "tier": "C"
         },
@@ -1207,7 +815,31 @@
         },
         {
           "name": "SOCRadar",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAzUFlya0dZTzRsWW5US2wyTTFuVGZBLXNEckVBbFNYRFdzbVZvMzJGYV82dG43Yl81OVhkVFp2aTIwa3dBTDdJTlI4SEh3WHg1cThJWUUwSHRNYUZ2UEFfTDQzSFhPNmtHYkY3YzBFZE5LanE3TGc0?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9abl9hSHoyOVpxUmx0RzluR3REWmdzeVpYOWZTbzJYaDI1UExlbHQxRnpJWlpOMS1fbXBvYm03c2tTc2g4OWRpYl9RRDlJb3VsRlNZSEhaTEJtTGtWX0xwQmZTcGVkZ0F5Z2c2S1U0WVJBRFpLcldr?oc=5",
+          "domain": "socradar.publisher",
+          "tier": "C"
+        },
+        {
+          "name": "SOCRadar",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4wVVlVdFRESUx2WUJlMWhqdFVhVGhRRHlFeVp4V0Nka3hOR3NHS3lOUzQ1UUlpLV8tMkhuLWVOX0d2dHZFMGRaNkxENFRqSFBPNWZwUjRFMGVmalQtLU5COFc0LVNDQUczZ3MtMHZLbjNUT2NnNnhJ?oc=5",
+          "domain": "socradar.publisher",
+          "tier": "C"
+        },
+        {
+          "name": "SOCRadar",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE85Y0tIcWt5dXFybUFFWHRqZTM1cU9BRjlEZUJubmIwZnJfdnFsTHlMcjZYNllDVHhmWXdTSW5fcUVyU09WNkphWC1Zd0tJbnFRRGhhX0tiX3lfdV9CMjg4bW9Xa3BRQkVkQzJGaUVOVkVYR2M5MlE?oc=5",
+          "domain": "socradar.publisher",
+          "tier": "C"
+        },
+        {
+          "name": "SOCRadar",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1Ybmc5TVpHRUtROW9rc0xiS0I0N2xKd3RucTVFZEJKd0l2Q1hLaV9qalMwVTNZZ3IwdjBqS3FiSGEtemplem56SmllV2x5VnpHeGtYUkZzWmYzZjVkTUdWaHFGYVBpYTg2bDRZeWE2MExubEpQd2c?oc=5",
+          "domain": "socradar.publisher",
+          "tier": "C"
+        },
+        {
+          "name": "SOCRadar",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9KR3FZRHAyUlNULVBMVXF2OG1vNl92eEg1OG9uVklEWkN6Y2NxRGQ0RVY4MFVWek1aaWtBTTNVVk1ETnQ3ZlJtdHhuZ2RQV1dGOXVZcEltVU9Ta2VPV1NyZzFnSHBLQU0xQmNMOE5UeVdEWVFkeHc?oc=5",
           "domain": "socradar.publisher",
           "tier": "C"
         },
@@ -1220,6 +852,12 @@
         {
           "name": "SOCRadar",
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQU3ROb184bmxGczJMLVlucGppNXNyZ29mREFyaERSWjJPY3FldGNQVjhMVVp2aEV2YmdzQWtNdlpXckFaeHFnQlp3WGZvT1lybEhaS2stWmJzM1JnRzJYdkhNLVdXWGFCU2xqNUZYZ0trNGFpZFFwMUpUX3owN2VkWWh2cw?oc=5",
+          "domain": "socradar.publisher",
+          "tier": "C"
+        },
+        {
+          "name": "SOCRadar",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9MeFNZeHg1d0lQYjlic1hILVVUNnJyNDc2enRYbk1HQWptb0hQLXBteWgwcHgtR3Y5eU5IbjZPaU95Q20xT0F4VEs4V3B0cVdZQTFKc3hHcTlSOXg0M2NZQlBzX29USlRZT040ampEX0ZPU3Bo?oc=5",
           "domain": "socradar.publisher",
           "tier": "C"
         },
@@ -1243,6 +881,12 @@
         },
         {
           "name": "WOWT",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMlMtLUZCSEUtWEJLd2NQQl8zbTItcnh6RHF3ckNCZWsyQTRaSUZHV0RUTXZ1RUJuS0kwcFlPN213Qi02RENxYmp6VEpmS1hPa185ZkZnbmlrTWJMQ0QwbnUtX0pBQVRjYWY1T3RfWVF2UnNLVUMtcmU1OWk3Z1N2TG9SNTJMcC1iTUdfWW8zU1JfRkN5Ym1QYmhiMmtPM0xXZXZj?oc=5",
+          "domain": "wowt.publisher",
+          "tier": "C"
+        },
+        {
+          "name": "WOWT",
           "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPX0NSM3dWTEtyMFkxc2ZpbVJzamF5TkRUWnBnb2x3TDNGeS0xVzJocEhRSnNlZ29HWGdSbGhDUUlZS1oxVE9sZGM4RXk5a2d0X2hhRnlQcjZYRlQ4elluLVM3Z0UxU2MtLXNNb2ZudjRUeG81U09tTllMNDIxMWhaQ2xGRFY0cjczQWMxX3UtQVpwZnZKbEI4ZDZpM1MtY2dDaUE?oc=5",
           "domain": "wowt.publisher",
           "tier": "C"
@@ -1252,27 +896,15 @@
           "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObVBmZnM2NUFuaHFTc3g1Wm5UdXhFVklJOXdCZzVTRzFWWVZrVGhwcFNfdDktVXFnY29CdlN1enhtUTR4WnFyVldUZWllT1o3V3BQdU9VS0ZteVRURVFlRlBzaXZfVmVQemtaVnpkWmNhSFF0WWYwaVloNWVPN092aThhOXVGdGc2MFlqZkVlUkh3aENHV1ZMeE9ZS1lGV0pIRjRNc3B3?oc=5",
           "domain": "wowt.publisher",
           "tier": "C"
-        },
-        {
-          "name": "www.knopnews2.com",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVUswemRfVy1mZTllY0ktUUJQWW85VWtpWGVubFoxRXdSWnhFSzA2NXc2QmdBOXdzay1ENUVkOFdwSXk1dDJtb0VIWmNOU1F4ZWtGT3RmV0RLSjlwSHlkM2FOb2NVZVdnMTMydFhPalhUb3dTMWtVYi1PSEtQdnIwdEJSb1lRUURIeldPOENTbEpVYXg0ZFItdnJCUkVUWWpwbGVKenQwWkFsZw?oc=5",
-          "domain": "www-knopnews2-com.publisher",
-          "tier": "C"
-        },
-        {
-          "name": "Yahoo",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVEQ1dXJ6WThWdnRNN21fdW9nN2JFbTNzVlRzR3Ezd1VKdjk1YjlUQlJOZGpnbGNpYXhFSlVwTlMtdUhCYUZZMXdCOTRrbmpDU1lUUk1kV1M5R0VhQjBjeVJBRkE1M2pnaWctWnNraGg4SDZzNkNZYkY2VFhnYUNlcXctSDM2WU9rX0E?oc=5",
-          "domain": "yahoo.publisher",
-          "tier": "C"
         }
       ],
       "primary_links": [],
-      "published": "2026-12-21T08:00:00+00:00",
+      "published": "2026-12-22T08:00:00+00:00",
       "trace": [
         "tier C (+10)",
         "2 independent outlets (+12)",
         "corroborated by 2 independent outlets",
-        "importance 5/5 from gemini-3.5-flash-lite",
+        "importance 5/5 from cache",
         "blend 66 = trust 22 / interest 100 / corrob 50",
         "demoted: critical capped at 5"
       ],
@@ -1332,169 +964,25 @@
       "primary_links": [
         "https://arxiv.org/abs/2612.38239"
       ],
-      "published": "2026-12-24T05:00:00+00:00",
+      "published": "2026-12-25T05:00:00+00:00",
       "trace": [
         "tier A (+40)",
         "primary source anchor (+30)",
         "verified: primary source artifact",
-        "importance 3/5 from gemini-3.1-flash-lite",
+        "importance 3/5 from cache",
         "blend 48 = trust 70 / interest 50 / corrob 25"
       ],
       "reject_reason": "1 claim(s) not supported by the source text"
     },
     {
-      "cluster_key": "a4199e780a0d649e",
-      "title": "Smallcap stock surges 6% on  ₹200 crore fundraise, capex, US entry plans; shares up 174% YTD; buy?",
-      "category": "markets",
-      "one_liner": "Aeroflex Industries is scaling its liquid cooling capacity to capitalize on the AI data center boom.",
-      "tags": [
-        "ai",
-        "india",
-        "markets"
-      ],
-      "summary": "Aeroflex Industries shares rose 6% following the company's announcement of a ₹200 crore fundraise and plans to expand its liquid cooling manufacturing capacity. The company intends to increase production from 30,000 to 40,000 units annually to meet rising demand from AI data centers and establish a US subsidiary. While analysts view the institutional investment as a sign of confidence, they warn that the stock's high valuation and recent rally may limit further upside.",
-      "key_facts": [
-        "Fundraise: ₹200.53 crore",
-        "Capacity expansion: 30,000 to 40,000 units/year",
-        "Market cap: ₹7,027.43 crore"
-      ],
-      "bottom_line": "Investors should weigh the growth potential of AI-driven liquid cooling against the company's current high market valuation.",
-      "claims": [
-        {
-          "text": "Aeroflex Industries shares surged as much as 10% to hit an intraday high of ₹552.05 apiece on the BSE on Thursday.",
-          "support_span": "Aeroflex Industries shares surged as much as 10% to hit an intraday high of ₹552.05 apiece on the BSE on Thursday.",
-          "status": "entailed"
-        },
-        {
-          "text": "The board also approved an expansion of its Liquid Cooling SFN Skid Assemblies manufacturing capacity from 30,000 pieces to 40,000 pieces per annum.",
-          "support_span": "The board also approved an expansion of its Liquid Cooling SFN Skid Assemblies manufacturing capacity from 30,000 pieces to 40,000 pieces per annum.",
-          "status": "contradicted"
-        }
-      ],
-      "trust_score": 25,
-      "interest_score": 50,
-      "corroboration": 1,
-      "blend": 36.2,
-      "is_new": true,
-      "summary_source": "model",
-      "alt_keys": [
-        "a4199e780a0d649e"
-      ],
-      "critical_signal": "",
-      "priority": "minor",
-      "verdict": "rejected",
-      "sources": [
-        {
-          "name": "Livemint Markets",
-          "url": "https://www.livemint.com/market/stock-market-news/smallcap-stock-surges-up-to-6-percent-on-rs-200-crore-fundraise-capex-us-entry-plans-shares-up-174-ytd-buy-11798103225133.html",
-          "domain": "livemint.com",
-          "tier": "B"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-24T10:33:17+00:00",
-      "trace": [
-        "tier B (+25)",
-        "single outlet, established publication (tier B)",
-        "importance 3/5 from gemini-3.1-flash-lite",
-        "blend 36 = trust 25 / interest 50 / corrob 25"
-      ],
-      "reject_reason": "1 claim(s) not supported by the source text"
-    },
-    {
-      "cluster_key": "2717e96de3d31075",
-      "title": "Fail2Install (CVE-2026-132165): Drupal Installer Flaw Lets Attackers Take Over Sites and Run Code",
-      "category": "cyber_tools",
-      "one_liner": "A critical Drupal installer flaw allows unauthenticated attackers to take over live sites and execute server-side code by briefly disrupting database connectivity.",
-      "tags": [
-        "appsec",
-        "cve",
-        "exploit",
-        "howto",
-        "opensource",
-        "tool",
-        "vulnerability",
-        "writeup"
-      ],
-      "summary": "Drupal released versions 10.6.22, 11.3.22, and 11.4.13 to patch a highly critical installation flaw designated as CVE-2026-132165 and named Fail2Install. An unauthenticated attacker can exploit the vulnerability by briefly disrupting the site's database connection during a request, tricking the core installer into bypassing installation checks on live sites. This allows remote execution of arbitrary code and the creation of a rogue administrator account. CISA added the flaw to its KEV catalog following active in-the-wild exploitation reports.",
-      "key_facts": [
-        "CVE-2026-132165: Fail2Install installer flaw",
-        "Affected Versions: Drupal 10 before 10.6.22, 11.0.0-11.3.21, 11.4.0-11.4.12",
-        "CISA KEV Addition: November 24, 2026"
-      ],
-      "bottom_line": "Unpatched Drupal installations are vulnerable to complete site takeover and code execution via database disruption attacks against the core installer.",
-      "claims": [
-        {
-          "text": "Drupal released versions 10.6.22, 11.3.22, and 11.4.13 to fix CVE-2026-132165 in the Drupal core installer.",
-          "support_span": "On November 18, 2026, Drupal released versions 10.6.22, 11.3.22, and 11.4.13 to fix CVE-2026-132165, a flaw in the Drupal core installer, core/install.php.",
-          "status": "entailed"
-        },
-        {
-          "text": "CISA added the vulnerability to its Known Exploited Vulnerabilities catalog on November 24 with a November 27 deadline.",
-          "support_span": "CISA added it to its Known Exploited Vulnerabilities (KEV) catalog on November 24... with a November 27 deadline for US federal civilian agencies.",
-          "status": "contradicted"
-        }
-      ],
-      "trust_score": 10,
-      "interest_score": 100,
-      "corroboration": 1,
-      "blend": 55.0,
-      "is_new": false,
-      "summary_source": "model",
-      "alt_keys": [
-        "2717e96de3d31075",
-        "5e0f8a697aa5a8a6",
-        "ad86794f8f2eb391",
-        "bcf1a0a3191ba5ef"
-      ],
-      "critical_signal": "",
-      "priority": "important",
-      "verdict": "rejected",
-      "sources": [
-        {
-          "name": "StepSecurity",
-          "url": "https://www.stepsecurity.io/blog/fail2install-cve-2026-132165",
-          "domain": "stepsecurity.io",
-          "tier": "C"
-        },
-        {
-          "name": "StepSecurity",
-          "url": "https://www.stepsecurity.io/blog/vite-cve-2026-140097-dev-server-rce",
-          "domain": "stepsecurity.io",
-          "tier": "C"
-        },
-        {
-          "name": "StepSecurity",
-          "url": "https://www.stepsecurity.io/blog/cve-2026-123007-nginx-http2-rce",
-          "domain": "stepsecurity.io",
-          "tier": "C"
-        },
-        {
-          "name": "StepSecurity",
-          "url": "https://www.stepsecurity.io/blog/cve-2026-85259-gemini-cli-triage-flaw-lets-issue-authors-run-code-in-github-actions",
-          "domain": "stepsecurity.io",
-          "tier": "C"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-11-25T21:52:14+00:00",
-      "trace": [
-        "tier C (+10)",
-        "single tier-C source — treat with caution",
-        "importance 5/5 from cache",
-        "blend 55 = trust 10 / interest 100 / corrob 25"
-      ],
-      "reject_reason": "1 claim(s) not supported by the source text"
-    },
-    {
-      "cluster_key": "35a7fabf17011bbd",
-      "title": "In my early tests Gemini Helium was very impressive, amazing how far smaller models have come.",
+      "cluster_key": "608f923770752b06",
+      "title": "Hey Carbon, make me a mnemonic device for all of the current Gemini 4 models. Yes, got it, thank you.",
       "category": "tech_ai",
       "one_liner": "",
       "tags": [
         "llm"
       ],
-      "summary": "Post Ethan Mollick emollick.bsky.social did:plc:flxq4uyjfotciovpw3x3fxnu In my early tests Gemini Helium was very impressive, amazing how far smaller models have come. I pointed it at a video I made months ago of a fake \"Piranesi City Builder\" and it one-shotted a little toy into reality. You can see both video & results below Play: capriccio-vestigia.netlify.app 2026-12-18T17:21:59.342Z",
+      "summary": "Post Ethan Mollick emollick.bsky.social did:plc:flxq4uyjfotciovpw3x3fxnu Hey Carbon, make me a mnemonic device for all of the current Gemini 4 models.",
       "key_facts": [],
       "bottom_line": "",
       "claims": [],
@@ -1505,7 +993,7 @@
       "is_new": false,
       "summary_source": "extract",
       "alt_keys": [
-        "35a7fabf17011bbd"
+        "608f923770752b06"
       ],
       "critical_signal": "",
       "priority": "minor",
@@ -1513,122 +1001,17 @@
       "sources": [
         {
           "name": "Ethan Mollick",
-          "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4xizh5p5s2t",
+          "url": "https://bsky.app/profile/emollick.bsky.social/post/3n53eekj7ic2z",
           "domain": "bsky.app",
           "tier": "C"
         }
       ],
       "primary_links": [],
-      "published": "2026-12-18T17:21:58.524000+00:00",
+      "published": "2026-12-20T06:09:21.386000+00:00",
       "trace": [
         "summary: the article's opening sentences, not model-written and not fact-checked"
       ],
-      "reject_reason": "published 2026-12-18 — outside lookback window"
-    },
-    {
-      "cluster_key": "7d2f25fe3c42c8eb",
-      "title": "CVE-2026-159510 - treg (tools-registry) 0.1.0 before 0.28.0 Argument Injection via POST /run",
-      "category": "cyber_attacks",
-      "one_liner": "An argument injection vulnerability in 'treg' allows authenticated users to execute arbitrary commands on the server.",
-      "tags": [
-        "cve",
-        "exploit",
-        "release",
-        "tool",
-        "vulnerability",
-        "windows",
-        "writeup"
-      ],
-      "summary": "CVE-2026-159510 is an argument injection vulnerability in the 'treg' (tools-registry) package, affecting versions 0.1.0 through 0.27.0. The flaw exists in the 'run_tool_server()' function, allowing authenticated organization members to bypass catalog deny patterns and execute arbitrary commands by injecting subcommands into the POST /run endpoint. This can lead to unauthorized code execution as the treg server user. Users are advised to update to version 0.28.0 or later.",
-      "key_facts": [
-        "CVE-2026-159510",
-        "Affected: treg 0.1.0 - 0.27.0",
-        "Fixed in: 0.28.0"
-      ],
-      "bottom_line": "Organizations using 'treg' must update to version 0.28.0 immediately to prevent unauthorized command execution.",
-      "claims": [
-        {
-          "text": "CVE-2026-159510 treg (tools-registry) 0.1.0 before 0.28.0 contains an argument injection vulnerability",
-          "support_span": "CVE-2026-159510 treg (tools-registry) 0.1.0 before 0.28.0 contains an argument injection vulnerability",
-          "status": "contradicted"
-        },
-        {
-          "text": "Attackers with tool-registration rights can send POST /run with subcommands like doppler run to an allow-listed CLI, launching arbitrary programs as the treg server user.",
-          "support_span": "Attackers with tool-registration rights can send POST /run with subcommands like doppler run to an allow-listed CLI, launching arbitrary programs as the treg server user.",
-          "status": "entailed"
-        }
-      ],
-      "trust_score": 40,
-      "interest_score": 75,
-      "corroboration": 1,
-      "blend": 51.2,
-      "is_new": true,
-      "summary_source": "model",
-      "alt_keys": [
-        "7d2f25fe3c42c8eb"
-      ],
-      "critical_signal": "",
-      "priority": "important",
-      "verdict": "rejected",
-      "sources": [
-        {
-          "name": "CVEFeed High",
-          "url": "https://cvefeed.io/vuln/detail/CVE-2026-159510",
-          "domain": "cvefeed.io",
-          "tier": "A"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-24T16:19:06+00:00",
-      "trace": [
-        "tier A (+40)",
-        "single outlet, established publication (tier A)",
-        "importance 4/5 from gemini-3.1-flash-lite",
-        "blend 51 = trust 40 / interest 75 / corrob 25"
-      ],
-      "reject_reason": "1 claim(s) not supported by the source text"
-    },
-    {
-      "cluster_key": "9b1dbf1f0aa8ddcc",
-      "title": "ShuaixinHuang/sculta-rattle — Sculta is an open-source 3D modeling engine built with Rattle.",
-      "category": "tech_ai",
-      "one_liner": "",
-      "tags": [
-        "agents",
-        "ai",
-        "opensource",
-        "tool"
-      ],
-      "summary": "Connect an AI assistant via MCP to create parametric parts, check gear interference, or animate mechanisms. For a mounting plate, specify hole positions, slot widths, and pocket depths to generate a STEP solid and a three-view PDF drawing in one call. Use Studio offline to inspect models and convert files. 性能 · Benchmarks / 模型 · Gallery / 宣传片 · Films / 快速开始 · Quick start / 迁移 · Migration Sculta Rattle vs. Sculta 原版 · Original Sculta / 10 轮中位数 · Median of 10 runs Sculta Rattle 与原版 Sculta 在同一台 AMD EPYC 9V74 上使用 rustc 1.85.1 编译，表中耗时取 10 轮中位数。 Sculta Rattle and original Sculta were built with rustc 1.85.1 on the same AMD EPYC 9V74 host.",
-      "key_facts": [],
-      "bottom_line": "",
-      "claims": [],
-      "trust_score": 0,
-      "interest_score": 0,
-      "corroboration": 1,
-      "blend": 0.0,
-      "is_new": false,
-      "summary_source": "extract",
-      "alt_keys": [
-        "9b1dbf1f0aa8ddcc"
-      ],
-      "critical_signal": "",
-      "priority": "minor",
-      "verdict": "rejected",
-      "sources": [
-        {
-          "name": "GitHub (new)",
-          "url": "https://github.com/ShuaixinHuang/sculta-rattle",
-          "domain": "github.com",
-          "tier": "C"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-19T06:18:05+00:00",
-      "trace": [
-        "summary: the article's opening sentences, not model-written and not fact-checked"
-      ],
-      "reject_reason": "published 2026-12-19 — outside lookback window"
+      "reject_reason": "published 2026-12-20 — outside lookback window"
     },
     {
       "cluster_key": "56e310d5eab5e221",
@@ -1686,64 +1069,157 @@
       "primary_links": [
         "https://arxiv.org/abs/2612.37982"
       ],
-      "published": "2026-12-24T05:00:00+00:00",
+      "published": "2026-12-25T05:00:00+00:00",
       "trace": [
         "tier A (+40)",
         "primary source anchor (+30)",
         "verified: primary source artifact",
-        "importance 3/5 from gemini-3.5-flash-lite",
+        "importance 3/5 from cache",
         "blend 48 = trust 70 / interest 50 / corrob 25"
       ],
       "reject_reason": "1 claim(s) not supported by the source text"
     },
     {
-      "cluster_key": "58f3732b31abe655",
-      "title": "Four Mumbai Youth Congress Workers Arrested After Protest At Anupam Kher's Office",
+      "cluster_key": "96c17cb5166e2a9b",
+      "title": "B-SMILE controls 94% of Bengaluru’s roadworks funds, raising decentralisation concerns",
       "category": "india_world",
-      "one_liner": "Four Youth Congress workers were arrested after protesting at Anupam Kher's office.",
+      "one_liner": "Major governance shift in Bengaluru infrastructure funding favors state-led mega-projects over local needs.",
       "tags": [
+        "howto",
         "india",
+        "policy",
         "political"
       ],
-      "summary": "Four members of the Indian Youth Congress were arrested following a protest outside the office of actor Anupam Kher in Mumbai.",
+      "summary": "B-SMILE, a Special Purpose Vehicle (SPV) under the Karnataka government, now controls 94% of the ₹66,293 crore sanctioned for roadworks in Bengaluru. This shift has raised concerns about decentralization, as the SPV operates under the Chief Minister-led Greater Bengaluru Authority rather than an elected local council. Critics argue that this parastatal model weakens local self-government and prioritizes large-scale projects like tunnel roads over neighborhood-level needs like walkability. While some officials claim projects are still listed at the corporation level, others admit that local bodies are being pressured to fund projects they did not prioritize.",
       "key_facts": [
-        "Arrests: 4"
+        "SPV: B-SMILE",
+        "Funding: ₹62,572 crore (94% of total)",
+        "Total Sanctioned: ₹66,293 crore",
+        "Major Projects: ₹60,572 crore for tunnel roads and corridors"
       ],
-      "bottom_line": "Political protests in Mumbai have resulted in the detention of opposition youth wing members.",
+      "bottom_line": "The centralization of Bengaluru's infrastructure budget into a single state-controlled entity is stripping local elected councils of their decision-making power.",
       "claims": [
         {
-          "text": "Four Mumbai Youth Congress Workers Arrested After Protest At Anupam Kher's Office",
-          "support_span": "Four Mumbai Youth Congress Workers Arrested After Protest At Anupam Kher's Office",
+          "text": "B-SMILE controls 94% of Bengaluru's roadwork funds.",
+          "support_span": "Of the ₹66,293 crore worth of roadworks sanctioned for Bengaluru, projects worth ₹62,572 crore have been entrusted to B-SMILE... accounting for the bulk of the Karnataka government’s funding, over 94% of the total works.",
+          "status": "contradicted"
+        },
+        {
+          "text": "Most of the funds are for large projects like tunnel roads.",
+          "support_span": "According to the data, of the ₹62,572 crore worth of works entrusted to B-SMILE, ₹60,572 crore has been allocated for tunnel roads, elevated corridors and roads along the buffer zones of drains.",
+          "status": "entailed"
+        },
+        {
+          "text": "B-SMILE operates under the Greater Bengaluru Authority.",
+          "support_span": "B-SMILE... operating directly under the Greater Bengaluru Authority (GBA), chaired by the Chief Minister",
           "status": "contradicted"
         }
       ],
       "trust_score": 25,
-      "interest_score": 0,
+      "interest_score": 50,
       "corroboration": 1,
-      "blend": 13.8,
+      "blend": 36.2,
       "is_new": true,
       "summary_source": "model",
       "alt_keys": [
-        "58f3732b31abe655"
+        "96c17cb5166e2a9b"
       ],
       "critical_signal": "",
       "priority": "minor",
       "verdict": "rejected",
       "sources": [
         {
-          "name": "NDTV India",
-          "url": "https://www.ndtv.com/india-news/four-mumbai-youth-congress-workers-arrested-after-protest-at-anupam-khers-office-12510214#publisher=newsstand",
-          "domain": "ndtv.com",
+          "name": "The Hindu National",
+          "url": "https://www.thehindu.com/news/cities/bangalore/b-smile-controls-94-of-bengalurus-roadworks-funds-raising-decentralisation-concerns/article71853020.ece",
+          "domain": "thehindu.com",
           "tier": "B"
         }
       ],
       "primary_links": [],
-      "published": "2026-12-24T17:36:07+00:00",
+      "published": "2026-12-25T15:44:49+00:00",
       "trace": [
         "tier B (+25)",
         "single outlet, established publication (tier B)",
-        "importance 1/5 from gemini-3.1-flash-lite",
-        "blend 14 = trust 25 / interest 0 / corrob 25"
+        "importance 3/5 from gemini-3-flash-preview",
+        "blend 36 = trust 25 / interest 50 / corrob 25"
+      ],
+      "reject_reason": "2 claim(s) not supported by the source text"
+    },
+    {
+      "cluster_key": "5f6b49fd951a2d94",
+      "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+      "category": "cyber_attacks",
+      "one_liner": "Critical zero-day exploits in Quantum CatDV and Movable Type are now actively exploited in the wild, requiring immediate patching.",
+      "tags": [
+        "appsec",
+        "cve",
+        "exploit",
+        "hardware",
+        "malware",
+        "release",
+        "vulnerability"
+      ],
+      "summary": "CISA has added four vulnerabilities to its Known Exploited Vulnerabilities (KEV) catalog, including two zero-days in Quantum CatDV Server and two in Six Apart Movable Type. Attackers are weaponizing the CatDV flaws (CVE-2026-156441, CVE-2026-156442) to create unauthorized administrator accounts and write files to underlying servers. Movable Type vulnerabilities (CVE-2026-125615, CVE-2026-144980) allow for remote OS command injection and sensitive information disclosure. Users are urged to apply patches immediately, with Quantum specifically advising that affected CatDV servers be taken offline until updated to version 10.8.1.",
+      "key_facts": [
+        "CVE-2026-156441: CVSS 9.1, CatDV Server unauthenticated admin creation",
+        "CVE-2026-156442: CVSS 7.7, CatDV Server SQL injection",
+        "CVE-2026-125615: CVSS 9.3, Movable Type OS command injection",
+        "CVE-2026-144980: CVSS 8.7, Movable Type API information disclosure"
+      ],
+      "bottom_line": "If you operate Quantum CatDV Server or Six Apart Movable Type, you must patch or isolate these systems immediately to prevent unauthorized administrative access and remote command execution.",
+      "claims": [
+        {
+          "text": "CISA added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities (KEV) catalog.",
+          "support_span": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.",
+          "status": "entailed"
+        },
+        {
+          "text": "Attackers weaponized CatDV flaws to create unauthorized administrator accounts.",
+          "support_span": "In the observed attack, unknown threat actors are said to have weaponized the flaws to create unauthorized administrator accounts and then abuse them to obtain authenticated access to the application.",
+          "status": "contradicted"
+        },
+        {
+          "text": "Quantum CatDV Server 10.8.1 addresses the vulnerabilities.",
+          "support_span": "It has been addressed in version CatDV Server 10.8.1.",
+          "status": "entailed"
+        }
+      ],
+      "trust_score": 37,
+      "interest_score": 100,
+      "corroboration": 2,
+      "blend": 69.2,
+      "is_new": false,
+      "summary_source": "model",
+      "alt_keys": [
+        "5f6b49fd951a2d94",
+        "c3b19866b4e38964"
+      ],
+      "critical_signal": "emergency patch",
+      "priority": "important",
+      "verdict": "rejected",
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+          "domain": "thehackernews.com",
+          "tier": "B"
+        },
+        {
+          "name": "CEO Economy",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSmhqUWpkQUE5bmc3T2dUN3h4VTE1NE1GYlB6eUZQaV9jRURLOVBOcmgxa2FwcVVHYnJqOUt1UXdqaEptOWhIZTZ3STQwdlE1Sl9hNHVHYTRfTTdYdFY4NC1vMlBoNG5aQVppUUllTTNqRHNLd0dFcEw1azlESkNXQmRKLVRqT3lWTlRuZmJXekQ2WFRNdTRfQzNTQnlTVGhOMjlB?oc=5",
+          "domain": "ceo-economy.publisher",
+          "tier": "C"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-12-24T05:48:28+00:00",
+      "trace": [
+        "tier B (+25)",
+        "2 independent outlets (+12)",
+        "corroborated by 2 independent outlets",
+        "importance 5/5 from gemini-3.1-flash-lite",
+        "blend 69 = trust 37 / interest 100 / corrob 50",
+        "demoted: critical capped at 5"
       ],
       "reject_reason": "1 claim(s) not supported by the source text"
     },
@@ -1846,6 +1322,144 @@
         "blend 48 = trust 70 / interest 50 / corrob 25"
       ],
       "reject_reason": "1 claim(s) not supported by the source text"
+    },
+    {
+      "cluster_key": "d688a17e6881c9e7",
+      "title": "Congress Wins 22 Deputy Pradhan Posts, BJP 7 In 4 Rajasthan Districts",
+      "category": "india_world",
+      "one_liner": "Congress wins 22 Deputy Pradhan posts across four Rajasthan districts.",
+      "tags": [
+        "india",
+        "political"
+      ],
+      "summary": "The Congress party won 22 Deputy Pradhan posts while the BJP secured 7 across four Rajasthan districts: Kota, Baran, Sri Ganganagar, and Karauli.",
+      "key_facts": [
+        "Congress Deputy Pradhan wins: 22",
+        "BJP Deputy Pradhan wins: 7",
+        "Districts: Kota, Baran, Sri Ganganagar, Karauli"
+      ],
+      "bottom_line": "Congress won 22 Deputy Pradhan posts compared to BJP's 7 in Kota, Baran, Sri Ganganagar, and Karauli districts.",
+      "claims": [
+        {
+          "text": "Congress Wins 22 Deputy Pradhan Posts, BJP 7 In 4 Rajasthan Districts",
+          "support_span": "Congress Wins 22 Deputy Pradhan Posts, BJP 7 In 4 Rajasthan Districts",
+          "status": "contradicted"
+        },
+        {
+          "text": "The elections were held in Kota, Baran, Sri Ganganagar and Karauli districts.",
+          "support_span": "The elections were held in Kota, Baran, Sri Ganganagar and Karauli districts.",
+          "status": "entailed"
+        }
+      ],
+      "trust_score": 25,
+      "interest_score": 25,
+      "corroboration": 1,
+      "blend": 25.0,
+      "is_new": true,
+      "summary_source": "model",
+      "alt_keys": [
+        "d688a17e6881c9e7"
+      ],
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "rejected",
+      "sources": [
+        {
+          "name": "NDTV India",
+          "url": "https://www.ndtv.com/india-news/congress-wins-22-deputy-pradhan-posts-bjp-7-in-4-rajasthan-districts-12513312#publisher=newsstand",
+          "domain": "ndtv.com",
+          "tier": "B"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-12-25T17:55:52+00:00",
+      "trace": [
+        "tier B (+25)",
+        "single outlet, established publication (tier B)",
+        "importance 2/5 from gemini-3.5-flash-lite",
+        "blend 25 = trust 25 / interest 25 / corrob 25"
+      ],
+      "reject_reason": "1 claim(s) not supported by the source text"
+    },
+    {
+      "cluster_key": "349f29c09c5feb0a",
+      "title": "Retail & E-Commerce Ransomware Attacks - Sector Intelligence",
+      "category": "cyber_attacks",
+      "one_liner": "Retail and e-commerce sectors remain a primary target for ransomware, with hundreds of incidents recorded across numerous threat groups.",
+      "tags": [
+        "ransomware",
+        "threat-actor",
+        "threat-intel"
+      ],
+      "summary": "SOCRadar reports that the retail and e-commerce sector has faced 829 ransomware incidents involving 119 distinct threat actors. The data highlights 10 critical-severity incidents and 3 breaches where data was publicly leaked. This intelligence underscores the persistent threat ransomware poses to the retail industry.",
+      "key_facts": [
+        "Total victims: 829",
+        "Active threat actors: 119",
+        "Critical incidents: 10"
+      ],
+      "bottom_line": "The high volume of ransomware activity in retail necessitates robust threat intelligence and defensive measures to protect against data exfiltration.",
+      "claims": [
+        {
+          "text": "Total Victims 829 in Retail & E-Commerce",
+          "support_span": "Total Victims 829 in Retail & E-Commerce",
+          "status": "contradicted"
+        },
+        {
+          "text": "Active Groups 119 distinct threat actors",
+          "support_span": "Active Groups 119 distinct threat actors",
+          "status": "contradicted"
+        }
+      ],
+      "trust_score": 10,
+      "interest_score": 50,
+      "corroboration": 1,
+      "blend": 32.5,
+      "is_new": false,
+      "summary_source": "model",
+      "alt_keys": [
+        "349f29c09c5feb0a",
+        "68dea4cb43f3a0ad",
+        "7f7d2afddd9d656a",
+        "a8fb4938f53accf7"
+      ],
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "rejected",
+      "sources": [
+        {
+          "name": "SOCRadar",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOa0VjbWJuN1QwaVBEWDdXMmw3dUhmaEpRZ01BZHNvNXg2MGdXUE90WDlxcW9uOVFGNFE5c0dLUkZzaTVVVERVRVdFQjdxM1lEZGg0N1QwLWVsTE5MY3VIYThEYkdPMzFDV2NMX2loX3RXOG9rb24tVjlYbEdGZTdBSlpHN3ZOczI1aExN?oc=5",
+          "domain": "socradar.publisher",
+          "tier": "C"
+        },
+        {
+          "name": "SOCRadar",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA2WFpsLXdXUTBmdFN1TUFUZHYyOEJFcXNoSEhaZG10X25sUnlnV3Q1YlRrX2pCaHFWS21WM01mY2s1YjROc3hoVDZoS2R4V0QwdDBibjZJQ3lzZDIzU1JwdTA4amtIRFdubHlaLWduUmhfZGtYaVI3aFBfbUw?oc=5",
+          "domain": "socradar.publisher",
+          "tier": "C"
+        },
+        {
+          "name": "SOCRadar",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5FR2w5T29aTVdMckdDRnVuWEdDYUNNa2RLUDVIVjdQcl85U25iNFN2dm1SMjJpOFR5eWh4ZG81QmtLbWdoRExQZU42eVNhc3dOZWNqOWdaRGdDVTZuT25ob2U4djZGaE9Scm9IOHc1TTEybHUyLW8zNV9tVQ?oc=5",
+          "domain": "socradar.publisher",
+          "tier": "C"
+        },
+        {
+          "name": "SOCRadar",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1xOWlsWHJ0TnZwRGpBZFBsMXkwUjFqZVVhZ2NPbW84UW9vR3BMb3FGTnlCcWFBZFV3eTFQV21jY0RsOFVrdG9kU0xTRjFrVzhwSFNHNlhTSEhNRlM3NlFsWHI1Y0ZFLVhxSEdYVWFRYUVoNzROVVBzbW4zRQ?oc=5",
+          "domain": "socradar.publisher",
+          "tier": "C"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-12-23T03:31:09+00:00",
+      "trace": [
+        "tier C (+10)",
+        "single tier-C source — treat with caution",
+        "importance 3/5 from cache",
+        "blend 32 = trust 10 / interest 50 / corrob 25"
+      ],
+      "reject_reason": "2 claim(s) not supported by the source text"
     },
     {
       "cluster_key": "5a8857de9749cf45",
