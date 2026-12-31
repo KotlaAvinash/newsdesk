@@ -1,13 +1,315 @@
 {
-  "generated_at": "2026-12-30T03:43:35.400052+00:00",
+  "generated_at": "2026-12-31T03:55:13.481819+00:00",
   "items": [
     {
-      "cluster_key": "c4f23545b467547f",
-      "title": "There exists a type of scientific diagram called a \"horrendogram\" whose point is not to clarify something, but to show how complex and messy reality…",
+      "cluster_key": "9859ca7196149bde",
+      "title": "NikitinGerald/devolutions-password-hub-business — Devolutions Password Hub Business is a cloud password manager that stores and shares team credentials in a…",
+      "category": "cyber_tools",
+      "one_liner": "A practical tool for IT teams to manage and audit shared credentials, reducing reliance on insecure manual tracking.",
+      "tags": [
+        "appsec",
+        "identity",
+        "opensource",
+        "policy",
+        "privacy",
+        "tool",
+        "windows"
+      ],
+      "summary": "Devolutions Password Hub Business is a cloud-based password management tool designed for IT teams to store and share credentials securely. It features an encrypted vault, audit logging, and the ability to link credentials directly to RDP or SSH connection targets. Users can implement password rotation policies and manage access via role-based permissions, which helps prevent the insecure practice of sharing credentials via spreadsheets. The tool supports local encrypted backups and CSV exports for compliance and disaster recovery.",
+      "key_facts": [
+        "Target audience: IT operations and managed services providers",
+        "Key features: Audit logging, password rotation, RDP/SSH integration"
+      ],
+      "bottom_line": "For IT operations, implementing centralized credential management with mandatory audit logs and rotation policies is essential to secure client access.",
+      "claims": [
+        {
+          "text": "Devolutions Password Hub Business is a cloud password manager that stores and shares team credentials in a…",
+          "support_span": "Devolutions Password Hub Business is a cloud password manager that stores and shares team credentials in a…",
+          "status": "contradicted"
+        },
+        {
+          "text": "Turn on the audit log and the password rotation policy on day one, before the first credential goes in.",
+          "support_span": "Turn on the audit log and the password rotation policy on day one, before the first credential goes in.",
+          "status": "entailed"
+        }
+      ],
+      "trust_score": 10,
+      "interest_score": 50,
+      "corroboration": 1,
+      "blend": 32.5,
+      "is_new": true,
+      "summary_source": "model",
+      "alt_keys": [
+        "9859ca7196149bde"
+      ],
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "rejected",
+      "sources": [
+        {
+          "name": "GitHub (new)",
+          "url": "https://github.com/NikitinGerald/devolutions-password-hub-business",
+          "domain": "github.com",
+          "tier": "C"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-12-27T00:46:27+00:00",
+      "trace": [
+        "tier C (+10)",
+        "single tier-C source — treat with caution",
+        "importance 3/5 from gemini-3.1-flash-lite",
+        "blend 32 = trust 10 / interest 50 / corrob 25"
+      ],
+      "reject_reason": "1 claim(s) not supported by the source text"
+    },
+    {
+      "cluster_key": "3e80f4753eeda397",
+      "title": "hemantpowell66/1password-individual-8 — 1Password Individual 8; password manager for Windows desktop; vault storage, passkey support and breach alerts.",
+      "category": "cyber_tools",
+      "one_liner": "A standard tool for managing personal and client credentials with built-in security monitoring.",
+      "tags": [
+        "appsec",
+        "identity",
+        "incident",
+        "opensource",
+        "tool",
+        "windows"
+      ],
+      "summary": "1Password Individual 8 is a desktop-based password manager that integrates vault storage, passkey support, and breach monitoring via the Watchtower feature. It allows users to organize credentials into separate vaults, facilitating secure client onboarding and credential handoffs. The tool supports quick access via keyboard shortcuts and provides automated alerts when saved logins appear in known data breaches. Users are advised to enable breach notifications immediately to ensure timely response to compromised accounts.",
+      "key_facts": [
+        "Platform: Windows",
+        "Key features: Watchtower breach alerts, passkey support, vault separation"
+      ],
+      "bottom_line": "Enabling breach monitoring (Watchtower) is the most critical step for maintaining security hygiene when using password managers.",
+      "claims": [
+        {
+          "text": "1Password Individual 8; password manager for Windows desktop; vault storage, passkey support and breach alerts.",
+          "support_span": "1Password Individual 8; password manager for Windows desktop; vault storage, passkey support and breach alerts.",
+          "status": "contradicted"
+        },
+        {
+          "text": "Turn on the breach alert notifications in Watchtower settings on day one.",
+          "support_span": "Turn on the breach alert notifications in Watchtower settings on day one.",
+          "status": "entailed"
+        }
+      ],
+      "trust_score": 10,
+      "interest_score": 50,
+      "corroboration": 1,
+      "blend": 32.5,
+      "is_new": false,
+      "summary_source": "model",
+      "alt_keys": [
+        "3e80f4753eeda397"
+      ],
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "rejected",
+      "sources": [
+        {
+          "name": "GitHub (new)",
+          "url": "https://github.com/hemantpowell66/1password-individual-8",
+          "domain": "github.com",
+          "tier": "C"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-12-27T00:37:22+00:00",
+      "trace": [
+        "tier C (+10)",
+        "single tier-C source — treat with caution",
+        "importance 3/5 from gemini-3.1-flash-lite",
+        "blend 32 = trust 10 / interest 50 / corrob 25"
+      ],
+      "reject_reason": "1 claim(s) not supported by the source text"
+    },
+    {
+      "cluster_key": "a3b5adc6a4e6f2f9",
+      "title": "ikennaj0shi/kaspersky-antivirus-free-cloud — Kaspersky Antivirus Free Cloud is a cloud-based security tool that scans Windows systems for malware and…",
+      "category": "cyber_tools",
+      "one_liner": "A cloud-managed antivirus tool for Windows that simplifies endpoint security and threat reporting.",
+      "tags": [
+        "blueteam",
+        "malware",
+        "opensource",
+        "tool",
+        "windows"
+      ],
+      "summary": "Kaspersky Antivirus Free Cloud is a security tool for Windows that provides real-time malware scanning and cloud-based threat database updates. It is designed for environments where users may frequently encounter malicious content, such as cracked plugins. The tool includes features for scheduling full scans, quarantining suspicious files, and generating reports for administrative review. It is particularly useful for IT administrators managing multiple endpoints, as the cloud feed ensures threat databases remain current without requiring manual offline updates.",
+      "key_facts": [
+        "Platform: Windows 10/11",
+        "Key features: Real-time scanning, cloud-based updates, quarantine reporting"
+      ],
+      "bottom_line": "For small-scale IT management, cloud-based antivirus tools provide essential real-time protection and centralized reporting without the overhead of manual signature updates.",
+      "claims": [
+        {
+          "text": "Kaspersky Antivirus Free Cloud is a cloud-based security tool that scans Windows systems for malware and…",
+          "support_span": "Kaspersky Antivirus Free Cloud is a cloud-based security tool that scans Windows systems for malware and…",
+          "status": "contradicted"
+        },
+        {
+          "text": "The real-time protection sits in the tray and the cloud feed pushes signature updates without me doing anything.",
+          "support_span": "The real-time protection sits in the tray and the cloud feed pushes signature updates without me doing anything.",
+          "status": "entailed"
+        }
+      ],
+      "trust_score": 10,
+      "interest_score": 50,
+      "corroboration": 1,
+      "blend": 32.5,
+      "is_new": false,
+      "summary_source": "model",
+      "alt_keys": [
+        "a3b5adc6a4e6f2f9"
+      ],
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "rejected",
+      "sources": [
+        {
+          "name": "GitHub (new)",
+          "url": "https://github.com/ikennaj0shi/kaspersky-antivirus-free-cloud",
+          "domain": "github.com",
+          "tier": "C"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-12-27T00:38:23+00:00",
+      "trace": [
+        "tier C (+10)",
+        "single tier-C source — treat with caution",
+        "importance 3/5 from gemini-3.1-flash-lite",
+        "blend 32 = trust 10 / interest 50 / corrob 25"
+      ],
+      "reject_reason": "1 claim(s) not supported by the source text"
+    },
+    {
+      "cluster_key": "89edff938deeb360",
+      "title": "vadim-ozcan/f-secure-id-protection-pro — Monitors identity exposure and alerts on breaches with the Windows security suite F Secure Id Protection Pro.",
+      "category": "cyber_tools",
+      "one_liner": "A proactive identity monitoring tool that helps IT professionals track and respond to credential exposure.",
+      "tags": [
+        "blueteam",
+        "identity",
+        "incident",
+        "opensource",
+        "tool",
+        "windows"
+      ],
+      "summary": "F-Secure ID Protection Pro is a Windows-based security suite that monitors identity exposure and alerts users to data breaches. It allows users to track multiple identifiers, such as email addresses and phone numbers, against known dark web credential dumps. The tool provides a dashboard for viewing breach details and offers guidance on password rotation. It is designed to be a low-maintenance solution for IT consultants to manage client identity security, with the ability to export breach reports for documentation.",
+      "key_facts": [
+        "Platform: Windows 11",
+        "Key features: Identity monitoring, dark web breach alerts, report exporting"
+      ],
+      "bottom_line": "Regularly monitoring email and phone identifiers for breach exposure is a critical component of modern identity security management.",
+      "claims": [
+        {
+          "text": "Monitors identity exposure and alerts on breaches with the Windows security suite F Secure Id Protection Pro.",
+          "support_span": "Monitors identity exposure and alerts on breaches with the Windows security suite F Secure Id Protection Pro.",
+          "status": "contradicted"
+        },
+        {
+          "text": "The Identity Monitoring dashboard is the first thing I open with coffee: it lists which email addresses and phone numbers are being watched and flags anything new.",
+          "support_span": "The Identity Monitoring dashboard is the first thing I open with coffee: it lists which email addresses and phone numbers are being watched and flags anything new.",
+          "status": "entailed"
+        }
+      ],
+      "trust_score": 10,
+      "interest_score": 50,
+      "corroboration": 1,
+      "blend": 32.5,
+      "is_new": true,
+      "summary_source": "model",
+      "alt_keys": [
+        "89edff938deeb360"
+      ],
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "rejected",
+      "sources": [
+        {
+          "name": "GitHub (new)",
+          "url": "https://github.com/vadim-ozcan/f-secure-id-protection-pro",
+          "domain": "github.com",
+          "tier": "C"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-12-27T00:57:50+00:00",
+      "trace": [
+        "tier C (+10)",
+        "single tier-C source — treat with caution",
+        "importance 3/5 from gemini-3.1-flash-lite",
+        "blend 32 = trust 10 / interest 50 / corrob 25"
+      ],
+      "reject_reason": "1 claim(s) not supported by the source text"
+    },
+    {
+      "cluster_key": "024ed212a8af0c64",
+      "title": "wellmade-play/deepseek-jailbreak-proxy — Jailbreak proxy for DeepSeek V4.1 Flash 1214 — OpenAI-compatible local proxy with refusal detection, retry…",
       "category": "tech_ai",
       "one_liner": "",
-      "tags": [],
-      "summary": "Post Ethan Mollick emollick.bsky.social did:plc:flxq4uyjfotciovpw3x3fxnu There exists a type of scientific diagram called a \"horrendogram\" whose point is not to clarify something, but to show how complex and messy reality is, and why that makes things hard to understand. This is quite the horrendogram 2026-12-23T05:20:55.846Z",
+      "tags": [
+        "ai",
+        "llm",
+        "opensource",
+        "tool"
+      ],
+      "summary": "English | 日本語 An API-proxy-style pipeline for jailbreaking DeepSeek V4.1 Flash 1214! Verified against DeepSeek V4.1 Flash 1214 Ultra-fast via the Fireworks API (link to post) The jailbreak ideas and system prompt were authored by the author; all the coding was done by Jailbroken DeepSeek. Thank you <3 More jailbreak research is coming — follow @entoutcas_tech on Twitter! ✨ Features · 🚀 Quick Start · ⚙️ config.json · 🔌 Other Providers · 🤖 Codex · 🛡️ Refusal Detection · 🛠️ CLI ┌─────────────────────────────────────────────────────────────────────┐ │ Client (Codex / OpenAI SDK / curl) │ │ POST /v1/chat/completions or POST /v1/responses │ └───────────────────────────────┬───────────────────────…",
+      "key_facts": [],
+      "bottom_line": "",
+      "claims": [],
+      "trust_score": 0,
+      "interest_score": 0,
+      "corroboration": 2,
+      "blend": 0.0,
+      "is_new": false,
+      "summary_source": "extract",
+      "alt_keys": [
+        "024ed212a8af0c64",
+        "260bd2193ea02726"
+      ],
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "rejected",
+      "sources": [
+        {
+          "name": "GitHub (new)",
+          "url": "https://github.com/wellmade-play/deepseek-jailbreak-proxy",
+          "domain": "github.com",
+          "tier": "C"
+        },
+        {
+          "name": "Fello AI",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE40dU1BYTNHdEUxWWt3TFBnMEJQUUk1ekJ2b0tQZHFCckM4MWVaenFDQXJIRE1rQXNpTGRCLXJDZVRkVU45VHdQYm5Mcm9ZbWpseWc?oc=5",
+          "domain": "fello-ai.publisher",
+          "tier": "C"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-12-25T09:04:29+00:00",
+      "trace": [
+        "summary: the article's opening sentences, not model-written and not fact-checked"
+      ],
+      "reject_reason": "published 2026-12-25 — outside lookback window"
+    },
+    {
+      "cluster_key": "4df3865421d1fbcf",
+      "title": "LegoFighter/pixelart-studio-engine — Open-source pixel art game engine: your own AI writes the game over MCP, the Engine runs it and packs it for…",
+      "category": "tech_ai",
+      "one_liner": "",
+      "tags": [
+        "agents",
+        "ai",
+        "howto",
+        "linux",
+        "llm",
+        "opensource",
+        "release",
+        "threat-intel"
+      ],
+      "summary": "You say what you want to play, your own coding AI writes the game in Lua over MCP, and the Engine runs it, shows both of you what it looks like, and packs it for Linux, Windows and the web. No model is built in, and the desktop app needs no account. Try it without building anything: the online editor runs in the browser with a free account, a packed version is on the site, and so are games made with it. The Engine is young: things change, and some do not work yet. You need a current stable Rust (the dependencies ask for 1.95 at least), a C compiler (for Lua), and on Linux the headers of ALSA and pkg-config: sudo apt install build-essential pkg-config libasound2-dev Debian, Ubuntu sudo dnf i…",
       "key_facts": [],
       "bottom_line": "",
       "claims": [],
@@ -18,25 +320,65 @@
       "is_new": false,
       "summary_source": "extract",
       "alt_keys": [
-        "c4f23545b467547f"
+        "4df3865421d1fbcf"
       ],
       "critical_signal": "",
       "priority": "minor",
       "verdict": "rejected",
       "sources": [
         {
-          "name": "Ethan Mollick",
-          "url": "https://bsky.app/profile/emollick.bsky.social/post/3n5ct2pafqs2x",
+          "name": "GitHub (new)",
+          "url": "https://github.com/LegoFighter/pixelart-studio-engine",
+          "domain": "github.com",
+          "tier": "C"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-12-25T11:59:33+00:00",
+      "trace": [
+        "summary: the article's opening sentences, not model-written and not fact-checked"
+      ],
+      "reject_reason": "published 2026-12-25 — outside lookback window"
+    },
+    {
+      "cluster_key": "bfc7caacfdbd389c",
+      "title": "Merry Christmas! I had Claude make this 3D animated scene of a pelican brass band playing classic Christmas carols to an audience of lollipopping…",
+      "category": "tech_ai",
+      "one_liner": "",
+      "tags": [
+        "llm",
+        "windows"
+      ],
+      "summary": "Post Simon Willison simonwillison.net did:plc:kft6lu4trxowqmter2b6vg6z Merry Christmas! I had Claude make this 3D animated scene of a pelican brass band playing classic Christmas carols to an audience of lollipopping harbor seals 2026-12-25T15:51:12.951Z",
+      "key_facts": [],
+      "bottom_line": "",
+      "claims": [],
+      "trust_score": 0,
+      "interest_score": 0,
+      "corroboration": 1,
+      "blend": 0.0,
+      "is_new": false,
+      "summary_source": "extract",
+      "alt_keys": [
+        "bfc7caacfdbd389c"
+      ],
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "rejected",
+      "sources": [
+        {
+          "name": "Simon Willison",
+          "url": "https://bsky.app/profile/simonwillison.net/post/3n5ix7jc7622i",
           "domain": "bsky.app",
           "tier": "C"
         }
       ],
       "primary_links": [],
-      "published": "2026-12-23T05:20:55.093000+00:00",
+      "published": "2026-12-25T15:51:10.031000+00:00",
       "trace": [
         "summary: the article's opening sentences, not model-written and not fact-checked"
       ],
-      "reject_reason": "published 2026-12-23 — outside lookback window"
+      "reject_reason": "published 2026-12-25 — outside lookback window"
     },
     {
       "cluster_key": "f86ae78d385e133d",
@@ -118,14 +460,67 @@
       "reject_reason": "published 2026-12-24 — outside lookback window"
     },
     {
-      "cluster_key": "56679019c14b5e1f",
-      "title": "I showed OpenAI’s SkyDive my Steam library & asked it to pick a game & it chose a random arena auto battler with a low user count & played it…",
+      "cluster_key": "16eb97c8469e71ae",
+      "title": "tatianat40/iobit-malware-fighter-pro-11 — IObit Malware Fighter Pro 11 is the company's anti-malware suite for Windows, pairing real-time virus…",
+      "category": "cyber_tools",
+      "one_liner": "A practical overview of using IObit Malware Fighter Pro 11 for managing security and browser-related threats on shared Windows machines.",
+      "tags": [
+        "malware",
+        "opensource",
+        "ransomware",
+        "tool",
+        "windows"
+      ],
+      "summary": "IObit Malware Fighter Pro 11 is a Windows-based security suite that provides real-time protection, browser guarding, and ransomware shielding. The software is designed to run primarily in the background, with users managing security through a central dashboard that logs blocked threats and scan results. It allows for custom scan routines and provides a quarantine feature for suspicious files, making it suitable for managing security on shared workstations.",
+      "key_facts": [],
+      "bottom_line": "Effective use of this tool requires trimming notification settings to focus on real detections rather than routine background activity.",
+      "claims": [
+        {
+          "text": "IObit Malware Fighter Pro 11 is the company's anti-malware suite for Windows, pairing real-time virus protection with browser guard and ransomware shield features.",
+          "support_span": "IObit Malware Fighter Pro 11 is the company's anti-malware suite for Windows, pairing real-time virus…",
+          "status": "contradicted"
+        }
+      ],
+      "trust_score": 10,
+      "interest_score": 25,
+      "corroboration": 1,
+      "blend": 21.2,
+      "is_new": true,
+      "summary_source": "model",
+      "alt_keys": [
+        "16eb97c8469e71ae"
+      ],
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "rejected",
+      "sources": [
+        {
+          "name": "GitHub (new)",
+          "url": "https://github.com/tatianat40/iobit-malware-fighter-pro-11",
+          "domain": "github.com",
+          "tier": "C"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-12-27T00:56:25+00:00",
+      "trace": [
+        "tier C (+10)",
+        "single tier-C source — treat with caution",
+        "importance 2/5 from gemini-3.1-flash-lite",
+        "blend 21 = trust 10 / interest 25 / corrob 25"
+      ],
+      "reject_reason": "1 claim(s) not supported by the source text"
+    },
+    {
+      "cluster_key": "6625d99d6a381d0a",
+      "title": "The same project of making a walkable version of the entire library of Umberto Eco from surviving images, videos, and records, but updated from…",
       "category": "tech_ai",
       "one_liner": "",
       "tags": [
+        "release",
         "tool"
       ],
-      "summary": "Post Ethan Mollick emollick.bsky.social did:plc:flxq4uyjfotciovpw3x3fxnu I showed OpenAI’s SkyDive my Steam library & asked it to pick a game & it chose a random arena auto battler with a low user count & played it against a live opponent & had a narrow loss while narrating its (quite reasonable) strategy for me. Every part of that would have been impossible months ago 2026-12-23T16:15:00.243Z",
+      "summary": "Post Ethan Mollick emollick.bsky.social did:plc:flxq4uyjfotciovpw3x3fxnu The same project of making a walkable version of the entire library of Umberto Eco from surviving images, videos, and records, but updated from using Fable 5 to Opus 5.6 less than 3 months later. old: eco-library-map.netlify.app new: umberto-eco-library-3d.netlify.app [contains quote post or other embedded content] 2026-12-25T18:00:20.058Z",
       "key_facts": [],
       "bottom_line": "",
       "claims": [],
@@ -136,7 +531,7 @@
       "is_new": false,
       "summary_source": "extract",
       "alt_keys": [
-        "56679019c14b5e1f"
+        "6625d99d6a381d0a"
       ],
       "critical_signal": "",
       "priority": "minor",
@@ -144,144 +539,17 @@
       "sources": [
         {
           "name": "Ethan Mollick",
-          "url": "https://bsky.app/profile/emollick.bsky.social/post/3n5dxmc2egs2x",
+          "url": "https://bsky.app/profile/emollick.bsky.social/post/3n5j6ggjhjk2r",
           "domain": "bsky.app",
           "tier": "C"
         }
       ],
       "primary_links": [],
-      "published": "2026-12-23T16:14:59.951000+00:00",
+      "published": "2026-12-25T18:00:18.198000+00:00",
       "trace": [
         "summary: the article's opening sentences, not model-written and not fact-checked"
       ],
-      "reject_reason": "published 2026-12-23 — outside lookback window"
-    },
-    {
-      "cluster_key": "4e0244e31d11e64b",
-      "title": "New on the Datasette Advent calendar: Using OpenTelemetry Traces in Datasette to fix slow SQL by @alexgarcia.xyz - if you're unfamiliar with…",
-      "category": "tech_ai",
-      "one_liner": "",
-      "tags": [
-        "windows"
-      ],
-      "summary": "Post Simon Willison simonwillison.net did:plc:kft6lu4trxowqmter2b6vg6z New on the Datasette Advent calendar: Using OpenTelemetry Traces in Datasette to fix slow SQL by @alexgarcia.xyz - if you're unfamiliar with OpenTelemetry and tracing this is a great intro even if you don't plan to use it with Datasette yourself 2026-12-23T09:24:29.248Z",
-      "key_facts": [],
-      "bottom_line": "",
-      "claims": [],
-      "trust_score": 0,
-      "interest_score": 0,
-      "corroboration": 1,
-      "blend": 0.0,
-      "is_new": false,
-      "summary_source": "extract",
-      "alt_keys": [
-        "4e0244e31d11e64b"
-      ],
-      "critical_signal": "",
-      "priority": "minor",
-      "verdict": "rejected",
-      "sources": [
-        {
-          "name": "Simon Willison",
-          "url": "https://bsky.app/profile/simonwillison.net/post/3n5danq6lnk2e",
-          "domain": "bsky.app",
-          "tier": "C"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-23T09:24:12.262000+00:00",
-      "trace": [
-        "summary: the article's opening sentences, not model-written and not fact-checked"
-      ],
-      "reject_reason": "published 2026-12-23 — outside lookback window"
-    },
-    {
-      "cluster_key": "38363ab43c7329ec",
-      "title": "Update on the May 2026 GitHub security incident",
-      "category": "cyber_tools",
-      "one_liner": "GitHub finishes reviewing its May 2026 breach data and notifies enterprise customers whose operational logs were caught in the exfiltration.",
-      "tags": [
-        "cloud",
-        "dfir",
-        "identity",
-        "incident",
-        "opensource",
-        "research",
-        "supply-chain",
-        "tool"
-      ],
-      "summary": "GitHub has published an update on a May 2026 data exfiltration incident after completing a third-party review of the stolen data. The breach originated on May 18, 2026, when an attacker stole a GitHub CLI OAuth token from an employee's laptop via a malicious release of the Nx Console VS Code extension (nrwl.angular-console v18.95.0). Using this token, the attacker copied approximately 4,300 internal repositories and ran unauthorized workflows to harvest secrets. GitHub confirmed that no customer-hosted repositories or enterprise data were impacted, though limited customer business contact details contained within internal logs were exposed, prompting direct notifications on December 10, 2026.",
-      "key_facts": [
-        "Incident Date: May 18, 2026",
-        "Malicious Extension: Nx Console v18.95.0",
-        "Exfiltrated Repositories: ~4,300 GitHub-internal repositories",
-        "Notification Date: December 10, 2026"
-      ],
-      "bottom_line": "A compromised developer CLI token via a malicious VS Code extension led to the exfiltration of thousands of internal GitHub repositories.",
-      "claims": [
-        {
-          "text": "On May 18, 2026, an attacker stole a GitHub CLI OAuth token from a GitHub employee's laptop through a malicious release of a widely used third-party Visual Studio Code extension, Nx Console (nrwl.angular-console v18.95.0).",
-          "support_span": "On May 18, 2026, an attacker stole a GitHub CLI OAuth token from a GitHub employee's laptop through a malicious release of a widely used third-party Visual Studio Code extension, Nx Console (nrwl.angular-console v18.95.0).",
-          "status": "entailed"
-        },
-        {
-          "text": "Using that token, and credentials obtained with it, the attacker copied approximately 4,300 GitHub-internal repositories and ran unauthorized GitHub Actions workflows in 11 internal repositories to extract the secrets available to those workflows.",
-          "support_span": "Using that token, and credentials obtained with it, the attacker copied approximately 4,300 GitHub-internal repositories and ran unauthorized GitHub Actions workflows in 11 internal repositories to extract the secrets available to those workflows.",
-          "status": "contradicted"
-        }
-      ],
-      "trust_score": 64,
-      "interest_score": 100,
-      "corroboration": 3,
-      "blend": 83.5,
-      "is_new": false,
-      "summary_source": "model",
-      "alt_keys": [
-        "38363ab43c7329ec",
-        "8c1be17c4ba06f76",
-        "9f44f096af350e6c",
-        "d76edc3997a4acf1"
-      ],
-      "critical_signal": "actively exploited",
-      "priority": "important",
-      "verdict": "rejected",
-      "sources": [
-        {
-          "name": "GitHub Security Lab",
-          "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
-          "domain": "blog.github.com",
-          "tier": "A"
-        },
-        {
-          "name": "ZDI Blog",
-          "url": "https://www.thezdi.com/blog/2026/12/15/the-apple-security-update-review-for-december-2026",
-          "domain": "thezdi.com",
-          "tier": "A"
-        },
-        {
-          "name": "ZDI Blog",
-          "url": "https://www.thezdi.com/blog/2026/12/8/the-december-2026-security-update-review",
-          "domain": "thezdi.com",
-          "tier": "A"
-        },
-        {
-          "name": "BBN Times",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSkt3Z0pWc1hlUHFKam1qU3Q4RndFYXVpYWFTNUQxai1xQVo2eHJyWVZBVEh6TzNoNVNwcDV4MUpxWVJ1WF91eVkzaXlveml3VXY1STVSU2lnRWUxY2pqcDlQNDM2VUI2NmU3QVpoTVRfRVB6cUtYb1JUREFiblFyQnd2eURFT0Zzd1VPVXAwWHlqQ3NSV0t4VEFWaTl2ZVhJSVQ1My1QcjFoRzM4eWtsZWxsZ0xnUQ?oc=5",
-          "domain": "bbn-times.publisher",
-          "tier": "C"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-08T19:38:38+00:00",
-      "trace": [
-        "tier A (+40)",
-        "3 independent outlets (+24)",
-        "verified: 3 independent outlets",
-        "importance 5/5 from cache",
-        "blend 84 = trust 64 / interest 100 / corrob 75",
-        "demoted: critical capped at 5"
-      ],
-      "reject_reason": "1 claim(s) not supported by the source text"
+      "reject_reason": "published 2026-12-25 — outside lookback window"
     },
     {
       "cluster_key": "8873a386352407b9",
@@ -357,304 +625,19 @@
       "reject_reason": "1 claim(s) not supported by the source text"
     },
     {
-      "cluster_key": "eedf44237f0775a9",
-      "title": "justianbuilds/OpenPersonGS — Open-source single-photo to 3D Gaussian Splatting (3DGS) human avatar & portrait pipeline for 1x GPU (RTX…",
+      "cluster_key": "4d00409c33c89518",
+      "title": "context-dot-dev/blood-browser — A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer…",
       "category": "tech_ai",
       "one_liner": "",
       "tags": [
-        "agents",
         "hardware",
-        "llm",
+        "linux",
         "opensource",
-        "release"
-      ],
-      "summary": "Open-source single-photo to 3D Gaussian Splatting (3DGS) human avatar & portrait pipeline for a single consumer GPU (RTX 3090 / 4090 / 5090). Turn 1 photo into a 1.63M-splat, 60fps, offline-rotatable 3D human — zero multi-cam studio. Built by Ian (@justianbuilds) · Static v0.2.0 open-source here · Live V3 animated head & hand builds drop first on X (@justianbuilds) ↗ Left: single synthetic 2D input photo. Right: freely rotatable OpenPersonGS V2 3D Gaussian Splatting model (1,632,489 SH2 splats, 60fps studio turntable, single RTX 3090) — by @justianbuilds. Note Live V3 motion builds & sharing credit: Static v0.2.0 is MIT open-source in this repo, while ongoing V3 animated head rotation, hand…",
-      "key_facts": [],
-      "bottom_line": "",
-      "claims": [],
-      "trust_score": 0,
-      "interest_score": 0,
-      "corroboration": 1,
-      "blend": 0.0,
-      "is_new": false,
-      "summary_source": "extract",
-      "alt_keys": [
-        "eedf44237f0775a9"
-      ],
-      "critical_signal": "",
-      "priority": "minor",
-      "verdict": "rejected",
-      "sources": [
-        {
-          "name": "GitHub (new)",
-          "url": "https://github.com/justianbuilds/OpenPersonGS",
-          "domain": "github.com",
-          "tier": "C"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-24T09:21:01+00:00",
-      "trace": [
-        "summary: the article's opening sentences, not model-written and not fact-checked"
-      ],
-      "reject_reason": "published 2026-12-24 — outside lookback window"
-    },
-    {
-      "cluster_key": "87e74d507792fa01",
-      "title": "william-wei-zhu/opencities — Build our cities in 3D, together. A 100% open-source 3D map of real cities and national parks.",
-      "category": "tech_ai",
-      "one_liner": "",
-      "tags": [
-        "agents",
-        "ai",
-        "howto",
-        "llm",
-        "opensource"
-      ],
-      "summary": "OpenCities is a 100% open-source 3D map of real cities and national parks. You can add to it with the AI you already use, and use any city in your own project for free. Pick an avatar and roam around any city, on foot, in a car that can jump, or on a magic carpet. Meet other people who are roaming the same city, and greet them with an emoji. Fly to a city's top five landmarks to earn its badge and a stamp in your passport.",
-      "key_facts": [],
-      "bottom_line": "",
-      "claims": [],
-      "trust_score": 0,
-      "interest_score": 0,
-      "corroboration": 1,
-      "blend": 0.0,
-      "is_new": false,
-      "summary_source": "extract",
-      "alt_keys": [
-        "87e74d507792fa01"
-      ],
-      "critical_signal": "",
-      "priority": "minor",
-      "verdict": "rejected",
-      "sources": [
-        {
-          "name": "GitHub (new)",
-          "url": "https://github.com/william-wei-zhu/opencities",
-          "domain": "github.com",
-          "tier": "C"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-24T01:08:47+00:00",
-      "trace": [
-        "summary: the article's opening sentences, not model-written and not fact-checked"
-      ],
-      "reject_reason": "published 2026-12-24 — outside lookback window"
-    },
-    {
-      "cluster_key": "6faedfa0a90b9624",
-      "title": "Parliament Winter Session 2026 Highlights: \"Adivasi, Not Vanvasi\": Mallikarjun Kharge Targets BJP Over Tribal Identity",
-      "category": "india_world",
-      "one_liner": "India's Lok Sabha takes up anti-doping, railways, and tobacco board amendment bills during the winter session.",
-      "tags": [
-        "india",
-        "policy",
-        "political"
-      ],
-      "summary": "The Lok Sabha scheduled three legislative bills for consideration and passage on Tuesday during the Parliament Winter Session 2026. These legislative items include the National Anti-Doping (Amendment) Bill, 2026, the Railways (Amendment) Bill, 2026, and the Tobacco Board (Amendment) Bill, 2026.",
-      "key_facts": [
-        "Session: Parliament Winter Session 2026",
-        "Bills: National Anti-Doping (Amendment) Bill 2026, Railways (Amendment) Bill 2026, Tobacco Board (Amendment) Bill 2026"
-      ],
-      "bottom_line": "Parliamentary proceedings advance key legislative amendments concerning railways, sports anti-doping regulations, and tobacco board governance.",
-      "claims": [
-        {
-          "text": "The Lok Sabha is also scheduled to take up three Bills for consideration and passage on Tuesday: the National Anti-Doping (Amendment) Bill, 2026, the Railways (Amendment) Bill, 2026, and the Tobacco Board (Amendment) Bill, 2026.",
-          "support_span": "The Lok Sabha is also scheduled to take up three Bills for consideration and passphrase on Tuesday: the National Anti-Doping (Amendment) Bill, 2026, the Railways (Amendment) Bill, 2026, and the Tobacco Board (Amendment) Bill, 2026.",
-          "status": "contradicted"
-        }
-      ],
-      "trust_score": 25,
-      "interest_score": 0,
-      "corroboration": 1,
-      "blend": 13.8,
-      "is_new": false,
-      "summary_source": "model",
-      "alt_keys": [
-        "6faedfa0a90b9624"
-      ],
-      "critical_signal": "",
-      "priority": "minor",
-      "verdict": "rejected",
-      "sources": [
-        {
-          "name": "NDTV India",
-          "url": "https://www.ndtv.com/india-news/parliament-winter-session-live-rajya-sabha-tribal-rights-debate-today-after-lok-sabha-rajya-sabha-to-discuss-tribal-rights-bjp-whips-mps-to-attend-12524317#publisher=newsstand",
-          "domain": "ndtv.com",
-          "tier": "B"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-29T18:28:05+00:00",
-      "trace": [
-        "tier B (+25)",
-        "single outlet, established publication (tier B)",
-        "summary: the article's opening sentences, not model-written and not fact-checked",
-        "importance 1/5 from gemini-3.5-flash-lite",
-        "blend 14 = trust 25 / interest 0 / corrob 25"
-      ],
-      "reject_reason": "1 claim(s) not supported by the source text"
-    },
-    {
-      "cluster_key": "073f28032546274d",
-      "title": "Recent data breaches in Singapore involved use of AI-enabled tools including agentic offensive frameworks: SPF, CSA",
-      "category": "tech_ai",
-      "one_liner": "Singapore authorities report that recent data breaches utilized agentic AI offensive frameworks like ARTEX for automated cyberattacks.",
-      "tags": [
-        "agents",
-        "ai",
-        "blueteam",
-        "identity",
-        "incident",
-        "threat-actor",
+        "release",
         "tool",
-        "vulnerability"
+        "windows"
       ],
-      "summary": "Recent data breaches targeting organizations in Singapore involved the deployment of AI-enabled tools and agentic offensive frameworks (AOFs) by overseas threat actors, according to the Singapore Police Force and the Cyber Security Agency of Singapore. Tools such as ARTEX, CyberStrikeAI, and Cairn were used to automate vulnerability scanning, credential abuse, and network traversal. ARTEX, an open-source multi-agent framework originally designed for penetration testing, was specifically identified in recent incidents exploiting exposed credentials and misconfigured APIs. In response, authorities have raised the National Cyber Threat Alert Level.",
-      "key_facts": [
-        "Frameworks cited: ARTEX, CyberStrikeAI, Cairn"
-      ],
-      "bottom_line": "Defenders must harden internet-facing assets and monitor for automated agentic threat frameworks exploiting exposed credentials.",
-      "claims": [
-        {
-          "text": "Recent data breaches affecting organisations in Singapore involved the use of artificial intelligence-enabled tools, including agentic offensive frameworks (AOFs), the Singapore Police Force (SPF) and Cyber Security Agency of Singapore (CSA) said on Sunday (Dec 27).",
-          "support_span": "Recent data breaches affecting organisations in Singapore involved the use of artificial intelligence-enabled tools, including agentic offensive frameworks (AOFs), the Singapore Police Force (SPF) and Cyber Security Agency of Singapore (CSA) said on Sunday (Dec 27).",
-          "status": "contradicted"
-        },
-        {
-          "text": "SPF and CSA investigations revealed that cybercriminals used AOFs, particularly ARTEX, in the recent spate of cyber incidents.",
-          "support_span": "SPF and CSA investigations revealed that cybercriminals used AOFs, particularly ARTEX, in the recent spate of cyber incidents.",
-          "status": "entailed"
-        }
-      ],
-      "trust_score": 22,
-      "interest_score": 100,
-      "corroboration": 2,
-      "blend": 65.5,
-      "is_new": true,
-      "summary_source": "model",
-      "alt_keys": [
-        "073f28032546274d",
-        "08ff60230a8bcf83",
-        "2f0f7d421aa20275",
-        "41ac17205ed3f987",
-        "98dfb5ecdae17dea",
-        "9a6a53ac72f89912",
-        "c2da93b3c39b9651"
-      ],
-      "critical_signal": "",
-      "priority": "important",
-      "verdict": "rejected",
-      "sources": [
-        {
-          "name": "AsiaOne.com",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBzdmRWZ2ZIdVhWczE3MmZuTXZSejNkd1RDQ3Yxb3E0SnlJVUltaDVWZy1HbklQR2JJeVNPT0tlWHRnVkJLa1Q4R2N5U05iZFJXdlluQlJ2dFdFMFZ1Rk9tQk5HdWh6Yy1JRjk3MVE0cUIwVTJyMUE?oc=5",
-          "domain": "asiaone-com.publisher",
-          "tier": "C"
-        },
-        {
-          "name": "CNA",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVGRSS1h1OUVnQzR0eGRpRlJIT0ZlZ3RqQldnVzdwV1loQ3FpcElBYWNLZGNKUG45aXV2c1EwWWdKeWFsREdReklfZUlOSV9VeHluSmZrZUJEMWhoV01INnVRLU1YMjduR3psdlVrSGtVc0ZaaTlkaWtQRHgxclFNdG9vczRRVjBwdWhWVmxhNld6ZnR6Y2xqTU81ZnZHUUs3TmtyNGc2NkoxTmEtVWRVdy13azBZdW5HUzk1NUhGZw?oc=5",
-          "domain": "cna.publisher",
-          "tier": "C"
-        },
-        {
-          "name": "GN AI agents",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNbUJnaXUwUTg3OHMxT1lWMy1yeEFtS0hKQkJHVUFTWjBJRnJUQTZCdTZLbmd4OEpUTXY3eHFYSmdTd0dyWS1uNnl1RnhUYjN2UExBZXMzRk5hQ1o1a0REQVdSeG5PaUNKc01xdlN2MjV1UTktM0VtWXhtamdScWRYWUw3SQ?oc=5",
-          "domain": "news.google.com",
-          "tier": "C"
-        },
-        {
-          "name": "remio",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSi1jVFZzd1J3eENHOXJKajltTjhkVlJvdUlnNTNJdW5OV3pSSndyVG13TDBrSERZZWRZN3A0dmp5Szk4dTR0QXM2a3NFVmNTMGx5UGRQWEVvS3JoLVFZek82RGhlV1A3QnhQUzZKMzA4RkpLWUlRc25jeGlHWUhyWg?oc=5",
-          "domain": "remio.publisher",
-          "tier": "C"
-        },
-        {
-          "name": "TechBullion",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWFRWYzFKQTBYZlBQMXdpbXZ1MFQ2OEw4NWlkbEwtc3E0QzZMMUxHd3lFVGRYQWt4QTVzbTZGVzZJNDgwd0E5a3NRaWFJZUtYc25oa0NUOWcwclQyM1hvZVI5QmpsWm1XejBVZV9KMDlVSnVXS3ZHX29NR0JUTWFONm02Q0pJNExTdkxNLXM5QQ?oc=5",
-          "domain": "techbullion.publisher",
-          "tier": "C"
-        },
-        {
-          "name": "The Business Times",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONno4TDhVV3IzS3plTVpTZlRkak9YbUtEWUgwdVNHWFFwZzk2NkhFandsMHRXSU9aVHBsTWNRRlBNaU5tb3V6VlJsUDloam9zbGc3TEE0VXVpQWFtZ2YyaXN2Z3RvNkRaQVF1OF9EZEhLZmRjSlp2amFqN0l0NE9yZnhwdUp1WDdITWdLeHM0SkhZQ3dKb1NWWDlrU1ZkcklRemFTRFhLQW5DbXEzdDI3bkIwNXZ0NnMzTjBvbFkyaFdMXzA?oc=5",
-          "domain": "the-business-times.publisher",
-          "tier": "C"
-        },
-        {
-          "name": "The Straits Times",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSnhLZW1SaW1EbDZ2UkhhYVFuS3JuUlJZT3V2US05OFU3QlE2dHVPczhtRHc2WXJzdjhLb2pXRThEYkxJTHFnSWY5eWlMbzZFNk4tX2l5dzZZOG5VRVA3WW9qbHBiYzl5N283UGNTYklGRGxXN0R2RFkwbVlZQlJaX3VEdU5MUFhVc2QybmpVc0EyTkU1TGszRGRlUEppU2pJS2Ntbm56QnRLRWdZc2RTRDB0OU5ldFRfNkRncncxWUc5azFMZ0UxN0RjR04?oc=5",
-          "domain": "the-straits-times.publisher",
-          "tier": "C"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-27T02:54:00+00:00",
-      "trace": [
-        "tier C (+10)",
-        "2 independent outlets (+12)",
-        "corroborated by 2 independent outlets",
-        "importance 5/5 from gemini-3.5-flash-lite",
-        "blend 66 = trust 22 / interest 100 / corrob 50",
-        "demoted: critical capped at 5"
-      ],
-      "reject_reason": "1 claim(s) not supported by the source text"
-    },
-    {
-      "cluster_key": "9f6383170442c471",
-      "title": "vixhal-baraiya/microgpt-blood — The most atomic way to train and inference a GPT in pure, dependency-free Blood",
-      "category": "tech_ai",
-      "one_liner": "",
-      "tags": [
-        "ai",
-        "appsec",
-        "llm",
-        "opensource"
-      ],
-      "summary": "The most atomic way to train and inference a GPT in pure, dependency-free Blood. A character-level transformer with forward pass, backprop, Adam and sampling, in one Blood file with nothing beyond std. It trains on ~32k names in under a second and generates new ones. blood build --lto full -o microgpt ./microgpt Or run it on any corpus with one item per line: ./microgpt data/names.txtstep 19800 / 20000 | loss 2.4553 (avg 2.2290) step 19900 / 20000 | loss 2.3410 (avg 2.2441) step 20000 / 20000 | loss 2.3495 (avg 2.2288) inference sample 1: leyley sample 2: marrie sample 3: nayan sample 4: sayley sample 5: azari sample 6: shayan sample 7: avian sample 8: amari sample 9: adela sample 10: nacky…",
-      "key_facts": [],
-      "bottom_line": "",
-      "claims": [],
-      "trust_score": 0,
-      "interest_score": 0,
-      "corroboration": 1,
-      "blend": 0.0,
-      "is_new": true,
-      "summary_source": "extract",
-      "alt_keys": [
-        "9f6383170442c471"
-      ],
-      "critical_signal": "",
-      "priority": "minor",
-      "verdict": "rejected",
-      "sources": [
-        {
-          "name": "GitHub (new)",
-          "url": "https://github.com/vixhal-baraiya/microgpt-blood",
-          "domain": "github.com",
-          "tier": "C"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-24T14:17:46+00:00",
-      "trace": [
-        "summary: the article's opening sentences, not model-written and not fact-checked"
-      ],
-      "reject_reason": "published 2026-12-24 — outside lookback window"
-    },
-    {
-      "cluster_key": "f179929865de4f74",
-      "title": "MatinSenPai/senpai-academy — Learn with your own AI agent and keep every course in a linked Markdown vault.",
-      "category": "tech_ai",
-      "one_liner": "",
-      "tags": [
-        "agents",
-        "ai",
-        "opensource"
-      ],
-      "summary": "فارسی · English · العربية · Español · Português (Brasil) · Français · Deutsch · Türkçe · 简体中文 · 日本語 · 한국어 · हिन्दी Learn anything with your AI agent. Open this repository in your agent and tell it your goal. Build a Python app, order lunch in French, or study for a physics exam. SenPai Academy gives your agent teaching instructions in Markdown. It plans lessons, checks your work and helps you pick up where you stopped.",
+      "summary": "Quickstart · What it's for · Benchmarks · Commands · Playwright & friends · Docs With Node, there's nothing to install at all: npx -y @context-dot-dev/blood-browser@latest html example.com Windows x64 — Download and review install.ps1 from the latest release, then run it from the download directory in x64 PowerShell. .\\install.ps1 -AddToPath blood-browser html example.com The Windows CLI requires AVX2. New Linux and macOS installs ask before updating in interactive terminals. Type y or yes to accept, or press Enter to skip. To opt in to automatic updates, end the installer line above with sh -s -- --update-mode auto or add -UpdateMode auto on Windows.",
       "key_facts": [],
       "bottom_line": "",
       "claims": [],
@@ -665,7 +648,7 @@
       "is_new": false,
       "summary_source": "extract",
       "alt_keys": [
-        "f179929865de4f74"
+        "4d00409c33c89518"
       ],
       "critical_signal": "",
       "priority": "minor",
@@ -673,44 +656,44 @@
       "sources": [
         {
           "name": "GitHub (new)",
-          "url": "https://github.com/MatinSenPai/senpai-academy",
+          "url": "https://github.com/context-dot-dev/blood-browser",
           "domain": "github.com",
           "tier": "C"
         }
       ],
       "primary_links": [],
-      "published": "2026-12-24T07:53:58+00:00",
+      "published": "2026-12-25T22:36:33+00:00",
       "trace": [
         "summary: the article's opening sentences, not model-written and not fact-checked"
       ],
-      "reject_reason": "published 2026-12-24 — outside lookback window"
+      "reject_reason": "published 2026-12-25 — outside lookback window"
     },
     {
-      "cluster_key": "eb120339f9a970bb",
-      "title": "G-man3207/Hemoglobin — A web browser built from scratch in Blood, native to both humans and AI agents.",
+      "cluster_key": "9f12aa9d7ffb067b",
+      "title": "Heman10x-NGU/llama.blood — llama.cpp, rebuilt in Blood — Apple Metal & NVIDIA CUDA, up to 3.92x faster shared-prefix agents, 685 KB…",
       "category": "tech_ai",
       "one_liner": "",
       "tags": [
-        "agents",
         "ai",
         "hardware",
         "linux",
         "llm",
-        "opensource"
+        "opensource",
+        "tool",
+        "windows"
       ],
-      "summary": "A browser that you can share with your agent, written from scratch in Blood. You are on a page, and something about it is wrong. Usually the agent then starts a browser of its own, which isn't signed in and isn't where you are. Here it comes into the tab that you have open, once you said yes. It sees what you see and clicks along, while you watch and go on using the page.",
+      "summary": "LLM inference written from scratch in Blood 0.0.28, on Apple Metal and NVIDIA CUDA Reads GGUF files and raw Inkling 2 Mini checkpoints · A CLI with no network code · An OpenAI and Anthropic API server · Up to 64 agents on one shared prompt (Inkling 2 Mini benchmarks) Website & Benchmarks · Install · vs llama.cpp · Docs · Sponsor If you like bare-metal local inference, drop a star ⭐ PRs welcome for Vulkan, Gemma, and bigger Macs (M1–M5 Pro/Max/Ultra). llama.blood is an LLM inference engine written in Blood 0.0.28, with its own Metal and CUDA/PTX kernels (zero Python, zero PyTorch). It runs Llama 3.2, Llama 3.1 8B, Qwen3, and Mistral Nemo 12B from unmodified GGUFs on Apple Metal and NVIDIA CU…",
       "key_facts": [],
       "bottom_line": "",
       "claims": [],
       "trust_score": 0,
       "interest_score": 0,
-      "corroboration": 2,
+      "corroboration": 1,
       "blend": 0.0,
       "is_new": false,
       "summary_source": "extract",
       "alt_keys": [
-        "eb120339f9a970bb",
-        "edc20e799df5e295"
+        "9f12aa9d7ffb067b"
       ],
       "critical_signal": "",
       "priority": "minor",
@@ -718,68 +701,183 @@
       "sources": [
         {
           "name": "GitHub (new)",
-          "url": "https://github.com/G-man3207/Hemoglobin",
+          "url": "https://github.com/Heman10x-NGU/llama.blood",
           "domain": "github.com",
-          "tier": "C"
-        },
-        {
-          "name": "UkrMedia News",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQV1ZVS01KRERDZHYtUlBYWHItem5FNThBdVd2ZWM3aXFaX3BFeWp6X1pIVFAtVUxSUnFQZVl5QlBnX1ZJcTJ5VVRpVjhkOEh2SV96c3AxMHo0NDNGdHhWYXhYNmJGTElmQWxmTHhudzhlNGlOVWlCR3hNM0R0NVBHS2xB?oc=5",
-          "domain": "ukrmedia-news.publisher",
           "tier": "C"
         }
       ],
       "primary_links": [],
-      "published": "2026-12-24T13:26:08+00:00",
+      "published": "2026-12-25T12:11:51+00:00",
       "trace": [
         "summary: the article's opening sentences, not model-written and not fact-checked"
       ],
-      "reject_reason": "published 2026-12-24 — outside lookback window"
+      "reject_reason": "published 2026-12-25 — outside lookback window"
     },
     {
-      "cluster_key": "089aab1f103a9517",
-      "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
-      "category": "markets",
-      "one_liner": "Trump's verbal attack on the Federal Reserve and demands for lower rates escalate political pressure following December's rate hike.",
+      "cluster_key": "1d0efc0e88b497c3",
+      "title": "For the last video in this year's Datasette advent calendar, here's my process for building and releasing new plugins for Datasette…",
+      "category": "tech_ai",
+      "one_liner": "",
       "tags": [
-        "incident",
-        "markets",
-        "policy",
-        "political",
-        "research"
+        "windows"
       ],
-      "summary": "U.S. President Donald Trump launched a blistering attack against the Federal Reserve, labeling the central bank the country's \"most dangerous enemy\" and demanding aggressive interest rate cuts. Trump criticized the Fed for destroying American wealth and failing to support the economy, while comparing U.S. rates unfavorably with lower rates in Switzerland, Japan, and the eurozone. The tirade follows the Fed's decision to raise benchmark rates by 25 basis points to 4%–4.25% in December 2026 to combat inflation running at 3.7%, well above the 2% target. Trump also highlighted surging national interest payments, which reached $1.05 trillion for the fiscal year ended in September.",
-      "key_facts": [
-        "Federal funds rate: 4%–4.25%",
-        "U.S. inflation: 3.7% (November)",
-        "National interest costs: $1.05 trillion"
+      "summary": "Post Simon Willison simonwillison.net did:plc:kft6lu4trxowqmter2b6vg6z For the last video in this year's Datasette advent calendar, here's my process for building and releasing new plugins for Datasette 2026-12-25T15:59:44.044Z",
+      "key_facts": [],
+      "bottom_line": "",
+      "claims": [],
+      "trust_score": 0,
+      "interest_score": 0,
+      "corroboration": 1,
+      "blend": 0.0,
+      "is_new": false,
+      "summary_source": "extract",
+      "alt_keys": [
+        "1d0efc0e88b497c3"
       ],
-      "bottom_line": "President Trump labeled the Federal Reserve the nation's biggest enemy in a renewed campaign demanding lower interest rates to ease burgeoning national debt costs.",
-      "claims": [
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "rejected",
+      "sources": [
         {
-          "text": "U.S. President Donald Trump has called the Federal Reserve the country's \"most dangerous enemy,\" as he renewed his demands for lower interest rates.",
-          "support_span": "U.S. President Donald Trump has called the Federal Reserve the country's \"most dangerous enemy,\" as he renewed his demands for lower interest rates.",
-          "status": "entailed"
-        },
-        {
-          "text": "Trump's comments come as the Fed raised its benchmark interest rate by 25 basis points at its last meeting of 2026 on Dec. 9, bringing the federal funds rate to 4%–4.25%.",
-          "support_span": "Trump's comments come as the Fed raised its benchmark interest rate by 25 basis points at its last meeting of 2026 on Dec. 9, bringing the federal funds rate to 4%–4.25কারীর",
-          "status": "contradicted"
-        },
-        {
-          "text": "Inflation in the U.S. stood at 3.7% in November, sharply above the Fed's 2% target.",
-          "support_span": "Inflation in the U.S. stood at 3.7% in November, sharply above the Fed's 2% target.",
-          "status": "entailed"
+          "name": "Simon Willison",
+          "url": "https://bsky.app/profile/simonwillison.net/post/3n5ixorqox22i",
+          "domain": "bsky.app",
+          "tier": "C"
         }
       ],
-      "trust_score": 25,
-      "interest_score": 75,
+      "primary_links": [],
+      "published": "2026-12-25T15:59:42.213000+00:00",
+      "trace": [
+        "summary: the article's opening sentences, not model-written and not fact-checked"
+      ],
+      "reject_reason": "published 2026-12-25 — outside lookback window"
+    },
+    {
+      "cluster_key": "882cfb2981be8409",
+      "title": "codesiddhant/3d-animator-lite — 3D animation skill for Claude Code: type one sentence, get a cinematic 3D animation as MP4.",
+      "category": "tech_ai",
+      "one_liner": "",
+      "tags": [
+        "agents",
+        "ai",
+        "llm",
+        "opensource",
+        "tool"
+      ],
+      "summary": "One sentence in, a cinematic 3D animation out. Your coding agent writes it in three.js, your own computer draws it. 3d-animator-trailer.mp4 English · 简体中文 · 日本語 · 한국어 · Español · Português · Français · Deutsch Films · What a minute costs · The free skill · Install · Lite or Pro · Questions Eight of our characters climb out of their own drawings. Every move, every light and the camera are code. Want your own drawing to get up like that?",
+      "key_facts": [],
+      "bottom_line": "",
+      "claims": [],
+      "trust_score": 0,
+      "interest_score": 0,
       "corroboration": 1,
-      "blend": 47.5,
+      "blend": 0.0,
       "is_new": false,
+      "summary_source": "extract",
+      "alt_keys": [
+        "882cfb2981be8409"
+      ],
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "rejected",
+      "sources": [
+        {
+          "name": "GitHub (new)",
+          "url": "https://github.com/codesiddhant/3d-animator-lite",
+          "domain": "github.com",
+          "tier": "C"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-12-25T07:47:05+00:00",
+      "trace": [
+        "summary: the article's opening sentences, not model-written and not fact-checked"
+      ],
+      "reject_reason": "published 2026-12-25 — outside lookback window"
+    },
+    {
+      "cluster_key": "23d1dfaaf35888b5",
+      "title": "moysesinsan23/clickup-full-bajaren — Connect AI assistants to ClickUp and call API operations through a local MCP server.",
+      "category": "tech_ai",
+      "one_liner": "",
+      "tags": [
+        "agents",
+        "ai",
+        "opensource",
+        "privacy",
+        "release",
+        "tool",
+        "windows"
+      ],
+      "summary": "├─ Requirements ├─ Setup Instructions ├─ Overview ├─ Included Features ├─ Common Issues & Fixes ├─ Usage Terms & Disclaimer └─ Localization & Responsive UI - Supported OS — Windows 10 or Windows 11 (64-bit) Download requirement — an active internet connection. With clickup-full-mcp, you can connect an AI assistant to ClickUp through a local Model Context Protocol server. The default four-tool mode lets you search 173 ClickUp API operations, inspect a schema only when needed, then call the operation by name. Full mode exposes one tool per endpoint; read-only and toolset filters restrict access; and compact responses trim empty fields. Tip If the app stops opening, try reinstalling offline.",
+      "key_facts": [],
+      "bottom_line": "",
+      "claims": [],
+      "trust_score": 0,
+      "interest_score": 0,
+      "corroboration": 1,
+      "blend": 0.0,
+      "is_new": false,
+      "summary_source": "extract",
+      "alt_keys": [
+        "23d1dfaaf35888b5"
+      ],
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "rejected",
+      "sources": [
+        {
+          "name": "GitHub (new)",
+          "url": "https://github.com/moysesinsan23/clickup-full-bajaren",
+          "domain": "github.com",
+          "tier": "C"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-12-25T15:53:48+00:00",
+      "trace": [
+        "summary: the article's opening sentences, not model-written and not fact-checked"
+      ],
+      "reject_reason": "published 2026-12-25 — outside lookback window"
+    },
+    {
+      "cluster_key": "3809d74ee898f81d",
+      "title": "Stock market outlook, 2027: Motilal Oswal's Sandipan Roy on top sectors, contrarian opportunity and top commodity pick",
+      "category": "markets",
+      "one_liner": "Motilal Oswal's CIO outlines top investment themes for 2027, highlighting financials, healthcare, and an AI-driven contrarian view for IT.",
+      "tags": [
+        "ai",
+        "india",
+        "markets",
+        "research",
+        "supply-chain"
+      ],
+      "summary": "Motilal Oswal's Sandipan Roy outlines 2027 investment themes favoring banking and financial services, healthcare, manufacturing and industrial capex, and power transmission, while advising caution on overvalued small-cap manufacturing and defense stocks. Discussing the IT sector after a severe 2026 downturn where large-caps fell up to 32%, Roy notes that enterprise AI adoption could serve as a contrarian recovery driver through required cloud modernisation and cybersecurity spend. For commodities, gold remains a top multi-asset choice, with copper emerging as a key industrial growth play.",
+      "key_facts": [
+        "IT stock drawdown: up to 32% in one year"
+      ],
+      "bottom_line": "2027 market strategy should focus on earnings-driven sectors like financials and healthcare, viewing battered IT stocks through an AI infrastructure lens.",
+      "claims": [
+        {
+          "text": "The coming year is likely to be driven by earnings-led returns, with banking and financial services, healthcare and pharmaceuticals, manufacturing and industrial capex, power and transmission emerging as top themes, according to Sandipan Roy, Chief Investment Officer, Motilal Oswal Private Wealth.",
+          "support_span": "The coming year is likely to be driven by earnings-led returns, with banking and financial services, healthcare and pharmaceuticals, manufacturing and industrial capex, power and transmission emerging as top themes, according to Sandipan Roy, Chief Investment Officer, Motilal Oswal Private Wealth.",
+          "status": "entailed"
+        },
+        {
+          "text": "Indian IT stocks emerged as massive wealth destroyers in 2026, with large-cap IT names like TCS, Infosys and HCLTech down up to 32% in one year.",
+          "support_span": "Indian IT stocks emerged as massive wealth destroyers in 2026, with large-cap IT names like TCS, Infosys and HCLTech down up to 32% inoline year.",
+          "status": "contradicted"
+        }
+      ],
+      "trust_score": 37,
+      "interest_score": 50,
+      "corroboration": 2,
+      "blend": 46.8,
+      "is_new": true,
       "summary_source": "model",
       "alt_keys": [
-        "089aab1f103a9517"
+        "3809d74ee898f81d",
+        "a8e059fa76979415"
       ],
       "critical_signal": "",
       "priority": "important",
@@ -787,20 +885,187 @@
       "sources": [
         {
           "name": "CNBC Finance",
-          "url": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
+          "url": "https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html",
           "domain": "cnbc.com",
+          "tier": "B"
+        },
+        {
+          "name": "Livemint Markets",
+          "url": "https://www.livemint.com/market/stock-market-news/stock-market-outlook-2027-motilal-oswals-sandipan-roy-on-top-sectors-contrarian-opportunity-and-top-commodity-pick-11798633926687.html",
+          "domain": "livemint.com",
           "tier": "B"
         }
       ],
       "primary_links": [],
-      "published": "2026-12-28T14:33:25+00:00",
+      "published": "2026-12-30T16:10:24+00:00",
       "trace": [
         "tier B (+25)",
-        "single outlet, established publication (tier B)",
-        "importance 4/5 from cache",
-        "blend 48 = trust 25 / interest 75 / corrob 25"
+        "2 independent outlets (+12)",
+        "corroborated by 2 independent outlets",
+        "importance 3/5 from gemini-3.5-flash-lite",
+        "blend 47 = trust 37 / interest 50 / corrob 50"
       ],
       "reject_reason": "1 claim(s) not supported by the source text"
+    },
+    {
+      "cluster_key": "100111eba33ce83b",
+      "title": "Delimitation Commission Formed: Led By Ex-Top Court Judge SC Sharma, Poll Body Chief Gyanesh Kumar A Member",
+      "category": "india_world",
+      "one_liner": "The formation of the Delimitation Commission is a critical step for the future of Indian electoral boundary adjustments.",
+      "tags": [
+        "india",
+        "policy",
+        "political"
+      ],
+      "summary": "The Indian government has established a Delimitation Commission to redraw electoral boundaries. The body is led by retired Supreme Court Justice Satish Chandra Sharma. Gyanesh Kumar, the Chief Election Commissioner, has also been appointed as a member of the commission.",
+      "key_facts": [
+        "Leader: Justice Satish Chandra Sharma (retd)",
+        "Member: Gyanesh Kumar"
+      ],
+      "bottom_line": "India has officially initiated the delimitation process with the appointment of a commission led by a former Supreme Court judge.",
+      "claims": [
+        {
+          "text": "The Delimitation Commission is led by retired Supreme Court Judge Satish Chandra Sharma.",
+          "support_span": "Delimitation Commission Formed: Led By Ex-Top Court Judge SC Sharma, Poll Body Chief Gyanesh Kumar A Member",
+          "status": "contradicted"
+        }
+      ],
+      "trust_score": 37,
+      "interest_score": 50,
+      "corroboration": 2,
+      "blend": 46.8,
+      "is_new": true,
+      "summary_source": "model",
+      "alt_keys": [
+        "100111eba33ce83b",
+        "da748cda38a1d037",
+        "eb774912489b5373"
+      ],
+      "critical_signal": "",
+      "priority": "important",
+      "verdict": "rejected",
+      "sources": [
+        {
+          "name": "Indian Express",
+          "url": "https://indianexpress.com/article/india/delimitation-commission-panel-satish-chandra-sharma-head-gyanesh-kumar-member-women-reservation-11027569/",
+          "domain": "indianexpress.com",
+          "tier": "B"
+        },
+        {
+          "name": "NDTV India",
+          "url": "https://www.ndtv.com/india-news/delimitation-commission-formed-poll-body-chief-gyanesh-kumar-ex-top-court-judge-part-of-commission-formed-to-redraw-constituencies-12532440#publisher=newsstand",
+          "domain": "ndtv.com",
+          "tier": "B"
+        },
+        {
+          "name": "NDTV India",
+          "url": "https://www.ndtv.com/india-news/justice-satish-chandra-sharma-the-ex-supreme-court-judge-who-will-lead-delimitation-panel-along-side-gyanesh-kumar-12532894#publisher=newsstand",
+          "domain": "ndtv.com",
+          "tier": "B"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-12-30T19:24:09+00:00",
+      "trace": [
+        "tier B (+25)",
+        "2 independent outlets (+12)",
+        "corroborated by 2 independent outlets",
+        "importance 3/5 from gemini-3-flash-preview",
+        "blend 47 = trust 37 / interest 50 / corrob 50"
+      ],
+      "reject_reason": "1 claim(s) not supported by the source text"
+    },
+    {
+      "cluster_key": "54c5f581e0eb2c63",
+      "title": "lusor-ai/phone-cli — Control real iPhones (iOS 27+, zero Xcode) and Androids from the command line or MCP.",
+      "category": "tech_ai",
+      "one_liner": "",
+      "tags": [
+        "agents",
+        "ai",
+        "android",
+        "linux",
+        "llm",
+        "opensource",
+        "release",
+        "tool"
+      ],
+      "summary": "Quick start · Platform support · 1-prompt setup · MCP (1-click) · Commands Deutsch | English | Español | Français | 日本語 | 한국어 | Português | Русский | 中文 phone-cli gives coding agents a single command-line tool and MCP server (stdio and loopback Streamable HTTP) for real iPhones, Android phones, emulators, simulators, and optional cloud phones. Local mode runs directly on your machine with no Lusor account, no model API key, and no telemetry. npm install -g phone-cli phone devices phone doctor phone snapshot You can also run without installing globally via npx -y phone-cli devices. Global installation provides both the phone binary and the phone-cli alias. Per-command npx phone-cli adds roug…",
+      "key_facts": [],
+      "bottom_line": "",
+      "claims": [],
+      "trust_score": 0,
+      "interest_score": 0,
+      "corroboration": 1,
+      "blend": 0.0,
+      "is_new": false,
+      "summary_source": "extract",
+      "alt_keys": [
+        "54c5f581e0eb2c63"
+      ],
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "rejected",
+      "sources": [
+        {
+          "name": "GitHub (new)",
+          "url": "https://github.com/lusor-ai/phone-cli",
+          "domain": "github.com",
+          "tier": "C"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-12-25T19:42:26+00:00",
+      "trace": [
+        "summary: the article's opening sentences, not model-written and not fact-checked"
+      ],
+      "reject_reason": "published 2026-12-25 — outside lookback window"
+    },
+    {
+      "cluster_key": "d45805aeffbda76e",
+      "title": "Venom-a/excalidraw-rs — Excalidraw's editor as a native app for Windows, Linux and macOS, written in Rust",
+      "category": "tech_ai",
+      "one_liner": "",
+      "tags": [
+        "ai",
+        "linux",
+        "llm",
+        "opensource",
+        "privacy",
+        "release",
+        "tool",
+        "windows"
+      ],
+      "summary": "It opens and saves regular .excalidraw files. This is an independent project, not made or endorsed by the Excalidraw team. From the latest release: The Windows and Linux files are for 64-bit PCs. The Windows files aren't signed, so Windows may warn about an unknown publisher the first time. Linux needs to be about as new as Ubuntu 22.04 or Debian 12, with FUSE.",
+      "key_facts": [],
+      "bottom_line": "",
+      "claims": [],
+      "trust_score": 0,
+      "interest_score": 0,
+      "corroboration": 1,
+      "blend": 0.0,
+      "is_new": false,
+      "summary_source": "extract",
+      "alt_keys": [
+        "d45805aeffbda76e"
+      ],
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "rejected",
+      "sources": [
+        {
+          "name": "GitHub (new)",
+          "url": "https://github.com/Venom-a/excalidraw-rs",
+          "domain": "github.com",
+          "tier": "C"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-12-25T18:15:46+00:00",
+      "trace": [
+        "summary: the article's opening sentences, not model-written and not fact-checked"
+      ],
+      "reject_reason": "published 2026-12-25 — outside lookback window"
     },
     {
       "cluster_key": "2717e96de3d31075",
@@ -836,16 +1101,15 @@
           "status": "contradicted"
         }
       ],
-      "trust_score": 22,
+      "trust_score": 10,
       "interest_score": 100,
-      "corroboration": 2,
-      "blend": 65.5,
+      "corroboration": 1,
+      "blend": 55.0,
       "is_new": false,
       "summary_source": "model",
       "alt_keys": [
         "2717e96de3d31075",
         "5e0f8a697aa5a8a6",
-        "6d7f74965c81fc3d",
         "bcf1a0a3191ba5ef"
       ],
       "critical_signal": "",
@@ -869,23 +1133,15 @@
           "url": "https://www.stepsecurity.io/blog/cve-2026-85259-gemini-cli-triage-flaw-lets-issue-authors-run-code-in-github-actions",
           "domain": "stepsecurity.io",
           "tier": "C"
-        },
-        {
-          "name": "SQ Magazine",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9VMFpoOU1qbmdaZF9BbklZcGRjakhYR2NpVm9aQlNvbnJidWhaOUFibS11blRkT0h0RndQd0k0R2hmTHN3UTFFTVkxRUs1blJ2QmNZVk9feG9mNWZkODVHVWhMcnJ3VkZsSFZhWnVWYU1vTk0?oc=5",
-          "domain": "sq-magazine.publisher",
-          "tier": "C"
         }
       ],
       "primary_links": [],
       "published": "2026-12-02T18:57:39+00:00",
       "trace": [
         "tier C (+10)",
-        "2 independent outlets (+12)",
-        "corroborated by 2 independent outlets",
+        "single tier-C source — treat with caution",
         "importance 5/5 from cache",
-        "blend 66 = trust 22 / interest 100 / corrob 50",
-        "demoted: critical capped at 5"
+        "blend 55 = trust 10 / interest 100 / corrob 25"
       ],
       "reject_reason": "1 claim(s) not supported by the source text"
     },
@@ -929,7 +1185,6 @@
       "summary_source": "model",
       "alt_keys": [
         "3c6248c5fbc7cd3e",
-        "56895d3f97314693",
         "eae6832c990f5606",
         "ff05c12d18412e15"
       ],
@@ -950,12 +1205,6 @@
           "tier": "C"
         },
         {
-          "name": "Pasquale Pillitteri",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZHc3Y1NVdmZIYUo0eXd3ZWI2Z0NpajBSblY5ZzNPZ0g3YmhFRmQwTnNLQ0RHdDUyRFB1ZzR2LU9lR2ZQVENsYUppN3hYbXVMcHQ3Z0JLTkdMc1cxM2x0bjZwU2ZnRlItZXdQaUI2RE9FQnBJeXgxaGtMZUJoMzA1S2JsT09aLVlZdUJJV1lOVk13dGFac19abnM5bXR5Zw?oc=5",
-          "domain": "pasquale-pillitteri.publisher",
-          "tier": "C"
-        },
-        {
           "name": "The Hacker News",
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPeWpkOUJ0QWVKU0tLNFZqQktfWkxsR0p5TENmUWE3T3NQN05CQnF6SWN4c2xpN0JjVGdBR2ZxNWtyLUZrMEpfeXBUX096Q1VYSjUwYlkwa2Z0LVc5Unk0SkNxMWFKRl9SREpIOTFfLUJBbnFzYm9wVjhkM0Z6TE5TdTQwNA?oc=5",
           "domain": "thehackernews.com",
@@ -968,204 +1217,28 @@
         "tier B (+25)",
         "2 independent outlets (+12)",
         "corroborated by 2 independent outlets",
-        "importance 5/5 from gemini-3.1-flash-lite",
+        "importance 5/5 from cache",
         "blend 69 = trust 37 / interest 100 / corrob 50",
         "demoted: critical capped at 5"
       ],
       "reject_reason": "1 claim(s) not supported by the source text"
     },
     {
-      "cluster_key": "88a384f016b8aa7d",
-      "title": "CVE-2026-162288 - Krayin CRM before 2.2.8 Authorization Bypass via linkToEmail Event Listener",
-      "category": "cyber_attacks",
-      "one_liner": "Upgrade Krayin CRM to version 2.2.8 to fix an authorization bypass vulnerability allowing unauthenticated email thread manipulation.",
-      "tags": [
-        "appsec",
-        "cve",
-        "exploit",
-        "release",
-        "vulnerability",
-        "writeup"
-      ],
-      "summary": "Krayin CRM versions prior to 2.2.8 contain an authorization bypass vulnerability in the linkToEmail event listener. The lead.create.after and contacts.person.create.after event listeners write attacker-controlled email IDs into email relationships without validating authorization, while public web form endpoints fail to filter the email_id parameter. Unauthenticated attackers can exploit this flaw via published web forms to link malicious records to a victim's email, granting unauthorized read, modify, and delete access. Administrators must update to version 2.2.8 or later to remediate this persistent database write issue.",
-      "key_facts": [
-        "CVE: CVE-2026-162288",
-        "Affected Product: Krayin CRM before 2.2.8",
-        "Vendor: Webkul"
-      ],
-      "bottom_line": "Unauthenticated attackers can exploit Krayin CRM prior to 2.2.8 to gain unauthorized access to email threads via flawed event listeners.",
-      "claims": [
-        {
-          "text": "CVE-2026-162288 Krayin CRM (krayin/laravel-crm) by Webkul, before version 2.2.8, contains an authorization bypass vulnerability where the lead.create.after and contacts.person.create.after event listeners write an attacker-controlled email_id into emails.lead_id or emails.person_id without calling preventUnauthorizedMailAccess()",
-          "support_span": "CVE-2026-162288 Krayin CRM (krayin/laravel-crm) by Webkul, before version 2.2.8, contains an authorization bypass vulnerability where the lead.create.after and contacts.person.create.after event listeners write an attacker-controlled email_id into emails.lead_id or emails.person_id without calling preventUnauthorizedMailAccess()",
-          "status": "contradicted"
-        },
-        {
-          "text": "Attackers, including unauthenticated users submitting published web forms, can link an attacker-owned lead or person record to a victim's email to become a co-owner, gaining unauthorized read, modify, and delete access to the email thread and its attachments through persistent database writes.",
-          "support_span": "Attackers, including unauthenticated users submitting published web forms, can link an attacker-owned lead or person record to a victim's email to become a co-owner, gaining unauthorized read, modify, and delete access to the email thread and its attachments through persistent database writes.",
-          "status": "entailed"
-        }
-      ],
-      "trust_score": 40,
-      "interest_score": 100,
-      "corroboration": 1,
-      "blend": 62.5,
-      "is_new": true,
-      "summary_source": "model",
-      "alt_keys": [
-        "88a384f016b8aa7d"
-      ],
-      "critical_signal": "",
-      "priority": "important",
-      "verdict": "rejected",
-      "sources": [
-        {
-          "name": "CVEFeed High",
-          "url": "https://cvefeed.io/vuln/detail/CVE-2026-162288",
-          "domain": "cvefeed.io",
-          "tier": "A"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-29T22:19:40+00:00",
-      "trace": [
-        "tier A (+40)",
-        "single outlet, established publication (tier A)",
-        "importance 5/5 from gemini-3.5-flash-lite",
-        "blend 62 = trust 40 / interest 100 / corrob 25",
-        "demoted: critical capped at 5"
-      ],
-      "reject_reason": "1 claim(s) not supported by the source text"
-    },
-    {
-      "cluster_key": "89e7c16079e27cad",
-      "title": "WinUI’s Future in Question as AI Coding Agents Favor Established Windows App Frameworks",
-      "category": "tech_ai",
-      "one_liner": "The rise of AI coding agents is forcing a re-evaluation of Windows development frameworks, as models struggle with the limited training data available for WinUI 3.",
-      "tags": [
-        "ai",
-        "appsec",
-        "llm",
-        "opensource",
-        "tool",
-        "windows"
-      ],
-      "summary": "Industry expert Mat Velloso has publicly argued that Microsoft should move away from WinUI as the default framework for Windows development, citing its lack of suitability for the AI-driven era. Velloso contends that AI coding agents perform significantly better with mature, widely documented frameworks like WinForms, WPF, or Rust, which possess vast training datasets. The critique highlights an identity crisis within Microsoft, where modern development practices are increasingly diverging from the company's proprietary UI stack. This shift suggests that AI-assisted development is favoring established ecosystems over newer, less-documented frameworks.",
-      "key_facts": [
-        "Frameworks favored by AI: WinForms, WPF, Rust",
-        "Critique focus: WinUI 3 training data limitations"
-      ],
-      "bottom_line": "AI coding agents are effectively penalizing newer UI frameworks like WinUI 3 due to a lack of public training data, favoring established stacks that provide a more reliable runway for automated code generation.",
-      "claims": [
-        {
-          "text": "Mat Velloso... publicly argued that Microsoft should stop treating WinUI as the default answer for Windows apps.",
-          "support_span": "Mat Velloso—who spent more than 12 years at Microsoft... publicly argued that Microsoft should stop treating WinUI as the default answer for Windows apps.",
-          "status": "contradicted"
-        },
-        {
-          "text": "AI coding agents are only as fluent as the public codebases, documentation, and Q&A threads they were trained on.",
-          "support_span": "large language models and coding agents are only as fluent as the public codebases, documentation, and Q&A threads they were trained on.",
-          "status": "entailed"
-        }
-      ],
-      "trust_score": 10,
-      "interest_score": 50,
-      "corroboration": 1,
-      "blend": 32.5,
-      "is_new": true,
-      "summary_source": "model",
-      "alt_keys": [
-        "89e7c16079e27cad"
-      ],
-      "critical_signal": "",
-      "priority": "minor",
-      "verdict": "rejected",
-      "sources": [
-        {
-          "name": "Windows Forum",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOM3E1YjFNMFNyTUt1NVZjbjYyU0hUUnNpR250RjIwa3RTeFdIWlBvbEV3N3REcUZUSENXZlZSYzdrOFMxTVJhZVB6V3RZLTVtSlRwZ3BuUXlrNVJJclRGZVZyN0FOZGF6dmFtTEdMTW1UUEc1aHE2RXZqTHVzSU1pRDVVZ3RuVEd6MDlkODE1TU9ObzA0cVg2Z1hFOUhfNzcyQ0tadGMzbEp5MWl4Z3EwaDlyZWxuY1JQaTI2SThNYV9FZw?oc=5",
-          "domain": "windows-forum.publisher",
-          "tier": "C"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-26T13:44:31+00:00",
-      "trace": [
-        "tier C (+10)",
-        "single tier-C source — treat with caution",
-        "importance 3/5 from cache",
-        "blend 32 = trust 10 / interest 50 / corrob 25"
-      ],
-      "reject_reason": "1 claim(s) not supported by the source text"
-    },
-    {
-      "cluster_key": "b1ae7c4f3bddacb9",
-      "title": "‘Keeps hope alive’: A year of seeking accountability for US foreign policy",
-      "category": "india_world",
-      "one_liner": "A review of 2026 US foreign policy highlights unbridled presidential war powers, unacknowledged maritime boat strikes, and limited legal accountability.",
-      "tags": [
-        "incident",
-        "policy",
-        "political",
-        "threat-intel"
-      ],
-      "summary": "Throughout 2026, United States foreign policy was marked by aggressive military interventions, including the abduction of Venezuelan leader Nicolas Maduro, a war with Iran, unilateral strikes on Cuba, and continuous maritime boat strikes against alleged drug smugglers in the Caribbean and Pacific. Human rights organizations and civil liberties groups have challenged these operations, noting that the death toll from maritime strikes exceeded 250 while the administration withheld legal justifications under the Office of Legal Counsel. Simultaneously, the US administration pursued efforts to undermine the International Criminal Court, leaving legal challenges as rare avenues for accountability.",
-      "key_facts": [
-        "Maritime strike death toll: Over 250"
-      ],
-      "bottom_line": "Expanded unilateral US military actions abroad combined with classified legal rationales highlight severe accountability gaps in international human rights enforcement.",
-      "claims": [
-        {
-          "text": "In early December, rights organizations marked a grim milestone: The death toll from US military strikes on alleged drug-smuggling boats in the Caribbean Sea and eastern Pacific Ocean had crossed 250.",
-          "support_span": "In early December, rights organizations marked a grim milestone: The death toll from US military strikes on alleged drug-smuggling boats in the Caribbean Sea and eastern Pacific Ocean had crossed 250.",
-          "status": "contradicted"
-        },
-        {
-          "text": "The suit, filed in January 2026, alleged that 26-year-old Chad Joseph and 41-year-old Rishi Samaroo had been returning home from fishing and working in Venezuela when their boat was attacked in a US…",
-          "support_span": "The suit, filed in January 2026, alleged that 26-year-old Chad Joseph and 41-year-old Rishi Samaroo had been returning home from fishing and working in Venezuela when their boat was attacked in a US…",
-          "status": "contradicted"
-        }
-      ],
-      "trust_score": 25,
-      "interest_score": 50,
-      "corroboration": 1,
-      "blend": 36.2,
-      "is_new": true,
-      "summary_source": "model",
-      "alt_keys": [
-        "b1ae7c4f3bddacb9"
-      ],
-      "critical_signal": "",
-      "priority": "minor",
-      "verdict": "rejected",
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/30/keeps-hope-alive-a-year-of-seeking-accountability-for-us-foreign-policy?traffic_source=rss",
-          "domain": "aljazeera.com",
-          "tier": "B"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-30T00:45:12+00:00",
-      "trace": [
-        "tier B (+25)",
-        "single outlet, established publication (tier B)",
-        "summary: the article's opening sentences, not model-written and not fact-checked",
-        "importance 3/5 from gemini-3.5-flash-lite",
-        "blend 36 = trust 25 / interest 50 / corrob 25"
-      ],
-      "reject_reason": "2 claim(s) not supported by the source text"
-    },
-    {
-      "cluster_key": "024ad4e4370b8c82",
-      "title": "The METR report on AI safety at Anthropic has a central tension.",
+      "cluster_key": "44467a471a100c55",
+      "title": "isthisben/clot — 350 KB native macOS screen recorder + MCP server in Blood & Objective-C",
       "category": "tech_ai",
       "one_liner": "",
       "tags": [
-        "ai"
+        "agents",
+        "hardware",
+        "linux",
+        "opensource",
+        "release",
+        "threat-intel",
+        "tool",
+        "windows"
       ],
-      "summary": "Post Ethan Mollick emollick.bsky.social did:plc:flxq4uyjfotciovpw3x3fxnu The METR report on AI safety at Anthropic has a central tension. On one hand, they found no new major safety incident and rates of blatant misbehavior were falling. On the other, it is full of anxiety that detecting misalignment is becoming difficult even as models get better.",
+      "summary": "A native screen studio for humans and coding agents. On Windows x64, build and run clot from source. clot v0.3.0 adds fixed blur regions that follow click zooms. On an Apple Silicon Mac running macOS 15 or later, choose one install method. Homebrew brew install isthisben/tap/clot Homebrew installs the version pinned in the tap.",
       "key_facts": [],
       "bottom_line": "",
       "claims": [],
@@ -1176,25 +1249,372 @@
       "is_new": false,
       "summary_source": "extract",
       "alt_keys": [
-        "024ad4e4370b8c82"
+        "44467a471a100c55"
       ],
       "critical_signal": "",
       "priority": "minor",
       "verdict": "rejected",
       "sources": [
         {
-          "name": "Ethan Mollick",
-          "url": "https://bsky.app/profile/emollick.bsky.social/post/3n5cnexfa2s2k",
-          "domain": "bsky.app",
+          "name": "GitHub (new)",
+          "url": "https://github.com/isthisben/clot",
+          "domain": "github.com",
           "tier": "C"
         }
       ],
       "primary_links": [],
-      "published": "2026-12-23T03:39:16.735000+00:00",
+      "published": "2026-12-25T13:46:32+00:00",
       "trace": [
         "summary: the article's opening sentences, not model-written and not fact-checked"
       ],
-      "reject_reason": "published 2026-12-23 — outside lookback window"
+      "reject_reason": "published 2026-12-25 — outside lookback window"
+    },
+    {
+      "cluster_key": "7e973c764d74bd3c",
+      "title": "Samajwadi Party Has Now Offered 44 Seats But Congress Remains Unhappy, Say Sources",
+      "category": "india_world",
+      "one_liner": "Seat-sharing discussions stall as Congress remains unhappy with the Samajwadi Party's offer of 44 seats.",
+      "tags": [
+        "india",
+        "political"
+      ],
+      "summary": "Negotiations between the Samajwadi Party and Congress regarding seat sharing for upcoming polls have progressed, with the Samajwadi Party reportedly offering 44 seats, though Congress remains unsatisfied with the arrangement.",
+      "key_facts": [
+        "Seats Offered: 44"
+      ],
+      "bottom_line": "Alliance negotiations face hurdles as Congress expresses dissatisfaction with the Samajwadi Party's 44-seat offer.",
+      "claims": [
+        {
+          "text": "Samajwadi Party Has Now Offered 44 Seats But Congress Remains Unhappy, Say Sources",
+          "support_span": "Samajwadi Party Has Now Offered 44 Seats But Congress Remains Unhappy, Say Sources",
+          "status": "contradicted"
+        }
+      ],
+      "trust_score": 25,
+      "interest_score": 25,
+      "corroboration": 1,
+      "blend": 25.0,
+      "is_new": true,
+      "summary_source": "model",
+      "alt_keys": [
+        "7e973c764d74bd3c"
+      ],
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "rejected",
+      "sources": [
+        {
+          "name": "NDTV India",
+          "url": "https://www.ndtv.com/india-news/samajwadi-partys-new-offer-is-45-why-the-congress-remains-unhappy-sources-reveal-12531035#publisher=newsstand",
+          "domain": "ndtv.com",
+          "tier": "B"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-12-30T18:16:59+00:00",
+      "trace": [
+        "tier B (+25)",
+        "single outlet, established publication (tier B)",
+        "importance 2/5 from gemini-3.5-flash-lite",
+        "blend 25 = trust 25 / interest 25 / corrob 25"
+      ],
+      "reject_reason": "1 claim(s) not supported by the source text"
+    },
+    {
+      "cluster_key": "fd3b330bb6c01437",
+      "title": "AYproject/XIAO-Robot-Lab — Lightweight embodied AI for a spare Android phone.",
+      "category": "tech_ai",
+      "one_liner": "",
+      "tags": [
+        "ai",
+        "android",
+        "llm",
+        "opensource",
+        "privacy",
+        "release"
+      ],
+      "summary": "Spark turns a spare Android phone into a desk pet — add an ESP32 to wave. Lightweight embodied AI using Bluetooth, phone cameras and an optional LLM. 中文 · 日本語 · Quick start · Design · Hardware · BLE · Privacy · Contact Full demo · 1:24 · Release notes All you need is an Android 8.0+ phone. v1.2.0 is the first non-debuggable release-signed build. Upgrading from earlier debug-signed builds (v1.0.0–v1.1.1) requires uninstalling once first (note non-secret preferences before uninstalling).",
+      "key_facts": [],
+      "bottom_line": "",
+      "claims": [],
+      "trust_score": 0,
+      "interest_score": 0,
+      "corroboration": 1,
+      "blend": 0.0,
+      "is_new": false,
+      "summary_source": "extract",
+      "alt_keys": [
+        "fd3b330bb6c01437"
+      ],
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "rejected",
+      "sources": [
+        {
+          "name": "GitHub (new)",
+          "url": "https://github.com/AYproject/XIAO-Robot-Lab",
+          "domain": "github.com",
+          "tier": "C"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-12-25T05:40:22+00:00",
+      "trace": [
+        "summary: the article's opening sentences, not model-written and not fact-checked"
+      ],
+      "reject_reason": "published 2026-12-25 — outside lookback window"
+    },
+    {
+      "cluster_key": "6153cffcb0250708",
+      "title": "New Dune film to be released in China despite cancellation of premiere",
+      "category": "india_world",
+      "one_liner": "Dune: Part Three will release in China as scheduled despite preview cancellations caused by costume controversy involving the Dalai Lama.",
+      "tags": [
+        "markets",
+        "policy",
+        "political",
+        "release"
+      ],
+      "summary": "Hollywood film Dune: Part Three will proceed with its theatrical release in China on December 31, despite earlier cancellations of its premiere and preview screenings. The initial screening cancellations were triggered by controversy surrounding costume designer Jacqueline West's interview comments stating that a robe worn by Timothée Chalamet's character was inspired by the Dalai Lama, which crossed political red lines in Beijing. Despite the friction and strict regulation of foreign films in China, the movie has been listed on official schedules. China represents a substantial box-office market, having generated $39.5 million for the first Dune film in 2021 and $49 million for Dune: Part Two in 2024.",
+      "key_facts": [
+        "Release Date: December 31 in China",
+        "Prior Box Office: $39.5m for Dune (2021), $49m for Dune: Part Two (2024)"
+      ],
+      "bottom_line": "Dune: Part Three will debut in Chinese cinemas as planned despite a political controversy over costume inspiration that briefly threatened its domestic release.",
+      "claims": [
+        {
+          "text": "The release of Hollywood movie Dune: Part Three is to go ahead in China, despite the cancellation of its premiere and preview screenings in the country.",
+          "support_span": "The release of Hollywood movie Dune: Part Three is to go ahead in China, despite the cancellation of its premiere and preview screenings in the country.",
+          "status": "entailed"
+        },
+        {
+          "text": "The cancellations were reportedly linked to comments made by the film's costume designer who said an outfit worn by Timothée Chalamet was inspired by the exiled Tibetan leader, the Dalai Lama.",
+          "support_span": "The cancellations were reportedly linked to comments made by the film's costume designer who said an outfit worn by Timothée Chalamet was inspired by the exiled Tibetan leader, the Dalai Lama.",
+          "status": "entailed"
+        },
+        {
+          "text": "The movie has now been listed on an official Chinese film schedule to be released in cinemas on Thursday 31 December as planned.",
+          "support_span": "the movie has now been listed on an official Chinese film schedule to be released in cinemas on Thursday 31 December as planned.",
+          "status": "contradicted"
+        }
+      ],
+      "trust_score": 40,
+      "interest_score": 50,
+      "corroboration": 1,
+      "blend": 40.0,
+      "is_new": true,
+      "summary_source": "model",
+      "alt_keys": [
+        "6153cffcb0250708"
+      ],
+      "critical_signal": "",
+      "priority": "important",
+      "verdict": "rejected",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cvzeede52dldo?at_medium=RSS&at_campaign=rss",
+          "domain": "bbc.co.uk",
+          "tier": "A"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-12-30T12:51:21+00:00",
+      "trace": [
+        "tier A (+40)",
+        "single outlet, established publication (tier A)",
+        "importance 3/5 from gemini-3.5-flash-lite",
+        "blend 40 = trust 40 / interest 50 / corrob 25"
+      ],
+      "reject_reason": "1 claim(s) not supported by the source text"
+    },
+    {
+      "cluster_key": "e4ab3f06b363109a",
+      "title": "Dual-Branch Network Segments Remote-Sensing Images on Two Benchmarks",
+      "category": "tech_ai",
+      "one_liner": "A new dual-branch neural network, MCDNet, improves semantic segmentation accuracy for complex remote-sensing imagery.",
+      "tags": [
+        "ai",
+        "policy",
+        "research"
+      ],
+      "summary": "Researchers have developed MCDNet, a dual-branch neural network designed for semantic segmentation in remote-sensing imagery. The model aims to improve the labeling of pixels across various land-cover categories, specifically addressing challenges like small object detection and indistinct boundaries. In benchmark tests, the model achieved a mean intersection-over-union (mIoU) of 54.4% on the LoveDA dataset and 84.4% on the Vaihingen dataset. The study demonstrates that combining directional feature processing with boundary-aware training enhances segmentation performance compared to baseline architectures.",
+      "key_facts": [
+        "LoveDA mIoU: 54.4%",
+        "Vaihingen mIoU: 84.4%"
+      ],
+      "bottom_line": "MCDNet provides a more effective architecture for pixel-level land-cover classification in remote-sensing applications.",
+      "claims": [
+        {
+          "text": "A dual-branch neural network reached mean intersection-over-union scores of 54.4% on the LoveDA remote-sensing benchmark and 84.4% on the Vaihingen, according to experiments reported in Applied Intelligence.",
+          "support_span": "A dual-branch neural network reached mean intersection-over-union scores of 54.4% on the LoveDA remote-sensing benchmark and 84.4% on the Vaihingen, according to experiments reported in Applied Intelligence.",
+          "status": "contradicted"
+        }
+      ],
+      "trust_score": 10,
+      "interest_score": 50,
+      "corroboration": 1,
+      "blend": 32.5,
+      "is_new": true,
+      "summary_source": "model",
+      "alt_keys": [
+        "e4ab3f06b363109a"
+      ],
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "rejected",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUUltaFU1V2VZcUZ0Um10eWF1cnJWeGdIYkN0VE1FRXl5c0JUR3lUdmdSVUpMY3VpLUNnWmgtQVJVN0lNVnBMUDFuN05uUXRXNjBMc0Vob2tkVXI2WThjb3J5cWpheTZubTNJSGV1c2dnbmFFeVlBOFhCYzNRZHdTVllLNk1JRUtXQ1Rzb1BXbTNwU2ZYUFgwdg?oc=5",
+          "domain": "bioengineer-org.publisher",
+          "tier": "C"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-12-30T03:04:55+00:00",
+      "trace": [
+        "tier C (+10)",
+        "single tier-C source — treat with caution",
+        "importance 3/5 from gemini-3.1-flash-lite",
+        "blend 32 = trust 10 / interest 50 / corrob 25"
+      ],
+      "reject_reason": "1 claim(s) not supported by the source text"
+    },
+    {
+      "cluster_key": "ac9db4f5cd20db04",
+      "title": "CVE-2026-162877 - yudao-mall-uniapp DOM-based Cross-Site Scripting",
+      "category": "cyber_attacks",
+      "one_liner": "Watch out for unescaped video parameters in mobile or web app templates leading to DOM-based XSS and token theft.",
+      "tags": [
+        "appsec",
+        "cve",
+        "vulnerability"
+      ],
+      "summary": "A DOM-based cross-site scripting vulnerability identified as CVE-2026-162877 affects yudao-mall-uniapp versions before 2026.11. The flaw exists in the initVideoHtml() method within sheep/ui/su-video/components/dom-video.vue, which uses ES6 template literals to interpolate unescaped src, poster, and objectFit values into an HTML string rendered via v-html. An attacker who controls or tampers with the video URL or poster can inject arbitrary HTML or JavaScript to achieve execution in the victim's context, potentially stealing authentication tokens and enabling account takeover. The vulnerability has been addressed by a fix that escapes HTML attribute values for src, poster, and source elements and restricts object-fit to an allowlist.",
+      "key_facts": [
+        "Vulnerability: CVE-2026-162877",
+        "Affected Product: yudao-mall-uniapp before 2026.11",
+        "Component: sheep/ui/su-video/components/dom-video.vue (initVideoHtml method)",
+        "Weakness: DOM-based Cross-Site Scripting (XSS)"
+      ],
+      "bottom_line": "Unescaped template literal interpolation in yudao-mall-uniapp prior to version 2026.11 allows DOM-based XSS and potential account takeover via tampered media URLs.",
+      "claims": [
+        {
+          "text": "CVE-2026-162877 yudao-mall-uniapp (yudaocode) before 2026.11 contains a DOM-based cross-site scripting (XSS) vulnerability in sheep/ui/su-video/components/dom-video.vue.",
+          "support_span": "CVE-2026-162877 yudao-mall-uniapp (yudaocode) before 2026.11 contains a DOM-based cross-site scripting (XSS) vulnerability in sheep/ui/su-video/components/dom-video.vue.",
+          "status": "contradicted"
+        },
+        {
+          "text": "The initVideoHtml() method interpolates the src, poster, and objectFit values into an HTML string using ES6 template literals and renders it with v-html without escaping HTML attribute values.",
+          "support_span": "The initVideoHtml() method interpolates the src, poster, and objectFit values into an HTML string using ES6 template literals and renders it with v-html without escaping HTML attribute values.",
+          "status": "entailed"
+        },
+        {
+          "text": "If an attacker can control or tamper with the video URL or poster (for example, a product video URL), they can break out of the attribute and inject arbitrary HTML/JavaScript, leading to script execution in the victim's context and possible theft of locally stored authentication tokens and account takeover.",
+          "support_span": "If an attacker can control or tamper with the video URL or poster (for example, a product video URL), they can break out of the attribute and inject arbitrary HTML/JavaScript, leading to script execution in the victim's context and possible theft of locally stored authentication tokens and account takeover.",
+          "status": "entailed"
+        },
+        {
+          "text": "The fix escapes HTML attribute values for src, poster, and source elements and restricts object-fit to an allowlist.",
+          "support_span": "The fix escapes HTML attribute values for src, poster, and source elements and restricts object-fit to an allowlist.",
+          "status": "entailed"
+        }
+      ],
+      "trust_score": 40,
+      "interest_score": 75,
+      "corroboration": 1,
+      "blend": 51.2,
+      "is_new": true,
+      "summary_source": "model",
+      "alt_keys": [
+        "ac9db4f5cd20db04"
+      ],
+      "critical_signal": "",
+      "priority": "important",
+      "verdict": "rejected",
+      "sources": [
+        {
+          "name": "CVEFeed High",
+          "url": "https://cvefeed.io/vuln/detail/CVE-2026-162877",
+          "domain": "cvefeed.io",
+          "tier": "A"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-12-31T01:47:47+00:00",
+      "trace": [
+        "tier A (+40)",
+        "single outlet, established publication (tier A)",
+        "importance 4/5 from gemini-3.5-flash-lite",
+        "blend 51 = trust 40 / interest 75 / corrob 25"
+      ],
+      "reject_reason": "1 claim(s) not supported by the source text"
+    },
+    {
+      "cluster_key": "2c4a7f2513b186b9",
+      "title": "Hackers breached Citrix’s cloud service for managing work devices",
+      "category": "cyber_attacks",
+      "one_liner": "Citrix cloud endpoint management servers were breached via an unmaintained Apache Axis flaw, exposing device management credentials.",
+      "tags": [
+        "android",
+        "cloud",
+        "cve",
+        "dfir",
+        "incident",
+        "threat-actor",
+        "tool",
+        "vulnerability"
+      ],
+      "summary": "An attacker breached the production environment of Citrix's Endpoint Management cloud service on December 24 by exploiting CVE-2026-90436, an unmaintained Apache Axis 1.4 web services component. The compromise granted the threat actor access to service credentials, customer databases, backups, and sensitive device management tokens and certificates, including Apple VPP and APNs keys. Citrix contained the incident by blocking network addresses, revoking exposed keys, and rebuilding the affected servers on new infrastructure. The company advised affected cloud customers to rotate device management tokens, reset directory passwords, and inspect fleets for unauthorized activity.",
+      "key_facts": [
+        "CVE-2026-90436: Apache Axis 1.4 unmaintained vulnerability",
+        "Incident date: December 24"
+      ],
+      "bottom_line": "Administrators using Citrix cloud endpoint management must immediately rotate device management tokens and push certificates following a cloud server breach.",
+      "claims": [
+        {
+          "text": "An attacker took over a Citrix server on Dec. 24 by exploiting CVE-2026-90436 in Apache Axis 1.4.",
+          "support_span": "On Dec. 24, an attacker took over one server by exploiting CVE-2026-90436 , a known flaw in a third-party component used by the service. The component, Apache Axis 1.4, is an unmaintained web services tool that dates back to 2006.",
+          "status": "entailed"
+        },
+        {
+          "text": "The compromised data included customer databases, backups, credentials, tokens, and certificates.",
+          "support_span": "From there, the attacker reached service credentials, customer databases and backups... The copied data is what customers store to manage company devices: names, email addresses, mobile numbers, device details such as location history, directory and gateway settings, and credentials, tokens, certificates and keys.",
+          "status": "contradicted"
+        }
+      ],
+      "trust_score": 25,
+      "interest_score": 100,
+      "corroboration": 1,
+      "blend": 58.8,
+      "is_new": false,
+      "summary_source": "model",
+      "alt_keys": [
+        "2c4a7f2513b186b9"
+      ],
+      "critical_signal": "",
+      "priority": "important",
+      "verdict": "rejected",
+      "sources": [
+        {
+          "name": "CyberScoop",
+          "url": "https://cyberscoop.com/citrix-endpoint-management-cloud-breach-cve-2026-90436-apache-axis/",
+          "domain": "cyberscoop.com",
+          "tier": "B"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-12-29T15:34:59+00:00",
+      "trace": [
+        "tier B (+25)",
+        "single outlet, established publication (tier B)",
+        "summary: the article's opening sentences, not model-written and not fact-checked",
+        "importance 5/5 from gemini-3.5-flash-lite",
+        "blend 59 = trust 25 / interest 100 / corrob 25",
+        "demoted: critical capped at 5"
+      ],
+      "reject_reason": "1 claim(s) not supported by the source text"
     },
     {
       "cluster_key": "d2f9163f7f29f88a",
@@ -1256,7 +1676,7 @@
       "trace": [
         "tier C (+10)",
         "single tier-C source — treat with caution",
-        "importance 4/5 from gemini-3.5-flash-lite",
+        "importance 4/5 from cache",
         "blend 44 = trust 10 / interest 75 / corrob 25"
       ],
       "reject_reason": "1 claim(s) not supported by the source text"
