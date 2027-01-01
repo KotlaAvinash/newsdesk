@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T03:55:13.481819+00:00",
+  "generated_at": "2027-01-01T03:58:38.892838+00:00",
   "items": [
     {
       "cluster_key": "9859ca7196149bde",
@@ -44,7 +44,7 @@
       "trace": [
         "tier C (+10)",
         "single tier-C source — treat with caution",
-        "importance 3/5 from gemini-3.1-flash-lite",
+        "importance 3/5 from cache",
         "blend 32 = trust 10 / interest 50 / corrob 25"
       ],
       "reject_reason": "1 claim(s) not supported by the source text",
@@ -92,7 +92,7 @@
       "trace": [
         "tier C (+10)",
         "single tier-C source — treat with caution",
-        "importance 3/5 from gemini-3.1-flash-lite",
+        "importance 3/5 from cache",
         "blend 32 = trust 10 / interest 50 / corrob 25"
       ],
       "reject_reason": "1 claim(s) not supported by the source text",
@@ -139,7 +139,7 @@
       "trace": [
         "tier C (+10)",
         "single tier-C source — treat with caution",
-        "importance 3/5 from gemini-3.1-flash-lite",
+        "importance 3/5 from cache",
         "blend 32 = trust 10 / interest 50 / corrob 25"
       ],
       "reject_reason": "1 claim(s) not supported by the source text",
@@ -187,107 +187,10 @@
       "trace": [
         "tier C (+10)",
         "single tier-C source — treat with caution",
-        "importance 3/5 from gemini-3.1-flash-lite",
+        "importance 3/5 from cache",
         "blend 32 = trust 10 / interest 50 / corrob 25"
       ],
       "reject_reason": "1 claim(s) not supported by the source text",
-      "held_back": true
-    },
-    {
-      "cluster_key": "024ed212a8af0c64",
-      "title": "wellmade-play/deepseek-jailbreak-proxy — Jailbreak proxy for DeepSeek V4.1 Flash 1214 — OpenAI-compatible local proxy with refusal detection, retry…",
-      "category": "tech_ai",
-      "one_liner": "",
-      "tags": [
-        "ai",
-        "llm",
-        "opensource",
-        "tool"
-      ],
-      "summary": "English | 日本語 An API-proxy-style pipeline for jailbreaking DeepSeek V4.1 Flash 1214! Verified against DeepSeek V4.1 Flash 1214 Ultra-fast via the Fireworks API (link to post) The jailbreak ideas and system prompt were authored by the author; all the coding was done by Jailbroken DeepSeek. Thank you <3 More jailbreak research is coming — follow @entoutcas_tech on Twitter! ✨ Features · 🚀 Quick Start · ⚙️ config.json · 🔌 Other Providers · 🤖 Codex · 🛡️ Refusal Detection · 🛠️ CLI ┌─────────────────────────────────────────────────────────────────────┐ │ Client (Codex / OpenAI SDK / curl) │ │ POST /v1/chat/completions or POST /v1/responses │ └───────────────────────────────┬───────────────────────…",
-      "key_facts": [],
-      "bottom_line": "",
-      "claims": [],
-      "trust_score": 0,
-      "interest_score": 0,
-      "corroboration": 2,
-      "blend": 0.0,
-      "is_new": false,
-      "summary_source": "extract",
-      "alt_keys": [
-        "024ed212a8af0c64",
-        "260bd2193ea02726"
-      ],
-      "critical_signal": "",
-      "priority": "minor",
-      "verdict": "unverified",
-      "sources": [
-        {
-          "name": "GitHub (new)",
-          "url": "https://github.com/wellmade-play/deepseek-jailbreak-proxy",
-          "domain": "github.com",
-          "tier": "C"
-        },
-        {
-          "name": "Fello AI",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE40dU1BYTNHdEUxWWt3TFBnMEJQUUk1ekJ2b0tQZHFCckM4MWVaenFDQXJIRE1rQXNpTGRCLXJDZVRkVU45VHdQYm5Mcm9ZbWpseWc?oc=5",
-          "domain": "fello-ai.publisher",
-          "tier": "C"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-25T09:04:29+00:00",
-      "trace": [
-        "summary: the article's opening sentences, not model-written and not fact-checked"
-      ],
-      "reject_reason": "published 2026-12-25 — outside lookback window",
-      "held_back": true
-    },
-    {
-      "cluster_key": "4df3865421d1fbcf",
-      "title": "LegoFighter/pixelart-studio-engine — Open-source pixel art game engine: your own AI writes the game over MCP, the Engine runs it and packs it for…",
-      "category": "tech_ai",
-      "one_liner": "",
-      "tags": [
-        "agents",
-        "ai",
-        "howto",
-        "linux",
-        "llm",
-        "opensource",
-        "release",
-        "threat-intel"
-      ],
-      "summary": "You say what you want to play, your own coding AI writes the game in Lua over MCP, and the Engine runs it, shows both of you what it looks like, and packs it for Linux, Windows and the web. No model is built in, and the desktop app needs no account. Try it without building anything: the online editor runs in the browser with a free account, a packed version is on the site, and so are games made with it. The Engine is young: things change, and some do not work yet. You need a current stable Rust (the dependencies ask for 1.95 at least), a C compiler (for Lua), and on Linux the headers of ALSA and pkg-config: sudo apt install build-essential pkg-config libasound2-dev Debian, Ubuntu sudo dnf i…",
-      "key_facts": [],
-      "bottom_line": "",
-      "claims": [],
-      "trust_score": 0,
-      "interest_score": 0,
-      "corroboration": 1,
-      "blend": 0.0,
-      "is_new": false,
-      "summary_source": "extract",
-      "alt_keys": [
-        "4df3865421d1fbcf"
-      ],
-      "critical_signal": "",
-      "priority": "minor",
-      "verdict": "unverified",
-      "sources": [
-        {
-          "name": "GitHub (new)",
-          "url": "https://github.com/LegoFighter/pixelart-studio-engine",
-          "domain": "github.com",
-          "tier": "C"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-25T11:59:33+00:00",
-      "trace": [
-        "summary: the article's opening sentences, not model-written and not fact-checked"
-      ],
-      "reject_reason": "published 2026-12-25 — outside lookback window",
       "held_back": true
     },
     {
@@ -332,134 +235,6 @@
       "held_back": true
     },
     {
-      "cluster_key": "f86ae78d385e133d",
-      "title": "Here's a video about edit.datasette.io - a new variant of my Datasette Lite (Datasette in Pyodide/WebAssembly) that is designed to provide a free…",
-      "category": "tech_ai",
-      "one_liner": "",
-      "tags": [
-        "tool",
-        "windows"
-      ],
-      "summary": "Post Simon Willison simonwillison.net did:plc:kft6lu4trxowqmter2b6vg6z Here's a video about edit.datasette.io - a new variant of my Datasette Lite (Datasette in Pyodide/WebAssembly) that is designed to provide a free browser-based tool for loading data into SQLite, modifying and cleaning it, and download the resulting file 2026-12-24T23:05:39.141Z",
-      "key_facts": [],
-      "bottom_line": "",
-      "claims": [],
-      "trust_score": 0,
-      "interest_score": 0,
-      "corroboration": 1,
-      "blend": 0.0,
-      "is_new": false,
-      "summary_source": "extract",
-      "alt_keys": [
-        "f86ae78d385e133d"
-      ],
-      "critical_signal": "",
-      "priority": "minor",
-      "verdict": "unverified",
-      "sources": [
-        {
-          "name": "Simon Willison",
-          "url": "https://bsky.app/profile/simonwillison.net/post/3n5h6zeiyks2u",
-          "domain": "bsky.app",
-          "tier": "C"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-24T23:05:34.143000+00:00",
-      "trace": [
-        "summary: the article's opening sentences, not model-written and not fact-checked"
-      ],
-      "reject_reason": "published 2026-12-24 — outside lookback window",
-      "held_back": true
-    },
-    {
-      "cluster_key": "29f600508b037705",
-      "title": "Alex Garcia @alexgarcia.xyz introduces his new service for sharing SQLite databases via the AT Protocol (Bluesky) network, including integration…",
-      "category": "tech_ai",
-      "one_liner": "",
-      "tags": [
-        "windows"
-      ],
-      "summary": "Post Simon Willison simonwillison.net did:plc:kft6lu4trxowqmter2b6vg6z Alex Garcia @alexgarcia.xyz introduces his new service for sharing SQLite databases via the AT Protocol (Bluesky) network, including integration with Datasette Lite 2026-12-24T23:10:34.940Z",
-      "key_facts": [],
-      "bottom_line": "",
-      "claims": [],
-      "trust_score": 0,
-      "interest_score": 0,
-      "corroboration": 1,
-      "blend": 0.0,
-      "is_new": false,
-      "summary_source": "extract",
-      "alt_keys": [
-        "29f600508b037705"
-      ],
-      "critical_signal": "",
-      "priority": "minor",
-      "verdict": "unverified",
-      "sources": [
-        {
-          "name": "Simon Willison",
-          "url": "https://bsky.app/profile/simonwillison.net/post/3n5h7c2kvxk2u",
-          "domain": "bsky.app",
-          "tier": "C"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-24T23:10:25.711000+00:00",
-      "trace": [
-        "summary: the article's opening sentences, not model-written and not fact-checked"
-      ],
-      "reject_reason": "published 2026-12-24 — outside lookback window",
-      "held_back": true
-    },
-    {
-      "cluster_key": "16eb97c8469e71ae",
-      "title": "tatianat40/iobit-malware-fighter-pro-11 — IObit Malware Fighter Pro 11 is the company's anti-malware suite for Windows, pairing real-time virus…",
-      "category": "cyber_tools",
-      "one_liner": "",
-      "tags": [
-        "malware",
-        "opensource",
-        "ransomware",
-        "tool",
-        "windows"
-      ],
-      "summary": "",
-      "key_facts": [],
-      "bottom_line": "",
-      "claims": [],
-      "trust_score": 10,
-      "interest_score": 25,
-      "corroboration": 1,
-      "blend": 21.2,
-      "is_new": true,
-      "summary_source": "model",
-      "alt_keys": [
-        "16eb97c8469e71ae"
-      ],
-      "critical_signal": "",
-      "priority": "minor",
-      "verdict": "unverified",
-      "sources": [
-        {
-          "name": "GitHub (new)",
-          "url": "https://github.com/tatianat40/iobit-malware-fighter-pro-11",
-          "domain": "github.com",
-          "tier": "C"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-27T00:56:25+00:00",
-      "trace": [
-        "tier C (+10)",
-        "single tier-C source — treat with caution",
-        "importance 2/5 from gemini-3.1-flash-lite",
-        "blend 21 = trust 10 / interest 25 / corrob 25"
-      ],
-      "reject_reason": "1 claim(s) not supported by the source text",
-      "held_back": true
-    },
-    {
       "cluster_key": "6625d99d6a381d0a",
       "title": "The same project of making a walkable version of the entire library of Umberto Eco from surviving images, videos, and records, but updated from…",
       "category": "tech_ai",
@@ -501,7 +276,47 @@
       "held_back": true
     },
     {
-      "cluster_key": "8873a386352407b9",
+      "cluster_key": "679f90de32f738de",
+      "title": "Thoughts from economist Josh Gans on writing many papers using AI, including the incompatibility between how AI writes up results & what human…",
+      "category": "tech_ai",
+      "one_liner": "",
+      "tags": [
+        "ai"
+      ],
+      "summary": "Post Ethan Mollick emollick.bsky.social did:plc:flxq4uyjfotciovpw3x3fxnu Thoughts from economist Josh Gans on writing many papers using AI, including the incompatibility between how AI writes up results & what human reviewers want to read The Frankenpaper where AI tries to address every possible concern is one such mismatch.",
+      "key_facts": [],
+      "bottom_line": "",
+      "claims": [],
+      "trust_score": 0,
+      "interest_score": 0,
+      "corroboration": 1,
+      "blend": 0.0,
+      "is_new": false,
+      "summary_source": "extract",
+      "alt_keys": [
+        "679f90de32f738de"
+      ],
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "unverified",
+      "sources": [
+        {
+          "name": "Ethan Mollick",
+          "url": "https://bsky.app/profile/emollick.bsky.social/post/3n5kgr2xnt226",
+          "domain": "bsky.app",
+          "tier": "C"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-12-26T06:02:04.852000+00:00",
+      "trace": [
+        "summary: the article's opening sentences, not model-written and not fact-checked"
+      ],
+      "reject_reason": "published 2026-12-26 — outside lookback window",
+      "held_back": true
+    },
+    {
+      "cluster_key": "04a5b364de5471a6",
       "title": "Six Payloads, No Outside Server: How CI Secrets, Likely Including a Release-Signing Key, Left Fivetran's Terraform Provider Through GitHub",
       "category": "cyber_tools",
       "one_liner": "",
@@ -517,13 +332,14 @@
       "key_facts": [],
       "bottom_line": "",
       "claims": [],
-      "trust_score": 10,
+      "trust_score": 22,
       "interest_score": 100,
-      "corroboration": 1,
-      "blend": 55.0,
+      "corroboration": 2,
+      "blend": 65.5,
       "is_new": true,
       "summary_source": "model",
       "alt_keys": [
+        "04a5b364de5471a6",
         "8873a386352407b9"
       ],
       "critical_signal": "",
@@ -535,108 +351,25 @@
           "url": "https://www.stepsecurity.io/blog/fivetran-ci-secret-theft-timeline",
           "domain": "stepsecurity.io",
           "tier": "C"
+        },
+        {
+          "name": "Pasquale Pillitteri",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRVVHZjQtcEs3Y3NkY0ZoX2xycFhvWk9BQ2tJSzNhQktnamJpTXVPNXRkMFhOeUhrd3JmOGtRa01lSHVvLTN1ZUpWVjJaV3d1QV9obWM5ajRCcDl2TGpyVlFpV2EyNzdqWU9nSXVpR3M1aUFpT1Q0YnNDT1pGZkI5RVViQlJhQy1wY2lDR0lYeGZBVWNCekxHbWwwb0dGc2NYWFE?oc=5",
+          "domain": "pasquale-pillitteri.publisher",
+          "tier": "C"
         }
       ],
       "primary_links": [],
       "published": "2026-12-10T09:12:48+00:00",
       "trace": [
         "tier C (+10)",
-        "single tier-C source — treat with caution",
+        "2 independent outlets (+12)",
+        "corroborated by 2 independent outlets",
         "importance 5/5 from cache",
-        "blend 55 = trust 10 / interest 100 / corrob 25"
+        "blend 66 = trust 22 / interest 100 / corrob 50",
+        "demoted: critical capped at 5"
       ],
       "reject_reason": "1 claim(s) not supported by the source text",
-      "held_back": true
-    },
-    {
-      "cluster_key": "4d00409c33c89518",
-      "title": "context-dot-dev/blood-browser — A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer…",
-      "category": "tech_ai",
-      "one_liner": "",
-      "tags": [
-        "hardware",
-        "linux",
-        "opensource",
-        "release",
-        "tool",
-        "windows"
-      ],
-      "summary": "Quickstart · What it's for · Benchmarks · Commands · Playwright & friends · Docs With Node, there's nothing to install at all: npx -y @context-dot-dev/blood-browser@latest html example.com Windows x64 — Download and review install.ps1 from the latest release, then run it from the download directory in x64 PowerShell. .\\install.ps1 -AddToPath blood-browser html example.com The Windows CLI requires AVX2. New Linux and macOS installs ask before updating in interactive terminals. Type y or yes to accept, or press Enter to skip. To opt in to automatic updates, end the installer line above with sh -s -- --update-mode auto or add -UpdateMode auto on Windows.",
-      "key_facts": [],
-      "bottom_line": "",
-      "claims": [],
-      "trust_score": 0,
-      "interest_score": 0,
-      "corroboration": 1,
-      "blend": 0.0,
-      "is_new": false,
-      "summary_source": "extract",
-      "alt_keys": [
-        "4d00409c33c89518"
-      ],
-      "critical_signal": "",
-      "priority": "minor",
-      "verdict": "unverified",
-      "sources": [
-        {
-          "name": "GitHub (new)",
-          "url": "https://github.com/context-dot-dev/blood-browser",
-          "domain": "github.com",
-          "tier": "C"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-25T22:36:33+00:00",
-      "trace": [
-        "summary: the article's opening sentences, not model-written and not fact-checked"
-      ],
-      "reject_reason": "published 2026-12-25 — outside lookback window",
-      "held_back": true
-    },
-    {
-      "cluster_key": "9f12aa9d7ffb067b",
-      "title": "Heman10x-NGU/llama.blood — llama.cpp, rebuilt in Blood — Apple Metal & NVIDIA CUDA, up to 3.92x faster shared-prefix agents, 685 KB…",
-      "category": "tech_ai",
-      "one_liner": "",
-      "tags": [
-        "ai",
-        "hardware",
-        "linux",
-        "llm",
-        "opensource",
-        "tool",
-        "windows"
-      ],
-      "summary": "LLM inference written from scratch in Blood 0.0.28, on Apple Metal and NVIDIA CUDA Reads GGUF files and raw Inkling 2 Mini checkpoints · A CLI with no network code · An OpenAI and Anthropic API server · Up to 64 agents on one shared prompt (Inkling 2 Mini benchmarks) Website & Benchmarks · Install · vs llama.cpp · Docs · Sponsor If you like bare-metal local inference, drop a star ⭐ PRs welcome for Vulkan, Gemma, and bigger Macs (M1–M5 Pro/Max/Ultra). llama.blood is an LLM inference engine written in Blood 0.0.28, with its own Metal and CUDA/PTX kernels (zero Python, zero PyTorch). It runs Llama 3.2, Llama 3.1 8B, Qwen3, and Mistral Nemo 12B from unmodified GGUFs on Apple Metal and NVIDIA CU…",
-      "key_facts": [],
-      "bottom_line": "",
-      "claims": [],
-      "trust_score": 0,
-      "interest_score": 0,
-      "corroboration": 1,
-      "blend": 0.0,
-      "is_new": false,
-      "summary_source": "extract",
-      "alt_keys": [
-        "9f12aa9d7ffb067b"
-      ],
-      "critical_signal": "",
-      "priority": "minor",
-      "verdict": "unverified",
-      "sources": [
-        {
-          "name": "GitHub (new)",
-          "url": "https://github.com/Heman10x-NGU/llama.blood",
-          "domain": "github.com",
-          "tier": "C"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-25T12:11:51+00:00",
-      "trace": [
-        "summary: the article's opening sentences, not model-written and not fact-checked"
-      ],
-      "reject_reason": "published 2026-12-25 — outside lookback window",
       "held_back": true
     },
     {
@@ -680,64 +413,19 @@
       "held_back": true
     },
     {
-      "cluster_key": "882cfb2981be8409",
-      "title": "codesiddhant/3d-animator-lite — 3D animation skill for Claude Code: type one sentence, get a cinematic 3D animation as MP4.",
+      "cluster_key": "5d651abdb285a936",
+      "title": "web-casa/openPCManager — Open-source, offline-first Windows 10/11 PC manager (x64 & ARM64): 102 public cleanup rules, Defender hub…",
       "category": "tech_ai",
       "one_liner": "",
       "tags": [
         "agents",
-        "ai",
+        "howto",
         "llm",
         "opensource",
-        "tool"
-      ],
-      "summary": "One sentence in, a cinematic 3D animation out. Your coding agent writes it in three.js, your own computer draws it. 3d-animator-trailer.mp4 English · 简体中文 · 日本語 · 한국어 · Español · Português · Français · Deutsch Films · What a minute costs · The free skill · Install · Lite or Pro · Questions Eight of our characters climb out of their own drawings. Every move, every light and the camera are code. Want your own drawing to get up like that?",
-      "key_facts": [],
-      "bottom_line": "",
-      "claims": [],
-      "trust_score": 0,
-      "interest_score": 0,
-      "corroboration": 1,
-      "blend": 0.0,
-      "is_new": false,
-      "summary_source": "extract",
-      "alt_keys": [
-        "882cfb2981be8409"
-      ],
-      "critical_signal": "",
-      "priority": "minor",
-      "verdict": "unverified",
-      "sources": [
-        {
-          "name": "GitHub (new)",
-          "url": "https://github.com/codesiddhant/3d-animator-lite",
-          "domain": "github.com",
-          "tier": "C"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-25T07:47:05+00:00",
-      "trace": [
-        "summary: the article's opening sentences, not model-written and not fact-checked"
-      ],
-      "reject_reason": "published 2026-12-25 — outside lookback window",
-      "held_back": true
-    },
-    {
-      "cluster_key": "23d1dfaaf35888b5",
-      "title": "moysesinsan23/clickup-full-bajaren — Connect AI assistants to ClickUp and call API operations through a local MCP server.",
-      "category": "tech_ai",
-      "one_liner": "",
-      "tags": [
-        "agents",
-        "ai",
-        "opensource",
-        "privacy",
-        "release",
         "tool",
         "windows"
       ],
-      "summary": "├─ Requirements ├─ Setup Instructions ├─ Overview ├─ Included Features ├─ Common Issues & Fixes ├─ Usage Terms & Disclaimer └─ Localization & Responsive UI - Supported OS — Windows 10 or Windows 11 (64-bit) Download requirement — an active internet connection. With clickup-full-mcp, you can connect an AI assistant to ClickUp through a local Model Context Protocol server. The default four-tool mode lets you search 173 ClickUp API operations, inspect a schema only when needed, then call the operation by name. Full mode exposes one tool per endpoint; read-only and toolset filters restrict access; and compact responses trim empty fields. Tip If the app stops opening, try reinstalling offline.",
+      "summary": "A transparent, lightweight, offline-first, traceable, and recoverable open-source Windows PC manager. English · 简体中文 · 繁體中文 · Deutsch Screenshots · Features · Download · CLI & MCP · Architecture · Build Native x64 & ARM64 · English / 简体中文 / 繁體中文 / Deutsch · Light & Dark modes OpenPCManager is built by WebCasa (web.casa) using C / .NET 11 / WPF / WPF-UI. It puts restraint, transparency, and recoverability first: - ❌ Generic risky registry \"junk\" cleaners - ❌ Aggressive RAM-flushing buttons that hurt responsiveness - ❌ Default cloud file uploads, bundled adware, or popups - ❌ Forced background residency (tray & floating orb are strictly opt-in) - ❌ Automatically disabling Windows Update or pu…",
       "key_facts": [],
       "bottom_line": "",
       "claims": [],
@@ -745,10 +433,10 @@
       "interest_score": 0,
       "corroboration": 1,
       "blend": 0.0,
-      "is_new": false,
+      "is_new": true,
       "summary_source": "extract",
       "alt_keys": [
-        "23d1dfaaf35888b5"
+        "5d651abdb285a936"
       ],
       "critical_signal": "",
       "priority": "minor",
@@ -756,137 +444,66 @@
       "sources": [
         {
           "name": "GitHub (new)",
-          "url": "https://github.com/moysesinsan23/clickup-full-bajaren",
+          "url": "https://github.com/web-casa/openPCManager",
           "domain": "github.com",
           "tier": "C"
         }
       ],
       "primary_links": [],
-      "published": "2026-12-25T15:53:48+00:00",
+      "published": "2026-12-26T13:22:20+00:00",
       "trace": [
         "summary: the article's opening sentences, not model-written and not fact-checked"
       ],
-      "reject_reason": "published 2026-12-25 — outside lookback window",
+      "reject_reason": "published 2026-12-26 — outside lookback window",
       "held_back": true
     },
     {
-      "cluster_key": "3809d74ee898f81d",
-      "title": "Stock market outlook, 2027: Motilal Oswal's Sandipan Roy on top sectors, contrarian opportunity and top commodity pick",
-      "category": "markets",
+      "cluster_key": "ede804864c73150a",
+      "title": "ZackO2o/XyzCode — One 9.5 MB Pure-Rust native AI Focus Workbench (zero Electron/Node) — Always-on Steward, L2 Approval Cockpit…",
+      "category": "tech_ai",
       "one_liner": "",
       "tags": [
         "ai",
-        "india",
-        "markets",
-        "research",
-        "supply-chain"
+        "hardware",
+        "malware",
+        "opensource",
+        "tool"
       ],
-      "summary": "",
+      "summary": "Always-On Background Steward · Focus Approval Cockpit (L2) · 6-Level Thinking Effort · Direct Workspace / Full-Access Permissions · 27 Professions · Desktop Digital Egg Companion English · 简体中文 · 繁體中文 · 日本語 · 한국어 ⬇ Download Prebuilt Binaries · Benchmarks · Visual Tour · Architecture · Build From Source Automatic Light (Clear Porcelain) & Dark (Glacier Night) themes with adaptive hatching-egg brand mark. Modern AI coding and productivity apps ship 400–600 MB Electron bundles that burn gigabytes of RAM just to render a chat box — while still forcing you to babysit every single terminal step or blindly approve giant diffs. XyzCode is built from scratch in 100% Pure Rust (egui GPU + tokio + emb…",
       "key_facts": [],
       "bottom_line": "",
       "claims": [],
-      "trust_score": 37,
-      "interest_score": 50,
-      "corroboration": 2,
-      "blend": 46.8,
+      "trust_score": 0,
+      "interest_score": 0,
+      "corroboration": 1,
+      "blend": 0.0,
       "is_new": true,
-      "summary_source": "model",
+      "summary_source": "extract",
       "alt_keys": [
-        "3809d74ee898f81d",
-        "a8e059fa76979415"
+        "ede804864c73150a"
       ],
       "critical_signal": "",
       "priority": "minor",
       "verdict": "unverified",
       "sources": [
         {
-          "name": "CNBC Finance",
-          "url": "https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html",
-          "domain": "cnbc.com",
-          "tier": "B"
-        },
-        {
-          "name": "Livemint Markets",
-          "url": "https://www.livemint.com/market/stock-market-news/stock-market-outlook-2027-motilal-oswals-sandipan-roy-on-top-sectors-contrarian-opportunity-and-top-commodity-pick-11798633926687.html",
-          "domain": "livemint.com",
-          "tier": "B"
+          "name": "GitHub (new)",
+          "url": "https://github.com/ZackO2o/XyzCode",
+          "domain": "github.com",
+          "tier": "C"
         }
       ],
       "primary_links": [],
-      "published": "2026-12-30T16:10:24+00:00",
+      "published": "2026-12-26T12:49:31+00:00",
       "trace": [
-        "tier B (+25)",
-        "2 independent outlets (+12)",
-        "corroborated by 2 independent outlets",
-        "importance 3/5 from gemini-3.5-flash-lite",
-        "blend 47 = trust 37 / interest 50 / corrob 50"
+        "summary: the article's opening sentences, not model-written and not fact-checked"
       ],
-      "reject_reason": "1 claim(s) not supported by the source text",
+      "reject_reason": "published 2026-12-26 — outside lookback window",
       "held_back": true
     },
     {
-      "cluster_key": "100111eba33ce83b",
-      "title": "Delimitation Commission Formed: Led By Ex-Top Court Judge SC Sharma, Poll Body Chief Gyanesh Kumar A Member",
-      "category": "india_world",
-      "one_liner": "",
-      "tags": [
-        "india",
-        "policy",
-        "political"
-      ],
-      "summary": "",
-      "key_facts": [],
-      "bottom_line": "",
-      "claims": [],
-      "trust_score": 37,
-      "interest_score": 50,
-      "corroboration": 2,
-      "blend": 46.8,
-      "is_new": true,
-      "summary_source": "model",
-      "alt_keys": [
-        "100111eba33ce83b",
-        "da748cda38a1d037",
-        "eb774912489b5373"
-      ],
-      "critical_signal": "",
-      "priority": "minor",
-      "verdict": "unverified",
-      "sources": [
-        {
-          "name": "Indian Express",
-          "url": "https://indianexpress.com/article/india/delimitation-commission-panel-satish-chandra-sharma-head-gyanesh-kumar-member-women-reservation-11027569/",
-          "domain": "indianexpress.com",
-          "tier": "B"
-        },
-        {
-          "name": "NDTV India",
-          "url": "https://www.ndtv.com/india-news/delimitation-commission-formed-poll-body-chief-gyanesh-kumar-ex-top-court-judge-part-of-commission-formed-to-redraw-constituencies-12532440#publisher=newsstand",
-          "domain": "ndtv.com",
-          "tier": "B"
-        },
-        {
-          "name": "NDTV India",
-          "url": "https://www.ndtv.com/india-news/justice-satish-chandra-sharma-the-ex-supreme-court-judge-who-will-lead-delimitation-panel-along-side-gyanesh-kumar-12532894#publisher=newsstand",
-          "domain": "ndtv.com",
-          "tier": "B"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-30T19:24:09+00:00",
-      "trace": [
-        "tier B (+25)",
-        "2 independent outlets (+12)",
-        "corroborated by 2 independent outlets",
-        "importance 3/5 from gemini-3-flash-preview",
-        "blend 47 = trust 37 / interest 50 / corrob 50"
-      ],
-      "reject_reason": "1 claim(s) not supported by the source text",
-      "held_back": true
-    },
-    {
-      "cluster_key": "54c5f581e0eb2c63",
-      "title": "lusor-ai/phone-cli — Control real iPhones (iOS 27+, zero Xcode) and Androids from the command line or MCP.",
+      "cluster_key": "b0ded2579a62c231",
+      "title": "lusor-ai/blood-phone — Pure-Blood mobile phone CLI and stdio MCP server (1.5 MB single binary, ~1 ms cold start, zero deps).",
       "category": "tech_ai",
       "one_liner": "",
       "tags": [
@@ -894,12 +511,11 @@
         "ai",
         "android",
         "linux",
-        "llm",
         "opensource",
         "release",
         "tool"
       ],
-      "summary": "Quick start · Platform support · 1-prompt setup · MCP (1-click) · Commands Deutsch | English | Español | Français | 日本語 | 한국어 | Português | Русский | 中文 phone-cli gives coding agents a single command-line tool and MCP server (stdio and loopback Streamable HTTP) for real iPhones, Android phones, emulators, simulators, and optional cloud phones. Local mode runs directly on your machine with no Lusor account, no model API key, and no telemetry. npm install -g phone-cli phone devices phone doctor phone snapshot You can also run without installing globally via npx -y phone-cli devices. Global installation provides both the phone binary and the phone-cli alias. Per-command npx phone-cli adds roug…",
+      "summary": "Quick start · Appium comparison · Commands · MCP (1-click) · Benchmarks Deutsch | English | Español | Français | 日本語 | 한국어 | Português | Русский | 简体中文 The first phone control built in Blood. A single 1.53 MiB pure-Blood binary for controlling Android and iPhone devices from the terminal or MCP, with zero Xcode on iOS 27+. blood-phone has zero third-party Blood packages, zero std.Unsafe, zero C FFI, and zero Blood TLS or cryptography. It compiles with Blood 0.0.22 into one native executable with a 1.17 ms median cold start, generational { ref, seq } snapshot refs, Markdown screen output, and a built-in stdio JSON-RPC 2.0 MCP server. Binary size: 1.53 MiB stripped (1,605,008 bytes, Linux x86…",
       "key_facts": [],
       "bottom_line": "",
       "claims": [],
@@ -910,7 +526,7 @@
       "is_new": false,
       "summary_source": "extract",
       "alt_keys": [
-        "54c5f581e0eb2c63"
+        "b0ded2579a62c231"
       ],
       "critical_signal": "",
       "priority": "minor",
@@ -918,35 +534,73 @@
       "sources": [
         {
           "name": "GitHub (new)",
-          "url": "https://github.com/lusor-ai/phone-cli",
+          "url": "https://github.com/lusor-ai/blood-phone",
           "domain": "github.com",
           "tier": "C"
         }
       ],
       "primary_links": [],
-      "published": "2026-12-25T19:42:26+00:00",
+      "published": "2026-12-26T14:32:09+00:00",
       "trace": [
         "summary: the article's opening sentences, not model-written and not fact-checked"
       ],
-      "reject_reason": "published 2026-12-25 — outside lookback window",
+      "reject_reason": "published 2026-12-26 — outside lookback window",
       "held_back": true
     },
     {
-      "cluster_key": "d45805aeffbda76e",
-      "title": "Venom-a/excalidraw-rs — Excalidraw's editor as a native app for Windows, Linux and macOS, written in Rust",
+      "cluster_key": "2c91404aa7e738a7",
+      "title": "Solving small historical mysteries with AI: did Napoleon see the Prussians coming before they defeated him at Waterloo?",
+      "category": "tech_ai",
+      "one_liner": "",
+      "tags": [
+        "ai"
+      ],
+      "summary": "Post Ethan Mollick emollick.bsky.social did:plc:flxq4uyjfotciovpw3x3fxnu Solving small historical mysteries with AI: did Napoleon see the Prussians coming before they defeated him at Waterloo? Napoleon couldn’t see them before the attack, but might have spotted them earlier. waterloo-sightlines.netlify.app 2026-12-27T00:01:07.440Z",
+      "key_facts": [],
+      "bottom_line": "",
+      "claims": [],
+      "trust_score": 0,
+      "interest_score": 0,
+      "corroboration": 1,
+      "blend": 0.0,
+      "is_new": false,
+      "summary_source": "extract",
+      "alt_keys": [
+        "2c91404aa7e738a7"
+      ],
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "unverified",
+      "sources": [
+        {
+          "name": "Ethan Mollick",
+          "url": "https://bsky.app/profile/emollick.bsky.social/post/3n5md2inbfs2s",
+          "domain": "bsky.app",
+          "tier": "C"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-12-27T00:01:05.691000+00:00",
+      "trace": [
+        "summary: the article's opening sentences, not model-written and not fact-checked"
+      ],
+      "reject_reason": "published 2026-12-27 — outside lookback window",
+      "held_back": true
+    },
+    {
+      "cluster_key": "13946ecf50027dc9",
+      "title": "bikinmotion/bloodmotion — Hyperframes alternative, written in blood language, HTML to video engine, without a browser",
       "category": "tech_ai",
       "one_liner": "",
       "tags": [
         "ai",
+        "hardware",
         "linux",
-        "llm",
         "opensource",
-        "privacy",
-        "release",
-        "tool",
+        "threat-intel",
         "windows"
       ],
-      "summary": "It opens and saves regular .excalidraw files. This is an independent project, not made or endorsed by the Excalidraw team. From the latest release: The Windows and Linux files are for 64-bit PCs. The Windows files aren't signed, so Windows may warn about an unknown publisher the first time. Linux needs to be about as new as Ubuntu 22.04 or Debian 12, with FUSE.",
+      "summary": "Render HTML, CSS, SVG, canvas, WebGL and GSAP animations to MP4, WebM, MOV or GIF from the command line. Install · First film · AI agents · Speed · Commands · Questions · Watch the launch film Sponsored by bloodmotion is an open source HTML to video renderer. You write a web page the HyperFrames way, and the program draws every frame itself and writes the film with its sound. It has its own HTML and CSS engine, so there is no browser to install or start. A 60 second film in 1080p60 renders in 16.1 seconds on 8 cores.",
       "key_facts": [],
       "bottom_line": "",
       "claims": [],
@@ -957,7 +611,7 @@
       "is_new": false,
       "summary_source": "extract",
       "alt_keys": [
-        "d45805aeffbda76e"
+        "13946ecf50027dc9"
       ],
       "critical_signal": "",
       "priority": "minor",
@@ -965,17 +619,109 @@
       "sources": [
         {
           "name": "GitHub (new)",
-          "url": "https://github.com/Venom-a/excalidraw-rs",
+          "url": "https://github.com/bikinmotion/bloodmotion",
           "domain": "github.com",
           "tier": "C"
         }
       ],
       "primary_links": [],
-      "published": "2026-12-25T18:15:46+00:00",
+      "published": "2026-12-26T07:11:59+00:00",
       "trace": [
         "summary: the article's opening sentences, not model-written and not fact-checked"
       ],
-      "reject_reason": "published 2026-12-25 — outside lookback window",
+      "reject_reason": "published 2026-12-26 — outside lookback window",
+      "held_back": true
+    },
+    {
+      "cluster_key": "cd5e3a8227927cd5",
+      "title": "From defensive play to wealth creators: How pharma stocks stole the show in India's equity market in 2026",
+      "category": "markets",
+      "one_liner": "",
+      "tags": [
+        "dfir",
+        "india",
+        "markets",
+        "release",
+        "supply-chain"
+      ],
+      "summary": "",
+      "key_facts": [],
+      "bottom_line": "",
+      "claims": [],
+      "trust_score": 25,
+      "interest_score": 50,
+      "corroboration": 1,
+      "blend": 36.2,
+      "is_new": true,
+      "summary_source": "model",
+      "alt_keys": [
+        "cd5e3a8227927cd5"
+      ],
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "unverified",
+      "sources": [
+        {
+          "name": "Livemint Markets",
+          "url": "https://www.livemint.com/market/stock-market-news/from-defensive-play-to-wealth-creators-how-pharma-stocks-stole-the-show-in-indias-equity-market-in-2026-11798727565059.html",
+          "domain": "livemint.com",
+          "tier": "B"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-12-31T14:55:00+00:00",
+      "trace": [
+        "tier B (+25)",
+        "single outlet, established publication (tier B)",
+        "importance 3/5 from gemini-3-flash-preview",
+        "blend 36 = trust 25 / interest 50 / corrob 25"
+      ],
+      "reject_reason": "1 claim(s) not supported by the source text",
+      "held_back": true
+    },
+    {
+      "cluster_key": "a5101fac2d61a8f5",
+      "title": "Paytm shares: BofA trims target despite strong Q3 outlook; should you buy One97 Communications stock",
+      "category": "markets",
+      "one_liner": "",
+      "tags": [
+        "ai",
+        "india",
+        "markets"
+      ],
+      "summary": "",
+      "key_facts": [],
+      "bottom_line": "",
+      "claims": [],
+      "trust_score": 25,
+      "interest_score": 50,
+      "corroboration": 1,
+      "blend": 36.2,
+      "is_new": true,
+      "summary_source": "model",
+      "alt_keys": [
+        "a5101fac2d61a8f5"
+      ],
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "unverified",
+      "sources": [
+        {
+          "name": "Livemint Markets",
+          "url": "https://www.livemint.com/market/stock-market-news/paytm-shares-bofa-trims-target-despite-strong-q3-outlook-should-you-buy-one97-communications-stock-11798713152534.html",
+          "domain": "livemint.com",
+          "tier": "B"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-12-31T10:45:44+00:00",
+      "trace": [
+        "tier B (+25)",
+        "single outlet, established publication (tier B)",
+        "importance 3/5 from gemini-3-flash-preview",
+        "blend 36 = trust 25 / interest 50 / corrob 25"
+      ],
+      "reject_reason": "2 claim(s) not supported by the source text",
       "held_back": true
     },
     {
@@ -1038,6 +784,55 @@
         "single tier-C source — treat with caution",
         "importance 5/5 from cache",
         "blend 55 = trust 10 / interest 100 / corrob 25"
+      ],
+      "reject_reason": "1 claim(s) not supported by the source text",
+      "held_back": true
+    },
+    {
+      "cluster_key": "8a3ca0fa2460b15e",
+      "title": "Keven-Crick/hardwire — Local AI agent workbench for ESP32, Arduino, Raspberry Pi Pico, and STM32.",
+      "category": "tech_ai",
+      "one_liner": "",
+      "tags": [
+        "agents",
+        "ai",
+        "hardware",
+        "howto",
+        "llm",
+        "opensource",
+        "tool"
+      ],
+      "summary": "",
+      "key_facts": [],
+      "bottom_line": "",
+      "claims": [],
+      "trust_score": 10,
+      "interest_score": 50,
+      "corroboration": 1,
+      "blend": 32.5,
+      "is_new": false,
+      "summary_source": "model",
+      "alt_keys": [
+        "8a3ca0fa2460b15e"
+      ],
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "unverified",
+      "sources": [
+        {
+          "name": "GitHub (new)",
+          "url": "https://github.com/Keven-Crick/hardwire",
+          "domain": "github.com",
+          "tier": "C"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-12-29T05:40:04+00:00",
+      "trace": [
+        "tier C (+10)",
+        "single tier-C source — treat with caution",
+        "importance 3/5 from gemini-3.1-flash-lite",
+        "blend 32 = trust 10 / interest 50 / corrob 25"
       ],
       "reject_reason": "1 claim(s) not supported by the source text",
       "held_back": true
@@ -1107,21 +902,69 @@
       "held_back": true
     },
     {
-      "cluster_key": "44467a471a100c55",
-      "title": "isthisben/clot — 350 KB native macOS screen recorder + MCP server in Blood & Objective-C",
+      "cluster_key": "c9f91b395dcc71a1",
+      "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
+      "category": "cyber_attacks",
+      "one_liner": "",
+      "tags": [
+        "android",
+        "incident",
+        "linux",
+        "malware",
+        "network",
+        "privacy",
+        "release",
+        "supply-chain"
+      ],
+      "summary": "",
+      "key_facts": [],
+      "bottom_line": "",
+      "claims": [],
+      "trust_score": 25,
+      "interest_score": 100,
+      "corroboration": 1,
+      "blend": 58.8,
+      "is_new": false,
+      "summary_source": "model",
+      "alt_keys": [
+        "c9f91b395dcc71a1"
+      ],
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "unverified",
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
+          "domain": "thehackernews.com",
+          "tier": "B"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-12-29T04:07:44+00:00",
+      "trace": [
+        "tier B (+25)",
+        "single outlet, established publication (tier B)",
+        "summary: the article's opening sentences, not model-written and not fact-checked",
+        "importance 5/5 from gemini-3.5-flash-lite",
+        "blend 59 = trust 25 / interest 100 / corrob 25",
+        "demoted: critical capped at 5"
+      ],
+      "reject_reason": "1 claim(s) not supported by the source text",
+      "held_back": true
+    },
+    {
+      "cluster_key": "550838734524cd35",
+      "title": "PRoX2011/PRoX-AI — Training and inference codebase for small LLMs trained from scratch",
       "category": "tech_ai",
       "one_liner": "",
       "tags": [
-        "agents",
+        "ai",
         "hardware",
-        "linux",
-        "opensource",
-        "release",
-        "threat-intel",
-        "tool",
-        "windows"
+        "llm",
+        "opensource"
       ],
-      "summary": "A native screen studio for humans and coding agents. On Windows x64, build and run clot from source. clot v0.3.0 adds fixed blur regions that follow click zooms. On an Apple Silicon Mac running macOS 15 or later, choose one install method. Homebrew brew install isthisben/tap/clot Homebrew installs the version pinned in the tap.",
+      "summary": "Minimal PyTorch training and inference codebase for small LLMs trained from scratch on a single consumer GPU (8 GB+ VRAM). There are 4 models in two sizes: Requires Python 3.10+. Training needs an 8 GB+ CUDA GPU; inference runs on GPU or CPU. git clone cd PRoX-AI python3 -m venv .venv source .venv/bin/activate pip install -r requirements.txt Dependencies: - pytorch - numpy - tokenizers for Hugging Face fast BPE tokenizer - pyarrow for reading parquet datasets - huggingface_hub for downloading datasets from Hugging Face - wikipedia for Wikipedia search in chat (optional, for Wiki models) Weights and tokenizer.json are NOT stored in the repository. Download checkpoint and tokenizer.json (or t…",
       "key_facts": [],
       "bottom_line": "",
       "claims": [],
@@ -1132,7 +975,7 @@
       "is_new": false,
       "summary_source": "extract",
       "alt_keys": [
-        "44467a471a100c55"
+        "550838734524cd35"
       ],
       "critical_signal": "",
       "priority": "minor",
@@ -1140,40 +983,40 @@
       "sources": [
         {
           "name": "GitHub (new)",
-          "url": "https://github.com/isthisben/clot",
+          "url": "https://github.com/PRoX2011/PRoX-AI",
           "domain": "github.com",
           "tier": "C"
         }
       ],
       "primary_links": [],
-      "published": "2026-12-25T13:46:32+00:00",
+      "published": "2026-12-26T07:15:29+00:00",
       "trace": [
         "summary: the article's opening sentences, not model-written and not fact-checked"
       ],
-      "reject_reason": "published 2026-12-25 — outside lookback window",
+      "reject_reason": "published 2026-12-26 — outside lookback window",
       "held_back": true
     },
     {
-      "cluster_key": "7e973c764d74bd3c",
-      "title": "Samajwadi Party Has Now Offered 44 Seats But Congress Remains Unhappy, Say Sources",
+      "cluster_key": "44ce9079ea89d38e",
+      "title": "No OTP, 24 Transactions: Rs 8.13 Crore Stolen From Bandhan Bank Account In Cyberfraud",
       "category": "india_world",
       "one_liner": "",
       "tags": [
-        "india",
-        "political"
+        "incident",
+        "india"
       ],
       "summary": "",
       "key_facts": [],
       "bottom_line": "",
       "claims": [],
       "trust_score": 25,
-      "interest_score": 25,
+      "interest_score": 100,
       "corroboration": 1,
-      "blend": 25.0,
+      "blend": 58.8,
       "is_new": true,
       "summary_source": "model",
       "alt_keys": [
-        "7e973c764d74bd3c"
+        "44ce9079ea89d38e"
       ],
       "critical_signal": "",
       "priority": "minor",
@@ -1181,199 +1024,66 @@
       "sources": [
         {
           "name": "NDTV India",
-          "url": "https://www.ndtv.com/india-news/samajwadi-partys-new-offer-is-45-why-the-congress-remains-unhappy-sources-reveal-12531035#publisher=newsstand",
+          "url": "https://www.ndtv.com/india-news/no-otp-24-transactions-rs-8-13-crore-stolen-from-bandhan-bank-account-in-cyberfraud-12536270#publisher=newsstand",
           "domain": "ndtv.com",
           "tier": "B"
         }
       ],
       "primary_links": [],
-      "published": "2026-12-30T18:16:59+00:00",
+      "published": "2026-12-31T18:12:32+00:00",
       "trace": [
         "tier B (+25)",
         "single outlet, established publication (tier B)",
-        "importance 2/5 from gemini-3.5-flash-lite",
-        "blend 25 = trust 25 / interest 25 / corrob 25"
+        "importance 5/5 from gemini-3.1-flash-lite",
+        "blend 59 = trust 25 / interest 100 / corrob 25",
+        "demoted: critical capped at 5"
       ],
       "reject_reason": "1 claim(s) not supported by the source text",
       "held_back": true
     },
     {
-      "cluster_key": "fd3b330bb6c01437",
-      "title": "AYproject/XIAO-Robot-Lab — Lightweight embodied AI for a spare Android phone.",
-      "category": "tech_ai",
-      "one_liner": "",
-      "tags": [
-        "ai",
-        "android",
-        "llm",
-        "opensource",
-        "privacy",
-        "release"
-      ],
-      "summary": "Spark turns a spare Android phone into a desk pet — add an ESP32 to wave. Lightweight embodied AI using Bluetooth, phone cameras and an optional LLM. 中文 · 日本語 · Quick start · Design · Hardware · BLE · Privacy · Contact Full demo · 1:24 · Release notes All you need is an Android 8.0+ phone. v1.2.0 is the first non-debuggable release-signed build. Upgrading from earlier debug-signed builds (v1.0.0–v1.1.1) requires uninstalling once first (note non-secret preferences before uninstalling).",
-      "key_facts": [],
-      "bottom_line": "",
-      "claims": [],
-      "trust_score": 0,
-      "interest_score": 0,
-      "corroboration": 1,
-      "blend": 0.0,
-      "is_new": false,
-      "summary_source": "extract",
-      "alt_keys": [
-        "fd3b330bb6c01437"
-      ],
-      "critical_signal": "",
-      "priority": "minor",
-      "verdict": "unverified",
-      "sources": [
-        {
-          "name": "GitHub (new)",
-          "url": "https://github.com/AYproject/XIAO-Robot-Lab",
-          "domain": "github.com",
-          "tier": "C"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-25T05:40:22+00:00",
-      "trace": [
-        "summary: the article's opening sentences, not model-written and not fact-checked"
-      ],
-      "reject_reason": "published 2026-12-25 — outside lookback window",
-      "held_back": true
-    },
-    {
-      "cluster_key": "6153cffcb0250708",
-      "title": "New Dune film to be released in China despite cancellation of premiere",
+      "cluster_key": "70d75148779d5724",
+      "title": "Can detention before formal arrest breach 24-hour limit? | Explained",
       "category": "india_world",
       "one_liner": "",
       "tags": [
-        "markets",
+        "howto",
+        "incident",
+        "india",
         "policy",
-        "political",
-        "release"
+        "political"
       ],
       "summary": "",
       "key_facts": [],
       "bottom_line": "",
       "claims": [],
-      "trust_score": 40,
+      "trust_score": 25,
       "interest_score": 50,
       "corroboration": 1,
-      "blend": 40.0,
+      "blend": 36.2,
       "is_new": true,
       "summary_source": "model",
       "alt_keys": [
-        "6153cffcb0250708"
+        "70d75148779d5724"
       ],
       "critical_signal": "",
       "priority": "minor",
       "verdict": "unverified",
       "sources": [
         {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cvzeede52dldo?at_medium=RSS&at_campaign=rss",
-          "domain": "bbc.co.uk",
-          "tier": "A"
+          "name": "The Hindu National",
+          "url": "https://www.thehindu.com/news/national/can-detention-before-formal-arrest-breach-24-hour-limit-explained/article71876509.ece",
+          "domain": "thehindu.com",
+          "tier": "B"
         }
       ],
       "primary_links": [],
-      "published": "2026-12-30T12:51:21+00:00",
+      "published": "2026-12-31T17:04:09+00:00",
       "trace": [
-        "tier A (+40)",
-        "single outlet, established publication (tier A)",
-        "importance 3/5 from gemini-3.5-flash-lite",
-        "blend 40 = trust 40 / interest 50 / corrob 25"
-      ],
-      "reject_reason": "1 claim(s) not supported by the source text",
-      "held_back": true
-    },
-    {
-      "cluster_key": "e4ab3f06b363109a",
-      "title": "Dual-Branch Network Segments Remote-Sensing Images on Two Benchmarks",
-      "category": "tech_ai",
-      "one_liner": "",
-      "tags": [
-        "ai",
-        "policy",
-        "research"
-      ],
-      "summary": "",
-      "key_facts": [],
-      "bottom_line": "",
-      "claims": [],
-      "trust_score": 10,
-      "interest_score": 50,
-      "corroboration": 1,
-      "blend": 32.5,
-      "is_new": true,
-      "summary_source": "model",
-      "alt_keys": [
-        "e4ab3f06b363109a"
-      ],
-      "critical_signal": "",
-      "priority": "minor",
-      "verdict": "unverified",
-      "sources": [
-        {
-          "name": "Bioengineer.org",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUUltaFU1V2VZcUZ0Um10eWF1cnJWeGdIYkN0VE1FRXl5c0JUR3lUdmdSVUpMY3VpLUNnWmgtQVJVN0lNVnBMUDFuN05uUXRXNjBMc0Vob2tkVXI2WThjb3J5cWpheTZubTNJSGV1c2dnbmFFeVlBOFhCYzNRZHdTVllLNk1JRUtXQ1Rzb1BXbTNwU2ZYUFgwdg?oc=5",
-          "domain": "bioengineer-org.publisher",
-          "tier": "C"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-30T03:04:55+00:00",
-      "trace": [
-        "tier C (+10)",
-        "single tier-C source — treat with caution",
-        "importance 3/5 from gemini-3.1-flash-lite",
-        "blend 32 = trust 10 / interest 50 / corrob 25"
-      ],
-      "reject_reason": "1 claim(s) not supported by the source text",
-      "held_back": true
-    },
-    {
-      "cluster_key": "ac9db4f5cd20db04",
-      "title": "CVE-2026-162877 - yudao-mall-uniapp DOM-based Cross-Site Scripting",
-      "category": "cyber_attacks",
-      "one_liner": "",
-      "tags": [
-        "appsec",
-        "cve",
-        "vulnerability"
-      ],
-      "summary": "",
-      "key_facts": [],
-      "bottom_line": "",
-      "claims": [],
-      "trust_score": 40,
-      "interest_score": 75,
-      "corroboration": 1,
-      "blend": 51.2,
-      "is_new": true,
-      "summary_source": "model",
-      "alt_keys": [
-        "ac9db4f5cd20db04"
-      ],
-      "critical_signal": "",
-      "priority": "minor",
-      "verdict": "unverified",
-      "sources": [
-        {
-          "name": "CVEFeed High",
-          "url": "https://cvefeed.io/vuln/detail/CVE-2026-162877",
-          "domain": "cvefeed.io",
-          "tier": "A"
-        }
-      ],
-      "primary_links": [],
-      "published": "2026-12-31T01:47:47+00:00",
-      "trace": [
-        "tier A (+40)",
-        "single outlet, established publication (tier A)",
-        "importance 4/5 from gemini-3.5-flash-lite",
-        "blend 51 = trust 40 / interest 75 / corrob 25"
+        "tier B (+25)",
+        "single outlet, established publication (tier B)",
+        "importance 3/5 from gemini-3-flash-preview",
+        "blend 36 = trust 25 / interest 50 / corrob 25"
       ],
       "reject_reason": "1 claim(s) not supported by the source text",
       "held_back": true
@@ -1423,7 +1133,7 @@
         "tier B (+25)",
         "single outlet, established publication (tier B)",
         "summary: the article's opening sentences, not model-written and not fact-checked",
-        "importance 5/5 from gemini-3.5-flash-lite",
+        "importance 5/5 from cache",
         "blend 59 = trust 25 / interest 100 / corrob 25",
         "demoted: critical capped at 5"
       ],
@@ -1431,53 +1141,130 @@
       "held_back": true
     },
     {
-      "cluster_key": "d2f9163f7f29f88a",
-      "title": "NVIDIA garak LLM Scanner: Install, Probes and First Run",
-      "category": "cyber_tools",
+      "cluster_key": "b1ab56d0af5f0fa2",
+      "title": "joranemla/system-prompts-ai-tools — What is this archive?",
+      "category": "tech_ai",
       "one_liner": "",
       "tags": [
-        "agents",
         "ai",
-        "exploit",
-        "howto",
-        "llm",
         "opensource",
-        "tool",
-        "vulnerability"
+        "tool"
       ],
-      "summary": "",
+      "summary": "A curated archive of system prompts and model notes from popular AI tools 🔥 system-prompts-ai-tools — a living archive of system prompts from real AI products A living collection of system prompts, tool descriptions and model notes from widely used AI tools and coding agents. Browse it by tool, search for a phrase to see how different products are actually instructed, or diff a snapshot over time to spot what changed. git clone cd system-prompts-ai-tools python -m system_prompts_ai_tools search \"you are\" What is this archive? System prompts and model notes collected from AI tools and coding agents.",
       "key_facts": [],
       "bottom_line": "",
       "claims": [],
-      "trust_score": 10,
-      "interest_score": 75,
+      "trust_score": 0,
+      "interest_score": 0,
       "corroboration": 1,
-      "blend": 43.8,
+      "blend": 0.0,
       "is_new": false,
-      "summary_source": "model",
+      "summary_source": "extract",
       "alt_keys": [
-        "d2f9163f7f29f88a"
+        "b1ab56d0af5f0fa2"
       ],
       "critical_signal": "",
       "priority": "minor",
       "verdict": "unverified",
       "sources": [
         {
-          "name": "OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcDluam1MNld5QVFIV3BMLW80Sk03aHFkX1lIRE5veU9jai01dk0wTmRvOS1DdDJUTEFOLUJIbGZfSXhySjR1RE1BV01xNVlYa0p3aEFFNTNJelh5R2JRUjZiYWlpWjZ1b0pWUEZlU1BLZDB0d3RXT2JUVmgyNG8tVFFBV242Q1hvenFJZ21wSDhxZ2o5M093?oc=5",
-          "domain": "orcarouter.publisher",
+          "name": "GitHub (new)",
+          "url": "https://github.com/joranemla/system-prompts-ai-tools",
+          "domain": "github.com",
           "tier": "C"
         }
       ],
       "primary_links": [],
-      "published": "2026-12-28T00:45:09+00:00",
+      "published": "2026-12-26T20:20:05+00:00",
       "trace": [
-        "tier C (+10)",
-        "single tier-C source — treat with caution",
-        "importance 4/5 from cache",
-        "blend 44 = trust 10 / interest 75 / corrob 25"
+        "summary: the article's opening sentences, not model-written and not fact-checked"
       ],
-      "reject_reason": "1 claim(s) not supported by the source text",
+      "reject_reason": "published 2026-12-26 — outside lookback window",
+      "held_back": true
+    },
+    {
+      "cluster_key": "54939bf731f15cbc",
+      "title": "binkljinokef/anthropics-skills — What are Agent Skills?",
+      "category": "tech_ai",
+      "one_liner": "",
+      "tags": [
+        "agents",
+        "howto",
+        "opensource"
+      ],
+      "summary": "Agent Skills collection following the SKILL.md specification 🔥 anthropics-skills — SKILL.md collection for the open Agent Skills standard Skills are folders of instructions, scripts and resources that a coding agent loads when a task calls for them. They teach the agent how to do one specific job — building a document, analysing data with your workflow, automating a personal task — in a repeatable way. This repository collects SKILL.md implementations that follow the open Agent Skills standard: a name, a description, a when-to-use trigger, and the instructions themselves. Folders of instructions and scripts an agent loads for a specific task. A SKILL.md with name, description and when-to-us…",
+      "key_facts": [],
+      "bottom_line": "",
+      "claims": [],
+      "trust_score": 0,
+      "interest_score": 0,
+      "corroboration": 1,
+      "blend": 0.0,
+      "is_new": false,
+      "summary_source": "extract",
+      "alt_keys": [
+        "54939bf731f15cbc"
+      ],
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "unverified",
+      "sources": [
+        {
+          "name": "GitHub (new)",
+          "url": "https://github.com/binkljinokef/anthropics-skills",
+          "domain": "github.com",
+          "tier": "C"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-12-26T20:20:26+00:00",
+      "trace": [
+        "summary: the article's opening sentences, not model-written and not fact-checked"
+      ],
+      "reject_reason": "published 2026-12-26 — outside lookback window",
+      "held_back": true
+    },
+    {
+      "cluster_key": "9c9c4fc8156d7afc",
+      "title": "alesha-pro/Tundra — Ampere-first LLM inference engine.",
+      "category": "tech_ai",
+      "one_liner": "",
+      "tags": [
+        "ai",
+        "linux",
+        "llm",
+        "opensource"
+      ],
+      "summary": "Why Tundra · Install · Models · Hardware · Research · Benchmarks · Build Run Qwen4-35B-A3B on one RTX 3090 with room for 262,144 tokens. FROST3.5 keeps all 10,240 experts on the card during generation. On a short writing task, the Linux release generated 238 tok/s with DFlash-2 and 177 tok/s with drafting off. After installation, run python configs/prepare.py qwen4 --quick-start and open FROST weights range from 17.18 to 20.46 GiB for the main shard.",
+      "key_facts": [],
+      "bottom_line": "",
+      "claims": [],
+      "trust_score": 0,
+      "interest_score": 0,
+      "corroboration": 1,
+      "blend": 0.0,
+      "is_new": false,
+      "summary_source": "extract",
+      "alt_keys": [
+        "9c9c4fc8156d7afc"
+      ],
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "unverified",
+      "sources": [
+        {
+          "name": "GitHub (new)",
+          "url": "https://github.com/alesha-pro/Tundra",
+          "domain": "github.com",
+          "tier": "C"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-12-26T08:00:49+00:00",
+      "trace": [
+        "summary: the article's opening sentences, not model-written and not fact-checked"
+      ],
+      "reject_reason": "published 2026-12-26 — outside lookback window",
       "held_back": true
     },
     {
@@ -1528,6 +1315,92 @@
         "blend 48 = trust 25 / interest 75 / corrob 25"
       ],
       "reject_reason": "1 claim(s) not supported by the source text",
+      "held_back": true
+    },
+    {
+      "cluster_key": "4c6ab9431c9c4c52",
+      "title": "Tattle HN: Opus 5.5 is aggressivly checking licenses",
+      "category": "tech_ai",
+      "one_liner": "",
+      "tags": [
+        "ai",
+        "llm"
+      ],
+      "summary": "",
+      "key_facts": [],
+      "bottom_line": "",
+      "claims": [],
+      "trust_score": 10,
+      "interest_score": 50,
+      "corroboration": 1,
+      "blend": 32.5,
+      "is_new": true,
+      "summary_source": "model",
+      "alt_keys": [
+        "4c6ab9431c9c4c52"
+      ],
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "unverified",
+      "sources": [
+        {
+          "name": "Hacker News 150+",
+          "url": "https://news.ycombinator.com/item?id=51139671",
+          "domain": "news.ycombinator.com",
+          "tier": "C"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-12-31T22:33:02+00:00",
+      "trace": [
+        "tier C (+10)",
+        "single tier-C source — treat with caution",
+        "importance 3/5 from gemini-3.1-flash-lite",
+        "blend 32 = trust 10 / interest 50 / corrob 25"
+      ],
+      "reject_reason": "1 claim(s) not supported by the source text",
+      "held_back": true
+    },
+    {
+      "cluster_key": "d681411f1cfbd0ad",
+      "title": "zeeekh35k/agent-browser — What is agent-browser?",
+      "category": "tech_ai",
+      "one_liner": "",
+      "tags": [
+        "agents",
+        "opensource",
+        "tool"
+      ],
+      "summary": "Turn any web page into a compact accessibility snapshot for agents 🔥 agent-browser — page → compact accessibility tree · fewer tokens per step agent-browser gives coding agents a cheap way to look at the web: it loads a page, compresses it into a compact accessibility tree and returns numbered element references the agent can click or type into. No raw DOM dump, no screenshot tokens — only the structure that matters. Works with any agent harness that can run a CLI. git clone cd agent-browser python -m agent_browser snapshot What is agent-browser? A CLI that turns a web page into an accessibility snapshot with reference IDs.",
+      "key_facts": [],
+      "bottom_line": "",
+      "claims": [],
+      "trust_score": 0,
+      "interest_score": 0,
+      "corroboration": 1,
+      "blend": 0.0,
+      "is_new": false,
+      "summary_source": "extract",
+      "alt_keys": [
+        "d681411f1cfbd0ad"
+      ],
+      "critical_signal": "",
+      "priority": "minor",
+      "verdict": "unverified",
+      "sources": [
+        {
+          "name": "GitHub (new)",
+          "url": "https://github.com/zeeekh35k/agent-browser",
+          "domain": "github.com",
+          "tier": "C"
+        }
+      ],
+      "primary_links": [],
+      "published": "2026-12-26T20:19:17+00:00",
+      "trace": [
+        "summary: the article's opening sentences, not model-written and not fact-checked"
+      ],
+      "reject_reason": "published 2026-12-26 — outside lookback window",
       "held_back": true
     }
   ]
